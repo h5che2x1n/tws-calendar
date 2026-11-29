@@ -1,0 +1,104 @@
+{
+  "checked_at": "2026-11-29T01:09:07Z",
+  "review_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "primary_window": {
+    "from": "2026-11-28T00:00:00+08:00",
+    "to": "2026-11-29T01:09:07Z"
+  },
+  "catch_up": "Reviewed recent notices and existing future event sources, including older broadcast announcements missed by the previous review.",
+  "baseline_commit": "8a009ae71dc6008cda9e369f298bf3e0d63197bd",
+  "added": [
+    {
+      "id": "20261128-tws-to-us-promotion-behind-1",
+      "title": "📺 TWS｜[TWS:ERIES] 'TO US' 활동 비하인드 #1",
+      "source_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+      "start": "2026-11-28T21:00:01+09:00",
+      "end": "2026-11-28T21:23:02+09:00",
+      "duration_seconds": 1381,
+      "evidence": [
+        "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+        "https://www.youtube.com/@TWS_PLEDIS/videos",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC8C6QOPDVYwmuaSBZksefdg",
+        "https://x.com/TWS_PLEDIS/status/2126647295236096310"
+      ]
+    },
+    {
+      "id": "20261229-music-bank-japan-day1-hulu",
+      "title": "📺 TWS｜Music Bank Global Festival 日本 DAY 1 · Hulu 播出",
+      "source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+      "start": "2026-12-29T20:30:00+09:00",
+      "end": "2026-12-29T23:20:00+09:00",
+      "duration_seconds": 10200,
+      "evidence": [
+        "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+        "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+        "https://www.music-bank.jp/"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "id": "249c51b0-0051-56ae-944b-abc7def48c50",
+      "change": "Added the separately scheduled Dec 29 recording broadcast announcement to the Dec 12 performance details; performance time and location unchanged."
+    }
+  ],
+  "cancellations": [],
+  "coverage": {
+    "japan": "Public schedule and news checked with the repository collector; no additional supported changes found.",
+    "tws_youtube": "Official channel's recent uploads and official Atom feed checked. Nov 28 TO US behind-the-scenes #1 title, publication time and 23:01 duration verified. Watch-page metadata readable, playback not verified.",
+    "sbskpop": "Recent public uploads checked with supported preview parser; no new supported preview added.",
+    "other_youtube": "Recent public M2 and Ssook channel entries and an ITZY upload checked. Youngjae appearance in ITZY content not independently verified.",
+    "x": "Native X access blocked. Publicly indexed copies of TWS official original posts and reposts were checked for Nov 25-28, together with multilingual searches for TWS and six members. This is partial coverage, not a complete authenticated timeline.",
+    "weverse": "Known individual future notices checked. New-notice index did not expose entries, so new-notice discovery is incomplete.",
+    "pledis": "Public notice page exposed no readable notice entries; not treated as full coverage.",
+    "organizers": "Music Bank Japan, Hulu Japan, KBS World, AAA, Golden Disc, SBS and TBS sources searched or checked for existing future schedules. Hulu separately confirms the Dec 29 DAY1 stream including TWS.",
+    "instagram": "BeginS official content could not be read."
+  },
+  "pending": [
+    {
+      "url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+      "title": "CHAERYEONG Lovesick BEHIND #1 - possible Youngjae cameo",
+      "reason": "Fan reports identify Youngjae; official upload and date verified, but appearance and segment runtime not independently verified. YouTube playback requires sign-in; no calendar event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    {
+      "url": "https://www.instagram.com/begins_official_/",
+      "title": "BeginS Olive Young sale promotional message",
+      "reason": "Nov 28 promotional reel reported by fans; official Instagram content could not be read. No member appearance schedule verified and no sale event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    {
+      "url": "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+      "title": "Music Bank Japan DAY1 television start-time conflict",
+      "reason": "Current KBS World program page lists Dec 29 20:15 JST; Nov 24 SkyPerfecTV release lists 20:30 JST. Hulu independently confirms 20:30-23:20 JST and has a separate verified calendar entry. Recheck television time before adding a separate TV slot.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    }
+  ],
+  "retained_unknown": [
+    {
+      "id": "20261129-ktown4u-video-fansign",
+      "source_url": "https://weverse.io/tws/notice/40592",
+      "reason": "Event date and 18:00 are stated, but the event-time timezone is not explicit. Retained the existing date-only placeholder; application-window KST is not assumed to apply to event time."
+    }
+  ],
+  "excluded": [
+    {
+      "item": "Nov 28 dance challenge clips",
+      "reason": "No separate announced appearance or programme schedule."
+    },
+    {
+      "item": "BeginS sale promotion",
+      "reason": "No verified member appearance schedule; inaccessible official reel retained for review."
+    },
+    {
+      "item": "Dec 8 Music Bank documentary",
+      "reason": "TWS appearance in this documentary has not been independently confirmed."
+    },
+    {
+      "item": "Music Bank Japan DAY2 and Korea broadcast",
+      "reason": "No confirmed TWS appearance in the checked lineup."
+    }
+  ],
+  "completeness": "Partial public-source review. Access limitations and unresolved candidates are preserved; no claim that all official platforms or notices were fully checked."
+}

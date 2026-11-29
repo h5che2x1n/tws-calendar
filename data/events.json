@@ -240,12 +240,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 9,
+    "sequence": 10,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-11-29T01:09:07Z",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -19873,6 +19873,66 @@
     "official_sources": [
       "https://weverse.io/tws/notice/41375",
       "https://booking.naver.com/booking/12/bizes/1789718"
+    ]
+  },
+  {
+    "id": "20261128-tws-to-us-promotion-behind-1",
+    "title": "📺 TWS｜[TWS:ERIES] 'TO US' 활동 비하인드 #1",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-11-28T21:00:01+09:00",
+    "end": "2026-11-28T21:23:02+09:00",
+    "end_estimated": false,
+    "duration_category": "vlog_behind",
+    "duration_seconds": 1381,
+    "duration_source_url": "https://www.youtube.com/@TWS_PLEDIS/videos",
+    "updated_at": "2026-11-29T01:09:07Z",
+    "location": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+    "details": "《TO US》宣传活动幕后第 1 集。",
+    "source_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+    "watch_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "media_links": {
+      "https://www.youtube.com/watch?v=ZlaGHQVybEY": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+      "https://www.youtube.com/@TWS_PLEDIS/videos",
+      "https://www.youtube.com/feeds/videos.xml?channel_id=UC8C6QOPDVYwmuaSBZksefdg",
+      "https://x.com/TWS_PLEDIS/status/2126647295236096310"
+    ],
+    "published_at": "2026-11-28T12:00:01Z",
+    "remind_at_start": true
+  },
+  {
+    "id": "20261229-music-bank-japan-day1-hulu",
+    "title": "📺 TWS｜Music Bank Global Festival 日本 DAY 1 · Hulu 播出",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-29T20:30:00+09:00",
+    "end": "2026-12-29T23:20:00+09:00",
+    "end_estimated": false,
+    "duration_category": "year_end",
+    "duration_seconds": 10200,
+    "duration_source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+    "updated_at": "2026-11-29T01:09:07Z",
+    "location": "https://www.hulu.jp/",
+    "watch_url": "https://www.hulu.jp/",
+    "details": "12 月 12 日日本场 DAY 1 的定时录播，TWS 出演；需日本区 Hulu 月费会员，节目观看页待公布。部分歌曲可能因版权删减。\n同日另有 KBS World 电视播出，时刻见节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974",
+    "source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "platform": "Hulu Japan",
+    "remind_at_start": true,
+    "related_event_id": "249c51b0-0051-56ae-944b-abc7def48c50",
+    "official_sources": [
+      "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+      "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+      "https://www.music-bank.jp/"
     ]
   }
 ]

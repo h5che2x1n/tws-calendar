@@ -20,11 +20,29 @@
     "https://weverse.io/tws/notice/41374": "dbd8e685e55763d116754ce9986e3ca0dd2633d614f22711880b1159bc014b76",
     "https://weverse.io/tws/notice/41375": "1bd09b8d871c46d9b51238235fc942f74420d08128d023d796dd32e8eb9814df"
   },
-  "pending": {},
-  "news_last_success": "2026-11-28",
+  "pending": {
+    "https://www.youtube.com/watch?v=c0ft5iPAQPM": {
+      "title": "CHAERYEONG Lovesick BEHIND #1 - possible Youngjae cameo",
+      "reason": "Fan reports identify Youngjae; official upload and date verified, but appearance and segment runtime not independently verified. YouTube playback requires sign-in; no calendar event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    "https://www.instagram.com/begins_official_/": {
+      "title": "BeginS Olive Young sale promotional message",
+      "reason": "Nov 28 promotional reel reported by fans; official Instagram content could not be read. No member appearance schedule verified and no sale event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    "https://www.kbsworld.co.jp/program/detail?prSn=1974": {
+      "title": "Music Bank Japan DAY1 television start-time conflict",
+      "reason": "Current KBS World program page lists Dec 29 20:15 JST; Nov 24 SkyPerfecTV release lists 20:30 JST. Hulu independently confirms 20:30-23:20 JST and has a separate verified calendar entry. Recheck television time before adding a separate TV slot.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    }
+  },
+  "news_last_success": "2026-11-29",
   "resolved_news": {
     "https://tws-official.jp/news/420cfd9206a3": "a60203c480ce2e0e7e472620e5d38f301495cfdef996dbad1292fe092dfcb2ad",
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
-  }
+  },
+  "manual_last_checked_at": "2026-11-29T01:09:07Z",
+  "manual_review_report": "data/reviews/2026-11-29.json"
 }
