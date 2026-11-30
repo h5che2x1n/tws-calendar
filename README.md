@@ -26,6 +26,10 @@ GitHub Actions 每天北京时间 09:00 执行自动检查，并在 09:23 再检
 
 来源：日本官网 https://tws-official.jp/schedule 、PLEDIS https://www.pledis.co.kr/ko/artist/detail/TWS/notice/ 。公告可能有图片或需要登录；人工核对并记录来源。
 
+## Weverse 直播
+
+保留现有已收录的 Weverse 直播。后续成员临时开启的个人 Weverse 直播不写入 `data/events.json`，也不加入 `data/source_state.json` 的待核队列。只有事先存在官方公告的推广、代言或合作企划直播才收录，并核实出演成员、开始时间、时区和官方观看链接。
+
 ## 维护检查
 
 GitHub 的定时工作流在公开仓库长期无活动时可能自动停用。每月至少检查一次 Actions 最近运行时间和结果，手动 Run workflow 验证；收到 GitHub 定时停用提醒时重新启用。启用 GitHub 的 Actions 失败通知并检查邮件设置；工作流不运行时不会产生失败邮件，需独立检查或外部监控。访问固定 ICS URL 检查部署是否新鲜。工作流使用仓库 `GITHUB_TOKEN` 的 contents 写权限提交验证通过的日历数据；如果分支保护禁止 Actions 直接提交、仓库限制写权限或推送时发生冲突，工作流会失败并保留上一版本，需检查 Actions 日志。测试使用虚构、内存内的事件，不写入生产日历。
