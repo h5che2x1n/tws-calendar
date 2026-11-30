@@ -39,13 +39,37 @@
     },
     "https://weverse.io/tws/live/2-181842004": {
       "title": "커몬커몬~ — Nov 29 Weverse LIVE",
-      "reason": "Official VideoObject BroadcastEvent now independently confirms start 2026-11-29T11:51:56Z, end 12:37:35Z and duration PT2739S. Exact participant(s) remain unverified; generic TWS creator and all-member keywords are insufficient. No advance official announcement located; ordinary unannounced Weverse lives are excluded by the user's scope. No calendar event added.",
+      "reason": "Official BroadcastEvent confirms start 2026-11-29T11:51:56Z, end 12:37:35Z, duration 2739 seconds. Exact participants remain unverified; generic TWS creator and all-member keywords do not establish attendance. Retain for participant verification; no calendar event added.",
       "first_seen": "2026-11-29T14:02:24.647Z",
       "last_checked_at": "2026-11-30T01:10:50Z",
       "verified_broadcast": {
         "start": "2026-11-29T11:51:56Z",
         "end": "2026-11-29T12:37:35Z",
         "duration_seconds": 2739,
+        "evidence": "Official page VideoObject.publication BroadcastEvent"
+      }
+    },
+    "https://weverse.io/tws/live/3-244369805": {
+      "title": "올해가 가기 전에🙂‍↕️",
+      "reason": "Official page read in full: VideoObject confirms broadcast times and replay URL, but creator is generic TWS, description empty, and keywords list all six members. Exact participant(s) not independently verified; no calendar event added.",
+      "first_seen": "2026-11-30T14:00:20Z",
+      "last_checked_at": "2026-11-30T14:00:20Z",
+      "verified_broadcast": {
+        "start": "2026-11-29T13:58:12Z",
+        "end": "2026-11-29T15:21:30Z",
+        "duration_seconds": 4998,
+        "evidence": "Official page VideoObject.publication BroadcastEvent"
+      }
+    },
+    "https://weverse.io/tws/live/4-244390178": {
+      "title": "소통라이브(연하의 👿)",
+      "reason": "Official page read in full: VideoObject confirms broadcast times and replay URL, but creator is generic TWS, description empty, and keywords list all six members. Exact participant(s) not independently verified; no calendar event added.",
+      "first_seen": "2026-11-30T14:00:20Z",
+      "last_checked_at": "2026-11-30T14:00:20Z",
+      "verified_broadcast": {
+        "start": "2026-11-30T11:47:04Z",
+        "end": "2026-11-30T12:27:15Z",
+        "duration_seconds": 2411,
         "evidence": "Official page VideoObject.publication BroadcastEvent"
       }
     }
@@ -57,5 +81,13 @@
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
   "manual_last_checked_at": "2026-11-30T01:10:50Z",
-  "manual_review_report": "data/reviews/2026-11-30.json"
+  "manual_review_report": "data/reviews/2026-11-30.json",
+  "evening_review": {
+    "checked_at": "2026-11-30T14:00:20Z",
+    "baseline_commit": "9a11cdc3c4ea3193316e5ff24264640b83011f60",
+    "calendar_changes": [],
+    "public_ics_verified_equal": true,
+    "morning_actions_run": 46333566794,
+    "unresolved": "KBS World still states Dec 29 20:15 JST, unlike previous 20:30 release; separate Hulu record retained. BeginS Instagram unreadable; ITZY YouTube playback throttled. Three Weverse lives require exact participant verification. Japanese news latest Nov 23; Lucky Store second round already recorded. Search and inaccessible indexes do not establish exhaustive coverage."
+  }
 }
