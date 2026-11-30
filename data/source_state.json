@@ -34,20 +34,28 @@
     "https://www.kbsworld.co.jp/program/detail?prSn=1974": {
       "title": "Music Bank Japan DAY1 television start-time conflict",
       "reason": "Current KBS World program page lists Dec 29 20:15 JST; Nov 24 SkyPerfecTV release lists 20:30 JST. Hulu independently confirms 20:30-23:20 JST and has a separate verified calendar entry. Recheck television time before adding a separate TV slot.",
-      "first_seen": "2026-11-29T01:09:07Z"
+      "first_seen": "2026-11-29T01:09:07Z",
+      "last_checked_at": "2026-11-30T01:10:50Z"
     },
     "https://weverse.io/tws/live/2-181842004": {
       "title": "커몬커몬~ — Nov 29 Weverse LIVE",
-      "reason": "Official page confirms Nov 29 and VideoObject duration PT2739S. Creator is only TWS and keywords list all six members; exact participant(s) not independently confirmed. Fan identification of Youngjae is a lead only. uploadDate is not yet confirmed as actual broadcast start; no calendar event added.",
-      "first_seen": "2026-11-29T14:02:24.647Z"
+      "reason": "Official VideoObject BroadcastEvent now independently confirms start 2026-11-29T11:51:56Z, end 12:37:35Z and duration PT2739S. Exact participant(s) remain unverified; generic TWS creator and all-member keywords are insufficient. No advance official announcement located; ordinary unannounced Weverse lives are excluded by the user's scope. No calendar event added.",
+      "first_seen": "2026-11-29T14:02:24.647Z",
+      "last_checked_at": "2026-11-30T01:10:50Z",
+      "verified_broadcast": {
+        "start": "2026-11-29T11:51:56Z",
+        "end": "2026-11-29T12:37:35Z",
+        "duration_seconds": 2739,
+        "evidence": "Official page VideoObject.publication BroadcastEvent"
+      }
     }
   },
-  "news_last_success": "2026-11-29",
+  "news_last_success": "2026-11-30",
   "resolved_news": {
     "https://tws-official.jp/news/420cfd9206a3": "a60203c480ce2e0e7e472620e5d38f301495cfdef996dbad1292fe092dfcb2ad",
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-11-29T01:09:07Z",
-  "manual_review_report": "data/reviews/2026-11-29.json"
+  "manual_last_checked_at": "2026-11-30T01:10:50Z",
+  "manual_review_report": "data/reviews/2026-11-30.json"
 }

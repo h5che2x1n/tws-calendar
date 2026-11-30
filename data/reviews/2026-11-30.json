@@ -1,0 +1,233 @@
+{
+  "checked_at": "2026-11-30T01:10:50Z",
+  "review_date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "84c8a2066145fec97b97980cc7e4af67d9d4df6f",
+  "window": {
+    "previous_manual_review": "2026-11-29T01:09:07Z",
+    "previous_day_start": "2026-11-29T00:00:00+08:00",
+    "through": "2026-11-30T01:10:50Z"
+  },
+  "added": [],
+  "updated": [
+    {
+      "id": "20261127-youngjae-kyungmin-would-you-record",
+      "change": "Added official M2 performance compilation to visible details and stored six verified performance links with individual members, publication timestamps and video lengths. Existing episode time, duration and UID retained.",
+      "sequence_before": 5,
+      "sequence_after": 6,
+      "evidence": [
+        {
+          "id": "o89YcKhvjVs",
+          "label": "演唱合集",
+          "members": [
+            "YOUNGJAE",
+            "KYUNGMIN"
+          ],
+          "seconds": 623,
+          "published": "2026-11-29T08:59:16Z",
+          "url": "https://www.youtube.com/watch?v=o89YcKhvjVs"
+        },
+        {
+          "id": "z35vXpiWCFg",
+          "label": "炅潣 · To. X",
+          "members": [
+            "KYUNGMIN"
+          ],
+          "seconds": 139,
+          "published": "2026-11-29T09:00:33Z",
+          "url": "https://www.youtube.com/watch?v=z35vXpiWCFg"
+        },
+        {
+          "id": "4eJTpB0ts6E",
+          "label": "英宰 · Love Me Like That",
+          "members": [
+            "YOUNGJAE"
+          ],
+          "seconds": 142,
+          "published": "2026-11-29T09:00:23Z",
+          "url": "https://www.youtube.com/watch?v=4eJTpB0ts6E"
+        },
+        {
+          "id": "eguf37WhLKU",
+          "label": "英宰、炅潣 · Blueming",
+          "members": [
+            "YOUNGJAE",
+            "KYUNGMIN"
+          ],
+          "seconds": 157,
+          "published": "2026-11-29T09:00:22Z",
+          "url": "https://www.youtube.com/watch?v=eguf37WhLKU"
+        },
+        {
+          "id": "kagC-ESnUl8",
+          "label": "英宰、炅潣 · Call My Name",
+          "members": [
+            "YOUNGJAE",
+            "KYUNGMIN"
+          ],
+          "seconds": 119,
+          "published": "2026-11-29T09:00:17Z",
+          "url": "https://www.youtube.com/watch?v=kagC-ESnUl8"
+        },
+        {
+          "id": "6FonBYL4OcE",
+          "label": "英宰、炅潣 · TWS Medley",
+          "members": [
+            "YOUNGJAE",
+            "KYUNGMIN"
+          ],
+          "seconds": 126,
+          "published": "2026-11-29T09:00:04Z",
+          "url": "https://www.youtube.com/watch?v=6FonBYL4OcE"
+        }
+      ]
+    },
+    {
+      "id": "20261129-shinyu-inkigayo-mc",
+      "change": "Added SBS episode 1333 replay and replaced the 70-minute fallback display span with the official VOD runtime of 64m42s. Broadcast starts at 15:25 KST; display end is start plus replay runtime, not a verified live broadcast end. end_estimated remains true.",
+      "sequence_before": 1,
+      "sequence_after": 2,
+      "source_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461"
+    }
+  ],
+  "cancellations": [],
+  "coverage": {
+    "japan": {
+      "status": "checked",
+      "sources": [
+        "https://tws-official.jp/news",
+        "https://tws-official.jp/schedule"
+      ],
+      "result": "Existing collector completed with no new supported events or changes; known future notice bodies also checked."
+    },
+    "youtube": {
+      "status": "public_metadata_checked",
+      "sources": [
+        "https://www.youtube.com/@TWS_PLEDIS/videos",
+        "https://www.youtube.com/@SBSKPOP/videos",
+        "https://www.youtube.com/@MnetM2/videos",
+        "https://www.youtube.com/@Ssook_Ssook/videos"
+      ],
+      "result": "M2 has six Nov 29 performance uploads for the existing Nov 27 appearance. Creator, date and description verified on each official watch page; duration from official channel thumbnails; publication timestamp from official Atom feed. No new supported SBSKPOP preview found. Public metadata does not verify playback in every region or account."
+    },
+    "x": {
+      "status": "partial",
+      "sources": [
+        "https://x.com/TWS_PLEDIS",
+        "https://www.nitter.cf/TWS_PLEDIS"
+      ],
+      "result": "Native X returned 403. Publicly indexed official-account originals and embedded reposts reviewed, covering Nov 26-29. Repost-only endpoint failed; no claim of complete X timeline coverage. New Nov 29 Shinyu MC reminders confirm the existing event."
+    },
+    "weverse": {
+      "status": "partial",
+      "sources": [
+        "https://weverse.io/tws/notice",
+        "https://weverse.io/tws/notice/40592",
+        "https://weverse.io/tws/live/2-181842004"
+      ],
+      "result": "New-notice index exposes no entries. Known future notices checked by collector. Ktown4u still lacks explicit event-time timezone. A known live's BroadcastEvent times are confirmed, but participants and advance-announcement eligibility remain unverified."
+    },
+    "pledis": {
+      "status": "unavailable_notice_list",
+      "source": "https://www.pledis.co.kr/ko/artist/detail/TWS/notice/",
+      "result": "Notice list displays no records, not treated as proof that there are no new announcements."
+    },
+    "organizers": {
+      "status": "checked_selected_future_sources",
+      "sources": [
+        "https://www.music-bank.jp/",
+        "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+        "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+        "https://www.tbs.co.jp/tbs-ch/item/o3070/",
+        "https://www.goldendisc.co.kr/en/about",
+        "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
+        "https://www.asiaartistawards.com/news/3246"
+      ],
+      "result": "No verified change to existing dates, members, starts or locations in the reviewed future sources. KBS World television start still conflicts with the SkyPerfecTV release; existing separately verified Hulu time retained."
+    },
+    "search": {
+      "languages": [
+        "Korean",
+        "Chinese",
+        "English",
+        "Japanese"
+      ],
+      "terms": [
+        "TWS",
+        "투어스",
+        "신유",
+        "도훈",
+        "영재",
+        "한진",
+        "지훈",
+        "경민",
+        "SHINYU",
+        "DOHOON",
+        "YOUNGJAE",
+        "HANJIN",
+        "JIHOON",
+        "KYUNGMIN",
+        "申惟",
+        "道勋",
+        "英宰",
+        "韩振",
+        "韩志薰",
+        "炅潣",
+        "예고",
+        "出演",
+        "방송",
+        "공개"
+      ],
+      "result": "Used multilingual public search and fan calendars as leads, then required official evidence before changing calendar data."
+    }
+  },
+  "unresolved": [
+    {
+      "url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+      "title": "CHAERYEONG Lovesick BEHIND #1 - possible Youngjae cameo",
+      "reason": "Fan reports identify Youngjae; official upload and date verified, but appearance and segment runtime not independently verified. YouTube playback requires sign-in; no calendar event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    {
+      "url": "https://www.instagram.com/begins_official_/",
+      "title": "BeginS Olive Young sale promotional message",
+      "reason": "Nov 28 promotional reel reported by fans; official Instagram content could not be read. No member appearance schedule verified and no sale event added.",
+      "first_seen": "2026-11-29T01:09:07Z"
+    },
+    {
+      "url": "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+      "title": "Music Bank Japan DAY1 television start-time conflict",
+      "reason": "Current KBS World program page lists Dec 29 20:15 JST; Nov 24 SkyPerfecTV release lists 20:30 JST. Hulu independently confirms 20:30-23:20 JST and has a separate verified calendar entry. Recheck television time before adding a separate TV slot.",
+      "first_seen": "2026-11-29T01:09:07Z",
+      "last_checked_at": "2026-11-30T01:10:50Z"
+    },
+    {
+      "url": "https://weverse.io/tws/live/2-181842004",
+      "title": "커몬커몬~ — Nov 29 Weverse LIVE",
+      "reason": "Official VideoObject BroadcastEvent now independently confirms start 2026-11-29T11:51:56Z, end 12:37:35Z and duration PT2739S. Exact participant(s) remain unverified; generic TWS creator and all-member keywords are insufficient. No advance official announcement located; ordinary unannounced Weverse lives are excluded by the user's scope. No calendar event added.",
+      "first_seen": "2026-11-29T14:02:24.647Z",
+      "last_checked_at": "2026-11-30T01:10:50Z",
+      "verified_broadcast": {
+        "start": "2026-11-29T11:51:56Z",
+        "end": "2026-11-29T12:37:35Z",
+        "duration_seconds": 2739,
+        "evidence": "Official page VideoObject.publication BroadcastEvent"
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "item": "Nov 29 individual Weverse lives",
+      "reason": "No advance official announcement found; participant identity not independently established. No event added solely on fan identification."
+    },
+    {
+      "item": "Performance excerpt release dates",
+      "reason": "Links attached to the original Nov 27 programme; six uploads do not create six duplicate appearance events."
+    },
+    {
+      "item": "Nov 29 Shinyu dance short and other social posts",
+      "reason": "No separate announced appearance schedule."
+    }
+  ],
+  "completeness": "Partial public-source check; inaccessible platforms and unresolved candidates retained. No claim of exhaustive coverage."
+}

@@ -578,24 +578,100 @@
     "id": "20261127-youngjae-kyungmin-would-you-record",
     "title": "📺 英宰、炅潣｜《Would You Record》",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2026-11-27T18:00:00+09:00",
     "end": "2026-11-27T18:32:55+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-11-27T14:04:27Z",
+    "updated_at": "2026-11-30T01:10:50Z",
     "location": "https://www.youtube.com/watch?v=OUD-I0bBNos",
-    "details": "英宰、炅潣｜出演 YOUNHA 主持的音乐访谈节目。",
+    "details": "英宰、炅潣｜出演 YOUNHA 主持的音乐访谈节目。\n官方演唱合集（10分23秒）：\nhttps://www.youtube.com/watch?v=o89YcKhvjVs",
     "source_url": "https://x.com/M2MPD/status/2124805160195227728",
     "watch_url": "https://www.youtube.com/watch?v=OUD-I0bBNos",
     "remind_at_start": true,
     "concise_notes": true,
     "media_links": {
-      "https://www.youtube.com/watch?v=OUD-I0bBNos": "正片"
+      "https://www.youtube.com/watch?v=OUD-I0bBNos": "正片",
+      "https://www.youtube.com/watch?v=o89YcKhvjVs": "演唱合集",
+      "https://www.youtube.com/watch?v=z35vXpiWCFg": "炅潣 · To. X",
+      "https://www.youtube.com/watch?v=4eJTpB0ts6E": "英宰 · Love Me Like That",
+      "https://www.youtube.com/watch?v=eguf37WhLKU": "英宰、炅潣 · Blueming",
+      "https://www.youtube.com/watch?v=kagC-ESnUl8": "英宰、炅潣 · Call My Name",
+      "https://www.youtube.com/watch?v=6FonBYL4OcE": "英宰、炅潣 · TWS Medley"
     },
     "duration_seconds": 1975,
-    "duration_source_url": "https://www.youtube.com/watch?v=OUD-I0bBNos"
+    "duration_source_url": "https://www.youtube.com/watch?v=OUD-I0bBNos",
+    "members": [
+      "YOUNGJAE",
+      "KYUNGMIN"
+    ],
+    "media_metadata": {
+      "https://www.youtube.com/watch?v=o89YcKhvjVs": {
+        "type": "official_performance_excerpt",
+        "label": "演唱合集",
+        "members": [
+          "YOUNGJAE",
+          "KYUNGMIN"
+        ],
+        "published_at": "2026-11-29T08:59:16Z",
+        "duration_seconds": 623,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      },
+      "https://www.youtube.com/watch?v=z35vXpiWCFg": {
+        "type": "official_performance_excerpt",
+        "label": "炅潣 · To. X",
+        "members": [
+          "KYUNGMIN"
+        ],
+        "published_at": "2026-11-29T09:00:33Z",
+        "duration_seconds": 139,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      },
+      "https://www.youtube.com/watch?v=4eJTpB0ts6E": {
+        "type": "official_performance_excerpt",
+        "label": "英宰 · Love Me Like That",
+        "members": [
+          "YOUNGJAE"
+        ],
+        "published_at": "2026-11-29T09:00:23Z",
+        "duration_seconds": 142,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      },
+      "https://www.youtube.com/watch?v=eguf37WhLKU": {
+        "type": "official_performance_excerpt",
+        "label": "英宰、炅潣 · Blueming",
+        "members": [
+          "YOUNGJAE",
+          "KYUNGMIN"
+        ],
+        "published_at": "2026-11-29T09:00:22Z",
+        "duration_seconds": 157,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      },
+      "https://www.youtube.com/watch?v=kagC-ESnUl8": {
+        "type": "official_performance_excerpt",
+        "label": "英宰、炅潣 · Call My Name",
+        "members": [
+          "YOUNGJAE",
+          "KYUNGMIN"
+        ],
+        "published_at": "2026-11-29T09:00:17Z",
+        "duration_seconds": 119,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      },
+      "https://www.youtube.com/watch?v=6FonBYL4OcE": {
+        "type": "official_performance_excerpt",
+        "label": "英宰、炅潣 · TWS Medley",
+        "members": [
+          "YOUNGJAE",
+          "KYUNGMIN"
+        ],
+        "published_at": "2026-11-29T09:00:04Z",
+        "duration_seconds": 126,
+        "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
+      }
+    }
   },
   {
     "id": "20261203-kyungmin-na-yoon-kwon-expectation",
@@ -19565,22 +19641,29 @@
     "id": "20261129-shinyu-inkigayo-mc",
     "title": "📺 申惟｜SBS《인기가요》MC",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-11-29T15:25:00+09:00",
-    "end": "2026-11-29T16:35:00+09:00",
+    "end": "2026-11-29T16:29:42+09:00",
     "end_estimated": true,
     "duration_category": "inkigayo",
-    "updated_at": "2026-11-28T08:19:07Z",
+    "updated_at": "2026-11-30T01:10:50Z",
     "location": "SBS 등촌동 공개홀",
     "members": [
       "SHINYU"
     ],
-    "details": "申惟｜SBS《人气歌谣》主持。",
+    "details": "申惟｜SBS《人气歌谣》第1333期主持。",
     "source_url": "https://weverse.io/tws/notice/41364",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
-    "watch_url": "https://www.sbs.co.kr/live"
+    "watch_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
+    "duration_seconds": 3882,
+    "duration_source_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
+    "duration_basis": "official_vod_runtime",
+    "end_basis": "broadcast_start_plus_vod_runtime_not_verified_live_end",
+    "media_links": {
+      "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461": "官方完整回放"
+    }
   },
   {
     "id": "20270110-golden-disc-awards-day2",
