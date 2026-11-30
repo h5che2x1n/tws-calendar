@@ -20017,5 +20017,95 @@
       "https://www.kbsworld.co.jp/program/detail?prSn=1974",
       "https://www.music-bank.jp/"
     ]
+  },
+  {
+    "id": "20261129-youngjae-weverse-live",
+    "title": "📺 英宰｜커몬커몬~",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-11-29T20:51:56+09:00",
+    "end": "2026-11-29T21:37:35+09:00",
+    "end_estimated": false,
+    "updated_at": "2026-11-30T14:06:26Z",
+    "location": "https://weverse.io/tws/live/2-181842004",
+    "details": "英宰｜来吧来吧～",
+    "source_url": "https://weverse.io/tws/live/2-181842004",
+    "watch_url": "https://weverse.io/tws/live/2-181842004",
+    "media_links": {
+      "https://weverse.io/tws/live/2-181842004": "直播回放"
+    },
+    "official_sources": [
+      "https://weverse.io/tws/live/2-181842004"
+    ],
+    "duration_seconds": 2739,
+    "duration_source_url": "https://weverse.io/tws/live/2-181842004",
+    "original_timezone": "Asia/Seoul",
+    "platform": "Weverse",
+    "members": [
+      "YOUNGJAE"
+    ],
+    "participant_source": "user_confirmation",
+    "concise_notes": true
+  },
+  {
+    "id": "20261129-jihoon-weverse-live",
+    "title": "📺 志薰｜올해가 가기 전에🙂‍↕️",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-11-29T22:58:12+09:00",
+    "end": "2026-11-30T00:21:30+09:00",
+    "end_estimated": false,
+    "updated_at": "2026-11-30T14:06:26Z",
+    "location": "https://weverse.io/tws/live/3-244369805",
+    "details": "志薰｜趁今年还没结束",
+    "source_url": "https://weverse.io/tws/live/3-244369805",
+    "watch_url": "https://weverse.io/tws/live/3-244369805",
+    "media_links": {
+      "https://weverse.io/tws/live/3-244369805": "直播回放"
+    },
+    "official_sources": [
+      "https://weverse.io/tws/live/3-244369805"
+    ],
+    "duration_seconds": 4998,
+    "duration_source_url": "https://weverse.io/tws/live/3-244369805",
+    "original_timezone": "Asia/Seoul",
+    "platform": "Weverse",
+    "members": [
+      "JIHOON"
+    ],
+    "participant_source": "user_confirmation",
+    "concise_notes": true
+  },
+  {
+    "id": "20261130-kyungmin-weverse-live",
+    "title": "📺 炅潣｜소통라이브(연하의 👿)",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-11-30T20:47:04+09:00",
+    "end": "2026-11-30T21:27:15+09:00",
+    "end_estimated": false,
+    "updated_at": "2026-11-30T14:06:26Z",
+    "location": "https://weverse.io/tws/live/4-244390178",
+    "details": "炅潣｜聊天直播（年下的👿）",
+    "source_url": "https://weverse.io/tws/live/4-244390178",
+    "watch_url": "https://weverse.io/tws/live/4-244390178",
+    "media_links": {
+      "https://weverse.io/tws/live/4-244390178": "直播回放"
+    },
+    "official_sources": [
+      "https://weverse.io/tws/live/4-244390178"
+    ],
+    "duration_seconds": 2411,
+    "duration_source_url": "https://weverse.io/tws/live/4-244390178",
+    "original_timezone": "Asia/Seoul",
+    "platform": "Weverse",
+    "members": [
+      "KYUNGMIN"
+    ],
+    "participant_source": "user_confirmation",
+    "concise_notes": true
   }
 ]
