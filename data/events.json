@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261201-tws-macau-tour-behind",
+    "title": "📺 TWS｜2026 TWS TOUR '24/7:FOR:YOU' IN MACAU Behind",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-01T21:00:02+09:00",
+    "end": "2026-12-01T21:24:51+09:00",
+    "end_estimated": false,
+    "duration_category": "vlog_behind",
+    "duration_seconds": 1489,
+    "duration_source_url": "https://www.youtube.com/@TWS_PLEDIS/videos",
+    "updated_at": "2026-12-02T05:22:00Z",
+    "location": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+    "details": "澳门巡演幕后视频。",
+    "source_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+    "watch_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "media_links": {
+      "https://www.youtube.com/watch?v=Je0KbZEkxQU": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+      "https://www.youtube.com/@TWS_PLEDIS/videos",
+      "https://www.youtube.com/feeds/videos.xml?channel_id=UC8C6QOPDVYwmuaSBZksefdg"
+    ],
+    "published_at": "2026-12-01T12:00:02Z",
+    "remind_at_start": true
+  },
+  {
     "id": "20261123-tower-online-sign",
     "title": "🤝 TWS｜Tower Records 线上个人签售（时间待定）",
     "status": "confirmed",
