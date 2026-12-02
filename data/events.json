@@ -3,7 +3,7 @@
     "id": "20261201-tws-macau-tour-behind",
     "title": "📺 TWS｜2026 TWS TOUR '24/7:FOR:YOU' IN MACAU Behind",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-01T21:00:02+09:00",
     "end": "2026-12-01T21:24:51+09:00",
@@ -11,24 +11,27 @@
     "duration_category": "vlog_behind",
     "duration_seconds": 1489,
     "duration_source_url": "https://www.youtube.com/@TWS_PLEDIS/videos",
-    "updated_at": "2026-12-02T05:22:00Z",
+    "updated_at": "2026-12-02T05:39:42Z",
     "location": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
-    "details": "澳门巡演幕后视频。",
+    "details": "澳门巡演幕后视频。\n官方正片（Weverse）：https://weverse.io/tws/media/3-244419893",
     "source_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
     "watch_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
     "platform": "TWS · YouTube",
     "media_links": {
-      "https://www.youtube.com/watch?v=Je0KbZEkxQU": "正片"
+      "https://www.youtube.com/watch?v=Je0KbZEkxQU": "正片",
+      "https://weverse.io/tws/media/3-244419893": "正片（Weverse）"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=Je0KbZEkxQU",
       "https://www.youtube.com/@TWS_PLEDIS/videos",
-      "https://www.youtube.com/feeds/videos.xml?channel_id=UC8C6QOPDVYwmuaSBZksefdg"
+      "https://www.youtube.com/feeds/videos.xml?channel_id=UC8C6QOPDVYwmuaSBZksefdg",
+      "https://weverse.io/tws/media/3-244419893"
     ],
     "published_at": "2026-12-01T12:00:02Z",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "concise_notes": true
   },
   {
     "id": "20261123-tower-online-sign",
@@ -718,15 +721,15 @@
   },
   {
     "id": "20261127-tws-dream-address-live",
-    "title": "📺 韩志薰｜粉丝岛屿探访特别直播",
+    "title": "💬 韩志薰｜粉丝岛屿探访特别直播",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2026-11-27T20:00:03+09:00",
     "end": "2026-11-27T21:02:54+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-11-28T08:34:15Z",
+    "updated_at": "2026-12-02T10:17:55Z",
     "location": "https://weverse.io/tws/live/0-181776013",
     "details": "韩志薰｜单人直播，探访 42 在《集合啦！动物森友会》中布置的岛屿。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2124344619714625881",
@@ -743,7 +746,8 @@
     "duration_source_url": "https://weverse.io/tws/live/0-181776013",
     "members": [
       "JIHOON"
-    ]
+    ],
+    "display_category": "weverse_personal_live"
   },
   {
     "id": "20261126-hybe-merch-popup-shibuya",
@@ -20051,14 +20055,14 @@
   },
   {
     "id": "20261129-youngjae-weverse-live",
-    "title": "📺 英宰｜커몬커몬~",
+    "title": "💬 英宰｜커몬커몬~",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-29T20:51:56+09:00",
     "end": "2026-11-29T21:37:35+09:00",
     "end_estimated": false,
-    "updated_at": "2026-11-30T14:06:26Z",
+    "updated_at": "2026-12-02T10:17:55Z",
     "location": "https://weverse.io/tws/live/2-181842004",
     "details": "英宰｜来吧来吧～",
     "source_url": "https://weverse.io/tws/live/2-181842004",
@@ -20077,18 +20081,19 @@
       "YOUNGJAE"
     ],
     "participant_source": "user_confirmation",
-    "concise_notes": true
+    "concise_notes": true,
+    "display_category": "weverse_personal_live"
   },
   {
     "id": "20261129-jihoon-weverse-live",
-    "title": "📺 志薰｜올해가 가기 전에🙂‍↕️",
+    "title": "💬 志薰｜올해가 가기 전에🙂‍↕️",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-29T22:58:12+09:00",
     "end": "2026-11-30T00:21:30+09:00",
     "end_estimated": false,
-    "updated_at": "2026-11-30T14:06:26Z",
+    "updated_at": "2026-12-02T10:17:55Z",
     "location": "https://weverse.io/tws/live/3-244369805",
     "details": "志薰｜趁今年还没结束",
     "source_url": "https://weverse.io/tws/live/3-244369805",
@@ -20107,18 +20112,19 @@
       "JIHOON"
     ],
     "participant_source": "user_confirmation",
-    "concise_notes": true
+    "concise_notes": true,
+    "display_category": "weverse_personal_live"
   },
   {
     "id": "20261130-kyungmin-weverse-live",
-    "title": "📺 炅潣｜소통라이브(연하의 👿)",
+    "title": "💬 炅潣｜소통라이브(연하의 👿)",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-30T20:47:04+09:00",
     "end": "2026-11-30T21:27:15+09:00",
     "end_estimated": false,
-    "updated_at": "2026-11-30T14:06:26Z",
+    "updated_at": "2026-12-02T10:17:55Z",
     "location": "https://weverse.io/tws/live/4-244390178",
     "details": "炅潣｜聊天直播（年下的👿）",
     "source_url": "https://weverse.io/tws/live/4-244390178",
@@ -20137,6 +20143,199 @@
       "KYUNGMIN"
     ],
     "participant_source": "user_confirmation",
+    "concise_notes": true,
+    "display_category": "weverse_personal_live"
+  },
+  {
+    "id": "20261130-japan-magazine-teaser-shinyu-dohoon-youngjae",
+    "title": "📷 申惟、道勋、英宰｜TWS JAPAN OFFICIAL MAGAZINE Vol.1 ティザー写真",
+    "start": "2026-11-30T15:00:02+09:00",
+    "location": "https://x.com/TWS_PLEDIS_JP/status/2127281480057676162",
+    "watch_url": "https://x.com/TWS_PLEDIS_JP/status/2127281480057676162",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2127281480057676162",
+    "details": "申惟、道勋、英宰｜TWS JAPAN OFFICIAL MAGAZINE Vol.1 预告照公开。",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE"
+    ],
+    "platform": "TWS Japan · X",
+    "original_timezone": "Asia/Tokyo",
+    "published_at": "2026-11-30T06:00:02.000Z",
+    "media_links": {
+      "https://x.com/TWS_PLEDIS_JP/status/2127281480057676162": "官方预告照"
+    },
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2127281480057676162",
+      "https://tws-official.jp/news/e06a01993ac0"
+    ],
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-02T05:39:42Z",
+    "source_type": "official",
     "concise_notes": true
+  },
+  {
+    "id": "20261201-japan-magazine-teaser-hanjin-jihoon-kyungmin",
+    "title": "📷 韩振、志薰、炅潣｜TWS JAPAN OFFICIAL MAGAZINE Vol.1 ティザー写真",
+    "start": "2026-12-01T12:00:03+09:00",
+    "location": "https://x.com/TWS_PLEDIS_JP/status/2127598572384207323",
+    "watch_url": "https://x.com/TWS_PLEDIS_JP/status/2127598572384207323",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2127598572384207323",
+    "details": "韩振、志薰、炅潣｜TWS JAPAN OFFICIAL MAGAZINE Vol.1 预告照公开。",
+    "members": [
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "platform": "TWS Japan · X",
+    "original_timezone": "Asia/Tokyo",
+    "published_at": "2026-12-01T03:00:03.000Z",
+    "media_links": {
+      "https://x.com/TWS_PLEDIS_JP/status/2127598572384207323": "官方预告照"
+    },
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2127598572384207323",
+      "https://tws-official.jp/news/e06a01993ac0"
+    ],
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-02T05:39:42Z",
+    "source_type": "official",
+    "concise_notes": true
+  },
+  {
+    "id": "20261130-holiday-house-popup-invitation",
+    "title": "🎬 TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP INVITATION",
+    "start": "2026-11-30T20:00:04+09:00",
+    "end": "2026-11-30T20:00:47.510000+09:00",
+    "end_estimated": false,
+    "duration_seconds": 43.51,
+    "duration_source_url": "https://x.com/TWS_PLEDIS/status/2127356986517762097",
+    "location": "https://x.com/TWS_PLEDIS/status/2127356986517762097",
+    "watch_url": "https://x.com/TWS_PLEDIS/status/2127356986517762097",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2127356986517762097",
+    "details": "HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP INVITATION",
+    "platform": "TWS · X",
+    "original_timezone": "Asia/Seoul",
+    "published_at": "2026-11-30T11:00:04.000Z",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "media_links": {
+      "https://x.com/TWS_PLEDIS/status/2127356986517762097": "官方邀请视频"
+    },
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2127356986517762097",
+      "https://weverse.io/tws/notice/41374"
+    ],
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-02T05:39:42Z",
+    "source_type": "official",
+    "concise_notes": true
+  },
+  {
+    "id": "20261202-japan-line-support-voice",
+    "title": "🎧 TWS｜Call My Name ボイスメッセージ 応援 Ver.",
+    "start": "2026-12-02T11:00:00+09:00",
+    "end": "2026-12-08T18:00:00+09:00",
+    "end_estimated": false,
+    "location": "https://page.line.me/tws-jp",
+    "watch_url": "https://page.line.me/tws-jp",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2127945856082973017",
+    "details": "Call My Name 应援版语音\n在 TWS 日本官方 LINE 发送「応援」，收听成员限定应援语音。",
+    "platform": "TWS Japan · LINE",
+    "original_timezone": "Asia/Tokyo",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2127945856082973017",
+      "https://page.line.me/tws-jp"
+    ],
+    "media_links": {
+      "https://page.line.me/tws-jp": "官方参与及收听入口"
+    },
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-02T05:39:42Z",
+    "source_type": "official",
+    "concise_notes": true
+  },
+  {
+    "id": "20261125-photo-by-hanjin",
+    "title": "📷 韩振｜TWS (투어스) Photo By HANJIN✨",
+    "start": "2026-11-25T20:00:00+09:00",
+    "location": "https://weverse.io/tws/media/1-181780751",
+    "watch_url": "https://weverse.io/tws/media/1-181780751",
+    "source_url": "https://weverse.io/tws/media/1-181780751",
+    "details": "韩振｜Photo By HANJIN✨，官方摄影图集公开。",
+    "platform": "Weverse",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "HANJIN"
+    ],
+    "member_role": "photographer",
+    "published_at": "2026-11-25T11:00:00Z",
+    "official_sources": [
+      "https://weverse.io/tws/media/1-181780751"
+    ],
+    "media_links": {
+      "https://weverse.io/tws/media/1-181780751": "官方图集"
+    },
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-02T05:39:42Z",
+    "source_type": "official",
+    "concise_notes": true
+  },
+  {
+    "id": "20261202-dohoon-damiani-photocall",
+    "title": "💎 道勋｜DAMIANI 年末派对拍照活动（时间待核实）",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "time_tbd": true,
+    "start": "2026-12-02",
+    "end": "2026-12-03",
+    "updated_at": "2026-12-02T10:17:55Z",
+    "members": [
+      "DOHOON"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "location": "Casa Damiani Cheongdam · 서울 강남구 압구정로 451",
+    "watch_url": "https://www.youtube.com/watch?v=6g_Jv_qlfWc",
+    "source_url": "https://www.youtube.com/watch?v=6g_Jv_qlfWc",
+    "source_type": "primary_media",
+    "confirmation_status": "attendance_confirmed_by_original_onsite_video",
+    "details": "道勋｜出席 DAMIANI 年末派对拍照活动。\n现场视频（Dispatch）：https://www.youtube.com/watch?v=6g_Jv_qlfWc",
+    "media_links": {
+      "https://www.youtube.com/watch?v=6g_Jv_qlfWc": "现场视频（Dispatch 官方频道，非活动全程）"
+    },
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=6g_Jv_qlfWc"
+    ],
+    "supporting_sources": [
+      "https://www.topstarnews.net/news/articleView.html?idxno=16291596"
+    ],
+    "time_reviewed_at": "2026-12-02T10:17:55Z",
+    "time_review_status": "exact_event_time_unverified"
   }
 ]
