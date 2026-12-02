@@ -60,10 +60,37 @@
     },
     "https://www.youtube.com/watch?v=6g_Jv_qlfWc": {
       "title": "DOHOON DAMIANI photocall exact start time",
-      "reason": "Attendance/date verified from Dispatch official channel original onsite video. Exact event start/end remains unverified; do not use video publication time. Existing calendar date placeholder must be updated under same UID when official event time is obtained.",
+      "reason": "Attendance is verified. User-authorized timing fallback applied: 18:00 KST from the schedule text supplied by user on Nov 25, explicitly labeled 网传时间. Official/media event start and end still unverified; do not substitute video publication time.",
       "event_id": "20261202-dohoon-damiani-photocall",
       "first_seen": "2026-12-02T10:17:55Z",
-      "last_checked_at": "2026-12-02T10:17:55Z"
+      "last_checked_at": "2026-12-02T15:27:41Z"
+    },
+    "https://x.com/1theK/status/2128051565139202406": {
+      "title": "KYUNGMIN Beyond the Studio exact start and full-video link",
+      "reason": "Official 1theK X original and teaser endcard verify KYUNGMIN, Na Yoon Kwon and Dec 3. No start time on endcard; full video URL not published in inspected metadata. Preserve same UID when available.",
+      "first_seen": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-02T15:27:41Z",
+      "event_id": "20261203-kyungmin-na-yoon-kwon-beyond-studio"
+    },
+    "https://x.com/kpop_sbs/status/2128076727192789362": {
+      "title": "UPCONO Season2 EP7 - exact TWS participants",
+      "reason": "Official SBSKPOP original post read through X syndication verifies TWS and Dec 3 19:00 KST. Official text does not list individual TWS names; SHINYU/YOUNGJAE/KYUNGMIN identified only in fan text. Do not infer identity from unlabeled photo. Await official credited teaser or member list before adding.",
+      "first_seen": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-02T15:27:41Z",
+      "candidate_members": [
+        "SHINYU",
+        "YOUNGJAE",
+        "KYUNGMIN"
+      ],
+      "candidate_start": "2026-12-03T19:00:00+09:00",
+      "watch_channel": "https://www.youtube.com/@SBSKPOP"
+    },
+    "https://www.youtube.com/watch?v=8Jy7pMjQx5Q": {
+      "title": "2-5-1 QQ Music title mapping",
+      "reason": "PLEDIS official cover description confirms 2-5-1 by Crush. QQ Music title source not obtained; preserve verified original numeric title and recheck QQ official name.",
+      "first_seen": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-02T15:27:41Z",
+      "event_id": "20261202-dohoon-twstudio-2-5-1"
     }
   },
   "news_last_success": "2026-12-02",
@@ -72,15 +99,21 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-02T10:17:55Z",
-  "manual_review_report": "data/reviews/2026-12-02.json",
+  "manual_last_checked_at": "2026-12-02T15:27:41Z",
+  "manual_review_report": "data/reviews/2026-12-02-evening.json",
   "evening_review": {
-    "checked_at": "2026-11-30T14:00:20Z",
-    "baseline_commit": "9a11cdc3c4ea3193316e5ff24264640b83011f60",
-    "calendar_changes": [],
-    "public_ics_verified_equal": true,
-    "morning_actions_run": 46333566794,
-    "unresolved": "KBS World still states Dec 29 20:15 JST, unlike previous 20:30 release; separate Hulu record retained. BeginS Instagram unreadable; ITZY YouTube playback throttled. Three Weverse lives require exact participant verification. Japanese news latest Nov 23; Lucky Store second round already recorded. Search and inaccessible indexes do not establish exhaustive coverage."
+    "checked_at": "2026-12-02T15:27:41Z",
+    "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
+    "report": "data/reviews/2026-12-02-evening.json",
+    "calendar_changes": [
+      "20261202-dohoon-twstudio-2-5-1",
+      "20261202-youngjae-kyungmin-would-you-record-mnet",
+      "20261202-kyungmin-na-yoon-kwon-beyond-studio-preview",
+      "20261203-kyungmin-na-yoon-kwon-beyond-studio",
+      "20261201-kyungmin-na-yoon-kwon-recording-photo",
+      "20261202-dohoon-damiani-photocall"
+    ],
+    "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
   "manual_review_status": "completed_with_source_limitations"
 }
