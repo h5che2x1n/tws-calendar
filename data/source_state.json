@@ -121,5 +121,14 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
-  "manual_review_status": "partial_with_unresolved_sources"
+  "manual_review_status": "partial_with_unresolved_sources",
+  "last_verified_publication": {
+    "data_commit": "977a551caefb72e11a3ff105cc9f5d64eab34c07",
+    "actions_run": 47008375060,
+    "verified_at": "2026-12-03T01:05:10Z",
+    "public_ics_sha256": "da81495618c83dceff8a463204e3bd7033b0bb43e8e7a29046e76c16aa4a0e42",
+    "report": "data/reviews/2026-12-03-morning.json",
+    "coverage_status": "partial_with_unresolved_sources",
+    "rechecked_at": "2026-12-03T06:31:11Z"
+  }
 }

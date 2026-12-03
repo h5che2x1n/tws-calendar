@@ -532,7 +532,73 @@
     "Season greetings photo content release uses actual official post publication time, not the Dec 9 physical product release time."
   ],
   "publication": {
-    "status": "awaiting_actions_and_public_ics_verification"
+    "status": "verified",
+    "checked_at": "2026-12-03T01:05:10Z",
+    "data_commit": "977a551caefb72e11a3ff105cc9f5d64eab34c07",
+    "actions_run": 47008375060,
+    "actions_conclusion": "success",
+    "public_url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
+    "http_status": 200,
+    "sha256": "da81495618c83dceff8a463204e3bd7033b0bb43e8e7a29046e76c16aa4a0e42",
+    "byte_for_byte_matches_local_build": true,
+    "event_count": 1218,
+    "events": [
+      {
+        "id": "20261203-kyungmin-na-yoon-kwon-expectation",
+        "verified_fields": [
+          "UID:20261203-kyungmin-na-yoon-kwon-expectation@tws-calendar",
+          "LAST-MODIFIED:20261203T010221Z",
+          "SEQUENCE:3",
+          "DTSTART:20261203T090000Z",
+          "DESCRIPTION:炅潣、罗允权｜炅潣与罗允权合作翻唱《기대（期待）》。\\n官方公告: https://weverse.io/tws/notice/41221",
+          "STATUS:CONFIRMED"
+        ]
+      },
+      {
+        "id": "20261202-dohoon-damiani-photocall",
+        "verified_fields": [
+          "UID:20261202-dohoon-damiani-photocall@tws-calendar",
+          "LAST-MODIFIED:20261203T010221Z",
+          "SEQUENCE:2",
+          "DTSTART:20261202T090000Z",
+          "LOCATION:Casa Damiani Cheongdam · 서울 강남구 압구정로 451\\nhttps://www.youtube.com/watch?v=6g_Jv_qlfWc",
+          "DESCRIPTION:道勋｜出席 DAMIANI 年末派对拍照活动。\\n网传时间：18:00（韩国时间；未获官方确认）。\\n时间出处：https://theqoo.net/tws/4414288251\\n现场视频（Dispatch）：https://www.youtube.com/watch?v=6g_Jv_qlfWc\\n现场视频（iMBC）：https://www.youtube.com/watch?v=ButQgpTlvOs\\n官方公告: https://www.youtube.com/watch?v=6g_Jv_qlfWc",
+          "STATUS:CONFIRMED"
+        ]
+      },
+      {
+        "id": "20261203-kyungmin-na-yoon-kwon-beyond-studio",
+        "verified_fields": [
+          "UID:20261203-kyungmin-na-yoon-kwon-beyond-studio@tws-calendar",
+          "LAST-MODIFIED:20261203T010221Z",
+          "SEQUENCE:1",
+          "DTSTART:20261203T090000Z",
+          "LOCATION:https://www.youtube.com/@1theKLive",
+          "DESCRIPTION:炅潣｜与罗允权出演《Beyond the Studio》（户外录音室）。\\n网传时间：18:00（韩国时间；未获官方确认）。\\n时间出处：https://theqoo.net/tws/4414288251\\n官方预告：https://www.youtube.com/watch?v=7vRmjMwJDH4\\n官方播放频道：https://www.youtube.com/@1theKLive\\n官方公告: https://x.com/1theK/status/2128051565139202406",
+          "STATUS:CONFIRMED",
+          "TRIGGER:PT0S",
+          "DESCRIPTION:📺 炅潣｜Beyond the Studio · 야외녹음실 开始"
+        ]
+      },
+      {
+        "id": "20261202-tws-2027-seasons-greetings-product-photos",
+        "verified_fields": [
+          "UID:20261202-tws-2027-seasons-greetings-product-photos@tws-calendar",
+          "LAST-MODIFIED:20261203T010221Z",
+          "SEQUENCE:0",
+          "DTSTART:20261202T060001Z",
+          "LOCATION:https://x.com/TWS_PLEDIS/status/2128006250143383910/photo/1",
+          "DESCRIPTION:2027 SEASON'S GREETINGS 套装宣传图。\\n官方公告: https://x.com/TWS_PLEDIS/status/2128006250143383910",
+          "STATUS:CONFIRMED"
+        ]
+      }
+    ],
+    "source_review_artifact": 15673302515,
+    "source_review_checked_at": "2026-12-03T01:03:57Z",
+    "source_review_changes": {
+      "added": [],
+      "updated": []
+    }
   },
   "preserved_baseline_sha256": {
     "data/history.json": "0deba83f70877109aa0090496ad8e9241c3dab978441011b4d8ce82743f7b4ec",
@@ -553,5 +619,17 @@
     "expected_public_sha256": "da81495618c83dceff8a463204e3bd7033b0bb43e8e7a29046e76c16aa4a0e42",
     "expected_event_count": 1218,
     "preservation_assertions": "Passed: no removed event IDs, modified existing records increment exactly one sequence, history and original bytes unchanged."
+  },
+  "resume_review": {
+    "checked_at": "2026-12-03T06:31:11Z",
+    "result": "No additional verifiable event changes found in targeted unfinished-item review.",
+    "checked_sources": [
+      "https://www.youtube.com/@SBSKPOP/videos",
+      "https://www.youtube.com/@1theKLive/videos",
+      "https://www.youtube.com/@TWS_PLEDIS/videos"
+    ],
+    "public_ics_sha256": "da81495618c83dceff8a463204e3bd7033b0bb43e8e7a29046e76c16aa4a0e42",
+    "public_ics_still_matches_published_build": true,
+    "remaining": "UPCONO exact official participant names, Beyond the Studio official time/full video, other preserved pending items and historical backlog remain unresolved. Search mirrors were discovery only; no claimed exhaustive timeline coverage."
   }
 }
