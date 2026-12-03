@@ -1746,31 +1746,35 @@
     "id": "archive-0e1b397e90d37fa3d2",
     "title": "🎵 TWS｜《人气歌谣》打歌",
     "status": "confirmed",
-    "sequence": 2,
-    "all_day": true,
-    "start": "2024-02-04",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "sequence": 3,
+    "all_day": false,
+    "start": "2024-02-04T15:40:00+09:00",
+    "updated_at": "2026-12-03T16:24:16Z",
     "location": "https://www.youtube.com/watch?v=0Ts1DwMuuOI\nhttps://www.youtube.com/watch?v=uWfjH1F3_lE",
-    "details": "TWS (투어스) - 初次见面并不按计划进行 @인기가요 inkigayo 20240204。\n[안방1열 풀캠4K] 투어스 '初次见面并不按计划进行' (TWS '初次见面并不按计划进行' FullCam)│@SBS Inkigayo 240204。 （人气歌谣）\n官方来源 https://www.youtube.com/watch?v=uWfjH1F3_lE",
+    "details": "《인기가요》（人气歌谣）第1214期，TWS演出《初次见面并不按计划进行》。\n官方节目片段：https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469185494",
     "source_url": "https://www.youtube.com/watch?v=0Ts1DwMuuOI",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2024-02-05",
     "watch_url": "https://www.youtube.com/watch?v=0Ts1DwMuuOI",
     "platform": "SBSKPOP X INKIGAYO · YouTube",
     "archive_category": "打歌",
     "media_links": {
       "https://www.youtube.com/watch?v=0Ts1DwMuuOI": "舞台／节目片段",
-      "https://www.youtube.com/watch?v=uWfjH1F3_lE": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=uWfjH1F3_lE": "舞台／节目片段",
+      "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469185494": "节目片段"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=0Ts1DwMuuOI",
-      "https://www.youtube.com/watch?v=uWfjH1F3_lE"
+      "https://www.youtube.com/watch?v=uWfjH1F3_lE",
+      "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469185494"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469185494",
+    "duration_category": "inkigayo",
+    "end_estimated": true,
+    "remind_at_start": true,
+    "concise_notes": true
   },
   {
     "id": "archive-27f71d2a98a859518a",
@@ -22494,5 +22498,134 @@
     "end_estimated": false,
     "concise_notes": true,
     "remind_at_start": true
+  },
+  {
+    "id": "20240131-tws-plot-twist-dance-practice-fix",
+    "title": "🎬 TWS｜《첫 만남은 계획대로 되지 않아》Dance Practice (Fix ver.)",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-01-31T21:00:01+09:00",
+    "end": "2024-01-31T21:02:43+09:00",
+    "end_estimated": false,
+    "duration_seconds": 162,
+    "duration_source_url": "https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "updated_at": "2026-12-03T16:24:16Z",
+    "location": "https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "details": "《初次见面并不按计划进行》固定镜头舞蹈练习。\n官方正片：https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "source_url": "https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "回归物料",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=rbyhrcLD5fQ",
+    "media_links": {
+      "https://www.youtube.com/watch?v=rbyhrcLD5fQ": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=rbyhrcLD5fQ"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240202-tws-plot-twist-mv-reaction",
+    "title": "📺 TWS｜plot twist MV Reaction",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-02T20:00:02+09:00",
+    "end": "2024-02-02T20:13:52+09:00",
+    "end_estimated": false,
+    "duration_seconds": 830,
+    "duration_source_url": "https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "updated_at": "2026-12-03T16:24:16Z",
+    "location": "https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "details": "《初次见面并不按计划进行》MV Reaction。\n官方正片：https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "source_url": "https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "网络节目",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=Hn1RcDCZovU",
+    "media_links": {
+      "https://www.youtube.com/watch?v=Hn1RcDCZovU": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=Hn1RcDCZovU"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240203-tws-introduce-24sec",
+    "title": "📺 TWS｜TWS : INTRODUCE : 24sec",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-03T19:00:01+09:00",
+    "end": "2024-02-03T19:09:17+09:00",
+    "end_estimated": false,
+    "duration_seconds": 556,
+    "duration_source_url": "https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "updated_at": "2026-12-03T16:24:16Z",
+    "location": "https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "details": "TWS : INTRODUCE : 24sec。\n官方正片：https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "source_url": "https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "网络节目",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=us7nlRZUdDw",
+    "media_links": {
+      "https://www.youtube.com/watch?v=us7nlRZUdDw": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=us7nlRZUdDw"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240204-tws-plot-twist-mv-shoot-sketch",
+    "title": "📺 TWS｜[TWS:ERIES] plot twist MV Shoot Sketch",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-04T21:00:01+09:00",
+    "end": "2024-02-04T21:21:57+09:00",
+    "end_estimated": false,
+    "duration_seconds": 1316,
+    "duration_source_url": "https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "updated_at": "2026-12-03T16:24:16Z",
+    "location": "https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "details": "《初次见面并不按计划进行》MV Shoot Sketch。\n官方正片：https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "source_url": "https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "幕后花絮",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=uO8uQlxk9RY",
+    "media_links": {
+      "https://www.youtube.com/watch?v=uO8uQlxk9RY": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=uO8uQlxk9RY"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
   }
 ]

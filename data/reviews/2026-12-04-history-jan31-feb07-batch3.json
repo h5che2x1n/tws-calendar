@@ -1,0 +1,62 @@
+{
+  "run_id": "manual-history-2024-jan31-feb07-20261204-batch3",
+  "checked_at": "2026-12-03T16:24:44Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "92fb6d82506b06c69b31273adb3eb5356343862c",
+  "baseline_report": "data/reviews/2026-12-04-history-jan22-31-batch2.json",
+  "batch_interval": "2024-01-31/2024-02-07",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "added": [
+    {
+      "id": "20240131-tws-plot-twist-dance-practice-fix",
+      "start_kst": "2024-01-31T21:00:01+09:00",
+      "duration_seconds": 162,
+      "source": "https://www.youtube.com/watch?v=rbyhrcLD5fQ"
+    },
+    {
+      "id": "20240202-tws-plot-twist-mv-reaction",
+      "start_kst": "2024-02-02T20:00:02+09:00",
+      "duration_seconds": 830,
+      "source": "https://www.youtube.com/watch?v=Hn1RcDCZovU"
+    },
+    {
+      "id": "20240203-tws-introduce-24sec",
+      "start_kst": "2024-02-03T19:00:01+09:00",
+      "duration_seconds": 556,
+      "source": "https://www.youtube.com/watch?v=us7nlRZUdDw"
+    },
+    {
+      "id": "20240204-tws-plot-twist-mv-shoot-sketch",
+      "start_kst": "2024-02-04T21:00:01+09:00",
+      "duration_seconds": 1316,
+      "source": "https://www.youtube.com/watch?v=uO8uQlxk9RY"
+    }
+  ],
+  "updated": [
+    {
+      "id": "archive-0e1b397e90d37fa3d2",
+      "old": "2024-02-04 date-only, sequence=2",
+      "new": "2024-02-04T15:40:00+09:00, sequence=3",
+      "source": "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469185494",
+      "note": "SBS第1214期页面上的节目排期，不等于单曲登台的确切时刻"
+    }
+  ],
+  "duplicate_checks": "新增官方视频ID已对照events.json、history.json、original.ics，无相同ID或同内容记录；沿用既有SBS节目UID。",
+  "coverage_limitations": [
+    "1月剩余旧节目及官方X转发未完成逐条枚举",
+    "2月1至7日其余旧广播、签售、图片海报、采访仍需复核",
+    "日期及节目时刻冲突仍保留原数据，没有按惯例补时刻"
+  ],
+  "time_unresolved_count_snapshot": 262,
+  "next_scope": [
+    "继续2024-01-22至2024-02-07未决日期占位、广播/签售/节目片段及旧官方X转发；特别1月26音乐银行17:10/17:15冲突。",
+    "接着2024-02-08至02-29按周核对TWS官方视频、Weverse签售与舞台来源；再逐月推进3月之后。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1253 VEVENT; five changed UID blocks locally checked",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}
