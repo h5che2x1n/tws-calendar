@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "trigger": "user_chronological_history_batch",
   "baseline_commit": "98f84d5daa89de4b338d052f832e2c0bd10e8a7f",
-  "status": "partial_review_pending_publication",
+  "status": "partial_review_published_verified",
   "history_exhaustive": false,
   "batch_interval": "2024-01-22/2024-01-31",
   "added": [
@@ -73,7 +73,14 @@
   "validation": {
     "tests": "48 passed",
     "local_build": "passed",
-    "public_ics": "pending matching Actions success and direct verification"
+    "public_ics": {
+      "status": "verified",
+      "actions_run_id": 47148412624,
+      "data_commit": "eb9f86efde36486839fa47d69ac7d52d5c34a74e",
+      "event_count": 1244,
+      "verified_uid_count": 5,
+      "sha256": "bf5f82b5acc42457ac6e2e118502f8e6a66966d3f97baa5464d2804b94ea8c5d"
+    }
   },
   "previous_report": "data/reviews/2026-12-03-resume-history-and-times.json"
 }

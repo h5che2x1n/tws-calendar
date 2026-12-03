@@ -1,0 +1,75 @@
+{
+  "run_id": "manual-history-2024-jan22-31-20261204-batch2",
+  "checked_at": "2026-12-03T16:20:58Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "8629d21",
+  "baseline_report": "data/reviews/2026-12-04-history-jan22-31-batch1.json",
+  "batch_interval": "2024-01-22/2024-01-31",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "added": [
+    {
+      "id": "20240122-tws-plot-twist-fanchant",
+      "start_kst": "2024-01-22T18:30:02+09:00",
+      "duration_seconds": 290,
+      "official_source": "https://www.youtube.com/watch?v=KOVctg6c8Kk"
+    },
+    {
+      "id": "20240124-tws-first-time-shoot-sketch",
+      "start_kst": "2024-01-24T21:00:00+09:00",
+      "duration_seconds": 1542,
+      "official_source": "https://www.youtube.com/watch?v=wZpotJsC-0c"
+    },
+    {
+      "id": "20240127-tws-plot-twist-dance-practice-moving",
+      "start_kst": "2024-01-27T22:00:01+09:00",
+      "duration_seconds": 158,
+      "official_source": "https://www.youtube.com/watch?v=EO6aWu_gi1g"
+    },
+    {
+      "id": "20240128-tws-sparkling-blue-jacket-behind",
+      "start_kst": "2024-01-28T20:00:01+09:00",
+      "duration_seconds": 1071,
+      "official_source": "https://www.youtube.com/watch?v=MgqC9rTHPuY"
+    },
+    {
+      "id": "20240129-tws-sparkling-blue-showcase-video",
+      "start_kst": "2024-01-29T14:00:01+09:00",
+      "duration_seconds": 5020,
+      "official_source": "https://www.youtube.com/watch?v=bwVDqeHoWZw",
+      "official_clips": [
+        "https://www.youtube.com/watch?v=k5f2wRVgbF8",
+        "https://www.youtube.com/watch?v=BHRH8TuBq9w",
+        "https://www.youtube.com/watch?v=6NFjjf_YFtg"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "id": "archive-c6f15dac5621399818",
+      "old": "2024-01-28 date-only; sequence=2",
+      "new": "2024-01-28T15:40:00+09:00; sequence=3",
+      "official_source": "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC469096326",
+      "note": "SBS 1213期页面同列演出日期和节目15:40排期，非某一首歌登台的确切时刻"
+    }
+  ],
+  "duplicate_checks": "各官方视频ID在 original.ics、events.json、history.json均未发现；1月29日同场Showcase各单曲片段合并为同一回放事件，不再次记为现场活动。",
+  "source_limitations": [
+    "该批依官方 YouTube 原视频元数据及 SBS 当期页面，尚未逐条检查全部旧官方X转发",
+    "Jan26 Music Bank 的17:10/17:15互有来源，保留日期占位",
+    "Jan27 Music Core 的旧节目15:15/15:20存在矛盾，保留日期占位",
+    "Jan23/25 文明特急的旧社区归档与正式数字节目记录疑似重复，暂未删除或标取消"
+  ],
+  "time_unresolved_count_snapshot": 263,
+  "next_scope": [
+    "继续2024-01-22至01-31广播、签售、采访、打歌节目及官方X转发，核对剩余日期占位。",
+    "2024-02-01至02-29按周继续；随后2024-03起逐月推进。",
+    "每日保留对pending与全库时间未决项的复查，不以本批代表全量完成。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1249 VEVENT; six changed UID blocks locally inspected",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}

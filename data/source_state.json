@@ -112,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T16:13:45Z",
-  "manual_review_report": "data/reviews/2026-12-04-history-jan22-31-batch1.json",
+  "manual_last_checked_at": "2026-12-03T16:20:58Z",
+  "manual_review_report": "data/reviews/2026-12-04-history-jan22-31-batch2.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -130,26 +130,26 @@
   },
   "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
-    "checked_at": "2026-12-03T09:37:58Z",
+    "checked_at": "2026-12-03T16:20:26Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1240,
-    "public_sha256": "fa86d206a7766c92bcbc078883ca4182d4175ff035cd8e9b63ccd417235ea337",
-    "data_commit": "159feb318dc305a1b7ff785cadbad0e5067726c0",
-    "actions_run_id": 47077823165,
+    "event_count": 1244,
+    "public_sha256": "bf5f82b5acc42457ac6e2e118502f8e6a66966d3f97baa5464d2804b94ea8c5d",
+    "data_commit": "eb9f86efde36486839fa47d69ac7d52d5c34a74e",
+    "actions_run_id": 47148412624,
     "actions_conclusion": "success",
-    "changed_event_count": 85,
-    "verified_count": 85
+    "changed_event_count": 5,
+    "verified_count": 5
   },
   "manual_review_backlog": {
-    "updated_at": "2026-12-03T16:13:45Z",
-    "report": "data/reviews/2026-12-04-history-jan22-31-batch1.json",
-    "time_unresolved_count": 264,
+    "updated_at": "2026-12-03T16:20:58Z",
+    "report": "data/reviews/2026-12-04-history-jan22-31-batch2.json",
+    "time_unresolved_count": 263,
     "history_exhaustive": false,
     "next_scope": [
-      "继续2024-01-22至01-31：预录/打歌节目和采访的缺项、广播、签售、节目官网及当期官方X转发逐项查对；核查现有日期占位。",
-      "随后2024-02-01至02-29按周推进，特别核查Music Bank 02-16 官方17:15KST时刻和签售/采访。",
-      "再按月核查2024-03起；不得把本批视为全历史完成。"
+      "继续2024-01-22至01-31广播、签售、采访、打歌节目及官方X转发，核对剩余日期占位。",
+      "2024-02-01至02-29按周继续；随后2024-03起逐月推进。",
+      "每日保留对pending与全库时间未决项的复查，不以本批代表全量完成。"
     ]
   }
 }
