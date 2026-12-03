@@ -22204,5 +22204,123 @@
     "updated_at": "2026-12-03T09:29:24Z",
     "concise_notes": true,
     "time_source_reference": "当期 FNC 官方公告明确本放送 15:15 KST；TWS 出演由 notice/17640 确认。"
+  },
+  {
+    "id": "20240122-tws-harpers-bazaar-first-digital-cover",
+    "title": "📖 TWS｜Harper's BAZAAR Korea 首次数字封面",
+    "all_day": true,
+    "start": "2024-01-22",
+    "end": "2024-01-23",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T16:12:53Z",
+    "time_review_status": "no_verifiable_time",
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "unknown",
+    "location": "https://www.harpersbazaar.co.kr/article/1860260",
+    "watch_url": "https://www.harpersbazaar.co.kr/article/1860260",
+    "details": "TWS首次《Harper's BAZAAR Korea》数字封面，CELINE造型。\n官方原文：https://www.harpersbazaar.co.kr/article/1860260",
+    "source_url": "https://www.harpersbazaar.co.kr/article/1860260",
+    "official_sources": [
+      "https://www.harpersbazaar.co.kr/article/1860260"
+    ],
+    "media_links": {
+      "https://www.harpersbazaar.co.kr/article/1860260": "杂志原文"
+    },
+    "archive_category": "电子杂志",
+    "updated_at": "2026-12-03T16:12:53Z",
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240123-tws-weverse-magazine-new-faces",
+    "title": "📖 TWS｜Weverse Magazine · TWS: the new faces of 2024",
+    "all_day": true,
+    "start": "2024-01-23",
+    "end": "2024-01-24",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T16:12:53Z",
+    "time_review_status": "no_verifiable_time",
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "unknown",
+    "location": "https://magazine.weverse.io/article/view/991?lang=zh-cn",
+    "watch_url": "https://magazine.weverse.io/article/view/991?lang=zh-cn",
+    "details": "TWS: the new faces of 2024。\n官方原文：https://magazine.weverse.io/article/view/991?lang=zh-cn",
+    "source_url": "https://magazine.weverse.io/article/view/991?lang=zh-cn",
+    "official_sources": [
+      "https://magazine.weverse.io/article/view/991?lang=zh-cn"
+    ],
+    "media_links": {
+      "https://magazine.weverse.io/article/view/991?lang=zh-cn": "杂志原文"
+    },
+    "archive_category": "电子杂志",
+    "updated_at": "2026-12-03T16:12:53Z",
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240125-tws-mcountdown-debut-interview-video",
+    "title": "📺 TWS｜M COUNTDOWN 出道采访正片上线",
+    "all_day": false,
+    "start": "2024-01-25T18:55:50+09:00",
+    "end": "2024-01-25T18:59:36+09:00",
+    "original_timezone": "UTC-08:00",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=2mdYWlDe7jE",
+    "location": "https://www.youtube.com/watch?v=2mdYWlDe7jE",
+    "watch_url": "https://www.youtube.com/watch?v=2mdYWlDe7jE",
+    "details": "M COUNTDOWN第826期TWS出道采访正片。\n官方正片：https://www.youtube.com/watch?v=2mdYWlDe7jE",
+    "source_url": "https://www.youtube.com/watch?v=2mdYWlDe7jE",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=2mdYWlDe7jE"
+    ],
+    "media_links": {
+      "https://www.youtube.com/watch?v=2mdYWlDe7jE": "采访正片"
+    },
+    "platform": "Mnet K-POP · YouTube",
+    "archive_category": "采访",
+    "remind_at_start": true,
+    "updated_at": "2026-12-03T16:12:53Z",
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240126-tws-musicbank-debut-interview-video",
+    "title": "📺 TWS｜Music Bank 出道采访正片上线",
+    "all_day": false,
+    "start": "2024-01-26T17:40:13+09:00",
+    "end": "2024-01-26T17:43:52+09:00",
+    "original_timezone": "UTC-08:00",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+    "location": "https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+    "watch_url": "https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+    "details": "Music Bank（音乐银行）TWS出道采访正片。\n官方正片：https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+    "source_url": "https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=8bzFUxh5Jtc"
+    ],
+    "media_links": {
+      "https://www.youtube.com/watch?v=8bzFUxh5Jtc": "采访正片"
+    },
+    "platform": "KBS WORLD TV · YouTube",
+    "archive_category": "采访",
+    "remind_at_start": true,
+    "updated_at": "2026-12-03T16:12:53Z",
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "historical": true,
+    "concise_notes": true
   }
 ]

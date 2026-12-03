@@ -112,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T09:33:07Z",
-  "manual_review_report": "data/reviews/2026-12-03-resume-history-and-times.json",
+  "manual_last_checked_at": "2026-12-03T16:13:45Z",
+  "manual_review_report": "data/reviews/2026-12-04-history-jan22-31-batch1.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -128,7 +128,7 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
-  "manual_review_status": "partial_review_changes_published_verified",
+  "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
     "checked_at": "2026-12-03T09:37:58Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
@@ -142,14 +142,14 @@
     "verified_count": 85
   },
   "manual_review_backlog": {
-    "updated_at": "2026-12-03T09:33:07Z",
-    "report": "data/reviews/2026-12-03-resume-history-and-times.json",
-    "time_unresolved_count": 263,
+    "updated_at": "2026-12-03T16:13:45Z",
+    "report": "data/reviews/2026-12-04-history-jan22-31-batch1.json",
+    "time_unresolved_count": 264,
     "history_exhaustive": false,
     "next_scope": [
-      "2024-01-22至2024-02-29其余打歌正片入口、明确播出时间、广播、签售和采访；不要重复本批已列UID。",
-      "2024-03-01起逐月、逐类别补录；尚未完成全量核查。",
-      "每日同时复核pending与报告中的time_unresolved_inventory，不以pending为空代表完成。"
+      "继续2024-01-22至01-31：预录/打歌节目和采访的缺项、广播、签售、节目官网及当期官方X转发逐项查对；核查现有日期占位。",
+      "随后2024-02-01至02-29按周推进，特别核查Music Bank 02-16 官方17:15KST时刻和签售/采访。",
+      "再按月核查2024-03起；不得把本批视为全历史完成。"
     ]
   }
 }

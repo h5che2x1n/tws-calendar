@@ -1,0 +1,79 @@
+{
+  "run_id": "manual-history-2024-jan22-31-20261204-batch1",
+  "checked_at": "2026-12-03T16:13:45Z",
+  "timezone": "Asia/Shanghai",
+  "trigger": "user_chronological_history_batch",
+  "baseline_commit": "98f84d5daa89de4b338d052f832e2c0bd10e8a7f",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "batch_interval": "2024-01-22/2024-01-31",
+  "added": [
+    {
+      "id": "20240122-tws-harpers-bazaar-first-digital-cover",
+      "date": "2024-01-22",
+      "time": "unknown",
+      "source": "https://www.harpersbazaar.co.kr/article/1860260",
+      "finding": "杂志于1月23日刊文确认数字封面在22日出道日预先公开；文章发表时间不是封面时刻"
+    },
+    {
+      "id": "20240123-tws-weverse-magazine-new-faces",
+      "date": "2024-01-23",
+      "time": "unknown",
+      "source": "https://magazine.weverse.io/article/view/991?lang=zh-cn",
+      "date_source": "https://magazine.weverse.io/article/list?artist=TWS&lang=en&page=5"
+    },
+    {
+      "id": "20240125-tws-mcountdown-debut-interview-video",
+      "start_kst": "2024-01-25T18:55:50+09:00",
+      "duration_seconds": 226,
+      "source": "https://www.youtube.com/watch?v=2mdYWlDe7jE",
+      "note": "数字采访正片发布日期，非节目播出开始时刻"
+    },
+    {
+      "id": "20240126-tws-musicbank-debut-interview-video",
+      "start_kst": "2024-01-26T17:40:13+09:00",
+      "duration_seconds": 219,
+      "source": "https://www.youtube.com/watch?v=8bzFUxh5Jtc",
+      "note": "数字采访正片发布日期，非节目播出开始时刻"
+    }
+  ],
+  "updated": [
+    {
+      "id": "archive-73b12d9aec6ec2cf25",
+      "old": "2024-01-24 date-only, sequence=1, community archive",
+      "new": "2024-01-24T19:20:00+09:00, sequence=2, official teaser time and MBC full VOD",
+      "teaser": "https://www.youtube.com/watch?v=BrjzFG1EtZI",
+      "full_episode": "https://playvod.imbc.com/Vod/VodPlay?broadcastId=1003862100647100000"
+    }
+  ],
+  "duplicate_checks": {
+    "original_ics": "No matching UID, article URLs or video IDs",
+    "existing_events_history": "No matching new content or URL; existing Weekly Idol reused original UID",
+    "preexisting_possible_duplicates": [
+      "archive-908befd18e47766ecf",
+      "archive-c5bbc85b5804bad3cc"
+    ]
+  },
+  "unresolved": {
+    "count_snapshot": 264,
+    "note": "全库日期占位或媒体/网传时刻，含本批两条日期占位；详见已有报告并在后续复查。",
+    "specific": [
+      "20240127-tws-music-core-stage",
+      "archive-18ba648cd0075a9927",
+      "archive-c6f15dac5621399818"
+    ],
+    "prior_inventory_report": "data/reviews/2026-12-03-resume-history-and-times.json"
+  },
+  "source_coverage": "查阅Harper’s Bazaar Korea、Weverse Magazine目录及原文、Mnet K-POP、KBS WORLD TV、MBC/ALL THE K-POP官方节目页/预告；Jan22-31其他类别尚未逐项完成。TWS官方X含转发、本期所有站点全部旧帖尚未遍历。",
+  "next_scope": [
+    "继续2024-01-22至01-31：预录/打歌节目和采访的缺项、广播、签售、节目官网及当期官方X转发逐项查对；核查现有日期占位。",
+    "随后2024-02-01至02-29按周推进，特别核查Music Bank 02-16 官方17:15KST时刻和签售/采访。",
+    "再按月核查2024-03起；不得把本批视为全历史完成。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "local_build": "passed",
+    "public_ics": "pending matching Actions success and direct verification"
+  },
+  "previous_report": "data/reviews/2026-12-03-resume-history-and-times.json"
+}
