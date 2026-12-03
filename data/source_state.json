@@ -128,15 +128,18 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
-  "manual_review_status": "partial_checkpoint_changes_awaiting_publication",
+  "manual_review_status": "partial_review_changes_published_verified",
   "last_verified_publication": {
-    "data_commit": "977a551caefb72e11a3ff105cc9f5d64eab34c07",
-    "actions_run": 47008375060,
-    "verified_at": "2026-12-03T01:05:10Z",
-    "public_ics_sha256": "da81495618c83dceff8a463204e3bd7033b0bb43e8e7a29046e76c16aa4a0e42",
-    "report": "data/reviews/2026-12-03-morning.json",
-    "coverage_status": "partial_with_unresolved_sources",
-    "rechecked_at": "2026-12-03T06:31:11Z"
+    "checked_at": "2026-12-03T09:37:58Z",
+    "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
+    "http_status": 200,
+    "event_count": 1240,
+    "public_sha256": "fa86d206a7766c92bcbc078883ca4182d4175ff035cd8e9b63ccd417235ea337",
+    "data_commit": "159feb318dc305a1b7ff785cadbad0e5067726c0",
+    "actions_run_id": 47077823165,
+    "actions_conclusion": "success",
+    "changed_event_count": 85,
+    "verified_count": 85
   },
   "manual_review_backlog": {
     "updated_at": "2026-12-03T09:33:07Z",

@@ -12,7 +12,11 @@
 
 ## 发布状态
 
-本批数据测试及生成通过，等待对应提交 Actions 和公开 ICS 验证；验证后回填本节。
+已发布并实际验证。数据提交：[159feb3](https://github.com/h5che2x1n/tws-calendar/commit/159feb318dc305a1b7ff785cadbad0e5067726c0)；[Actions 47077823165](https://github.com/h5che2x1n/tws-calendar/actions/runs/47077823165) 成功。
+
+2026-12-03 北京时间17:37:58实际读取固定订阅：HTTP 200、1240条事件，本批85个UID及起止时间、状态、sequence、链接、提醒等完整事件块全部一致，公开文件与本地生成结果字节完全相同。SHA-256：`fa86d206a7766c92bcbc078883ca4182d4175ff035cd8e9b63ccd417235ea337`。
+
+没有未发布的本批已确认变更；下列待核范围尚未完成，不得据此声称全历史已补齐。
 
 ## 续查断点
 

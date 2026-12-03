@@ -8,7 +8,7 @@
   "baseline_actions_run": 47062252971,
   "baseline_source_review_artifact": 15697790734,
   "baseline_artifact_actual_read": true,
-  "status": "partial_changes_tested_publication_pending",
+  "status": "partial_review_changes_published_verified",
   "history_exhaustive": false,
   "added": [
     {
@@ -5923,7 +5923,1552 @@
     "existing_sequence_increment": 1
   },
   "publication": {
-    "status": "pending",
-    "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics"
+    "checked_at": "2026-12-03T09:37:58Z",
+    "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
+    "http_status": 200,
+    "event_count": 1240,
+    "public_sha256": "fa86d206a7766c92bcbc078883ca4182d4175ff035cd8e9b63ccd417235ea337",
+    "generated_sha256": "fa86d206a7766c92bcbc078883ca4182d4175ff035cd8e9b63ccd417235ea337",
+    "byte_identical": true,
+    "changed_event_count": 85,
+    "verified_count": 85,
+    "mismatches": [],
+    "verified_events": [
+      {
+        "uid": "archive-1b73acc945213cfce4@tws-calendar",
+        "sequence": 4,
+        "start": "2024-02-05T21:00:01+09:00",
+        "end": "2024-02-05T21:01:19+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-92f896af91bfb21495@tws-calendar",
+        "sequence": 4,
+        "start": "2024-03-19T21:00:02+09:00",
+        "end": "2024-03-19T21:23:28+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-56de0e1f76b9dec579@tws-calendar",
+        "sequence": 4,
+        "start": "2024-03-26T20:59:58+09:00",
+        "end": "2024-03-26T21:20:16+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-77ec70803d609b10f9@tws-calendar",
+        "sequence": 4,
+        "start": "2024-07-16T20:59:58+09:00",
+        "end": "2024-07-16T21:00:13+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-67b9fcf74438f5f0da@tws-calendar",
+        "sequence": 4,
+        "start": "2024-08-06T20:59:58+09:00",
+        "end": "2024-08-06T21:29:49+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-131f75c7ea4e37e841@tws-calendar",
+        "sequence": 5,
+        "start": "2024-08-21T20:00:02+09:00",
+        "end": "2024-08-21T20:03:02+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-11cff6befa9e611963@tws-calendar",
+        "sequence": 4,
+        "start": "2024-09-10T20:59:57+09:00",
+        "end": "2024-09-10T21:29:23+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-e8ce008bb557439349@tws-calendar",
+        "sequence": 5,
+        "start": "2024-10-04T20:00:03+09:00",
+        "end": "2024-10-04T20:10:57+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-56101033427e47e59b@tws-calendar",
+        "sequence": 5,
+        "start": "2024-10-05T20:00:03+09:00",
+        "end": "2024-10-05T20:03:20+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-4d23fdbe927ad025c3@tws-calendar",
+        "sequence": 4,
+        "start": "2024-10-15T21:00:02+09:00",
+        "end": "2024-10-15T21:30:34+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-fa9ebcd19a3fd5a67f@tws-calendar",
+        "sequence": 4,
+        "start": "2024-10-22T21:00:01+09:00",
+        "end": "2024-10-22T21:29:52+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-744a28ef0db365d8e0@tws-calendar",
+        "sequence": 5,
+        "start": "2024-10-23T20:00:01+09:00",
+        "end": "2024-10-23T20:15:39+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-6ddf789aea444587db@tws-calendar",
+        "sequence": 5,
+        "start": "2024-10-24T19:59:58+09:00",
+        "end": "2024-10-24T20:04:36+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-179f420931f11b9fa6@tws-calendar",
+        "sequence": 4,
+        "start": "2025-01-24T20:59:59+09:00",
+        "end": "2025-01-24T21:00:13+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-9f85e37a1f6feed40b@tws-calendar",
+        "sequence": 5,
+        "start": "2025-03-06T19:59:59+09:00",
+        "end": "2025-03-06T20:13:06+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-533f6a9c9d2c2eb7c0@tws-calendar",
+        "sequence": 5,
+        "start": "2025-03-07T20:00:04+09:00",
+        "end": "2025-03-07T20:02:32+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-13306af181153004b2@tws-calendar",
+        "sequence": 4,
+        "start": "2025-03-22T16:02:01+09:00",
+        "end": "2025-03-22T16:03:58+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-79696e1a64b85e5d0e@tws-calendar",
+        "sequence": 4,
+        "start": "2025-06-10T21:00:00+09:00",
+        "end": "2025-06-10T21:31:06+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-6803fb6b188b622837@tws-calendar",
+        "sequence": 5,
+        "start": "2025-06-14T19:59:56+09:00",
+        "end": "2025-06-14T20:14:34+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-9401241557deabbb76@tws-calendar",
+        "sequence": 5,
+        "start": "2025-06-15T19:59:59+09:00",
+        "end": "2025-06-15T20:03:33+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-0780292bb0240a7b94@tws-calendar",
+        "sequence": 4,
+        "start": "2025-06-17T20:59:57+09:00",
+        "end": "2025-06-17T21:27:05+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-5ff3a0640e448b7f20@tws-calendar",
+        "sequence": 4,
+        "start": "2025-06-24T20:59:55+09:00",
+        "end": "2025-06-24T21:26:51+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-d493f7087fbe745689@tws-calendar",
+        "sequence": 4,
+        "start": "2025-07-19T21:00:05+09:00",
+        "end": "2025-07-19T21:02:14+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-01b3051311dcec81b3@tws-calendar",
+        "sequence": 5,
+        "start": "2025-07-26T21:00:05+09:00",
+        "end": "2025-07-26T21:00:44+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-7d313aed514445d081@tws-calendar",
+        "sequence": 4,
+        "start": "2025-08-05T20:59:59+09:00",
+        "end": "2025-08-05T21:29:47+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-4b66e113adf2a06022@tws-calendar",
+        "sequence": 4,
+        "start": "2025-08-12T21:00:02+09:00",
+        "end": "2025-08-12T21:28:03+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-59adb083283905c9b0@tws-calendar",
+        "sequence": 4,
+        "start": "2025-08-19T21:00:01+09:00",
+        "end": "2025-08-19T21:28:28+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-9cac14edceedf8ac5c@tws-calendar",
+        "sequence": 4,
+        "start": "2025-09-02T21:00:02+09:00",
+        "end": "2025-09-02T21:28:14+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-fcb960b60e0367d88a@tws-calendar",
+        "sequence": 4,
+        "start": "2025-09-09T21:00:03+09:00",
+        "end": "2025-09-09T21:27:31+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-e77c094a259331b81b@tws-calendar",
+        "sequence": 4,
+        "start": "2025-10-02T17:00:03+09:00",
+        "end": "2025-10-02T17:02:03+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-359f2d6fcbd762dfc4@tws-calendar",
+        "sequence": 4,
+        "start": "2025-12-23T19:00:01+09:00",
+        "end": "2025-12-23T19:03:29+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-18ecb4039846ffb912@tws-calendar",
+        "sequence": 4,
+        "start": "2026-01-06T21:00:02+09:00",
+        "end": "2026-01-06T21:38:16+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-c2cef9b4f92464fc11@tws-calendar",
+        "sequence": 4,
+        "start": "2026-01-27T21:00:01+09:00",
+        "end": "2026-01-27T21:36:21+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-c01f21813fd020820e@tws-calendar",
+        "sequence": 4,
+        "start": "2026-02-17T21:00:02+09:00",
+        "end": "2026-02-17T21:32:25+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-afa30e4f5de79ce007@tws-calendar",
+        "sequence": 5,
+        "start": "2026-02-19T20:00:01+09:00",
+        "end": "2026-02-19T20:07:36+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-63972004b1d8353e6b@tws-calendar",
+        "sequence": 5,
+        "start": "2026-02-20T20:00:02+09:00",
+        "end": "2026-02-20T20:03:10+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-dfa61f54fdd8e8b3ab@tws-calendar",
+        "sequence": 4,
+        "start": "2026-03-03T21:00:02+09:00",
+        "end": "2026-03-03T21:27:17+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-1b665adc1b50779d36@tws-calendar",
+        "sequence": 4,
+        "start": "2026-03-24T16:02:02+09:00",
+        "end": "2026-03-24T16:02:59+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-f60d7eb6090689d490@tws-calendar",
+        "sequence": 5,
+        "start": "2026-04-26T20:30:03+09:00",
+        "end": "2026-04-26T21:29:32+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-a8beb680dd3549a99f@tws-calendar",
+        "sequence": 4,
+        "start": "2026-05-07T18:00:31+09:00",
+        "end": "2026-05-07T18:01:30+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-0925cd753dd26a3aa0@tws-calendar",
+        "sequence": 5,
+        "start": "2026-05-30T22:03:59+09:00",
+        "end": "2026-05-30T22:04:58+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-b42da6c4060d518048@tws-calendar",
+        "sequence": 4,
+        "start": "2026-06-02T21:00:03+09:00",
+        "end": "2026-06-02T21:24:48+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-8d67ca8e6be90142cb@tws-calendar",
+        "sequence": 4,
+        "start": "2026-08-18T21:30:02+09:00",
+        "end": "2026-08-18T21:59:47+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-ec1ef031f88cec766d@tws-calendar",
+        "sequence": 5,
+        "start": "2026-09-11T17:00:01+09:00",
+        "end": "2026-09-11T17:00:56+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20261203-kyungmin-na-yoon-kwon-beyond-studio@tws-calendar",
+        "sequence": 2,
+        "start": "2026-12-03T18:00:33+09:00",
+        "end": "2026-12-03T18:05:27+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20261115-idol1n2d-ep80-2@tws-calendar",
+        "sequence": 7,
+        "start": "2026-11-15T20:00:00+09:00",
+        "end": "2026-11-15T20:49:42+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "5159e242-5af4-5e91-ab5c-80cad8690d6d@tws-calendar",
+        "sequence": 9,
+        "start": "2026-11-08T20:00:00+09:00",
+        "end": "2026-11-08T20:52:25+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20261120-tws-studio-choom-behind@tws-calendar",
+        "sequence": 5,
+        "start": "2026-11-20T22:00:13+09:00",
+        "end": "2026-11-20T22:24:50+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-037397732d8fce47dd@tws-calendar",
+        "sequence": 3,
+        "start": "2026-11-16T18:00:39+09:00",
+        "end": "2026-11-16T18:01:34+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-59f9d651c22ac5cbc5@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:08+09:00",
+        "end": "2026-11-17T18:00:29+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-0ff99a3e4aecfcc468@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:14+09:00",
+        "end": "2026-11-17T18:00:35+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-46747aaea290335ed1@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:20+09:00",
+        "end": "2026-11-17T18:00:40+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-e87a08393986e717f6@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:25+09:00",
+        "end": "2026-11-17T18:00:45+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-9c6a6994d1fcf58cb3@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:29+09:00",
+        "end": "2026-11-17T18:00:50+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-acd0eb0766ebc19bfc@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-17T18:00:33+09:00",
+        "end": "2026-11-17T18:00:53+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-a6fcad778dd3bdf7a8@tws-calendar",
+        "sequence": 3,
+        "start": "2026-11-18T13:00:29+09:00",
+        "end": "2026-11-18T13:01:00+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-3385cef971acee2bf3@tws-calendar",
+        "sequence": 3,
+        "start": "2026-11-18T18:00:13+09:00",
+        "end": "2026-11-18T18:00:54+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-86b391deed3bbcc67a@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:13+09:00",
+        "end": "2026-11-23T18:00:48+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-6b4a9657a0f2bf568f@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:25+09:00",
+        "end": "2026-11-23T18:00:54+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-67b678d322c75f0be8@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:29+09:00",
+        "end": "2026-11-23T18:01:04+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-352920989d26713dd1@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:33+09:00",
+        "end": "2026-11-23T18:01:03+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-94592e58f42c10c963@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:36+09:00",
+        "end": "2026-11-23T18:01:13+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-a8b06cf9e737ee8fef@tws-calendar",
+        "sequence": 4,
+        "start": "2026-11-23T18:00:39+09:00",
+        "end": "2026-11-23T18:01:14+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-a7ec1f2570adb86cc4@tws-calendar",
+        "sequence": 3,
+        "start": "2026-11-24T18:00:06+09:00",
+        "end": "2026-11-24T18:00:36+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-741aab24592cceb0a5@tws-calendar",
+        "sequence": 4,
+        "start": "2024-03-12T21:00:02+09:00",
+        "end": "2024-03-12T21:00:13+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-07cc87779f18ef9515@tws-calendar",
+        "sequence": 4,
+        "start": "2024-04-02T21:00:01+09:00",
+        "end": "2024-04-02T21:15:41+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-89b96822f8fccfc5ab@tws-calendar",
+        "sequence": 2,
+        "start": "2024-01-26T05:36:00+08:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240124-tws-m-countdown-prerecord-1@tws-calendar",
+        "sequence": 0,
+        "start": "2024-01-24T11:05:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240124-tws-m-countdown-prerecord-2@tws-calendar",
+        "sequence": 0,
+        "start": "2024-01-24T16:40:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240203-tws-music-core-prerecord@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-03T10:50:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240208-tws-m-countdown-prerecord@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-08T13:50:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240222-tws-m-countdown-prerecord@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-22T05:30:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240224-tws-music-core-prerecord@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-24T07:10:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240225-tws-inkigayo-prerecord@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-25T07:10:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240218-tws-first-time-fan-party@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-18T19:00:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240217-tws-mini-fanmeeting@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-17",
+        "end": "2024-02-18",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240217-tws-makestar-fansign@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-17T18:00:00+09:00",
+        "end": "2024-02-17T20:00:00+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240203-tws-music-core-stage@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-03T15:15:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240224-tws-music-core-stage@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-24T15:10:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-cc5deacd78530b6074@tws-calendar",
+        "sequence": 3,
+        "start": "2024-02-03T15:15:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-b97191f8fec3c07dc4@tws-calendar",
+        "sequence": 3,
+        "start": "2024-02-18T15:30:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-b526ad320378755715@tws-calendar",
+        "sequence": 6,
+        "start": "2024-02-08T18:00:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "archive-ad0d26f5bbe7b0413c@tws-calendar",
+        "sequence": 3,
+        "start": "2024-02-20T17:59:07+09:00",
+        "end": "2024-02-20T19:12:21+09:00",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240127-tws-music-core-stage@tws-calendar",
+        "sequence": 0,
+        "start": "2024-01-27",
+        "end": "2024-01-28",
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      },
+      {
+        "uid": "20240217-tws-music-core-stage@tws-calendar",
+        "sequence": 0,
+        "start": "2024-02-17T15:15:00+09:00",
+        "end": null,
+        "fields_equal": [
+          "UID",
+          "DTSTART",
+          "DTEND",
+          "STATUS",
+          "SEQUENCE",
+          "LAST-MODIFIED",
+          "URL",
+          "LOCATION",
+          "DESCRIPTION",
+          "VALARM"
+        ]
+      }
+    ],
+    "status": "verified",
+    "data_commit": "159feb318dc305a1b7ff785cadbad0e5067726c0",
+    "actions_run_id": 47077823165,
+    "actions_conclusion": "success",
+    "source_review_artifact_id": 15705735045
   }
 }
