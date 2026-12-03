@@ -1538,13 +1538,13 @@
     "id": "archive-b526ad320378755715",
     "title": "🎵 TWS｜M Countdown",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "start": "2024-02-08",
     "end": "2024-02-09",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-03T07:53:38Z",
     "location": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
-    "details": "⭐️샤인멍또캣 VS TWS⭐️ 설맞이 플레이리스트 정복! #엠카운트다운 EP.828 | Mnet 240208 방송。",
+    "details": "第 828 期。春节特别环节：歌单对决。\n官方节目片段：https://www.youtube.com/watch?v=4bVQQoa_xQI\n官方《初次见面并不按计划进行》舞台：https://www.youtube.com/watch?v=PVxbQEWkag4",
     "source_url": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
     "source_type": "official",
     "historical": true,
@@ -1552,10 +1552,12 @@
     "watch_url": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=4bVQQoa_xQI": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=4bVQQoa_xQI": "舞台／节目片段",
+      "https://www.youtube.com/watch?v=PVxbQEWkag4": "官方舞台片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=4bVQQoa_xQI"
+      "https://www.youtube.com/watch?v=4bVQQoa_xQI",
+      "https://www.youtube.com/watch?v=PVxbQEWkag4"
     ],
     "time_reviewed_at": "2026-11-25T01:45:12Z",
     "time_review_status": "no_verifiable_time",

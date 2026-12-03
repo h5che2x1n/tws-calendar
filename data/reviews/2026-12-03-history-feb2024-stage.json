@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-03T07:53:38Z",
+  "baseline_commit": "51cb0abba10782f33174e3a9adf162e72008d8af",
+  "scope": "2024-02 出道专辑打歌、预录的定向补查（非完整月度审计）",
+  "added": [
+    {
+      "id": "20240201-tws-m-countdown-prerecord",
+      "start": "2024-02-01T11:40:00+09:00",
+      "source_url": "https://weverse.io/tws/notice/17504",
+      "official_sources": [
+        "https://weverse.io/tws/notice/17504"
+      ]
+    },
+    {
+      "id": "20240201-tws-m-countdown-broadcast",
+      "start": "2024-02-01T18:00:00+09:00",
+      "source_url": "https://www.youtube.com/watch?v=DqP4awcqwmw",
+      "official_sources": [
+        "https://www.youtube.com/watch?v=DqP4awcqwmw",
+        "https://www.youtube.com/watch?v=u_V1rvUQpwY"
+      ]
+    },
+    {
+      "id": "20240202-tws-music-bank-prerecord",
+      "start": "2024-02-02T11:40:00+09:00",
+      "source_url": "https://weverse.io/tws/notice/17527",
+      "official_sources": [
+        "https://weverse.io/tws/notice/17527"
+      ]
+    },
+    {
+      "id": "20240202-tws-music-bank-stage",
+      "start": "2024-02-02",
+      "source_url": "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+      "official_sources": [
+        "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+        "https://weverse.io/tws/notice/17527"
+      ]
+    },
+    {
+      "id": "20240207-tws-show-champion-prerecord",
+      "start": "2024-02-07T06:00:00+09:00",
+      "source_url": "https://weverse.io/tws/notice/17586",
+      "official_sources": [
+        "https://weverse.io/tws/notice/17586"
+      ]
+    },
+    {
+      "id": "20240207-tws-show-champion-stage",
+      "start": "2024-02-07",
+      "source_url": "https://weverse.io/tws/notice/17586",
+      "official_sources": [
+        "https://weverse.io/tws/notice/17586",
+        "https://www.youtube.com/watch?v=F8589v1DShY"
+      ]
+    },
+    {
+      "id": "20240220-tws-the-show-broadcast",
+      "start": "2024-02-20T18:00:00+09:00",
+      "source_url": "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+      "official_sources": [
+        "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+        "https://weverse.io/tws/notice/17726",
+        "https://www.youtube.com/watch?v=L4lHwCu1t1Q"
+      ]
+    },
+    {
+      "id": "20240223-tws-music-bank-stage",
+      "start": "2024-02-23",
+      "source_url": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
+      "official_sources": [
+        "https://www.youtube.com/watch?v=YrLn_7AZSFo"
+      ]
+    }
+  ],
+  "updated": [
+    "archive-ddcb251ca3ad4932d7",
+    "archive-b526ad320378755715"
+  ],
+  "unresolved": [
+    "2024-02-02、02-07、02-23 正式播出时刻未获该期可靠时刻，保留日期。2024-02-08 与 02-22 仅补片段链接，不改变原时刻状态。",
+    "2024-02-14《Show Champion》一位报道明确成员未出演，不添加虚构现场；2 月其余音乐节目、其他类别以及 2024-01-22 后其他月份尚未覆盖。"
+  ],
+  "next_scope": "继续核对 2024-01-22 至 2024-02-29 的其余广播与预录时刻，其后独立分批检查电台、签售、采访及其他物料。",
+  "publication_verification": "Check matching deployment and public ICS before reporting."
+}

@@ -2156,12 +2156,12 @@
     "id": "archive-ddcb251ca3ad4932d7",
     "title": "🎵 TWS｜《M COUNTDOWN》打歌",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": true,
     "start": "2024-02-22",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-03T07:53:38Z",
     "location": "https://www.youtube.com/watch?v=t_VQ9Rb70-g",
-    "details": "TWS (투어스) - BFF #엠카운트다운 EP.830 | Mnet 240222 방송。",
+    "details": "第 830 期。演出曲目：BFF。\n官方 BFF 舞台：https://www.youtube.com/watch?v=t_VQ9Rb70-g\n官方《初次见面并不按计划进行》舞台：https://www.youtube.com/watch?v=TevmffUv6kM",
     "source_url": "https://www.youtube.com/watch?v=t_VQ9Rb70-g",
     "source_type": "official",
     "historical": true,
@@ -2171,10 +2171,12 @@
     "platform": "Mnet K-POP · YouTube",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=t_VQ9Rb70-g": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=t_VQ9Rb70-g": "舞台／节目片段",
+      "https://www.youtube.com/watch?v=TevmffUv6kM": "官方舞台片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=t_VQ9Rb70-g"
+      "https://www.youtube.com/watch?v=t_VQ9Rb70-g",
+      "https://www.youtube.com/watch?v=TevmffUv6kM"
     ],
     "time_reviewed_at": "2026-11-25T01:45:12Z",
     "time_review_status": "no_verifiable_time",
@@ -20536,6 +20538,285 @@
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2128006250143383910",
     "media_links": {
       "https://x.com/TWS_PLEDIS/status/2128006250143383910/photo/1": "官方宣传图（非视频）"
+    }
+  },
+  {
+    "id": "20240201-tws-m-countdown-prerecord",
+    "title": "🎵 TWS｜《M COUNTDOWN》预录",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-01T11:40:00+09:00",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "首尔上岩 CJ E&M",
+    "details": "预录曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://weverse.io/tws/notice/17504",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "预录",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://weverse.io/tws/notice/17504"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17504"
+  },
+  {
+    "id": "20240201-tws-m-countdown-broadcast",
+    "title": "🎵 TWS｜《M COUNTDOWN》打歌",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-01T18:00:00+09:00",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "https://www.youtube.com/watch?v=u_V1rvUQpwY",
+    "details": "第 827 期。演出曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://www.youtube.com/watch?v=DqP4awcqwmw",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "打歌",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=DqP4awcqwmw",
+      "https://www.youtube.com/watch?v=u_V1rvUQpwY"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=DqP4awcqwmw",
+    "platform": "Mnet",
+    "watch_url": "https://www.youtube.com/watch?v=u_V1rvUQpwY",
+    "media_links": {
+      "https://www.youtube.com/watch?v=u_V1rvUQpwY": "官方舞台片段"
+    }
+  },
+  {
+    "id": "20240202-tws-music-bank-prerecord",
+    "title": "🎵 TWS｜《音乐银行》预录",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-02T11:40:00+09:00",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "KBS 新馆公开厅（KBS Art Hall）",
+    "details": "预录曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://weverse.io/tws/notice/17527",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "预录",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://weverse.io/tws/notice/17527"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17527"
+  },
+  {
+    "id": "20240202-tws-music-bank-stage",
+    "title": "🎵 TWS｜《音乐银行》打歌",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-02-02",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+    "details": "演出曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "打歌",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+      "https://weverse.io/tws/notice/17527"
+    ],
+    "end": "2024-02-03",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T07:53:38Z",
+    "time_review_status": "no_verifiable_time",
+    "platform": "KBS2",
+    "watch_url": "https://www.youtube.com/watch?v=mE7IfXnSjVM",
+    "media_links": {
+      "https://www.youtube.com/watch?v=mE7IfXnSjVM": "官方舞台片段"
+    }
+  },
+  {
+    "id": "20240207-tws-show-champion-prerecord",
+    "title": "🎵 TWS｜《Show Champion》预录",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-07T06:00:00+09:00",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "韩国京畿道高阳市一山东区湖水路 596，MBC Dream Center",
+    "details": "预录曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://weverse.io/tws/notice/17586",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "预录",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://weverse.io/tws/notice/17586"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17586"
+  },
+  {
+    "id": "20240207-tws-show-champion-stage",
+    "title": "🎵 TWS｜《Show Champion》打歌",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-02-07",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "https://www.youtube.com/watch?v=F8589v1DShY",
+    "details": "第 504 期。演出曲目：《初次见面并不按计划进行》。",
+    "source_url": "https://weverse.io/tws/notice/17586",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "打歌",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://weverse.io/tws/notice/17586",
+      "https://www.youtube.com/watch?v=F8589v1DShY"
+    ],
+    "end": "2024-02-08",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T07:53:38Z",
+    "time_review_status": "no_verifiable_time",
+    "platform": "MBC M",
+    "watch_url": "https://www.youtube.com/watch?v=F8589v1DShY",
+    "media_links": {
+      "https://www.youtube.com/watch?v=F8589v1DShY": "官方全员舞台直拍"
+    }
+  },
+  {
+    "id": "20240220-tws-the-show-broadcast",
+    "title": "🎵 TWS｜《THE SHOW》打歌",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-20T18:00:00+09:00",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+    "details": "第 343 期。演出曲目：BFF、《初次见面并不按计划进行》。\n官方单曲舞台：https://www.youtube.com/watch?v=L4lHwCu1t1Q",
+    "source_url": "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "打歌",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+      "https://weverse.io/tws/notice/17726",
+      "https://www.youtube.com/watch?v=L4lHwCu1t1Q"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+    "platform": "SBS M",
+    "watch_url": "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531",
+    "media_links": {
+      "https://programs.sbs.co.kr/fune/theshow/vod/58356/22000522531": "SBS 整期节目"
+    }
+  },
+  {
+    "id": "20240223-tws-music-bank-stage",
+    "title": "🎵 TWS｜《音乐银行》打歌",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-02-23",
+    "updated_at": "2026-12-03T07:53:38Z",
+    "location": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
+    "details": "演出曲目：BFF。",
+    "source_url": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
+    "source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "打歌",
+    "historical": true,
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=YrLn_7AZSFo"
+    ],
+    "end": "2024-02-24",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T07:53:38Z",
+    "time_review_status": "no_verifiable_time",
+    "platform": "KBS2",
+    "watch_url": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
+    "media_links": {
+      "https://www.youtube.com/watch?v=YrLn_7AZSFo": "官方舞台片段"
     }
   }
 ]
