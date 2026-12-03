@@ -22789,5 +22789,168 @@
     "remind_at_start": true,
     "concise_notes": true,
     "duration_category": "vlog_behind"
+  },
+  {
+    "id": "20240205-tws-shinsegae-play-with-us-full",
+    "title": "📺 TWS｜Play with Us! [FULL ver.]",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-05T10:00:29+09:00",
+    "end": "2024-02-05T10:01:39+09:00",
+    "end_estimated": false,
+    "duration_seconds": 70,
+    "duration_source_url": "https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "location": "https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "details": "新世界免税店 Play with Us! 广告完整版。\n官方正片：https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "source_url": "https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "platform": "SHINSEGAE DUTY FREE · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "品牌广告",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=dvrm7TphNmA",
+    "media_links": {
+      "https://www.youtube.com/watch?v=dvrm7TphNmA": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=dvrm7TphNmA"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240207-tws-shinsegae-play-with-us-interview",
+    "title": "📺 TWS｜Play with Us! [Interview]",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-07T10:00:08+09:00",
+    "end": "2024-02-07T10:01:03+09:00",
+    "end_estimated": false,
+    "duration_seconds": 55,
+    "duration_source_url": "https://www.youtube.com/watch?v=KIytM84_6bU",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "location": "https://www.youtube.com/watch?v=KIytM84_6bU",
+    "details": "新世界免税店 Play with Us! 合作采访。\n官方正片：https://www.youtube.com/watch?v=KIytM84_6bU",
+    "source_url": "https://www.youtube.com/watch?v=KIytM84_6bU",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=KIytM84_6bU",
+    "platform": "SHINSEGAE DUTY FREE · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "品牌采访",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=KIytM84_6bU",
+    "media_links": {
+      "https://www.youtube.com/watch?v=KIytM84_6bU": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=KIytM84_6bU"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240215-tws-museum-visitor-popup-behind",
+    "title": "📺 TWS｜[TWS:ERIES] THE MUSEUM VISITOR 快闪店探访幕后",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-15T20:00:01+09:00",
+    "end": "2024-02-15T20:11:58+09:00",
+    "end_estimated": false,
+    "duration_seconds": 717,
+    "duration_source_url": "https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "location": "https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "details": "THE MUSEUM VISITOR 快闪店探访幕后花絮。\n官方正片：https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "source_url": "https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "幕后花絮",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=24Ad9v09FsM",
+    "media_links": {
+      "https://www.youtube.com/watch?v=24Ad9v09FsM": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=24Ad9v09FsM"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
+  },
+  {
+    "id": "20240216-tws-shinsegae-play-with-us-making",
+    "title": "📺 TWS｜新世界免税店 Play with Us! Making Film",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-16T10:00:31+09:00",
+    "end": "2024-02-16T10:02:14+09:00",
+    "end_estimated": false,
+    "duration_seconds": 103,
+    "duration_source_url": "https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "location": "https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "details": "新世界免税店 Play with Us! 拍摄幕后花絮。\n官方正片：https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "source_url": "https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "platform": "SHINSEGAE DUTY FREE · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "品牌幕后",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=nDEA9LQ2o18",
+    "media_links": {
+      "https://www.youtube.com/watch?v=nDEA9LQ2o18": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=nDEA9LQ2o18"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
+  },
+  {
+    "id": "20240219-tws-shinsegae-ad-behind",
+    "title": "📺 TWS｜[TWS:ERIES] 신세계면세점 광고 비하인드",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-19T20:00:01+09:00",
+    "end": "2024-02-19T20:10:09+09:00",
+    "end_estimated": false,
+    "duration_seconds": 608,
+    "duration_source_url": "https://www.youtube.com/watch?v=1s91yIZmae8",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "location": "https://www.youtube.com/watch?v=1s91yIZmae8",
+    "details": "新世界免税店广告幕后花絮。\n官方正片：https://www.youtube.com/watch?v=1s91yIZmae8",
+    "source_url": "https://www.youtube.com/watch?v=1s91yIZmae8",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=1s91yIZmae8",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "幕后花絮",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=1s91yIZmae8",
+    "media_links": {
+      "https://www.youtube.com/watch?v=1s91yIZmae8": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=1s91yIZmae8"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
   }
 ]

@@ -112,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T16:28:54Z",
-  "manual_review_report": "data/reviews/2026-12-04-history-feb08-14-batch4.json",
+  "manual_last_checked_at": "2026-12-03T16:35:53Z",
+  "manual_review_report": "data/reviews/2026-12-04-history-feb05-21-batch5.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -130,26 +130,26 @@
   },
   "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
-    "checked_at": "2026-12-03T16:28:43Z",
+    "checked_at": "2026-12-03T16:35:53Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1253,
-    "public_sha256": "e099b9a4acb5cde37b29a99dddcfde907f9737ac7b7c13f59bbf80eeafbe0fb3",
-    "data_commit": "2c57a569a796727d6a37e19888363a7d6fab4aa4",
-    "actions_run_id": 47150543380,
+    "event_count": 1258,
+    "public_sha256": "d8f90eadbd0f859f5bc1ff0cfbfb7e563bc7b46d9562533008a82334e4b184f0",
+    "data_commit": "6ba535566ac4c327a9c0c60c0eac083273637d8a",
+    "actions_run_id": 47151304917,
     "actions_conclusion": "success",
     "changed_event_count": 5,
     "verified_count": 5
   },
   "manual_review_backlog": {
-    "updated_at": "2026-12-03T16:28:54Z",
-    "report": "data/reviews/2026-12-04-history-feb08-14-batch4.json",
+    "updated_at": "2026-12-03T16:35:53Z",
+    "report": "data/reviews/2026-12-04-history-feb05-21-batch5.json",
     "time_unresolved_count": 262,
     "history_exhaustive": false,
     "next_scope": [
-      "复核2024-02-08至02-14日其他签售、广播及节目页面；含未解决时刻和官方X转发。",
-      "随后2024-02-15至02-29按周继续，特别核实Music Bank 02-16及演出/签售。",
-      "再逐月推进2024-03之后，保留所有旧记录和未决项。"
+      "从2024-02-08起继续核签售、广播、杂志/采访及节目官网，复核官方X转发。",
+      "检查2024-02-22至02-29节目与官方视频及日期占位，然后进入3月。",
+      "保留所有既有及全历史未决项目，继续逐月检查。"
     ]
   }
 }

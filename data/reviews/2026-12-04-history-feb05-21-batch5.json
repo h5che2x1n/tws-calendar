@@ -1,0 +1,60 @@
+{
+  "run_id": "manual-history-2024-feb05-21-20261204-batch5",
+  "checked_at": "2026-12-03T16:35:53Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "6ba535566ac4c327a9c0c60c0eac083273637d8a",
+  "baseline_report": "data/reviews/2026-12-04-history-feb08-14-batch4.json",
+  "batch_interval": "2024-02-05/2024-02-21",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "added": [
+    {
+      "id": "20240205-tws-shinsegae-play-with-us-full",
+      "start_kst": "2024-02-05T10:00:29+09:00",
+      "duration_seconds": 70,
+      "source": "https://www.youtube.com/watch?v=dvrm7TphNmA"
+    },
+    {
+      "id": "20240207-tws-shinsegae-play-with-us-interview",
+      "start_kst": "2024-02-07T10:00:08+09:00",
+      "duration_seconds": 55,
+      "source": "https://www.youtube.com/watch?v=KIytM84_6bU"
+    },
+    {
+      "id": "20240215-tws-museum-visitor-popup-behind",
+      "start_kst": "2024-02-15T20:00:01+09:00",
+      "duration_seconds": 717,
+      "source": "https://www.youtube.com/watch?v=24Ad9v09FsM"
+    },
+    {
+      "id": "20240216-tws-shinsegae-play-with-us-making",
+      "start_kst": "2024-02-16T10:00:31+09:00",
+      "duration_seconds": 103,
+      "source": "https://www.youtube.com/watch?v=nDEA9LQ2o18"
+    },
+    {
+      "id": "20240219-tws-shinsegae-ad-behind",
+      "start_kst": "2024-02-19T20:00:01+09:00",
+      "duration_seconds": 608,
+      "source": "https://www.youtube.com/watch?v=1s91yIZmae8"
+    }
+  ],
+  "updated": [],
+  "duplicate_checks": "已核对五个官方视频ID与events、history、original.ics；不把广告摄制时间当视频上线时间。源页UTC-08时刻换算为KST；2月5、7日是前批日期段的漏项。",
+  "source_limitations": [
+    "2月16日Music Bank现有舞台仍是日期占位：其他团体入场公告17:15不等于节目开播时刻，未据此改时刻。",
+    "2月17日迷你见面会与2月20日THE SHOW申惟、炅潣MC的确切开始时刻仍待官方原文核实。",
+    "2月8日至21日签售、广播、杂志及官方X的旧转发尚未逐条全面遍历；不能视为已完成该段全类别核查。"
+  ],
+  "next_scope": [
+    "从2024-02-08起继续核签售、广播、杂志/采访及节目官网，复核官方X转发。",
+    "检查2024-02-22至02-29节目与官方视频及日期占位，然后进入3月。",
+    "保留所有既有及全历史未决项目，继续逐月检查。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1263 VEVENT; five new UID blocks locally checked",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}

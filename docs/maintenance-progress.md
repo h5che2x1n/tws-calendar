@@ -1,8 +1,16 @@
 # TWS 日历维护进度
 
+## 历史第 5 批：2 月 5—21 日，补前批品牌视频漏项
+
+继续按实际韩国上线日期核查：本批新增 5 条官方视频，其中 2 月 5、7 日为前批漏收的新世界免税店广告和采访；2 月 15 日快闪店幕后、16 日免税店制作花絮、19 日官方 TWS:ERIES 广告幕后。准确发布日期和片长均来自各自官方 YouTube 元数据；视频上线时刻不代表摄制或活动发生时间。详见 [本批报告](../data/reviews/2026-12-04-history-feb05-21-batch5.json)。**本批待 Actions 与公开 ICS 验证。**
+
+第 4 批数据提交 [6ba5355](https://github.com/h5che2x1n/tws-calendar/commit/6ba535566ac4c327a9c0c60c0eac083273637d8a)、[Actions 47151304917](https://github.com/h5che2x1n/tws-calendar/actions/runs/47151304917) 成功；公开 ICS 1258 项，文件与本地完全一致，SHA-256 `d8f90eadbd0f859f5bc1ff0cfbfb7e563bc7b46d9562533008a82334e4b184f0`。
+
+2 月 16 日其他团体的入场时间不足以认定节目开播时刻，故保留 TWS 音乐银行舞台日期占位。2 月 17 日迷你见面会和 20 日成员主持时刻及这段的签售、广播、旧 X 转发尚待复核；不把这批视为全历史完成。
+
 ## 2024 年 2 月第 2 批：2 月 8 日—14 日
 
-本批新增 5 条已核实官方视频：`Under My Nose` 第一、二集；PLEDIS 含 TWS 的春节问候合辑；出道秀及 Showcase 的拍摄幕后。官方视频元数据所示发布日期、精确时刻和实际片长均已记录；与 1 月 22 日 Showcase 现场及 2 月 8 日《M COUNTDOWN》舞台分开。详见 [本批报告](../data/reviews/2026-12-04-history-feb08-14-batch4.json)。**本批仍待 Actions 与公开 ICS 验证。**
+本批新增 5 条已核实官方视频：`Under My Nose` 第一、二集；PLEDIS 含 TWS 的春节问候合辑；出道秀及 Showcase 的拍摄幕后。官方视频元数据所示发布日期、精确时刻和实际片长均已记录；与 1 月 22 日 Showcase 现场及 2 月 8 日《M COUNTDOWN》舞台分开。详见 [本批报告](../data/reviews/2026-12-04-history-feb08-14-batch4.json)。**本批已通过 Actions 与公开 ICS 验证。**
 
 下一段先复核 2 月 8—14 日尚未逐条核的签售、广播和节目，再按日期推进 2 月 15—29 日，之后逐月核 3 月起；仍未完成全历史核查。TWS 官方 X 旧转发与受限来源单列续查，不把搜索不到当作不存在。
 
