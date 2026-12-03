@@ -1480,20 +1480,31 @@
     "id": "archive-cc5deacd78530b6074",
     "title": "🎤 道勋｜音乐中心特别 MC",
     "status": "confirmed",
-    "sequence": 2,
-    "all_day": true,
-    "start": "2024-02-03",
-    "end": "2024-02-04",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "sequence": 3,
+    "all_day": false,
+    "start": "2024-02-03T15:15:00+09:00",
+    "updated_at": "2026-12-03T09:27:55Z",
     "location": "",
-    "details": "道勋｜音乐中心特别 MC",
-    "source_url": "https://zh.wikipedia.org/wiki/TWS%E5%BD%B1%E8%A6%96%E4%BD%9C%E5%93%81%E5%88%97%E8%A1%A8",
-    "source_type": "community_archive",
+    "details": "道勋｜《音乐中心》特别 MC；时间为节目开播时间。",
+    "source_url": "https://m.imbc.com/VOD/VodView?broadcastID=1000788102598100000&progCode=1000788100000100000&type=Prevod",
+    "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-03T09:27:55Z",
+    "time_review_status": "verified_official_event_time",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/gidle/notice/17535",
+    "time_source_reference": "当期官方公开放送公告明确的节目播出时间；MBC 页面 BroadTime 是当前通用节目时段，不用于历史时刻。",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "DOHOON"
+    ],
+    "duration_category": "music_core",
+    "end_estimated": true,
+    "official_sources": [
+      "https://m.imbc.com/VOD/VodView?broadcastID=1000788102598100000&progCode=1000788100000100000&type=Prevod",
+      "https://weverse.io/gidle/notice/17535"
+    ],
+    "concise_notes": true
   },
   {
     "id": "archive-9dd13f867943de9bb0",
@@ -1538,17 +1549,15 @@
     "id": "archive-b526ad320378755715",
     "title": "🎵 TWS｜M Countdown",
     "status": "confirmed",
-    "sequence": 5,
-    "all_day": true,
-    "start": "2024-02-08",
-    "end": "2024-02-09",
-    "updated_at": "2026-12-03T07:53:38Z",
+    "sequence": 6,
+    "all_day": false,
+    "start": "2024-02-08T18:00:00+09:00",
+    "updated_at": "2026-12-03T09:27:55Z",
     "location": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
     "details": "第 828 期。春节特别环节：歌单对决。\n官方节目片段：https://www.youtube.com/watch?v=4bVQQoa_xQI\n官方《初次见面并不按计划进行》舞台：https://www.youtube.com/watch?v=PVxbQEWkag4",
     "source_url": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
     "watch_url": "https://www.youtube.com/watch?v=4bVQQoa_xQI",
     "archive_category": "打歌",
     "media_links": {
@@ -1557,12 +1566,24 @@
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=4bVQQoa_xQI",
-      "https://www.youtube.com/watch?v=PVxbQEWkag4"
+      "https://www.youtube.com/watch?v=PVxbQEWkag4",
+      "https://weverse.io/p1harmony/notice/17598"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true,
-    "concise_notes": true
+    "time_reviewed_at": "2026-12-03T09:27:55Z",
+    "time_review_status": "verified_official_event_time",
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/p1harmony/notice/17598",
+    "time_source_reference": "FNC official same dated M COUNTDOWN broadcast: 2024.02.08 6PM KST; TWS appearance separately confirmed notice17587",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "archive-a824f9291fe0763993",

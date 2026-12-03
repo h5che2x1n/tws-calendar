@@ -45,12 +45,12 @@
     },
     "https://playvod.imbc.com/Templete/PreView?bid=1004711101384100000": {
       "title": "DOHOON - 놀면 뭐하니? episode 355 on Dec 5",
-      "reason": "Official MBC episode preview/API verifies Dec 5 18:30 KST but does not name DOHOON in text/cast fields. Fan calendars are leads only; verify appearance through official credited preview or artist announcement before adding.",
+      "reason": "Official preview/API text still does not identify DOHOON. Actual preview media endpoint returned GEO Block; no calendar event added. Do not infer appearance from fan reports or bypass restriction.",
       "candidate_members": [
         "DOHOON"
       ],
       "first_seen": "2026-12-02T05:39:42Z",
-      "last_checked_at": "2026-12-03T01:02:21Z"
+      "last_checked_at": "2026-12-03T09:33:07Z"
     },
     "https://www.youtube.com/watch?v=6g_Jv_qlfWc": {
       "title": "DOHOON DAMIANI photocall exact start time",
@@ -59,18 +59,11 @@
       "first_seen": "2026-12-02T10:17:55Z",
       "last_checked_at": "2026-12-03T01:02:21Z"
     },
-    "https://x.com/1theK/status/2128051565139202406": {
-      "title": "KYUNGMIN Beyond the Studio exact start and full-video link",
-      "reason": "Dec 3 recheck: official teaser verifies KYUNGMIN and Dec 3; no hour or full video in checked official channel/teaser. Applied traceable fan calendar 18:00 KST under authorized fallback, same UID sequence 1, explicitly labeled 网传时间. Recheck official time and full-video URL.",
-      "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-03T01:02:21Z",
-      "event_id": "20261203-kyungmin-na-yoon-kwon-beyond-studio"
-    },
     "https://x.com/kpop_sbs/status/2128076727192789362": {
       "title": "UPCONO Season2 EP7 - exact TWS participants",
-      "reason": "Official SBSKPOP original post read through X syndication verifies TWS and Dec 3 19:00 KST. Official text does not list individual TWS names; SHINYU/YOUNGJAE/KYUNGMIN identified only in fan text. Do not infer identity from unlabeled photo. Await official credited teaser or member list before adding.",
+      "reason": "Rechecked SBSKPOP videos/channel search at this run: official TWS teaser text confirms Dec 3 19:00 KST; exact participating members are not credited in retrieved official text. No event added. Recheck full episode after release; no identity inferred from emoji or unlabeled photos.",
       "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-03T01:02:21Z",
+      "last_checked_at": "2026-12-03T09:33:07Z",
       "candidate_members": [
         "SHINYU",
         "YOUNGJAE",
@@ -94,9 +87,23 @@
     },
     "https://weverse.io/tws/notice/41221": {
       "title": "KYUNGMIN / Na Yoon Kwon 기대 song-name and release watch link",
-      "reason": "Official S27M X confirms Dec 3 18:00 KST and KYUNGMIN; Weverse notice app shell unreadable. QQ catalog source and official English song name not yet verified before release. Preserve established record, recheck title mapping and music/video link after release.",
+      "reason": "Dec 3 official 1theK full live clip now available: https://www.youtube.com/watch?v=sjtcd5u2prg; official description uses Expectation. QQ Music exact track/version title remains unverified. Do not use live clip runtime as the separate audio single duration.",
       "first_seen": "2026-12-03T01:02:21Z",
-      "last_checked_at": "2026-12-03T01:02:21Z"
+      "last_checked_at": "2026-12-03T09:33:07Z"
+    },
+    "https://www.youtube.com/watch?v=Bx5xZsH4VtM": {
+      "title": "📺 炅潣｜节目上线 · 好きだから。🩵 #TWS #KYUNGMIN #TWSTUDIO — QQ Music song-name review",
+      "reason": "Official TWS video confirms song and member; unverified self-translated Chinese song name removed. QQ exact track/version Chinese name and official English fallback remain to be verified; original credited song title retained.",
+      "event_id": "archive-01b3051311dcec81b3",
+      "first_seen": "2026-12-03T09:33:07Z",
+      "last_checked_at": "2026-12-03T09:33:07Z"
+    },
+    "https://www.youtube.com/watch?v=wwT86s3nqpQ": {
+      "title": "📺 TWS｜节目上线 · 기쁨, 슬픔, 아름다운 마음☀️ — QQ Music song-name review",
+      "reason": "Official TWS video confirms song and member; unverified self-translated Chinese song name removed. QQ exact track/version Chinese name and official English fallback remain to be verified; original credited song title retained.",
+      "event_id": "archive-a8beb680dd3549a99f",
+      "first_seen": "2026-12-03T09:33:07Z",
+      "last_checked_at": "2026-12-03T09:33:07Z"
     }
   },
   "news_last_success": "2026-12-03",
@@ -105,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T01:02:21Z",
-  "manual_review_report": "data/reviews/2026-12-03-morning.json",
+  "manual_last_checked_at": "2026-12-03T09:33:07Z",
+  "manual_review_report": "data/reviews/2026-12-03-resume-history-and-times.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -121,7 +128,7 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
-  "manual_review_status": "partial_with_unresolved_sources",
+  "manual_review_status": "partial_checkpoint_changes_awaiting_publication",
   "last_verified_publication": {
     "data_commit": "977a551caefb72e11a3ff105cc9f5d64eab34c07",
     "actions_run": 47008375060,
@@ -130,5 +137,16 @@
     "report": "data/reviews/2026-12-03-morning.json",
     "coverage_status": "partial_with_unresolved_sources",
     "rechecked_at": "2026-12-03T06:31:11Z"
+  },
+  "manual_review_backlog": {
+    "updated_at": "2026-12-03T09:33:07Z",
+    "report": "data/reviews/2026-12-03-resume-history-and-times.json",
+    "time_unresolved_count": 263,
+    "history_exhaustive": false,
+    "next_scope": [
+      "2024-01-22至2024-02-29其余打歌正片入口、明确播出时间、广播、签售和采访；不要重复本批已列UID。",
+      "2024-03-01起逐月、逐类别补录；尚未完成全量核查。",
+      "每日同时复核pending与报告中的time_unresolved_inventory，不以pending为空代表完成。"
+    ]
   }
 }

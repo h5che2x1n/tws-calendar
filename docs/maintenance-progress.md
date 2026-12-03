@@ -1,0 +1,45 @@
+# TWS 日历维护进度
+
+更新时间：2026-12-03T09:33:07Z（UTC；北京时间 +8）。
+
+本轮从 `ab057f6` 的 2024 年 2 月舞台补录断点继续。**阶段核查，不是全历史核查完成。**
+
+- 本批新增 14 条历史活动，修订 71 条既有记录；没有删除或新增取消记录。
+- 46 条历史 TWS 官方视频从日期占位补齐准确上线时刻和实际片长。
+- 补齐既有视频实际片长／首播结束时间，修正 THE SHOW 预约页发布时间误作直播开始时间的问题。
+- 炅潣 12 月 3 日 Beyond the Studio：官方正片链接、实际发布时间 18:00:33 KST（北京时间17:00:33）、片长4分54秒已核实。
+- 保留原 UID；既有记录 sequence 每条只递增一次。原始快照和其他记录保留。
+
+## 发布状态
+
+本批数据测试及生成通过，等待对应提交 Actions 和公开 ICS 验证；验证后回填本节。
+
+## 续查断点
+
+- 2024-01-22至2024-02-29其余打歌正片入口、明确播出时间、广播、签售和采访；不要重复本批已列UID。
+- 2024-03-01起逐月、逐类别补录；尚未完成全量核查。
+- 每日同时复核pending与报告中的time_unresolved_inventory，不以pending为空代表完成。
+
+- 当前结构化数据仍有 263 条日期／媒体／网传时间未决记录，完整 UID 清单见本轮报告；不能只查看 pending。
+- QQ 曲目名、UPCONO 具体成员、道勋待核综艺、KBS World 日本播出冲突等继续保留。
+
+## 本轮新增（均为官方确认出演；韩国时间减一小时为北京时间）
+
+| UID | 活动 | 北京时间 | 地点／平台 | 官方来源 |
+| --- | --- | --- | --- | --- |
+| 20240124-tws-m-countdown-prerecord-1 | 🎵 TWS｜《M COUNTDOWN》预录第一场 | 2024-01-24T10:05:00+08:00 | CJ ENM 일산제작센터 | https://weverse.io/tws/notice/17385 |
+| 20240124-tws-m-countdown-prerecord-2 | 🎵 TWS｜《M COUNTDOWN》预录第二场 | 2024-01-24T15:40:00+08:00 | CJ ENM 일산제작센터 | https://weverse.io/tws/notice/17385 |
+| 20240203-tws-music-core-prerecord | 🎵 TWS｜《쇼! 음악중심》预录 | 2024-02-03T09:50:00+08:00 | MBC 상암 신사옥 공개홀 | https://weverse.io/tws/notice/17539 |
+| 20240208-tws-m-countdown-prerecord | 🎵 TWS｜《M COUNTDOWN》预录 | 2024-02-08T12:50:00+08:00 | 首尔上岩 CJ E&M | https://weverse.io/tws/notice/17587 |
+| 20240222-tws-m-countdown-prerecord | 🎵 TWS｜《M COUNTDOWN》预录 | 2024-02-22T04:30:00+08:00 | 首尔上岩 CJ E&M | https://weverse.io/tws/notice/17777 |
+| 20240224-tws-music-core-prerecord | 🎵 TWS｜《쇼! 음악중심》预录 | 2024-02-24T06:10:00+08:00 | MBC 상암 신사옥 공개홀 | https://weverse.io/tws/notice/17812 |
+| 20240225-tws-inkigayo-prerecord | 🎵 TWS｜《인기가요》预录 | 2024-02-25T06:10:00+08:00 | SBS 등촌동 공개홀 | https://weverse.io/tws/notice/17831 |
+| 20240218-tws-first-time-fan-party | 🎤 TWS｜SPARKLING MOMENTS: THE FIRST TIME FAN PARTY | 2024-02-18T18:00:00+08:00 | CTS 아트홀 | https://weverse.io/tws/notice/17319 |
+| 20240217-tws-mini-fanmeeting | 🎤 TWS｜미니 팬미팅 | 2024-02-17（时刻未核实） | 상암 물빛문화공원 | https://weverse.io/tws/notice/17640 |
+| 20240217-tws-makestar-fansign | ✍️ TWS｜Sparkling Blue MAKESTAR 대면 팬사인회 | 2024-02-17T17:00:00+08:00 | MAKESTAR | https://weverse.io/tws/notice/17378 |
+| 20240203-tws-music-core-stage | 🎵 TWS｜《쇼! 음악중심》打歌 | 2024-02-03T14:15:00+08:00 | MBC | https://playvod.imbc.com/Templete/VodView?bid=1000788102598100000 |
+| 20240224-tws-music-core-stage | 🎵 TWS｜《쇼! 음악중심》打歌 | 2024-02-24T14:10:00+08:00 | MBC | https://playvod.imbc.com/Templete/VodView?bid=1000788102602100000 |
+| 20240127-tws-music-core-stage | 🎵 TWS｜《쇼! 음악중심》出道舞台 | 2024-01-27（时刻未核实） | MBC | https://m.imbc.com/VOD/VodView?broadcastID=1000788102594100000&progCode=1000788100000100000&type=Prevod |
+| 20240217-tws-music-core-stage | 🎵 TWS｜《쇼! 음악중심》打歌 | 2024-02-17T14:15:00+08:00 | MBC | https://weverse.io/tws/notice/17640 |
+
+完整修订明细（原／新时刻、成员、来源、版本、未决清单）：[本轮报告](../data/reviews/2026-12-03-resume-history-and-times.json)。
