@@ -1,0 +1,62 @@
+{
+  "run_id": "manual-history-2024-feb08-14-20261204-batch4",
+  "checked_at": "2026-12-03T16:28:54Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "2c57a569a796727d6a37e19888363a7d6fab4aa4",
+  "baseline_report": "data/reviews/2026-12-04-history-jan31-feb07-batch3.json",
+  "batch_interval": "2024-02-08/2024-02-14",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "added": [
+    {
+      "id": "20240208-tws-under-my-nose-ep1",
+      "start_kst": "2024-02-08T21:00:01+09:00",
+      "duration_seconds": 1258,
+      "source": "https://www.youtube.com/watch?v=RK-_fBj-QsE"
+    },
+    {
+      "id": "20240209-pledis-tws-lunar-new-year-greeting",
+      "start_kst": "2024-02-09T12:00:45+09:00",
+      "duration_seconds": 346,
+      "source": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+      "note": "PLEDIS合辑含TWS，不代表整个视频只有TWS"
+    },
+    {
+      "id": "20240210-tws-debut-show-shoot-sketch",
+      "start_kst": "2024-02-10T20:00:02+09:00",
+      "duration_seconds": 1390,
+      "source": "https://www.youtube.com/watch?v=hVJws6TNXA4"
+    },
+    {
+      "id": "20240212-tws-under-my-nose-ep2",
+      "start_kst": "2024-02-12T21:00:01+09:00",
+      "duration_seconds": 1416,
+      "source": "https://www.youtube.com/watch?v=pfoKpxFu8qE"
+    },
+    {
+      "id": "20240214-tws-debut-showcase-behind",
+      "start_kst": "2024-02-14T20:00:06+09:00",
+      "duration_seconds": 766,
+      "source": "https://www.youtube.com/watch?v=Z6kPgMZG_vU"
+    }
+  ],
+  "updated": [],
+  "duplicate_checks": "五条视频ID均已与data/events.json、data/history.json、data/original.ics对照，无同内容同ID；与2月8日M COUNTDOWN舞台和1月22日现场Showcase分为不同上线活动。",
+  "source_limitations": [
+    "只针对可读取的TWS/PLEDIS官方视频；本周其他广播、签售、海报及官方X转发尚未全面核查",
+    "旧档案Jan26/Jan27播放时刻冲突仍待查",
+    "Feb8 M COUNTDOWN官方舞台已存在，本批未重复加入"
+  ],
+  "time_unresolved_count_snapshot": 262,
+  "next_scope": [
+    "复核2024-02-08至02-14日其他签售、广播及节目页面；含未解决时刻和官方X转发。",
+    "随后2024-02-15至02-29按周继续，特别核实Music Bank 02-16及演出/签售。",
+    "再逐月推进2024-03之后，保留所有旧记录和未决项。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1258 VEVENT; five changed UID blocks locally checked",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}

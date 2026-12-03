@@ -22627,5 +22627,167 @@
     "remind_at_start": true,
     "concise_notes": true,
     "duration_category": "vlog_behind"
+  },
+  {
+    "id": "20240208-tws-under-my-nose-ep1",
+    "title": "📺 TWS｜Under My Nose · EP.1",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-08T21:00:01+09:00",
+    "end": "2024-02-08T21:20:59+09:00",
+    "end_estimated": false,
+    "duration_seconds": 1258,
+    "duration_source_url": "https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "updated_at": "2026-12-03T16:28:19Z",
+    "location": "https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "details": "Under My Nose 第一集。\n官方正片：https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "source_url": "https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "网络节目",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=RK-_fBj-QsE",
+    "media_links": {
+      "https://www.youtube.com/watch?v=RK-_fBj-QsE": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=RK-_fBj-QsE"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240209-pledis-tws-lunar-new-year-greeting",
+    "title": "📺 TWS｜PLEDIS 2024 春节问候视频",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-09T12:00:45+09:00",
+    "end": "2024-02-09T12:06:31+09:00",
+    "end_estimated": false,
+    "duration_seconds": 346,
+    "duration_source_url": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "updated_at": "2026-12-03T16:28:19Z",
+    "location": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "details": "PLEDIS艺人2024春节问候合集，含TWS。\n官方正片：https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "source_url": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "platform": "PLEDIS ENTERTAINMENT · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "官方视频",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=tnTgJVt5FMg",
+    "media_links": {
+      "https://www.youtube.com/watch?v=tnTgJVt5FMg": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=tnTgJVt5FMg"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240210-tws-debut-show-shoot-sketch",
+    "title": "📺 TWS｜[TWS:ERIES] DEBUT SHOW Shoot Sketch",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-10T20:00:02+09:00",
+    "end": "2024-02-10T20:23:12+09:00",
+    "end_estimated": false,
+    "duration_seconds": 1390,
+    "duration_source_url": "https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "updated_at": "2026-12-03T16:28:19Z",
+    "location": "https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "details": "[TWS:ERIES] DEBUT SHOW 拍摄幕后花絮。\n官方正片：https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "source_url": "https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "幕后花絮",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=hVJws6TNXA4",
+    "media_links": {
+      "https://www.youtube.com/watch?v=hVJws6TNXA4": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=hVJws6TNXA4"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
+  },
+  {
+    "id": "20240212-tws-under-my-nose-ep2",
+    "title": "📺 TWS｜Under My Nose · EP.2",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-12T21:00:01+09:00",
+    "end": "2024-02-12T21:23:37+09:00",
+    "end_estimated": false,
+    "duration_seconds": 1416,
+    "duration_source_url": "https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "updated_at": "2026-12-03T16:28:19Z",
+    "location": "https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "details": "Under My Nose 第二集。\n官方正片：https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "source_url": "https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "网络节目",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=pfoKpxFu8qE",
+    "media_links": {
+      "https://www.youtube.com/watch?v=pfoKpxFu8qE": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=pfoKpxFu8qE"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240214-tws-debut-showcase-behind",
+    "title": "📺 TWS｜[TWS:ERIES] Sparkling Blue Debut Showcase Behind",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2024-02-14T20:00:06+09:00",
+    "end": "2024-02-14T20:12:52+09:00",
+    "end_estimated": false,
+    "duration_seconds": 766,
+    "duration_source_url": "https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "updated_at": "2026-12-03T16:28:19Z",
+    "location": "https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "details": "[TWS:ERIES] Sparkling Blue Debut Showcase Behind。\n官方正片：https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "source_url": "https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "platform": "TWS · YouTube",
+    "original_timezone": "UTC-08:00",
+    "archive_category": "幕后花絮",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=Z6kPgMZG_vU",
+    "media_links": {
+      "https://www.youtube.com/watch?v=Z6kPgMZG_vU": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=Z6kPgMZG_vU"
+    ],
+    "remind_at_start": true,
+    "concise_notes": true,
+    "duration_category": "vlog_behind"
   }
 ]

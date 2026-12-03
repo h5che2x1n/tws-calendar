@@ -112,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T16:24:44Z",
-  "manual_review_report": "data/reviews/2026-12-04-history-jan31-feb07-batch3.json",
+  "manual_last_checked_at": "2026-12-03T16:28:54Z",
+  "manual_review_report": "data/reviews/2026-12-04-history-feb08-14-batch4.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -130,25 +130,26 @@
   },
   "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
-    "checked_at": "2026-12-03T16:24:00Z",
+    "checked_at": "2026-12-03T16:28:43Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1249,
-    "public_sha256": "72d71d3955188465f60fb405a317f49b281080a642002d185e21dbbd7c8390f7",
-    "data_commit": "92fb6d82506b06c69b31273adb3eb5356343862c",
-    "actions_run_id": 47149674948,
+    "event_count": 1253,
+    "public_sha256": "e099b9a4acb5cde37b29a99dddcfde907f9737ac7b7c13f59bbf80eeafbe0fb3",
+    "data_commit": "2c57a569a796727d6a37e19888363a7d6fab4aa4",
+    "actions_run_id": 47150543380,
     "actions_conclusion": "success",
-    "changed_event_count": 6,
-    "verified_count": 6
+    "changed_event_count": 5,
+    "verified_count": 5
   },
   "manual_review_backlog": {
-    "updated_at": "2026-12-03T16:24:44Z",
-    "report": "data/reviews/2026-12-04-history-jan31-feb07-batch3.json",
+    "updated_at": "2026-12-03T16:28:54Z",
+    "report": "data/reviews/2026-12-04-history-feb08-14-batch4.json",
     "time_unresolved_count": 262,
     "history_exhaustive": false,
     "next_scope": [
-      "继续2024-01-22至2024-02-07未决日期占位、广播/签售/节目片段及旧官方X转发；特别1月26音乐银行17:10/17:15冲突。",
-      "接着2024-02-08至02-29按周核对TWS官方视频、Weverse签售与舞台来源；再逐月推进3月之后。"
+      "复核2024-02-08至02-14日其他签售、广播及节目页面；含未解决时刻和官方X转发。",
+      "随后2024-02-15至02-29按周继续，特别核实Music Bank 02-16及演出/签售。",
+      "再逐月推进2024-03之后，保留所有旧记录和未决项。"
     ]
   }
 }

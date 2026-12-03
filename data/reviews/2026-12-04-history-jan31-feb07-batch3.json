@@ -5,7 +5,7 @@
   "baseline_commit": "92fb6d82506b06c69b31273adb3eb5356343862c",
   "baseline_report": "data/reviews/2026-12-04-history-jan22-31-batch2.json",
   "batch_interval": "2024-01-31/2024-02-07",
-  "status": "partial_review_pending_publication",
+  "status": "partial_review_published_verified",
   "history_exhaustive": false,
   "added": [
     {
@@ -56,7 +56,18 @@
   "validation": {
     "tests": "48 passed",
     "build": "passed; 1253 VEVENT; five changed UID blocks locally checked",
-    "actions": "pending",
-    "public_ics": "pending"
+    "actions": {
+      "run_id": 47150543380,
+      "conclusion": "success",
+      "data_commit": "2c57a569a796727d6a37e19888363a7d6fab4aa4"
+    },
+    "public_ics": {
+      "checked_at": "2026-12-03T16:28:43Z",
+      "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
+      "event_count": 1253,
+      "sha256": "e099b9a4acb5cde37b29a99dddcfde907f9737ac7b7c13f59bbf80eeafbe0fb3",
+      "verified_uid_count": 5,
+      "local_byte_equal": true
+    }
   }
 }
