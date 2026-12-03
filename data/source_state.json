@@ -25,19 +25,19 @@
       "title": "CHAERYEONG Lovesick BEHIND #1 - possible Youngjae cameo",
       "reason": "Fan reports identify Youngjae; official upload and date verified, but appearance and segment runtime not independently verified. YouTube playback requires sign-in; no calendar event added.",
       "first_seen": "2026-11-29T01:09:07Z",
-      "last_checked_at": "2026-12-02T05:39:42Z"
+      "last_checked_at": "2026-12-03T01:02:21Z"
     },
     "https://www.instagram.com/begins_official_/": {
       "title": "BeginS Olive Young sale promotional message",
       "reason": "Nov 28 promotional reel reported by fans; official Instagram content could not be read. No member appearance schedule verified and no sale event added.",
       "first_seen": "2026-11-29T01:09:07Z",
-      "last_checked_at": "2026-12-02T05:39:42Z"
+      "last_checked_at": "2026-12-03T01:02:21Z"
     },
     "https://www.kbsworld.co.jp/program/detail?prSn=1974": {
       "title": "Music Bank Japan DAY1 television start-time conflict",
       "reason": "Rechecked Dec 2: current official program detail says Dec 29 20:15 JST, but the same broadcaster daily timetable for scDay=20261229 says 20:30 JST. Conflict remains unresolved; do not add or modify TV time. Existing separately confirmed Hulu slot remains 20:30-23:20 JST.",
       "first_seen": "2026-11-29T01:09:07Z",
-      "last_checked_at": "2026-12-02T05:39:42Z",
+      "last_checked_at": "2026-12-03T01:02:21Z",
       "official_sources": [
         "https://www.kbsworld.co.jp/program/detail?prSn=1974",
         "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229"
@@ -50,33 +50,27 @@
         "DOHOON"
       ],
       "first_seen": "2026-12-02T05:39:42Z",
-      "last_checked_at": "2026-12-02T05:39:42Z"
-    },
-    "https://y.qq.com/n/ryqq_v2/songDetail/002DQFDz4VpodY": {
-      "title": "QQ Music song-name source recheck",
-      "reason": "QQ Music source could not be read in this run; preserve verified song_names.json and the user-specified name 初次见面并不按计划进行. Retrieval failure does not establish absence of Chinese titles.",
-      "first_seen": "2026-12-02T05:39:42Z",
-      "last_checked_at": "2026-12-02T05:39:42Z"
+      "last_checked_at": "2026-12-03T01:02:21Z"
     },
     "https://www.youtube.com/watch?v=6g_Jv_qlfWc": {
       "title": "DOHOON DAMIANI photocall exact start time",
-      "reason": "Attendance is verified. User-authorized timing fallback applied: 18:00 KST from the schedule text supplied by user on Nov 25, explicitly labeled 网传时间. Official/media event start and end still unverified; do not substitute video publication time.",
+      "reason": "Dec 3: attendance previously verified through original onsite coverage. Added public fan-calendar URL corroborating user-shared 18:00 KST. Time remains rumor, not official or media confirmation. Recheck higher-priority start-time source.",
       "event_id": "20261202-dohoon-damiani-photocall",
       "first_seen": "2026-12-02T10:17:55Z",
-      "last_checked_at": "2026-12-02T15:27:41Z"
+      "last_checked_at": "2026-12-03T01:02:21Z"
     },
     "https://x.com/1theK/status/2128051565139202406": {
       "title": "KYUNGMIN Beyond the Studio exact start and full-video link",
-      "reason": "Official 1theK X original and teaser endcard verify KYUNGMIN, Na Yoon Kwon and Dec 3. No start time on endcard; full video URL not published in inspected metadata. Preserve same UID when available.",
+      "reason": "Dec 3 recheck: official teaser verifies KYUNGMIN and Dec 3; no hour or full video in checked official channel/teaser. Applied traceable fan calendar 18:00 KST under authorized fallback, same UID sequence 1, explicitly labeled 网传时间. Recheck official time and full-video URL.",
       "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-03T01:02:21Z",
       "event_id": "20261203-kyungmin-na-yoon-kwon-beyond-studio"
     },
     "https://x.com/kpop_sbs/status/2128076727192789362": {
       "title": "UPCONO Season2 EP7 - exact TWS participants",
       "reason": "Official SBSKPOP original post read through X syndication verifies TWS and Dec 3 19:00 KST. Official text does not list individual TWS names; SHINYU/YOUNGJAE/KYUNGMIN identified only in fan text. Do not infer identity from unlabeled photo. Await official credited teaser or member list before adding.",
       "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-03T01:02:21Z",
       "candidate_members": [
         "SHINYU",
         "YOUNGJAE",
@@ -89,8 +83,20 @@
       "title": "2-5-1 QQ Music title mapping",
       "reason": "PLEDIS official cover description confirms 2-5-1 by Crush. QQ Music title source not obtained; preserve verified original numeric title and recheck QQ official name.",
       "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-02T15:27:41Z",
+      "last_checked_at": "2026-12-03T01:02:21Z",
       "event_id": "20261202-dohoon-twstudio-2-5-1"
+    },
+    "https://weverse.io/tws/media/4-244419016": {
+      "title": "[TWS:42] TWS with 42 : 11월의 신유가요📱(+🐺)",
+      "reason": "Official TWS X 2128021849837642152 confirms membership content announcement on Dec 2. Weverse page returns only app shell; SHINYU named but additional wolf emoji participant and underlying content release time/format cannot be verified. Do not infer another member from emoji or assume announcement time is content start. Recheck full official content.",
+      "first_seen": "2026-12-03T01:02:21Z",
+      "last_checked_at": "2026-12-03T01:02:21Z"
+    },
+    "https://weverse.io/tws/notice/41221": {
+      "title": "KYUNGMIN / Na Yoon Kwon 기대 song-name and release watch link",
+      "reason": "Official S27M X confirms Dec 3 18:00 KST and KYUNGMIN; Weverse notice app shell unreadable. QQ catalog source and official English song name not yet verified before release. Preserve established record, recheck title mapping and music/video link after release.",
+      "first_seen": "2026-12-03T01:02:21Z",
+      "last_checked_at": "2026-12-03T01:02:21Z"
     }
   },
   "news_last_success": "2026-12-03",
@@ -99,8 +105,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-02T15:27:41Z",
-  "manual_review_report": "data/reviews/2026-12-02-evening.json",
+  "manual_last_checked_at": "2026-12-03T01:02:21Z",
+  "manual_review_report": "data/reviews/2026-12-03-morning.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -115,5 +121,5 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
-  "manual_review_status": "completed_with_source_limitations"
+  "manual_review_status": "partial_with_unresolved_sources"
 }

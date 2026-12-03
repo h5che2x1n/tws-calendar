@@ -711,13 +711,24 @@
     "id": "20261203-kyungmin-na-yoon-kwon-expectation",
     "title": "🎵 炅潣、罗允权｜《期待》翻唱音源发行",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-12-03T18:00:00+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-03T01:02:21Z",
     "location": "",
     "details": "炅潣、罗允权｜炅潣与罗允权合作翻唱《기대（期待）》。",
-    "source_url": "https://weverse.io/tws/notice/41221"
+    "source_url": "https://weverse.io/tws/notice/41221",
+    "members": [
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/S27M_official/status/2127689180859744535",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41221",
+      "https://x.com/S27M_official/status/2127689180859744535"
+    ]
   },
   {
     "id": "20261127-tws-dream-address-live",
@@ -20309,10 +20320,10 @@
     "id": "20261202-dohoon-damiani-photocall",
     "title": "💎 道勋｜DAMIANI 年末派对拍照活动",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-02T18:00:00+09:00",
-    "updated_at": "2026-12-02T15:27:41Z",
+    "updated_at": "2026-12-03T01:02:21Z",
     "members": [
       "DOHOON"
     ],
@@ -20322,7 +20333,7 @@
     "source_url": "https://www.youtube.com/watch?v=6g_Jv_qlfWc",
     "source_type": "primary_media",
     "confirmation_status": "attendance_confirmed_by_original_onsite_video",
-    "details": "道勋｜出席 DAMIANI 年末派对拍照活动。\n网传时间：18:00（韩国时间；未获官方确认）。\n现场视频（Dispatch）：https://www.youtube.com/watch?v=6g_Jv_qlfWc\n现场视频（iMBC）：https://www.youtube.com/watch?v=ButQgpTlvOs",
+    "details": "道勋｜出席 DAMIANI 年末派对拍照活动。\n网传时间：18:00（韩国时间；未获官方确认）。\n时间出处：https://theqoo.net/tws/4414288251\n现场视频（Dispatch）：https://www.youtube.com/watch?v=6g_Jv_qlfWc\n现场视频（iMBC）：https://www.youtube.com/watch?v=ButQgpTlvOs",
     "media_links": {
       "https://www.youtube.com/watch?v=6g_Jv_qlfWc": "现场视频（Dispatch 官方频道，非活动全程）",
       "https://www.youtube.com/watch?v=ButQgpTlvOs": "现场视频（iMBC 官方频道，非活动全程）"
@@ -20335,11 +20346,12 @@
     "supporting_sources": [
       "https://www.topstarnews.net/news/articleView.html?idxno=16291596"
     ],
-    "time_reviewed_at": "2026-12-02T15:27:41Z",
+    "time_reviewed_at": "2026-12-03T01:02:21Z",
     "time_review_status": "user_shared_rumor_time_pending_official_confirmation",
     "time_source_type": "rumor",
     "time_source_reference": "用户于2026-11-25提供的12月2日站台安排原文：일정 : 12월 2일 수요일 오후 6시；未取得该时间的官方原帖或媒体排期。",
-    "time_confirmation_status": "unconfirmed"
+    "time_confirmation_status": "unconfirmed",
+    "time_source_url": "https://theqoo.net/tws/4414288251"
   },
   {
     "status": "confirmed",
@@ -20436,25 +20448,23 @@
   },
   {
     "status": "confirmed",
-    "sequence": 0,
-    "all_day": true,
-    "updated_at": "2026-12-02T15:27:41Z",
+    "sequence": 1,
+    "all_day": false,
+    "updated_at": "2026-12-03T01:02:21Z",
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
     "id": "20261203-kyungmin-na-yoon-kwon-beyond-studio",
-    "title": "🎵 炅潣｜Beyond the Studio · 야외녹음실（时间待公布）",
+    "title": "📺 炅潣｜Beyond the Studio · 야외녹음실",
     "members": [
       "KYUNGMIN"
     ],
-    "time_tbd": true,
-    "start": "2026-12-03",
-    "end": "2026-12-04",
+    "start": "2026-12-03T18:00:00+09:00",
     "source_url": "https://x.com/1theK/status/2128051565139202406",
     "location": "https://www.youtube.com/@1theKLive",
     "watch_url": "https://www.youtube.com/@1theKLive",
     "platform": "1theK Live · YouTube",
-    "details": "炅潣｜与罗允权出演《Beyond the Studio》。\n官方预告：https://www.youtube.com/watch?v=7vRmjMwJDH4\n官方播放频道：https://www.youtube.com/@1theKLive",
+    "details": "炅潣｜与罗允权出演《Beyond the Studio》（户外录音室）。\n网传时间：18:00（韩国时间；未获官方确认）。\n时间出处：https://theqoo.net/tws/4414288251\n官方预告：https://www.youtube.com/watch?v=7vRmjMwJDH4\n官方播放频道：https://www.youtube.com/@1theKLive",
     "media_links": {
       "https://www.youtube.com/watch?v=7vRmjMwJDH4": "预告",
       "https://www.youtube.com/@1theKLive": "官方播放频道；正片链接待公布"
@@ -20464,8 +20474,12 @@
       "https://www.youtube.com/watch?v=7vRmjMwJDH4"
     ],
     "confirmation_status": "date_and_members_verified_from_official_teaser_endcard",
-    "time_reviewed_at": "2026-12-02T15:27:41Z",
-    "time_review_status": "official_teaser_date_only"
+    "time_reviewed_at": "2026-12-03T01:02:21Z",
+    "time_review_status": "rumor_time_pending_official_confirmation",
+    "time_source_type": "rumor",
+    "time_source_url": "https://theqoo.net/tws/4414288251",
+    "time_confirmation_status": "unconfirmed",
+    "remind_at_start": true
   },
   {
     "status": "confirmed",
@@ -20488,6 +20502,40 @@
     "details": "炅潣｜与罗允权合作曲的 D-2 录音现场照片公开。",
     "media_links": {
       "https://x.com/S27M_official/status/2127689180859744535": "官方照片原帖"
+    }
+  },
+  {
+    "id": "20261202-tws-2027-seasons-greetings-product-photos",
+    "title": "📷 TWS｜2027 SEASON'S GREETINGS · 宣传图",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-02T15:00:01+09:00",
+    "updated_at": "2026-12-03T01:02:21Z",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "source_type": "official",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2128006250143383910",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2128006250143383910"
+    ],
+    "location": "https://x.com/TWS_PLEDIS/status/2128006250143383910/photo/1",
+    "watch_url": "https://x.com/TWS_PLEDIS/status/2128006250143383910/photo/1",
+    "platform": "TWS 官方 X",
+    "details": "2027 SEASON'S GREETINGS 套装宣传图。",
+    "concise_notes": true,
+    "confirmation_status": "official_product_photo_release",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2128006250143383910",
+    "media_links": {
+      "https://x.com/TWS_PLEDIS/status/2128006250143383910/photo/1": "官方宣传图（非视频）"
     }
   }
 ]
