@@ -1,8 +1,16 @@
 # TWS 日历维护进度
 
+## 历史第 6 批：2 月 2 日影通及 2 月下旬电视/幕后
+
+本批补录 Weverse Shop 已公告的 2 月 2 日 20:30 KST 六人视频影通与 2 月 29 日官方 `BFF` MV 拍摄幕后，另沿用原 UID 将 2 月 22 日《M COUNTDOWN》节目从日期占位补为 18:00 KST、25 日《人气歌谣》当期节目单补为 15:30 KST。节目开始时间不代表 TWS 单独舞台时刻。SBS 的当期节目单 15:30 与通用片段页每周日 15:40 不同，具体日期页面优先。详见 [第 6 批报告](../data/reviews/2026-12-04-history-feb02-29-batch6.json)。**本批待发布核验。**
+
+第 5 批提交 [27be7d7](https://github.com/h5che2x1n/tws-calendar/commit/27be7d7c50d8882e690ff6f971076aa0556f50bb) 对应 [Actions 47152685601](https://github.com/h5che2x1n/tws-calendar/actions/runs/47152685601) 成功；公开 ICS 1263 项与本地逐字节相同，SHA-256 `a46c428ed58d31c413f3892f28fdd772a9cf848cb461000741d01e9fbf8178e4`。
+
+仍需沿 2024 年 2 月逐项复核签售、广播、采访和 X 旧转发；然后进入 3 月。全历史未完成。
+
 ## 历史第 5 批：2 月 5—21 日，补前批品牌视频漏项
 
-继续按实际韩国上线日期核查：本批新增 5 条官方视频，其中 2 月 5、7 日为前批漏收的新世界免税店广告和采访；2 月 15 日快闪店幕后、16 日免税店制作花絮、19 日官方 TWS:ERIES 广告幕后。准确发布日期和片长均来自各自官方 YouTube 元数据；视频上线时刻不代表摄制或活动发生时间。详见 [本批报告](../data/reviews/2026-12-04-history-feb05-21-batch5.json)。**本批待 Actions 与公开 ICS 验证。**
+继续按实际韩国上线日期核查：本批新增 5 条官方视频，其中 2 月 5、7 日为前批漏收的新世界免税店广告和采访；2 月 15 日快闪店幕后、16 日免税店制作花絮、19 日官方 TWS:ERIES 广告幕后。准确发布日期和片长均来自各自官方 YouTube 元数据；视频上线时刻不代表摄制或活动发生时间。详见 [本批报告](../data/reviews/2026-12-04-history-feb05-21-batch5.json)。**本批已通过 Actions 与公开 ICS 验证。**
 
 第 4 批数据提交 [6ba5355](https://github.com/h5che2x1n/tws-calendar/commit/6ba535566ac4c327a9c0c60c0eac083273637d8a)、[Actions 47151304917](https://github.com/h5che2x1n/tws-calendar/actions/runs/47151304917) 成功；公开 ICS 1258 项，文件与本地完全一致，SHA-256 `d8f90eadbd0f859f5bc1ff0cfbfb7e563bc7b46d9562533008a82334e4b184f0`。
 

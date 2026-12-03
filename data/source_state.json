@@ -112,8 +112,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T16:35:53Z",
-  "manual_review_report": "data/reviews/2026-12-04-history-feb05-21-batch5.json",
+  "manual_last_checked_at": "2026-12-03T16:40:39Z",
+  "manual_review_report": "data/reviews/2026-12-04-history-feb02-29-batch6.json",
   "evening_review": {
     "checked_at": "2026-12-02T15:27:41Z",
     "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
@@ -130,26 +130,26 @@
   },
   "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
-    "checked_at": "2026-12-03T16:35:53Z",
+    "checked_at": "2026-12-03T16:40:39Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1258,
-    "public_sha256": "d8f90eadbd0f859f5bc1ff0cfbfb7e563bc7b46d9562533008a82334e4b184f0",
-    "data_commit": "6ba535566ac4c327a9c0c60c0eac083273637d8a",
-    "actions_run_id": 47151304917,
+    "event_count": 1263,
+    "public_sha256": "a46c428ed58d31c413f3892f28fdd772a9cf848cb461000741d01e9fbf8178e4",
+    "data_commit": "27be7d7c50d8882e690ff6f971076aa0556f50bb",
+    "actions_run_id": 47152685601,
     "actions_conclusion": "success",
     "changed_event_count": 5,
     "verified_count": 5
   },
   "manual_review_backlog": {
-    "updated_at": "2026-12-03T16:35:53Z",
-    "report": "data/reviews/2026-12-04-history-feb05-21-batch5.json",
-    "time_unresolved_count": 262,
+    "updated_at": "2026-12-03T16:40:39Z",
+    "report": "data/reviews/2026-12-04-history-feb02-29-batch6.json",
+    "time_unresolved_count": 260,
     "history_exhaustive": false,
     "next_scope": [
-      "从2024-02-08起继续核签售、广播、杂志/采访及节目官网，复核官方X转发。",
-      "检查2024-02-22至02-29节目与官方视频及日期占位，然后进入3月。",
-      "保留所有既有及全历史未决项目，继续逐月检查。"
+      "继续2024-02-01至02-29签售、广播、采访及旧X转发的未覆盖项目，优先有来源的时间待定UID。",
+      "按2024-03-01起逐周核回归、杂志、节目、校庆、品牌和巡演，不把前批视频覆盖等同该月全量完成。",
+      "每天保留pending及time_tbd未决队列，最新新闻另行增量核实。"
     ]
   }
 }

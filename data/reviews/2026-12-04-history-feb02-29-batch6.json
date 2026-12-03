@@ -1,0 +1,62 @@
+{
+  "run_id": "manual-history-2024-feb02-29-20261204-batch6",
+  "checked_at": "2026-12-03T16:40:39Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "27be7d7c50d8882e690ff6f971076aa0556f50bb",
+  "baseline_report": "data/reviews/2026-12-04-history-feb05-21-batch5.json",
+  "batch_interval": "2024-02-02/2024-02-29",
+  "status": "partial_review_pending_publication",
+  "history_exhaustive": false,
+  "added": [
+    {
+      "id": "20240202-tws-sparkling-blue-weverse-video-call",
+      "start_kst": "2024-02-02T20:30:00+09:00",
+      "source": "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740",
+      "end": "unverified; not estimated"
+    },
+    {
+      "id": "20240229-tws-bff-mv-shoot-sketch",
+      "start_kst": "2024-02-29T20:00:07+09:00",
+      "duration_seconds": 725,
+      "source": "https://www.youtube.com/watch?v=_zLaxp2v3j0"
+    }
+  ],
+  "updated": [
+    {
+      "id": "archive-ddcb251ca3ad4932d7",
+      "old_start": "2024-02-22",
+      "new_start": "2024-02-22T18:00:00+09:00",
+      "old_sequence": 4,
+      "new_sequence": 5,
+      "time_source_url": "https://www.youtube.com/watch?v=TevmffUv6kM",
+      "note": "第830期官方节目片段列节目每周四18:00播出；当日媒体亦指本期18:00。节目开始时间，不代表TWS单独舞台时刻。"
+    },
+    {
+      "id": "archive-97458f4494c3630f63",
+      "old_start": "2024-02-25",
+      "new_start": "2024-02-25T15:30:00+09:00",
+      "old_sequence": 2,
+      "new_sequence": 3,
+      "time_source_url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000523054",
+      "note": "本期SBS VOD具体日期节目单写15:30；普通片段页页脚的每周日15:40是通用文案，优先采用当期节目单。节目开始时间，不代表TWS单独舞台时刻。"
+    }
+  ],
+  "duplicate_checks": "2月2日影通及29日官方幕后已核对events、history、original.ics和完整来源；22日/25日同一节目录入按原UID提升sequence。",
+  "source_limitations": [
+    "2月2日影通总结束时刻没有公开，保留空end；单人六分钟不能推为整场总时长。",
+    "SBS 2月25日具体VOD列15:30、通用片段页页脚列每周日15:40；具体日期节目单优先，若后续有更正仍续查。",
+    "2月22日Mnet实际单独舞台时刻未知，18:00仅代表节目开始。",
+    "2月16日Music Bank、17日迷你见面会和20日成员MC时刻仍待查；X旧转发以及本月签售/广播/采访仍未遍历。"
+  ],
+  "next_scope": [
+    "继续2024-02-01至02-29签售、广播、采访及旧X转发的未覆盖项目，优先有来源的时间待定UID。",
+    "按2024-03-01起逐周核回归、杂志、节目、校庆、品牌和巡演，不把前批视频覆盖等同该月全量完成。",
+    "每天保留pending及time_tbd未决队列，最新新闻另行增量核实。"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1265 VEVENT; four changed UID blocks locally checked",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}
