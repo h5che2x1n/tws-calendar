@@ -37,8 +37,10 @@
     "public_ics": "pending"
   },
   "deployment_recovery": {
-    "reason": "GitHub did not create a push workflow run for the first data commit.",
+    "reason": "GitHub did not create a push workflow run for the first data commit or the direct retry commit.",
     "first_commit": "491c77641a7c6dcc35c485460f453831fcc01e85",
-    "retry_requested_at": "2026-12-04T01:14:00Z"
+    "direct_retry_commit": "40486b67208b5a3928fba97de78d4401631cc6f5",
+    "next_method": "merge a dedicated recovery branch to create a standard main push event",
+    "retry_requested_at": "2026-12-04T01:18:00Z"
   }
 }
