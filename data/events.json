@@ -24056,5 +24056,44 @@
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
     "watch_url": "https://www.youtube.com/watch?v=Y6Qo7zJcikA"
+  },
+  {
+    "id": "20261203-tws-celine-cheongdam-flagship-appearance",
+    "title": "📸 TWS｜CELINE 首尔清潭旗舰店站台",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "time_tbd": true,
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "updated_at": "2026-12-04T16:10:24Z",
+    "location": "CELINE 首尔清潭旗舰店 · 首尔江南区狎鸥亭路 466",
+    "map_query": "CELINE Seoul Cheongdam Flagship 466 Apgujeong-ro Gangnam-gu Seoul",
+    "details": "申惟、道勋、英宰、志薰、炅潣｜CELINE 首尔清潭旗舰店品牌活动。12 月 3 日现场物料与成员帖确认日期，12 月 4 日为团方发布相关品牌帖，不是第二场。开场时刻未公开。\n现场报道：https://www.instagram.com/p/Dge-DPbzuyQ/\n炅潣当天发帖：https://weverse.io/tws/artist/1-181912180?hl=ko",
+    "source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko",
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/tws/artist/1-181912180?hl=ko",
+      "https://weverse.io/tws/artist/1-181961684?hl=ko",
+      "https://stores.celine.com/ko_kr/seoul/466-apgujeong-ro-gangnam-gu",
+      "https://weverse.io/tws/notice/41531?hl=zh-cn",
+      "https://www.instagram.com/p/DghLCAamD6N/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/p/Dge-DPbzuyQ/": "Daily Fashion News 现场",
+      "https://www.instagram.com/reel/Dge4__9v90H/": "Fastpaper 现场",
+      "https://www.instagram.com/reel/Dge9rJNSETp/": "Tripgoing 现场",
+      "https://www.sina.cn/news/detail/5372116092323291.html": "当日中文现场视频转载"
+    },
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "event_type": "brand_appearance",
+    "archive_category": "品牌站台",
+    "historical": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-04T16:10:24Z",
+    "time_review_status": "no_verifiable_time",
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko"
   }
 ]
