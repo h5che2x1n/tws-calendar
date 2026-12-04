@@ -1,0 +1,115 @@
+{
+  "batch_id": 16,
+  "interval": "2024-03-01/2024-03-07",
+  "baseline_main": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
+  "status": "staged_not_published",
+  "history_exhaustive": false,
+  "events_add": [
+    {
+      "id": "20240302-tws-weverse-magazine-shoot-behind",
+      "title": "📺 TWS｜[TWS:ERIES] Weverse Magazine Shoot Sketch",
+      "status": "confirmed",
+      "sequence": 0,
+      "all_day": false,
+      "start": "2024-03-02T20:00:05+09:00",
+      "end": "2024-03-02T20:13:44+09:00",
+      "end_estimated": false,
+      "duration_seconds": 819,
+      "duration_source_url": "https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "updated_at": "2026-12-04T00:58:38Z",
+      "location": "https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "details": "Weverse Magazine 拍摄幕后花絮。\n官方正片：https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "source_url": "https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "source_type": "official",
+      "historical": true,
+      "watch_url": "https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "platform": "TWS · YouTube",
+      "original_timezone": "UTC-08:00",
+      "archive_category": "幕后花絮",
+      "time_source_type": "official",
+      "time_source_url": "https://www.youtube.com/watch?v=sthfK6mlPGQ",
+      "media_links": {
+        "https://www.youtube.com/watch?v=sthfK6mlPGQ": "正片"
+      },
+      "official_sources": [
+        "https://www.youtube.com/watch?v=sthfK6mlPGQ"
+      ],
+      "remind_at_start": true,
+      "concise_notes": true,
+      "duration_category": "vlog_behind"
+    },
+    {
+      "id": "20240303-tws-sparkling-blue-activity-behind-1",
+      "title": "📺 TWS｜[TWS:ERIES] Sparkling Blue 活动幕后 #1",
+      "status": "confirmed",
+      "sequence": 0,
+      "all_day": false,
+      "start": "2024-03-03T20:00:02+09:00",
+      "end": "2024-03-03T20:35:53+09:00",
+      "end_estimated": false,
+      "duration_seconds": 2151,
+      "duration_source_url": "https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "updated_at": "2026-12-04T00:58:38Z",
+      "location": "https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "details": "Sparkling Blue 活动幕后花絮第一集。\n官方正片：https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "source_url": "https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "source_type": "official",
+      "historical": true,
+      "watch_url": "https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "platform": "TWS · YouTube",
+      "original_timezone": "UTC-08:00",
+      "archive_category": "幕后花絮",
+      "time_source_type": "official",
+      "time_source_url": "https://www.youtube.com/watch?v=2cNOp6rGmfs",
+      "media_links": {
+        "https://www.youtube.com/watch?v=2cNOp6rGmfs": "正片"
+      },
+      "official_sources": [
+        "https://www.youtube.com/watch?v=2cNOp6rGmfs"
+      ],
+      "remind_at_start": true,
+      "concise_notes": true,
+      "duration_category": "vlog_behind"
+    }
+  ],
+  "history_update": [
+    {
+      "id": "concert-40928251a4581e9e",
+      "title": "🎤 TWS｜Sparkling Blue 日本 Showcase",
+      "status": "confirmed",
+      "sequence": 4,
+      "all_day": true,
+      "start": "2024-03-04",
+      "end": "2024-03-05",
+      "updated_at": "2026-12-04T00:58:38Z",
+      "location": "六本木ヒルズアリーナ",
+      "details": "Sparkling Blue 日本发行纪念 Showcase，仅中签者参加。\n官方公告：https://tws-official.jp/schedule/a458ce1b62f0",
+      "source_url": "https://tws-official.jp/schedule/a458ce1b62f0",
+      "source_type": "official",
+      "historical": true,
+      "time_tbd": true,
+      "time_reviewed_at": "2026-12-04T00:58:38Z",
+      "time_review_status": "no_verifiable_time",
+      "hide_time_tbd_note": true,
+      "concise_notes": true,
+      "location_source_url": "https://www.daily.co.jp/gossip/2024/03/04/0017395491.shtml",
+      "official_sources": [
+        "https://tws-official.jp/schedule/a458ce1b62f0",
+        "https://www.universal-music.co.jp/tws/sparkling_event_c/"
+      ]
+    }
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "1267 VEVENT locally; not deployed"
+  },
+  "source_limitations": [
+    "3月4日日本Showcase公开主办方资料只提供日期；具体时刻只向中签者公开。",
+    "3月1—7日广播、杂志、旧电视节目及X转发仍未全量遍历。"
+  ],
+  "next_scope": [
+    "继续核实2024-03-01至03-07日本电视节目、杂志、广播与X转发",
+    "随后核2024-03-08起下一周"
+  ]
+}
+

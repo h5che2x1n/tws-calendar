@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-04T01:04:00Z",
+  "range": {
+    "start": "2024-01-22",
+    "end": "2026-12-03"
+  },
+  "grid_total": 216,
+  "complete_cells": 0,
+  "partial_cells": 37,
+  "unreviewed_cells": 179,
+  "latest_batch": 16,
+  "latest_interval": "2024-03-01/2024-03-07",
+  "history_exhaustive": false,
+  "notes": [
+    "由docs/history-audit-progress.md中2026-12-03检查点建立；此前分支没有coverage.json。",
+    "partial不表示该月该类已完整覆盖；未扫格子不得标完成。",
+    "main截至6bbd1b7已发布的1—2月分批修订须在最终合并时按UID/字段去重。"
+  ],
+  "next_scope": [
+    "2024-03-01至03-07日本电视、杂志、广播、X转发",
+    "2024-03-08起按周推进"
+  ]
+}
