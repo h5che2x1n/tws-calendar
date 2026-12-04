@@ -37,20 +37,11 @@
       "title": "Music Bank Japan DAY1 television start-time conflict",
       "reason": "Rechecked Dec 2: current official program detail says Dec 29 20:15 JST, but the same broadcaster daily timetable for scDay=20261229 says 20:30 JST. Conflict remains unresolved; do not add or modify TV time. Existing separately confirmed Hulu slot remains 20:30-23:20 JST.",
       "first_seen": "2026-11-29T01:09:07Z",
-      "last_checked_at": "2026-12-03T01:02:21Z",
+      "last_checked_at": "2026-12-04T14:04:31Z",
       "official_sources": [
         "https://www.kbsworld.co.jp/program/detail?prSn=1974",
         "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229"
       ]
-    },
-    "https://playvod.imbc.com/Templete/PreView?bid=1004711101384100000": {
-      "title": "DOHOON - 놀면 뭐하니? episode 355 on Dec 5",
-      "reason": "Official preview/API text still does not identify DOHOON. Actual preview media endpoint returned GEO Block; no calendar event added. Do not infer appearance from fan reports or bypass restriction.",
-      "candidate_members": [
-        "DOHOON"
-      ],
-      "first_seen": "2026-12-02T05:39:42Z",
-      "last_checked_at": "2026-12-03T09:33:07Z"
     },
     "https://www.youtube.com/watch?v=6g_Jv_qlfWc": {
       "title": "DOHOON DAMIANI photocall exact start time",
@@ -61,16 +52,22 @@
     },
     "https://x.com/kpop_sbs/status/2128076727192789362": {
       "title": "UPCONO Season2 EP7 - exact TWS participants",
-      "reason": "Rechecked SBSKPOP videos/channel search at this run: official TWS teaser text confirms Dec 3 19:00 KST; exact participating members are not credited in retrieved official text. No event added. Recheck full episode after release; no identity inferred from emoji or unlabeled photos.",
+      "reason": "Official full video and timestamp were published; official text credits group only. Third-party credits Shinyu/Youngjae/Kyungmin as tentative. Retain pending official per-member verification.",
       "first_seen": "2026-12-02T15:27:41Z",
-      "last_checked_at": "2026-12-03T09:33:07Z",
+      "last_checked_at": "2026-12-04T14:04:31Z",
       "candidate_members": [
         "SHINYU",
         "YOUNGJAE",
         "KYUNGMIN"
       ],
       "candidate_start": "2026-12-03T19:00:00+09:00",
-      "watch_channel": "https://www.youtube.com/@SBSKPOP"
+      "watch_channel": "https://www.youtube.com/@SBSKPOP",
+      "event_id": "20261203-tws-sbs-upcono-s2-ep7",
+      "official_sources": [
+        "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+        "https://x.com/kpop_sbs/status/2128076727192789362",
+        "https://x.com/kpop_sbs/status/2128429249971556488"
+      ]
     },
     "https://www.youtube.com/watch?v=8Jy7pMjQx5Q": {
       "title": "2-5-1 QQ Music title mapping",
@@ -104,6 +101,11 @@
       "event_id": "archive-a8beb680dd3549a99f",
       "first_seen": "2026-12-03T09:33:07Z",
       "last_checked_at": "2026-12-03T09:33:07Z"
+    },
+    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010325531": {
+      "title": "2026-12-06 Inkigayo SHINYU attendance",
+      "reason": "Without official confirmation of SHINYU's attendance; no calendar change. Skip listed dates Dec 13, 20, 27 and Jan 3; tentative return Jan 10 carries no TWS guarantee.",
+      "last_checked_at": "2026-12-04T14:04:31Z"
     }
   },
   "news_last_success": "2026-12-04",
@@ -112,21 +114,33 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-03T16:40:39Z",
-  "manual_review_report": "data/reviews/2026-12-04-history-feb02-29-batch6.json",
+  "manual_last_checked_at": "2026-12-04T14:04:31Z",
+  "manual_review_report": "data/reviews/2026-12-04-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-02T15:27:41Z",
-    "baseline_commit": "fe1695227d2f58664a7f0974577a2f16ee92af38",
-    "report": "data/reviews/2026-12-02-evening.json",
+    "checked_at": "2026-12-04T14:04:31Z",
+    "baseline_commit": "5afc8b345f6cc0ec097c4c740365b9d05e6e2a1d",
+    "report": "data/reviews/2026-12-04-evening.json",
     "calendar_changes": [
-      "20261202-dohoon-twstudio-2-5-1",
-      "20261202-youngjae-kyungmin-would-you-record-mnet",
-      "20261202-kyungmin-na-yoon-kwon-beyond-studio-preview",
-      "20261203-kyungmin-na-yoon-kwon-beyond-studio",
-      "20261201-kyungmin-na-yoon-kwon-recording-photo",
-      "20261202-dohoon-damiani-photocall"
+      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
+      "20261212-holiday-house-popup-beijing",
+      "20261212-holiday-house-popup-shanghai",
+      "20261212-holiday-house-popup-shenzhen",
+      "20261205-dohoon-mbc-hangout-ep355",
+      "20261206-holiday-house-china-reservation-open",
+      "20261215-tws-hybe-light-stick-pop-up-yongsan",
+      "20261203-tws-sbs-upcono-s2-ep7",
+      "20261204-kyungmin-na-yoon-kwon-beyond-studio-making"
     ],
-    "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
+    "coverage": {
+      "weverse_notices": "TWS notices plus HYBE shared city and HYBE Yongsan notices; some locale pages retained only indexed copies / preflight extracts; exact notice IDs retained.",
+      "tws_x": "Public mirrors checked originals/reposts/replies/visible quotes; direct X remains limited. Verified reposts of SBC full video, S27M making, HYBE display. No claim direct completeness.",
+      "japan": "Official Japan news and schedule; TBS 12/27 22:00 JST to next day 01:10 checked, already exists.",
+      "pledis": "TWS official PLEDIS page, official profile/channel routes and relevant Weverse notices checked; terms targeted for new/cancelled performances.",
+      "organizers": "AAA organizer/Disney+, HYBE merchandise venue and official reservation guides, three-city operator publishing through HYBE labels.",
+      "broadcasters_producers": "iMBC and Gwangju MBC for EP355, SBS latest/PLEDIS and SBSKPOP for UPCONO and Inkigayo, TBS, KBS World program pages, S27M and 1theK video providers. Inkigayo membership unverified and KBS World schedule conflict not changed.",
+      "official_video": "Structured official player metadata checked for SBSKPOP and S27M, and 1theK existing official video."
+    },
+    "publication_validation": "pending Actions and public ICS readback"
   },
   "morning_review": {
     "checked_at": "2026-12-04T01:10:00Z",
@@ -137,20 +151,20 @@
       "4b09c55b-86f8-57c4-a2b1-e6341fd221b0"
     ],
     "coverage": "Weverse notices, public mirror of official X originals/reposts, Japan official site, and directly affected official YouTube pages through the morning check.",
-    "publication_validation": "pending"
+    "publication_validation": "published_and_verified: Actions 47243523384 and morning review receipt"
   },
-  "manual_review_status": "partial_review_pending_publication",
+  "manual_review_status": "evening_daily_completed_deployment_pending",
   "last_verified_publication": {
-    "checked_at": "2026-12-04T00:41:55Z",
+    "checked_at": "2026-12-04T01:30:00Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
     "event_count": 1265,
-    "public_sha256": "a95eb61284c869799929c13f44bd8be6d9668b93d85fb16a0a359320795a34ed",
-    "data_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
-    "actions_run_id": 47153635083,
+    "public_sha256": "52ec23a0c3dcfd49855c33fbeed0a8920743f6b4502aa169659e9e1f686d903f",
+    "actions_run_id": 47243523384,
     "actions_conclusion": "success",
-    "changed_event_count": 4,
-    "verified_count": 4
+    "report": "data/reviews/2026-12-04-morning.json",
+    "changed_event_count": 2,
+    "verified_count": 2
   },
   "manual_review_backlog": {
     "updated_at": "2026-12-03T16:40:39Z",

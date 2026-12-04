@@ -1,0 +1,86 @@
+{
+  "run_id": "daily-2026-12-04-evening",
+  "checked_at": "2026-12-04T14:04:31Z",
+  "baseline_commit": "5afc8b345f6cc0ec097c4c740365b9d05e6e2a1d",
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse_notices": "TWS notices plus HYBE shared city and HYBE Yongsan notices; some locale pages retained only indexed copies / preflight extracts; exact notice IDs retained.",
+    "tws_x": "Public mirrors checked originals/reposts/replies/visible quotes; direct X remains limited. Verified reposts of SBC full video, S27M making, HYBE display. No claim direct completeness.",
+    "japan": "Official Japan news and schedule; TBS 12/27 22:00 JST to next day 01:10 checked, already exists.",
+    "pledis": "TWS official PLEDIS page, official profile/channel routes and relevant Weverse notices checked; terms targeted for new/cancelled performances.",
+    "organizers": "AAA organizer/Disney+, HYBE merchandise venue and official reservation guides, three-city operator publishing through HYBE labels.",
+    "broadcasters_producers": "iMBC and Gwangju MBC for EP355, SBS latest/PLEDIS and SBSKPOP for UPCONO and Inkigayo, TBS, KBS World program pages, S27M and 1theK video providers. Inkigayo membership unverified and KBS World schedule conflict not changed.",
+    "official_video": "Structured official player metadata checked for SBSKPOP and S27M, and 1theK existing official video."
+  },
+  "morning_reconciliation": {
+    "report": "data/reviews/2026-12-04-morning.json",
+    "published_actions_run": 47243523384,
+    "coverage": "Inherited morning coverage verified; evening independently checked gaps per source without assuming full direct X access."
+  },
+  "changes": [
+    {
+      "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
+      "type": "update_existing_uid",
+      "sequence": 12,
+      "watch_url": "https://www.disneyplus.com/ja-jp/browse/entity-2b5649ba-5528-48ae-9890-e1e463eb8ba6"
+    },
+    {
+      "id": "20261212-holiday-house-popup-beijing",
+      "type": "update_existing_uid",
+      "sequence": 2
+    },
+    {
+      "id": "20261212-holiday-house-popup-shanghai",
+      "type": "update_existing_uid",
+      "sequence": 2
+    },
+    {
+      "id": "20261212-holiday-house-popup-shenzhen",
+      "type": "update_existing_uid",
+      "sequence": 2
+    },
+    {
+      "id": "20261205-dohoon-mbc-hangout-ep355",
+      "type": "add_new",
+      "sequence": 0,
+      "start": "2026-12-05T18:30:00+09:00",
+      "source": "https://enews.imbc.com/News/RetrieveNewsInfo/527037"
+    },
+    {
+      "id": "20261206-holiday-house-china-reservation-open",
+      "type": "add_new",
+      "sequence": 0,
+      "start": "2026-12-06T12:00:00+08:00",
+      "source": "https://weverse.io/seventeen/notice/41596?hl=zh-cn"
+    },
+    {
+      "id": "20261215-tws-hybe-light-stick-pop-up-yongsan",
+      "type": "add_new",
+      "sequence": 0,
+      "start": "2026-12-15",
+      "source": "https://spot.weverse.io/event/hybe-ols-popup-ys-2026"
+    },
+    {
+      "id": "20261203-tws-sbs-upcono-s2-ep7",
+      "type": "add_new",
+      "sequence": 0,
+      "start": "2026-12-03T19:00:07+09:00",
+      "source": "https://www.youtube.com/watch?v=88rwuxsJbPQ"
+    },
+    {
+      "id": "20261204-kyungmin-na-yoon-kwon-beyond-studio-making",
+      "type": "add_new",
+      "sequence": 0,
+      "start": "2026-12-04T18:00:17+09:00",
+      "source": "https://www.youtube.com/watch?v=Y6Qo7zJcikA"
+    }
+  ],
+  "pending": [
+    "SBS UPCONO EP.7 official individual credits",
+    "Dec 6 Inkigayo SHINYU participation",
+    "KBS World Dec 29 20:15 vs 20:30 JST conflict",
+    "Check EP355 official replay after broadcast"
+  ],
+  "history_staging": "Unaffected. No historical audit batches merged.",
+  "planned_validation": "Run 48 unit tests and inspect all changed UID blocks before commit; verify deployment and live ICS after main update."
+}
