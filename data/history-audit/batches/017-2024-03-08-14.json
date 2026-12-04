@@ -1,0 +1,92 @@
+{
+  "batch_id": 17,
+  "interval": "2024-03-08/2024-03-14",
+  "baseline_main": "859a3ef8e21f87ee3c470dc81de4467ca1ab8c9c",
+  "status": "staged_not_published",
+  "history_exhaustive": false,
+  "events_add": [],
+  "history_update": [
+    {
+      "id": "archive-9cf656a27964a6f870",
+      "title": "📺 TWS｜フジテレビTWO「TWS DOCUMENT 2024.01.22」",
+      "status": "confirmed",
+      "sequence": 4,
+      "all_day": false,
+      "start": "2024-03-08T21:00:00+09:00",
+      "end": "2024-03-08T22:00:00+09:00",
+      "end_estimated": false,
+      "duration_seconds": 3600,
+      "updated_at": "2026-12-04T01:16:00Z",
+      "location": "",
+      "details": "富士电视台TWO播出的TWS出道纪实节目，记录韩国出道Showcase前一日及当天。\n官方公告：https://tws-official.jp/news/0a50ab9c6de6",
+      "source_url": "https://tws-official.jp/news/0a50ab9c6de6",
+      "source_type": "official",
+      "historical": true,
+      "platform": "フジテレビTWO ドラマ・アニメ",
+      "original_timezone": "Asia/Tokyo",
+      "archive_category": "电视",
+      "time_source_type": "official",
+      "time_source_url": "https://tws-official.jp/news/0a50ab9c6de6",
+      "official_sources": [
+        "https://tws-official.jp/news/0a50ab9c6de6",
+        "https://otn.fujitv.co.jp/twsdocument/"
+      ],
+      "members": [
+        "SHINYU",
+        "DOHOON",
+        "YOUNGJAE",
+        "HANJIN",
+        "JIHOON",
+        "KYUNGMIN"
+      ],
+      "remind_at_start": true,
+      "concise_notes": true
+    }
+  ],
+  "reviewed_existing": [
+    {
+      "id": "archive-41b4bf9b03e6f66f82",
+      "result": "kept",
+      "evidence": "ViVi official interview video and publication time already recorded"
+    },
+    {
+      "id": "archive-be4d010c1711408b14",
+      "result": "kept",
+      "evidence": "PLEDIS/Weverse notice 17494 confirms 2024-03-09 20:00 KST and Busan"
+    },
+    {
+      "id": "archive-751c94fb5326215fcb",
+      "result": "kept",
+      "evidence": "PLEDIS/Weverse notice 17580 confirms 2024-03-10 16:00 KST video fansign"
+    },
+    {
+      "id": "archive-741aab24592cceb0a5",
+      "result": "kept",
+      "evidence": "TWS official YouTube publication time and actual 11-second duration already recorded"
+    },
+    {
+      "id": "archive-79e82d82b7810bebfb",
+      "result": "kept",
+      "evidence": "PLEDIS/Weverse notice 17622 confirms 2024-03-14 20:30 KST and COEX Live Plaza"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "archive-fc5a3c77c3dedf1b1c",
+      "title": "NON STOP!",
+      "reason": "existing record relies on a community archive; Fuji TV program schedule confirms the program slot but no stable official page naming TWS was found"
+    }
+  ],
+  "validation": {
+    "staging": "schema reviewed against batch 16; no public deployment",
+    "expected_effect": "one existing history record gains complete official title, platform, duration, members and time-source metadata"
+  },
+  "source_limitations": [
+    "2024-03-08至03-14的旧X转发、地方节目单、广播和杂志原档尚未全量遍历。",
+    "NON STOP!的TWS出演仍缺可稳定读取的官方逐期证据，保留待核且未据此删除旧记录。"
+  ],
+  "next_scope": [
+    "继续补2024-03-08至03-14广播、杂志、节目制作方和X转发证据",
+    "随后推进2024-03-15至03-21"
+  ]
+}
