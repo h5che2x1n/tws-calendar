@@ -2,7 +2,7 @@
   "run_id": "daily-2026-12-04-morning",
   "checked_at": "2026-12-04T01:10:00Z",
   "baseline_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
-  "status": "changes_pending_publication",
+  "status": "publication_blocked_no_workflow_run",
   "changes": [
     {
       "id": "20261203-tws-tours-bangkok-ep2",
@@ -15,8 +15,16 @@
       "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
       "type": "member_change",
       "source": "https://weverse.io/tws/notice/41531",
-      "confirmed_members": ["申惟", "道勋", "英宰", "志薫", "炅潣"],
-      "absent": ["韩振"],
+      "confirmed_members": [
+        "申惟",
+        "道勋",
+        "英宰",
+        "志薫",
+        "炅潣"
+      ],
+      "absent": [
+        "韩振"
+      ],
       "note": "PLEDIS公告韩振因健康原因不参加AAA 2026及本周预定行程。"
     }
   ],
@@ -33,14 +41,18 @@
   "validation": {
     "tests": "48 passed",
     "build": "passed; 1265 VEVENT; two changed UID blocks checked locally",
-    "actions": "pending",
-    "public_ics": "pending"
+    "actions": "no push or scheduled workflow run was created through 2026-12-04T01:28:00Z",
+    "public_ics": "still previous verified build: 1265 VEVENT, sha256 a95eb61284c869799929c13f44bd8be6d9668b93d85fb16a0a359320795a34ed"
   },
   "deployment_recovery": {
     "reason": "GitHub did not create a push workflow run for the first data commit or the direct retry commit.",
     "first_commit": "491c77641a7c6dcc35c485460f453831fcc01e85",
     "direct_retry_commit": "40486b67208b5a3928fba97de78d4401631cc6f5",
     "next_method": "merge a dedicated recovery branch to create a standard main push event",
-    "retry_requested_at": "2026-12-04T01:18:00Z"
+    "retry_requested_at": "2026-12-04T01:18:00Z",
+    "merge_commit": "859a3ef8e21f87ee3c470dc81de4467ca1ab8c9c",
+    "merge_result": "merged successfully, but no push workflow run was created",
+    "scheduled_fallback": "01:23 UTC cron reached; no run visible by 01:28 UTC",
+    "next_action": "22:00 daily run must recheck Actions first and publish the existing main data without duplicating events"
   }
 }
