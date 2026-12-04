@@ -128,18 +128,29 @@
     ],
     "publication_validation": "Verify matching Actions run and public ICS after commit; not yet asserted in this pre-publication review."
   },
+  "morning_review": {
+    "checked_at": "2026-12-04T01:10:00Z",
+    "baseline_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
+    "report": "data/reviews/2026-12-04-morning.json",
+    "calendar_changes": [
+      "20261203-tws-tours-bangkok-ep2",
+      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0"
+    ],
+    "coverage": "Weverse notices, public mirror of official X originals/reposts, Japan official site, and directly affected official YouTube pages through the morning check.",
+    "publication_validation": "pending"
+  },
   "manual_review_status": "partial_review_pending_publication",
   "last_verified_publication": {
-    "checked_at": "2026-12-03T16:40:39Z",
+    "checked_at": "2026-12-04T00:41:55Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1263,
-    "public_sha256": "a46c428ed58d31c413f3892f28fdd772a9cf848cb461000741d01e9fbf8178e4",
-    "data_commit": "27be7d7c50d8882e690ff6f971076aa0556f50bb",
-    "actions_run_id": 47152685601,
+    "event_count": 1265,
+    "public_sha256": "a95eb61284c869799929c13f44bd8be6d9668b93d85fb16a0a359320795a34ed",
+    "data_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
+    "actions_run_id": 47153635083,
     "actions_conclusion": "success",
-    "changed_event_count": 5,
-    "verified_count": 5
+    "changed_event_count": 4,
+    "verified_count": 4
   },
   "manual_review_backlog": {
     "updated_at": "2026-12-03T16:40:39Z",

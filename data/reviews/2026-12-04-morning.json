@@ -1,0 +1,39 @@
+{
+  "run_id": "daily-2026-12-04-morning",
+  "checked_at": "2026-12-04T01:10:00Z",
+  "baseline_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
+  "status": "changes_pending_publication",
+  "changes": [
+    {
+      "id": "20261203-tws-tours-bangkok-ep2",
+      "type": "watch_link_and_actual_duration",
+      "source": "https://x.com/TWS_PLEDIS/status/2128444140497338395",
+      "watch_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
+      "actual_duration_seconds": 1961
+    },
+    {
+      "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
+      "type": "member_change",
+      "source": "https://weverse.io/tws/notice/41531",
+      "confirmed_members": ["申惟", "道勋", "英宰", "志薫", "炅潣"],
+      "absent": ["韩振"],
+      "note": "PLEDIS公告韩振因健康原因不参加AAA 2026及本周预定行程。"
+    }
+  ],
+  "source_coverage": {
+    "official_x_originals_reposts_quotes": "checked via public mirror; direct X accessibility remains limited",
+    "weverse_notices": "checked through 2026-12-04 morning",
+    "japan_official": "checked; no new schedule change found",
+    "official_youtube": "EP.2 full video verified with publication timestamp and runtime"
+  },
+  "excluded": [
+    "temporary individual Weverse lives",
+    "fan-run schedules and unconfirmed appearances"
+  ],
+  "validation": {
+    "tests": "48 passed",
+    "build": "passed; 1265 VEVENT; two changed UID blocks checked locally",
+    "actions": "pending",
+    "public_ics": "pending"
+  }
+}

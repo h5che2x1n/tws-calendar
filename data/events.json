@@ -262,14 +262,14 @@
   },
   {
     "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
-    "title": "🏆 TWS｜2026 Asia Artist Awards DAY 2",
+    "title": "🏆 TWS（申惟、道勋、英宰、志薫、炅潣）｜2026 Asia Artist Awards DAY 2",
     "status": "confirmed",
-    "sequence": 10,
+    "sequence": 11,
     "all_day": false,
     "start": "2026-12-06T17:00:00+08:00",
-    "updated_at": "2026-11-28T08:19:07Z",
+    "updated_at": "2026-12-04T01:10:00Z",
     "location": "高雄国家体育场 · 高雄市左營區世運大道100號\nhttps://maps.apple.com/?q=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E4%B8%96%E9%81%8B%E5%A4%A7%E9%81%93100%E8%99%9F",
-    "details": "TWS 出演 AAA 2026 第二天；Disney+ 线上直播（需订阅）。\n直播公告：https://www.asiaartistawards.com/news/2026110505064567256",
+    "details": "申惟、道勋、英宰、志薫、炅潣｜出演 AAA 2026 第二天；韩振因健康原因不参加本周行程。Disney+ 线上直播（需订阅）。\n成员变更公告：https://weverse.io/tws/notice/41531\n直播公告：https://www.asiaartistawards.com/news/2026110505064567256",
     "source_url": "https://www.asiaartistawards.com/news/3246",
     "geo": [
       22.70283,
@@ -283,7 +283,8 @@
     "official_sources": [
       "https://www.asiaartistawards.com/news/3246",
       "https://www.asiaartistawards.com/news/2026110505064567256",
-      "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
+      "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
+      "https://weverse.io/tws/notice/41531"
     ]
   },
   {
@@ -351,19 +352,30 @@
     "id": "20261203-tws-tours-bangkok-ep2",
     "title": "📺 TWS｜TWS TOURS in BANGKOK EP.2",
     "status": "confirmed",
-    "sequence": 7,
+    "sequence": 8,
     "all_day": false,
     "start": "2026-12-03T20:00:00+09:00",
-    "updated_at": "2026-11-28T08:19:07Z",
-    "location": "",
-    "details": "TWS《TWS TOURS in BANGKOK》第 2 集。\n官方预告：https://weverse.io/tws/media/0-181639003",
-    "source_url": "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+    "updated_at": "2026-12-04T01:10:00Z",
+    "location": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
+    "details": "TWS曼谷旅行记 第二集\n官方正片：https://www.youtube.com/watch?v=O9SFL8K-9S0\n官方预告：https://weverse.io/tws/media/0-181639003",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2128444140497338395",
     "remind_at_start": true,
-    "end": "2026-12-03T21:00:00+09:00",
-    "end_estimated": true,
+    "end": "2026-12-03T20:32:41+09:00",
+    "end_estimated": false,
     "duration_category": "variety",
     "concise_notes": true,
-    "watch_url": "https://www.youtube.com/@TWS_PLEDIS"
+    "watch_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
+    "duration_seconds": 1961,
+    "duration_source_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
+    "media_links": {
+      "https://www.youtube.com/watch?v=O9SFL8K-9S0": "正片",
+      "https://weverse.io/tws/media/0-181639003": "预告"
+    },
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+      "https://x.com/TWS_PLEDIS/status/2128444140497338395",
+      "https://www.youtube.com/watch?v=O9SFL8K-9S0"
+    ]
   },
   {
     "id": "20261210-tws-tours-bangkok-ep3",
