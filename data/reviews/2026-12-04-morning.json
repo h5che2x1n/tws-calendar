@@ -35,5 +35,10 @@
     "build": "passed; 1265 VEVENT; two changed UID blocks checked locally",
     "actions": "pending",
     "public_ics": "pending"
+  },
+  "deployment_recovery": {
+    "reason": "GitHub did not create a push workflow run for the first data commit.",
+    "first_commit": "491c77641a7c6dcc35c485460f453831fcc01e85",
+    "retry_requested_at": "2026-12-04T01:14:00Z"
   }
 }
