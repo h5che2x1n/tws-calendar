@@ -1,0 +1,38 @@
+{
+  "run_id": "daily-2026-12-05-morning",
+  "checked_at": "2026-12-05T01:03:10Z",
+  "baseline_commit": "fd04bcca2d64c64a1b9238835586e5ae35de1dc3",
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse_notices": "Read indexed TWS notices plus official media feed and specific prior notices; direct all-notice listing not fully rendered.",
+    "tws_x": "Inspected public mirror timeline, reposts and visible quotes (S27M, 1theK, HYBE and SBSKPOP); direct X unavailable. Retailer notice also confirmed via public mirror preserving original post ID.",
+    "japan": "Official news/schedule, SODA SODA winter event and U-NEXT corporate/help announcement.",
+    "pledis": "Artist page and Weverse notices for existing AAA attendance lineup; new search returned no separately confirmed change.",
+    "organizers": "AAA/Disney+ main schedule and existing five-member participation, Yizhiyu retailer, brand/photocall sweep did not independently confirm a further appearance.",
+    "broadcasters_producers": "MBC EPG confirmed today 18:30–19:55 KST, Japanese U-NEXT confirmed SBS red carpet and main event, SBSKPOP and AND2BLE checked.",
+    "official_video": "Latest Bangkok full episode remains EP.2; EP.3 official schedule stays 12/10 pending a dated primary change. AND2BLE video official Dec3 20:00:02 KST, cast cameo not independently confirmed."
+  },
+  "changes": [
+    {
+      "id": "20261218-yizhiyu-video-fansign-5",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://x.com/withfansyizhiyu/status/2127598567636525100",
+      "evidence_mirror": "https://www.xitter.cf/withfansyizhiyu/status/2127598567636525100"
+    },
+    {
+      "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+      "type": "update_existing_uid",
+      "sequence": 12,
+      "source": "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03"
+    }
+  ],
+  "pending": [
+    "12/6 Inkigayo attendance by Shinyu remains unverified; AAA is independent.",
+    "12/12 possible further Yizhiyu video fansign lacks identifiable organizer notice; do not confuse with confirmed 12/14 third round.",
+    "1/2 Yizhiyu photo campaign may overlap existing Foshan date; check organizer format and do not create duplicate.",
+    "AND2BLE AND_AY official video, Dohoon/Kyungmin cameo and exact segment still pending.",
+    "KBS World 12/29 discrepancy; MBC EP355 official replay after airing."
+  ],
+  "history_staging": "Unaffected; no historical audit batches merged."
+}

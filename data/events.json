@@ -157,12 +157,12 @@
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 2／申惟 MC",
     "status": "confirmed",
-    "sequence": 11,
+    "sequence": 12,
     "all_day": false,
     "start": "2026-12-25T17:30:00+09:00",
-    "updated_at": "2026-11-28T08:19:07Z",
+    "updated_at": "2026-12-05T01:03:10Z",
     "location": "KINTEX · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "TWS 出演第二天，申惟主持。（SBS 歌谣大战）17:30 KST 为全场开演，TWS 的舞台顺序和个人登场时刻未公布。",
+    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c",
     "source_url": "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
     "geo": [
       37.66889,
@@ -171,7 +171,9 @@
     "original_timezone": "Asia/Seoul",
     "official_sources": [
       "https://news.sbs.co.kr/news/endPage.do?gubun=95&newsId=N1008837439&serviceDt=",
-      "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do"
+      "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
+      "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03",
+      "https://help-origin.unext.jp/info-video/detail/info250c"
     ],
     "concise_notes": true,
     "watch_url": "https://www.sbs.co.kr/live"
@@ -24095,5 +24097,26 @@
     "time_review_status": "no_verifiable_time",
     "time_source_type": "official_date_only",
     "time_source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko"
+  },
+  {
+    "id": "20261218-yizhiyu-video-fansign-5",
+    "title": "🤝 TWS｜一直娱《TO US》视频签售 · 第5场",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-18T19:00:00+08:00",
+    "end": "2026-12-18T20:00:00+08:00",
+    "end_estimated": true,
+    "duration_category": "video_fansign",
+    "updated_at": "2026-12-05T01:03:10Z",
+    "location": "",
+    "details": "《TO US》第 5 场视频签售，北京时间 19:00，限中选者。12 月 5 日 23:59 截止报名，12 月 8 日 18:00 公布结果。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2127598567636525100",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2127598567636525100"
+    ],
+    "concise_notes": true
   }
 ]
