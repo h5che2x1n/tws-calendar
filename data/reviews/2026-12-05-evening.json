@@ -1,0 +1,61 @@
+{
+  "run_id": "daily-2026-12-05-evening",
+  "checked_at": "2026-12-05T14:04:00Z",
+  "baseline_commit": "256f07835a1496f7404eaf4cb413597513ee6402",
+  "coverage_since": "2026-12-05T01:03:10Z",
+  "lookback_beijing": [
+    "2026-11-29",
+    "2026-12-05"
+  ],
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse": "Checked TWS official notices, group media and latest IDs including 41531 / 2-181971511 / 2-181900504 / 4-244618586; direct notices listing partially rendered.",
+    "official_x": "Public mirror originals and visible reposts/replies/quotes reviewed; original media, S27M, 1theK, HYBE, SBSKPOP; direct X and some quote links unavailable.",
+    "japan": "TWS Japan main news/schedule, Universal, SODA SODA and applicable broadcaster/streaming entries checked.",
+    "pledis": "Verified official artist channels and notice 41531; AAA DAY 2 attendance remains set for five, no post-event claims before it starts.",
+    "organizers": "AAA and Disney+ 15:00 red carpet / 17:00 main; Yizhiyu original evidence for Dec 14/18 maintained, no duplicate Jan 2.",
+    "broadcasters_producers": "iMBC full EP355 and clip, Chuncheon MBC Dec12 grid, SBSKPOP EP.7 and Dec6 round, Hulu/KBS World, S27M and 1theK.",
+    "official_video": "TWS official YouTube metadata for Dec5 behind #2 checked; Bangkok EP.2 remains latest actual full EP; EP.3 date stays unchanged."
+  },
+  "changes": [
+    {
+      "id": "20261205-dohoon-mbc-hangout-ep355",
+      "type": "update_existing_uid",
+      "sequence": 1,
+      "source": "https://enews.imbc.com/News/RetrieveNewsInfo/527037"
+    },
+    {
+      "id": "20261204-tws-to-us-wallpaper",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://weverse.io/tws/media/2-181900504"
+    },
+    {
+      "id": "20261205-tws-to-us-music-show-photo-sketch",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://weverse.io/tws/media/2-181971511"
+    },
+    {
+      "id": "20261205-tws-to-us-promo-behind-2",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://www.youtube.com/watch?v=5CCevQg1Lt0"
+    },
+    {
+      "id": "20261212-dohoon-mbc-seoul-song-festival-part1",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12"
+    }
+  ],
+  "pending": [
+    "12/6 Inkigayo: SBS show is scheduled; new reports cite special MC Chanyeol. Still insufficient to add Shinyu or call the entire show cancelled; publish no Shinyu slot.",
+    "12/6 AAA dates/times remain already on calendar; artist performance order and actual membership can only be checked after event.",
+    "12/10 UPCONO EP.8 TWS appearance is a fan calendar lead, not yet broadcaster confirmed. EP.7 stays separate.",
+    "12/12 Yizhiyu not on verifiable official organizer notice; 12/14 and 12/18 remain confirmed. Jan2 PHOTO EVENT exact relationship unresolved, no duplicate.",
+    "KBS World channel 12/29 20:15 distinction not confirmed by live primary grid, leave Hulu 20:30 JST. AND2BLE video cameo unverified; no guessed members.",
+    "MBC 12/05 ’95 preliminary song collection exists, but iMBC track listing does not include Dohoon; do not add his audio release. 12/12 TV exact segment and replay pending."
+  ],
+  "history_staging": "Untouched; no historical batch merged."
+}

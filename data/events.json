@@ -23952,14 +23952,16 @@
     "title": "📺 道勋｜MBC《闲着干嘛呢？》第355期",
     "start": "2026-12-05T18:30:00+09:00",
     "end": "2026-12-05T19:55:00+09:00",
-    "updated_at": "2026-12-04T14:04:31Z",
+    "updated_at": "2026-12-05T14:04:00Z",
     "all_day": false,
-    "sequence": 0,
+    "sequence": 1,
     "status": "confirmed",
-    "location": "https://m.imbc.com/onair/mbc",
-    "details": "道勋与郑允浩（U-Know Yunho）组成 DEUX 搭档，参加“‘95 MBC 首尔歌谣祭”前夜节目。记录整档播出时段，正片播出后再补回看。",
+    "location": "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
+    "details": "道勋和郑允浩（U-Know Yunho）组成 DEUX 搭档，参加“‘95 MBC 首尔歌谣祭”前夜节目。电视播出 18:30–19:55（韩国时间）；MBC 正片回看约 69 分钟。",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527037",
     "official_sources": [
+      "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101384100002&progCode=1004711100000100000&type=Clip",
       "https://enews.imbc.com/News/RetrieveNewsInfo/527037",
       "https://kjmbc.co.kr/Timetable/TV/2026-12-05",
       "https://m.imbc.com/program/1004711100000100000"
@@ -23967,9 +23969,13 @@
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
-    "watch_url": "https://m.imbc.com/onair/mbc",
+    "watch_url": "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
     "duration_category": "variety",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "media_links": {
+      "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000": "正片",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101384100002&progCode=1004711100000100000&type=Clip": "道勋片段"
+    }
   },
   {
     "id": "20261206-holiday-house-china-reservation-open",
@@ -24118,5 +24124,93 @@
       "https://x.com/withfansyizhiyu/status/2127598567636525100"
     ],
     "concise_notes": true
+  },
+  {
+    "id": "20261204-tws-to-us-wallpaper",
+    "title": "📷 TWS｜《TO US》官方壁纸",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-04T17:00:00+09:00",
+    "updated_at": "2026-12-05T14:04:00Z",
+    "location": "https://weverse.io/tws/media/2-181900504",
+    "details": "TWS 全员专辑官方壁纸发布；17:00 为官方发帖时间。",
+    "source_url": "https://weverse.io/tws/media/2-181900504",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/media/2-181900504",
+      "https://x.com/TWS_PLEDIS/status/2128761226272330108"
+    ],
+    "concise_notes": true
+  },
+  {
+    "id": "20261205-tws-to-us-music-show-photo-sketch",
+    "title": "📷 TWS｜《TO US》打歌照片集",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-05T21:00:00+09:00",
+    "updated_at": "2026-12-05T14:04:00Z",
+    "location": "https://weverse.io/tws/media/2-181971511",
+    "details": "TWS 全员《TO US》打歌回顾照片上线，不是新的打歌行程。",
+    "source_url": "https://weverse.io/tws/media/2-181971511",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/media/2-181971511",
+      "https://x.com/TWS_PLEDIS/status/2129184013487333732"
+    ],
+    "concise_notes": true
+  },
+  {
+    "id": "20261205-tws-to-us-promo-behind-2",
+    "title": "📺 TWS｜《TO US》活动幕后 #2",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-05T22:00:12+09:00",
+    "updated_at": "2026-12-05T14:04:00Z",
+    "location": "https://www.youtube.com/watch?v=5CCevQg1Lt0",
+    "details": "全员回归活动幕后第 2 集，20 分 51 秒；官方发帖 22:00（韩国时间），以正片记录为准。",
+    "source_url": "https://www.youtube.com/watch?v=5CCevQg1Lt0",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=5CCevQg1Lt0",
+      "https://weverse.io/tws/media/4-244618586",
+      "https://x.com/TWS_PLEDIS/status/2129199117167403203"
+    ],
+    "concise_notes": true,
+    "end": "2026-12-05T22:21:03+09:00",
+    "watch_url": "https://www.youtube.com/watch?v=5CCevQg1Lt0",
+    "media_links": {
+      "https://www.youtube.com/watch?v=5CCevQg1Lt0": "正片"
+    },
+    "remind_at_start": true
+  },
+  {
+    "id": "20261212-dohoon-mbc-seoul-song-festival-part1",
+    "title": "📺 道勋｜MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛上篇",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-12T18:30:00+09:00",
+    "updated_at": "2026-12-05T14:04:00Z",
+    "location": "https://m.imbc.com/onair/mbc",
+    "details": "道勋与郑允浩组成 DEUX 组合；MBC 排定正赛上篇 18:30–19:55（韩国时间）。为节目播出，不是同日现场或道勋单独出场时刻。",
+    "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12",
+      "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527037"
+    ],
+    "concise_notes": true,
+    "end": "2026-12-12T19:55:00+09:00",
+    "watch_url": "https://m.imbc.com/onair/mbc",
+    "remind_at_start": true,
+    "duration_category": "variety"
   }
 ]

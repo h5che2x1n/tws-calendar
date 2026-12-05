@@ -114,31 +114,27 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-04T14:04:31Z",
-  "manual_review_report": "data/reviews/2026-12-04-evening.json",
+  "manual_last_checked_at": "2026-12-05T14:04:00Z",
+  "manual_review_report": "data/reviews/2026-12-05-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-04T14:04:31Z",
-    "baseline_commit": "5afc8b345f6cc0ec097c4c740365b9d05e6e2a1d",
-    "report": "data/reviews/2026-12-04-evening.json",
+    "checked_at": "2026-12-05T14:04:00Z",
+    "baseline_commit": "256f07835a1496f7404eaf4cb413597513ee6402",
+    "report": "data/reviews/2026-12-05-evening.json",
     "calendar_changes": [
-      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
-      "20261212-holiday-house-popup-beijing",
-      "20261212-holiday-house-popup-shanghai",
-      "20261212-holiday-house-popup-shenzhen",
       "20261205-dohoon-mbc-hangout-ep355",
-      "20261206-holiday-house-china-reservation-open",
-      "20261215-tws-hybe-light-stick-pop-up-yongsan",
-      "20261203-tws-sbs-upcono-s2-ep7",
-      "20261204-kyungmin-na-yoon-kwon-beyond-studio-making"
+      "20261204-tws-to-us-wallpaper",
+      "20261205-tws-to-us-music-show-photo-sketch",
+      "20261205-tws-to-us-promo-behind-2",
+      "20261212-dohoon-mbc-seoul-song-festival-part1"
     ],
     "coverage": {
-      "weverse_notices": "TWS notices plus HYBE shared city and HYBE Yongsan notices; some locale pages retained only indexed copies / preflight extracts; exact notice IDs retained.",
-      "tws_x": "Public mirrors checked originals/reposts/replies/visible quotes; direct X remains limited. Verified reposts of SBC full video, S27M making, HYBE display. No claim direct completeness.",
-      "japan": "Official Japan news and schedule; TBS 12/27 22:00 JST to next day 01:10 checked, already exists.",
-      "pledis": "TWS official PLEDIS page, official profile/channel routes and relevant Weverse notices checked; terms targeted for new/cancelled performances.",
-      "organizers": "AAA organizer/Disney+, HYBE merchandise venue and official reservation guides, three-city operator publishing through HYBE labels.",
-      "broadcasters_producers": "iMBC and Gwangju MBC for EP355, SBS latest/PLEDIS and SBSKPOP for UPCONO and Inkigayo, TBS, KBS World program pages, S27M and 1theK video providers. Inkigayo membership unverified and KBS World schedule conflict not changed.",
-      "official_video": "Structured official player metadata checked for SBSKPOP and S27M, and 1theK existing official video."
+      "weverse": "Checked TWS official notices, group media and latest IDs including 41531 / 2-181971511 / 2-181900504 / 4-244618586; direct notices listing partially rendered.",
+      "official_x": "Public mirror originals and visible reposts/replies/quotes reviewed; original media, S27M, 1theK, HYBE, SBSKPOP; direct X and some quote links unavailable.",
+      "japan": "TWS Japan main news/schedule, Universal, SODA SODA and applicable broadcaster/streaming entries checked.",
+      "pledis": "Verified official artist channels and notice 41531; AAA DAY 2 attendance remains set for five, no post-event claims before it starts.",
+      "organizers": "AAA and Disney+ 15:00 red carpet / 17:00 main; Yizhiyu original evidence for Dec 14/18 maintained, no duplicate Jan 2.",
+      "broadcasters_producers": "iMBC full EP355 and clip, Chuncheon MBC Dec12 grid, SBSKPOP EP.7 and Dec6 round, Hulu/KBS World, S27M and 1theK.",
+      "official_video": "TWS official YouTube metadata for Dec5 behind #2 checked; Bangkok EP.2 remains latest actual full EP; EP.3 date stays unchanged."
     },
     "publication_validation": "pending Actions and public ICS readback"
   },
