@@ -11146,19 +11146,19 @@
     "id": "archive-4f4cbc7efa2d208b6f",
     "title": "🎬 TWS｜[TWS:CLUB] Teaser",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-05-20T20:59:56+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T16:32:47Z",
     "location": "https://www.youtube.com/watch?v=RHCPwhPlY_s",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "TWS:CLUB 回归预告（不是第 28 集正片）。官方 YouTube 记录 5 月 20 日 20:59:56 KST 上线；iMBC 报道当晚 21:00 释出。正片从 5 月 27 日恢复更新。",
     "source_url": "https://www.youtube.com/watch?v=RHCPwhPlY_s",
     "source_type": "official",
     "historical": true,
     "end": "2025-05-20T21:01:02+09:00",
     "watch_url": "https://www.youtube.com/watch?v=RHCPwhPlY_s",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
       "https://www.youtube.com/watch?v=RHCPwhPlY_s": "预告／试听"
@@ -11172,12 +11172,12 @@
     "id": "archive-6a995859b2fef45fda",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] 투어스 체육대회 #1 I EP.28",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-05-27T20:59:56+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T17:02:34Z",
     "location": "https://www.youtube.com/watch?v=1FgUMY6yiQw",
-    "details": "TWS:CLUB：TWS运动会，第一部分，第28集",
+    "details": "TWS:CLUB 第 28 集，TWS 运动会第一集。官方 YouTube 和 Weverse 均可回看正片。",
     "source_url": "https://www.youtube.com/watch?v=1FgUMY6yiQw",
     "source_type": "official",
     "historical": true,
@@ -11185,26 +11185,32 @@
     "watch_url": "https://www.youtube.com/watch?v=1FgUMY6yiQw",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=1FgUMY6yiQw": "正片"
+      "https://www.youtube.com/watch?v=1FgUMY6yiQw": "正片",
+      "https://weverse.io/tws/media/4-199920549": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=1FgUMY6yiQw"
+      "https://www.youtube.com/watch?v=1FgUMY6yiQw",
+      "https://weverse.io/tws/media/4-199920549"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-04T17:02:34Z",
+    "time_review_status": "verified",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=1FgUMY6yiQw"
   },
   {
     "id": "archive-4097cd6d26bf8f0aa7",
     "title": "📺 TWS｜节目上线 · TWS 일본 데뷔 다큐멘터리 스타트! | 무조건 달리는 열정 비하인드 | TWS don’t STOP!",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-05-28T20:59:59+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T17:34:06Z",
     "location": "https://www.youtube.com/watch?v=8Db5Gd99X2w",
-    "details": "TWS日本出道纪录片开播！一往无前的热情幕后；《TWS don't STOP!》",
+    "details": "TWS 日本出道纪录片《TWS don’t STOP!》开篇，记录筹备与练习幕后；TWS 官方正片，不是预告或日本出道日期。",
     "source_url": "https://www.youtube.com/watch?v=8Db5Gd99X2w",
     "source_type": "official",
     "historical": true,
@@ -11212,7 +11218,7 @@
     "watch_url": "https://www.youtube.com/watch?v=8Db5Gd99X2w",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=8Db5Gd99X2w": "正片"
@@ -11220,18 +11226,22 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=8Db5Gd99X2w"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T17:34:06Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=8Db5Gd99X2w"
   },
   {
     "id": "archive-e140e1b3509044d4f1",
     "title": "📺 TWS｜节目上线 · 꺄르르 꺄르르🤭 마음따라 매점가요로 뛰어온 투어스🏃 잘 먹고 잘 놀다 갑니다〰 #인기가요끝나면매점가요 EP.7 #TWS | SUB",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-05-30T18:55:06+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T17:34:06Z",
     "location": "https://www.youtube.com/watch?v=pxAn4_ANqI0",
-    "details": "哈哈笑个不停！随心奔向小卖部的TWS，吃好玩好再回去；《人气歌谣结束后去小卖部》第7集",
+    "details": "SBSKPOP X INKIGAYO 自制网综《인기가요 끝나면 매점가요》EP.7，TWS 全员出演。5 月 30 日 18:55:06 KST 首映，白天先行直拍不算正片。",
     "source_url": "https://www.youtube.com/watch?v=pxAn4_ANqI0",
     "source_type": "official",
     "historical": true,
@@ -11239,26 +11249,32 @@
     "watch_url": "https://www.youtube.com/watch?v=pxAn4_ANqI0",
     "remind_at_start": true,
     "platform": "SBSKPOP X INKIGAYO · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=pxAn4_ANqI0": "正片"
+      "https://www.youtube.com/watch?v=pxAn4_ANqI0": "正片",
+      "https://www.youtube.com/shorts/VpV4_vlMKP8": "先行直拍（预告）"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=pxAn4_ANqI0"
+      "https://www.youtube.com/watch?v=pxAn4_ANqI0",
+      "https://www.youtube.com/shorts/VpV4_vlMKP8"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T17:34:06Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=pxAn4_ANqI0"
   },
   {
     "id": "archive-3a92dbf101a86b4dd0",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] 투어스 체육대회 #2 I EP.29",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-06-02T20:59:58+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T18:03:49Z",
     "location": "https://www.youtube.com/watch?v=KE5JuFg0fR0",
-    "details": "TWS:CLUB：TWS运动会，第二部分，第29集",
+    "details": "TWS:CLUB 第 29 集，TWS 运动会第二集。YouTube 原始时戳换算为韩国时间 6 月 2 日 20:59:58，不是常规周二的 6 月 3 日。",
     "source_url": "https://www.youtube.com/watch?v=KE5JuFg0fR0",
     "source_type": "official",
     "historical": true,
@@ -11266,7 +11282,7 @@
     "watch_url": "https://www.youtube.com/watch?v=KE5JuFg0fR0",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=KE5JuFg0fR0": "正片"
@@ -11274,18 +11290,22 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=KE5JuFg0fR0"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=KE5JuFg0fR0",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T18:03:49Z"
   },
   {
     "id": "archive-79696e1a64b85e5d0e",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Variety Show Game Challenge Project #1 I EP.30",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-06-10T21:00:00+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-04T18:33:18Z",
     "location": "https://www.youtube.com/watch?v=9r1MxUocWIg",
-    "details": "[TWS:CLUB] 综艺游戏逐一挑战计划 #1｜EP.30",
+    "details": "TWS:CLUB 第 30 集：综艺游戏闯关企划第一集。TWS 官方 YouTube 与 Weverse 正片；6 月 10 日 21:00 KST。",
     "source_url": "https://www.youtube.com/watch?v=9r1MxUocWIg",
     "source_type": "official",
     "historical": true,
@@ -11294,13 +11314,15 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=9r1MxUocWIg": "正片"
+      "https://www.youtube.com/watch?v=9r1MxUocWIg": "正片",
+      "https://weverse.io/tws/media/3-201161853": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=9r1MxUocWIg"
+      "https://www.youtube.com/watch?v=9r1MxUocWIg",
+      "https://weverse.io/tws/media/3-201161853"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
-    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-04T18:33:18Z",
+    "time_review_status": "verified",
     "concise_notes": true,
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
@@ -11328,21 +11350,22 @@
     "id": "archive-6803fb6b188b622837",
     "title": "📺 志薰｜节目上线 · Get Ready TWS:TUDIO l 'Face To Face - Ruel' l Covered by TWS JIHOON",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2025-06-14T19:59:56+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-04T19:01:03Z",
     "location": "https://www.youtube.com/watch?v=t3S0F5LdWRs",
-    "details": "志薫｜Get Ready TWS:TUDIO l 'Face To Face - Ruel' l Covered by TWS JIHOON",
+    "details": "志薰｜Ruel《Face To Face》翻唱准备特辑（Get Ready）；正片为次日单独发布。",
     "source_url": "https://www.youtube.com/watch?v=t3S0F5LdWRs",
     "source_type": "official",
     "historical": true,
     "end": "2025-06-14T20:14:34+09:00",
     "watch_url": "https://www.youtube.com/watch?v=t3S0F5LdWRs",
     "platform": "TWS · YouTube",
-    "archive_category": "网络节目",
+    "archive_category": "幕后花絮",
     "media_links": {
-      "https://www.youtube.com/watch?v=t3S0F5LdWRs": "正片"
+      "https://www.youtube.com/watch?v=t3S0F5LdWRs": "准备特辑正片",
+      "https://www.youtube.com/watch?v=YPmpeQg0SFo": "次日官方翻唱"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=t3S0F5LdWRs"
@@ -11371,12 +11394,12 @@
     "id": "archive-9401241557deabbb76",
     "title": "📺 志薰｜节目上线 · [TWS:TUDIO] 'Face To Face - Ruel' l Covered by TWS JIHOON",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2025-06-15T19:59:59+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-04T19:01:03Z",
     "location": "https://www.youtube.com/watch?v=YPmpeQg0SFo",
-    "details": "志薫｜[TWS:TUDIO] 'Face To Face - Ruel' l Covered by TWS JIHOON",
+    "details": "志薰｜TWS:TUDIO 正式翻唱 Ruel《Face To Face》。与 6 月 14 日的 Get Ready 准备特辑分开。",
     "source_url": "https://www.youtube.com/watch?v=YPmpeQg0SFo",
     "source_type": "official",
     "historical": true,
@@ -11385,7 +11408,8 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=YPmpeQg0SFo": "正片"
+      "https://www.youtube.com/watch?v=YPmpeQg0SFo": "官方翻唱正片",
+      "https://www.youtube.com/watch?v=t3S0F5LdWRs": "前一日准备特辑"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=YPmpeQg0SFo"
@@ -11462,12 +11486,12 @@
     "id": "archive-5ff3a0640e448b7f20",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Welcome To The Land of Fantasy #1 | EP.32",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-06-24T20:59:55+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-04T20:03:01Z",
     "location": "https://www.youtube.com/watch?v=6pN5Fl3YB0Q",
-    "details": "[TWS:CLUB] 欢迎来到梦幻乐园 #1｜EP.32",
+    "details": "[TWS:CLUB] 欢迎来到幻想国度 #1｜EP.32，团体网络节目正片；YouTube 官方上传时刻及 26 分 56 秒片长核对无误。",
     "source_url": "https://www.youtube.com/watch?v=6pN5Fl3YB0Q",
     "source_type": "official",
     "historical": true,
@@ -11476,10 +11500,12 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=6pN5Fl3YB0Q": "正片"
+      "https://www.youtube.com/watch?v=6pN5Fl3YB0Q": "YouTube 正片",
+      "https://weverse.io/tws/media/3-202593259": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=6pN5Fl3YB0Q"
+      "https://www.youtube.com/watch?v=6pN5Fl3YB0Q",
+      "https://weverse.io/tws/media/3-202593259"
     ],
     "time_reviewed_at": "2026-12-03T09:20:11Z",
     "time_review_status": "verified_official_publication_time",
@@ -11562,47 +11588,62 @@
     "id": "archive-bdcecc692d6111760f",
     "title": "🎬 TWS｜'はじめまして' Official MV",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
-    "start": "2025-06-29T23:58:07+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "start": "2025-06-30T00:00:00+09:00",
+    "updated_at": "2026-12-04T20:32:27Z",
     "location": "https://www.youtube.com/watch?v=l_XsIzsGK4M",
-    "details": "《Nice to see you again》 官方音乐录影带",
+    "details": "《はじめまして (Nice to See You Again)》官方 MV；日本/韩国当地 6 月 30 日 00:00 公开，区别于 YouTube 进场倒计时。",
     "source_url": "https://www.youtube.com/watch?v=l_XsIzsGK4M",
     "source_type": "official",
     "historical": true,
-    "end": "2025-06-30T00:01:12+09:00",
+    "end": "2025-06-30T00:03:04+09:00",
     "watch_url": "https://www.youtube.com/watch?v=l_XsIzsGK4M",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Tokyo",
     "archive_category": "回归物料",
     "media_links": {
       "https://www.youtube.com/watch?v=l_XsIzsGK4M": "正片"
     },
     "official_sources": [
+      "https://tws-official.jp/news/00e9b0dfe328",
       "https://www.youtube.com/watch?v=l_XsIzsGK4M"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://tws-official.jp/news/00e9b0dfe328",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T20:32:27Z",
+    "actual_duration_seconds": 184,
+    "duration_source_url": "https://www.youtube.com/watch?v=l_XsIzsGK4M",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-2564bcc5a6214acf39",
     "title": "📺 TWS｜TBS系「CDTV ライブ！ライブ！」",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-06-30T18:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T20:32:27Z",
     "location": "",
-    "details": "TBS系列频道《CDTV LIVE! LIVE!》音乐现场节目\n 节目主页 https://www.tbs.co.jp/cdtv_livelive/\n官方来源 https://tws-official.jp/schedule/518a4d4521af",
+    "details": "TBS《CDTV LIVE! LIVE!》直播，TWS 在 18:30 起的时段电视首演《はじめまして》；部分地区 19:00 才接入，未把时段开头当作精确登台分钟。",
     "source_url": "https://tws-official.jp/schedule/518a4d4521af",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/518a4d4521af"
+      "https://www.tbs.co.jp/cdtv_livelive/backnumber/20250630.html",
+      "https://tws-official.jp/news/7486aa79c449",
+      "https://tws-official.jp/schedule/518a4d4521af",
+      "https://www.youtube.com/watch?v=lhoWIXT75ig"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/7486aa79c449",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T20:32:27Z"
   },
   {
     "id": "archive-0e1ad8f63c42599ac5",
@@ -11629,12 +11670,12 @@
     "id": "archive-8dc194fe3f67e4336e",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] 환상의 나라에 온 걸 환영해 #2 | EP.33",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-01T20:59:52+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T21:02:24Z",
     "location": "https://www.youtube.com/watch?v=ffWiX1HGMfM",
-    "details": "TWS:CLUB：欢迎来到幻想乐园，第二部分，第33集",
+    "details": "[TWS:CLUB] 欢迎来到幻想国度 #2｜EP.33。实际正片时长 32 分 30 秒；保留原官方上线时刻。",
     "source_url": "https://www.youtube.com/watch?v=ffWiX1HGMfM",
     "source_type": "official",
     "historical": true,
@@ -11645,10 +11686,12 @@
     "original_timezone": "UTC-07:00",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=ffWiX1HGMfM": "正片"
+      "https://www.youtube.com/watch?v=ffWiX1HGMfM": "YouTube 正片",
+      "https://weverse.io/tws/media/1-161259356": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=ffWiX1HGMfM"
+      "https://www.youtube.com/watch?v=ffWiX1HGMfM",
+      "https://weverse.io/tws/media/1-161259356"
     ],
     "concise_notes": true
   },
@@ -11656,21 +11699,27 @@
     "id": "archive-0540328f87e848607f",
     "title": "📺 TWS｜日本テレビ系「DayDay.」",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-03T09:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T21:02:24Z",
     "location": "",
-    "details": "日本电视台系列频道《DayDay.》晨间节目\n 节目主页 https://ntv.co.jp/dayday/\n官方来源 https://tws-official.jp/schedule/648de745a041",
+    "details": "日本电视台《DayDay.》生放送；唱片公司确认 09:00–11:10 JST。媒体列《はじめまして》在约 10:25 开始的 Dotti Dotti 栏目，非实际登台分钟。",
     "source_url": "https://tws-official.jp/schedule/648de745a041",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/648de745a041"
+      "https://tws-official.jp/schedule/648de745a041",
+      "https://www.universal-music.co.jp/tws/news/2025-06-30/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": "2025-07-03T11:10:00+09:00",
+    "time_source_type": "official",
+    "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-06-30/",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T21:02:24Z"
   },
   {
     "id": "archive-db39295b7bcd008c4c",
@@ -11703,37 +11752,42 @@
     "id": "archive-f3604a7831f05194d8",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] TWS의 청량한 초대 #1 | EP.34",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-08T20:59:59+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T21:33:18Z",
     "location": "https://www.youtube.com/watch?v=tEEtX1AeTEY",
-    "details": "TWS:CLUB：TWS的清爽邀请，第一部分，第34集",
+    "details": "[TWS:CLUB] TWS 的清凉邀请 #1｜EP.34 正片。核对 YouTube 播放器片长 32 分 22 秒及 Weverse 正片。",
     "source_url": "https://www.youtube.com/watch?v=tEEtX1AeTEY",
     "source_type": "official",
     "historical": true,
-    "end": "2025-07-08T21:32:22+09:00",
+    "end": "2025-07-08T21:32:21+09:00",
     "watch_url": "https://www.youtube.com/watch?v=tEEtX1AeTEY",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
     "original_timezone": "UTC-07:00",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=tEEtX1AeTEY": "正片"
+      "https://www.youtube.com/watch?v=tEEtX1AeTEY": "YouTube 正片",
+      "https://weverse.io/tws/media/3-203653558": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=tEEtX1AeTEY"
+      "https://www.youtube.com/watch?v=tEEtX1AeTEY",
+      "https://weverse.io/tws/media/3-203653558"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "actual_duration_seconds": 1942,
+    "duration_source_url": "https://www.youtube.com/watch?v=tEEtX1AeTEY",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-dd6d14c8e2f7fa3ca0",
     "title": "📺 TWS｜节目上线 · 첫 일본어 곡 녹음🎤 | 디테일에 진심인 칼군무 안무 연습 | TWS don’t STOP!",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-12T20:59:59+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T22:03:10Z",
     "location": "https://www.youtube.com/watch?v=yFyIyGHZTzA",
     "details": "首次录制日语歌曲；认真打磨细节的整齐舞蹈练习；《TWS don't STOP!》",
     "source_url": "https://www.youtube.com/watch?v=yFyIyGHZTzA",
@@ -11743,26 +11797,37 @@
     "watch_url": "https://www.youtube.com/watch?v=yFyIyGHZTzA",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=yFyIyGHZTzA": "正片"
+      "https://www.youtube.com/watch?v=yFyIyGHZTzA": "YouTube 正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=yFyIyGHZTzA"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=yFyIyGHZTzA",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T22:03:10Z",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-07-12T04:59:59-07:00"
+    },
+    "actual_duration_seconds": 1173,
+    "duration_source_url": "https://www.youtube.com/watch?v=yFyIyGHZTzA",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-2d9547bedcb6bc5f92",
     "title": "📻 TWS｜NHK-FM ラジオ「古家正亨のPOP★A」",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-13T22:40:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "NHK-FM电台《古家正亨的POP★A》\n 节目主页 https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/\n官方来源 https://tws-official.jp/schedule/faf2eb78b470",
+    "updated_at": "2026-12-04T22:03:10Z",
+    "location": "https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/",
+    "details": "TWS 出演 NHK-FM《古家正亨のPOP★A》，日本时间 22:40–23:30。链接为节目主页，旧回听不保证可用。",
     "source_url": "https://tws-official.jp/schedule/faf2eb78b470",
     "source_type": "official",
     "historical": true,
@@ -11770,47 +11835,66 @@
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电台",
     "official_sources": [
-      "https://tws-official.jp/schedule/faf2eb78b470"
+      "https://tws-official.jp/news/af39a1faaa66",
+      "https://tws-official.jp/schedule/faf2eb78b470",
+      "https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/af39a1faaa66",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T22:03:10Z"
   },
   {
     "id": "archive-b76ee1cc4eb7d90129",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] TWS의 청량한 초대 #2 | EP.35",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-15T20:59:56+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T22:03:10Z",
     "location": "https://www.youtube.com/watch?v=GFBsdw8PPpc",
     "details": "TWS:CLUB：TWS的清爽邀请，第二部分，第35集",
     "source_url": "https://www.youtube.com/watch?v=GFBsdw8PPpc",
     "source_type": "official",
     "historical": true,
-    "end": "2025-07-15T21:32:59+09:00",
+    "end": "2025-07-15T21:32:58+09:00",
     "watch_url": "https://www.youtube.com/watch?v=GFBsdw8PPpc",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=GFBsdw8PPpc": "正片"
+      "https://www.youtube.com/watch?v=GFBsdw8PPpc": "YouTube 正片",
+      "https://weverse.io/tws/media/1-161752309": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=GFBsdw8PPpc"
+      "https://www.youtube.com/watch?v=GFBsdw8PPpc",
+      "https://weverse.io/tws/media/1-161752309"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=GFBsdw8PPpc",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T22:03:10Z",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-07-15T04:59:56-07:00"
+    },
+    "actual_duration_seconds": 1982,
+    "duration_source_url": "https://www.youtube.com/watch?v=GFBsdw8PPpc",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-556deac5b3f3a88a57",
     "title": "🛍️ TWS｜SHIBUYA109 夏季联名活动",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "start": "2025-07-18",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "东京涩谷 SHIBUYA109／大阪阿倍野 SHIBUYA109",
-    "details": "商场展示联名视觉及成员留言视频。日本当地日期。\n官方来源 https://tws-official.jp/schedule/5eac6128b99f",
+    "updated_at": "2026-12-04T22:33:51Z",
+    "location": "东京涩谷 SHIBUYA109 B1 DISP!!!／大阪阿倍野 SHIBUYA109 DISP!!!",
+    "details": "7/18–31 JST，快闪店每日 10:00–21:00，部分时段需预约。馆内播放成员留言与歌曲，没有官方成员到场公告。",
     "source_url": "https://tws-official.jp/schedule/5eac6128b99f",
     "source_type": "official",
     "historical": true,
@@ -11818,34 +11902,41 @@
     "end": "2025-08-01",
     "archive_category": "品牌",
     "official_sources": [
+      "https://tws-official.jp/news/0a3cdd957e50",
       "https://tws-official.jp/schedule/5eac6128b99f"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/0a3cdd957e50",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T22:33:51Z",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
   },
   {
     "id": "archive-d493f7087fbe745689",
-    "title": "📺 TWS｜节目上线 · A Thousand Years🤍",
+    "title": "🎤 英宰｜翻唱《A Thousand Years》",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-07-19T21:00:05+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-04T22:33:51Z",
     "location": "https://www.youtube.com/watch?v=zB5BykHn5wY",
-    "details": "英宰｜A Thousand Years🤍",
+    "details": "英宰｜翻唱 Christina Perri 的《A Thousand Years》，为官方公开正片。",
     "source_url": "https://www.youtube.com/watch?v=zB5BykHn5wY",
     "source_type": "official",
     "historical": true,
     "end": "2025-07-19T21:02:14+09:00",
     "watch_url": "https://www.youtube.com/watch?v=zB5BykHn5wY",
     "platform": "TWS · YouTube",
-    "archive_category": "网络节目",
+    "archive_category": "翻唱",
     "media_links": {
       "https://www.youtube.com/watch?v=zB5BykHn5wY": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=zB5BykHn5wY"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
-    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-04T22:33:51Z",
+    "time_review_status": "verified",
     "concise_notes": true,
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
@@ -11853,8 +11944,7 @@
     "time_source_url": "https://www.youtube.com/watch?v=zB5BykHn5wY",
     "time_source_reference": {
       "field": "microformat.playerMicroformatRenderer.publishDate",
-      "value": "2025-07-19T05:00:05-07:00",
-      "meaning": "official digital video publication, not a live performance start"
+      "value": "2025-07-19T05:00:05-07:00"
     },
     "actual_duration_seconds": 129,
     "duration_source_url": "https://www.youtube.com/watch?v=zB5BykHn5wY",
@@ -11868,12 +11958,12 @@
     "id": "archive-fd585004d2e995d41d",
     "title": "📖 TWS｜『韓流ぴあ』9月号",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "start": "2025-07-22",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T23:02:42Z",
     "location": "",
-    "details": "《韩流PIA》9月号\n官方来源 https://tws-official.jp/schedule/16d64f6d518a",
+    "details": "TWS 封面、最新拍摄及采访；7/22 日本发行，出版社为ぴあ。",
     "source_url": "https://tws-official.jp/schedule/16d64f6d518a",
     "source_type": "official",
     "historical": true,
@@ -11882,47 +11972,65 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
+      "https://tws-official.jp/news/8b62a6792c35",
       "https://tws-official.jp/schedule/16d64f6d518a"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/8b62a6792c35",
+    "time_review_status": "verified_date_only",
+    "time_reviewed_at": "2026-12-04T23:02:42Z"
   },
   {
     "id": "archive-b7d0a73a9d703776dc",
-    "title": "📺 TWS｜节目上线 · [TWS:CLUB] 시간여행자 #1 | EP.36",
+    "title": "📺 TWS｜TWS:CLUB EP.36《时间旅行者》#1",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-22T20:59:46+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T23:02:42Z",
     "location": "https://www.youtube.com/watch?v=9a17WHn5EtQ",
-    "details": "TWS:CLUB：时间旅行者，第一部分，第36集",
+    "details": "TWS:CLUB 时间旅行者第一集官方正片。",
     "source_url": "https://www.youtube.com/watch?v=9a17WHn5EtQ",
     "source_type": "official",
     "historical": true,
-    "end": "2025-07-22T21:31:58+09:00",
+    "end": "2025-07-22T21:31:57+09:00",
     "watch_url": "https://www.youtube.com/watch?v=9a17WHn5EtQ",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=9a17WHn5EtQ": "正片"
+      "https://www.youtube.com/watch?v=9a17WHn5EtQ": "YouTube 正片",
+      "https://weverse.io/tws/media/4-204712629": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=9a17WHn5EtQ"
+      "https://www.youtube.com/watch?v=9a17WHn5EtQ",
+      "https://weverse.io/tws/media/4-204712629"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=9a17WHn5EtQ",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T23:02:42Z",
+    "actual_duration_seconds": 1931,
+    "duration_source_url": "https://www.youtube.com/watch?v=9a17WHn5EtQ",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-07-22T04:59:46-07:00"
+    }
   },
   {
     "id": "archive-e39d3b9a54d2f68ea0",
     "title": "📖 TWS｜『ViVi』9月号増刊",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-07-23",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-04T23:02:42Z",
     "location": "",
-    "details": "日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/bb127feee176",
+    "details": "TWS 登上讲谈社《ViVi》9 月号增刊封面，参与韩国指南企划；7/23 日本发行。",
     "source_url": "https://tws-official.jp/schedule/bb127feee176",
     "source_type": "official",
     "historical": true,
@@ -11931,8 +12039,16 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/bb127feee176"
-    ]
+      "https://tws-official.jp/news/230671cd32b9",
+      "https://tws-official.jp/schedule/bb127feee176",
+      "https://www.vivi.tv/post450476/",
+      "https://tws-official.jp/news/2e3e2056cc46?CateID=20"
+    ],
+    "concise_notes": true,
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/230671cd32b9",
+    "time_review_status": "verified_date_only",
+    "time_reviewed_at": "2026-12-04T23:02:42Z"
   },
   {
     "id": "archive-01b3051311dcec81b3",
@@ -11979,14 +12095,14 @@
   },
   {
     "id": "archive-64e57ab4ce9d1988a2",
-    "title": "📺 TWS｜节目上线 · [TWS:CLUB] 시간여행자 #2 | EP.37",
+    "title": "📺 TWS｜TWS:CLUB EP.37《时间旅行者》#2",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-29T20:59:57+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-04T23:31:18Z",
     "location": "https://www.youtube.com/watch?v=Bof06iLUQCQ",
-    "details": "TWS:CLUB：时间旅行者，第二部分，第37集",
+    "details": "TWS:CLUB 时间旅行者第二集官方正片。",
     "source_url": "https://www.youtube.com/watch?v=Bof06iLUQCQ",
     "source_type": "official",
     "historical": true,
@@ -11994,26 +12110,39 @@
     "watch_url": "https://www.youtube.com/watch?v=Bof06iLUQCQ",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=Bof06iLUQCQ": "正片"
+      "https://www.youtube.com/watch?v=Bof06iLUQCQ": "YouTube 正片",
+      "https://weverse.io/tws/media/0-162251536": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=Bof06iLUQCQ"
+      "https://www.youtube.com/watch?v=Bof06iLUQCQ",
+      "https://weverse.io/tws/media/0-162251536"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=Bof06iLUQCQ",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T23:31:18Z",
+    "actual_duration_seconds": 1768,
+    "duration_source_url": "https://www.youtube.com/watch?v=Bof06iLUQCQ",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-07-29T04:59:57-07:00"
+    }
   },
   {
     "id": "archive-fc266c1d06ff5ea145",
     "title": "🤝 TWS｜《はじめまして》全员 Premium 签售 · 大阪",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "start": "2025-07-31",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-04T23:31:18Z",
     "location": "",
-    "details": "《Nice to see you again》全员 特别 签售 · 大阪\n日本时间。限获参加资格者。\n官方来源 https://tws-official.jp/news/2324d2e19fda",
+    "details": "《はじめまして》大阪全员 Premium 签售，专用购买抽选；与普通序号特典同日同场馆但通道独立。开场、场馆仅通知中选者。",
     "source_url": "https://tws-official.jp/news/2324d2e19fda",
     "source_type": "official",
     "historical": true,
@@ -12021,23 +12150,26 @@
     "end": "2025-08-01",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/2324d2e19fda"
+      "https://tws-official.jp/news/2324d2e19fda",
+      "https://www.universal-music.co.jp/tws/news/2025-06-11/"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
+    "time_reviewed_at": "2026-12-04T23:31:18Z",
+    "time_review_status": "verified_date_only",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/2324d2e19fda"
   },
   {
     "id": "archive-c1dc7523aeced2ef7e",
     "title": "🤝 TWS｜《はじめまして》序列号特典 · 大阪",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "start": "2025-07-31",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-04T23:31:18Z",
     "location": "",
-    "details": "《Nice to see you again》序列号特典 · 大阪\n日本时间。可选全员谈话、欢送、个人签售或个人谈话。\n官方来源 https://tws-official.jp/news/cd741094197e",
+    "details": "大阪线下普通序号特典：全员谈话、全员欢送、成员个人签售及谈话。与 Premium 全员签售为独立项目；开场、场馆仅通知中选者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
     "source_type": "official",
     "historical": true,
@@ -12045,62 +12177,82 @@
     "end": "2025-08-01",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/cd741094197e"
+      "https://tws-official.jp/news/cd741094197e",
+      "https://www.universal-music.co.jp/tws/news/2025-05-30-2/",
+      "https://cdefgah.net/application/tws-jp1st"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
+    "time_reviewed_at": "2026-12-04T23:31:18Z",
+    "time_review_status": "verified_date_only",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/cd741094197e"
   },
   {
     "id": "archive-df9369ba085b0578b2",
     "title": "📺 TWS｜NHK Eテレ「ハングルッ！ナビ」",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-07-31T23:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "NHK教育频道《韩语导航》\n 节目主页 https://www.nhk.jp/p/ts/1MK99JX5R5/\n官方来源 https://tws-official.jp/schedule/7ba69b4172ba",
+    "updated_at": "2026-12-04T23:31:18Z",
+    "location": "https://www.nhk.jp/p/ts/1MK99JX5R5/",
+    "details": "TWS 担任 NHK Eテレ《韩语导航》8 月月度嘉宾；本场核为 7/31 23:00 JST。链接为节目主页，非正片。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/7ba69b4172ba"
+      "https://tws-official.jp/news/a488a02b7383",
+      "https://tws-official.jp/schedule/7ba69b4172ba",
+      "https://www.nhk.jp/p/ts/1MK99JX5R5/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/a488a02b7383",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T23:31:18Z"
   },
   {
     "id": "archive-fef1a507d16b98b107",
-    "title": "🎤 道勋｜蔚山夏季音乐节《音乐中心》现场 MC",
+    "title": "🎤 道勋｜蔚山夏季音乐节《音乐中心》现场主持",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2025-08-04T19:30:00+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
-    "location": "",
-    "details": "道勋｜蔚山夏季音乐节《音乐中心》现场 MC\n官方公告列明的活动开始时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/29029",
+    "updated_at": "2026-12-05T00:01:52Z",
+    "location": "韩国蔚山 · 蔚山综合运动场副竞技场",
+    "details": "道勋主持 8/4 19:30 KST 蔚山 Day 3 现场录制；东川体育馆西门是签到点，不是舞台。8/9 是另行电视播出。",
     "source_url": "https://weverse.io/tws/notice/29029",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "舞台",
     "official_sources": [
-      "https://weverse.io/tws/notice/29029"
-    ]
+      "https://weverse.io/tws/notice/29029",
+      "https://www.usmbc.co.kr/NewsArticle/809549",
+      "https://usmbc.co.kr/TVProgram/155/menu384/1/read/168742"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/29029",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T00:01:52Z",
+    "members": [
+      "DOHOON"
+    ],
+    "concise_notes": true
   },
   {
     "id": "archive-7d313aed514445d081",
-    "title": "📺 TWS｜节目上线 · [TWS:CLUB] Ghost Hunters #1 | EP.38",
+    "title": "📺 TWS｜TWS:CLUB EP.38《Ghost Hunters》#1",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-08-05T20:59:59+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T00:01:52Z",
     "location": "https://www.youtube.com/watch?v=0gshbirRh-w",
-    "details": "[TWS:CLUB] 幽灵猎人 #1｜EP.38",
+    "details": "TWS:CLUB Ghost Hunters 第一集官方正片。",
     "source_url": "https://www.youtube.com/watch?v=0gshbirRh-w",
     "source_type": "official",
     "historical": true,
@@ -12109,13 +12261,13 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=0gshbirRh-w": "正片"
+      "https://www.youtube.com/watch?v=0gshbirRh-w": "YouTube 正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=0gshbirRh-w"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
-    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-05T00:01:52Z",
+    "time_review_status": "verified",
     "concise_notes": true,
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
@@ -12123,8 +12275,7 @@
     "time_source_url": "https://www.youtube.com/watch?v=0gshbirRh-w",
     "time_source_reference": {
       "field": "microformat.playerMicroformatRenderer.publishDate",
-      "value": "2025-08-05T04:59:59-07:00",
-      "meaning": "official digital video publication, not a live performance start"
+      "value": "2025-08-05T04:59:59-07:00"
     },
     "actual_duration_seconds": 1788,
     "duration_source_url": "https://www.youtube.com/watch?v=0gshbirRh-w",
@@ -12143,12 +12294,12 @@
     "id": "archive-5919de20d5cac504ed",
     "title": "📖 TWS｜『FINEBOYS』9月号",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "start": "2025-08-07",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-05T00:01:52Z",
     "location": "",
-    "details": "日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/fe9d983a775e",
+    "details": "TWS 首次登上《FINEBOYS》，8/7 日本发行；不是该期封面。",
     "source_url": "https://tws-official.jp/schedule/fe9d983a775e",
     "source_type": "official",
     "historical": true,
@@ -12157,66 +12308,91 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/fe9d983a775e"
-    ]
+      "https://tws-official.jp/news/e73a36a99bf9",
+      "https://tws-official.jp/schedule/fe9d983a775e",
+      "https://fineboys-online.jp/watches/detail.php?id=5642"
+    ],
+    "time_source_type": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/e73a36a99bf9",
+    "time_review_status": "verified_date_only",
+    "time_reviewed_at": "2026-12-05T00:01:52Z"
   },
   {
     "id": "archive-33f95b50d633812118",
-    "title": "📺 TWS｜节目上线 · ‘はじめまして’ MV 촬영! | 푸른 들판과 찰떡인 상큼한 TWS🍀 | TWS don’t STOP!",
+    "title": "🎬 TWS｜《はじめまして》MV 拍摄幕后",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-08-07T21:00:04+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-05T00:01:52Z",
     "location": "https://www.youtube.com/watch?v=pWNtY-0bLfE",
-    "details": "《Nice to see you again》MV拍摄！和碧绿原野完美相配的清新TWS；《TWS don't STOP!》",
+    "details": "TWS don’t STOP! 官方拍摄幕后，非 MV 正片。",
     "source_url": "https://www.youtube.com/watch?v=pWNtY-0bLfE",
     "source_type": "official",
     "historical": true,
-    "end": "2025-08-07T21:22:10+09:00",
+    "end": "2025-08-07T21:22:09+09:00",
     "watch_url": "https://www.youtube.com/watch?v=pWNtY-0bLfE",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=pWNtY-0bLfE": "正片"
+      "https://www.youtube.com/watch?v=pWNtY-0bLfE": "YouTube 正片",
+      "https://weverse.io/tws/media/3-205736888": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=pWNtY-0bLfE"
+      "https://www.youtube.com/watch?v=pWNtY-0bLfE",
+      "https://weverse.io/tws/media/3-205736888"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=pWNtY-0bLfE",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T00:01:52Z",
+    "actual_duration_seconds": 1325,
+    "duration_source_url": "https://www.youtube.com/watch?v=pWNtY-0bLfE",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-08-07T05:00:04-07:00"
+    }
   },
   {
     "id": "archive-38f9d484f5fb36d600",
-    "title": "📺 TWS｜NHK Eテレ「ハングルッ！ナビ」",
+    "title": "📺 TWS｜NHK Eテレ《韩语导航》",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-07T23:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "NHK教育频道《韩语导航》\n 节目主页 https://www.nhk.jp/p/ts/1MK99JX5R5/\n官方来源 https://tws-official.jp/schedule/7ba69b4172ba",
+    "updated_at": "2026-12-05T00:01:52Z",
+    "location": "https://www.nhk.jp/p/ts/1MK99JX5R5/",
+    "details": "TWS 作为月度嘉宾；8/7 23:00 JST。链接是节目主页，并非正片。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/7ba69b4172ba"
+      "https://tws-official.jp/news/a488a02b7383",
+      "https://tws-official.jp/schedule/7ba69b4172ba",
+      "https://www.nhk.jp/p/ts/1MK99JX5R5/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/a488a02b7383",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T00:01:52Z"
   },
   {
     "id": "archive-f5d6feb11da76c48cf",
     "title": "🤝 TWS｜日本巡演神奈川场演后全员欢送会",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-08-09",
-    "updated_at": "2026-11-25T01:45:12Z",
-    "location": "K-Arena 横滨",
-    "details": "日本时间。限获参加资格者。\n官方来源 https://tws-official.jp/news/cd741094197e",
+    "updated_at": "2026-12-05T00:32:11Z",
+    "location": "日本横滨 · K-Arena Yokohama",
+    "details": "当日公演结束后举行的全员欢送会；仅限抽中资格者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
     "source_type": "official",
     "historical": true,
@@ -12224,42 +12400,51 @@
     "end": "2025-08-10",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/cd741094197e"
+      "https://tws-official.jp/news/cd741094197e",
+      "https://tws-official.jp/schedule/2f534dd5cb65"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true
   },
   {
     "id": "archive-1b74d2e3d780f438ef",
-    "title": "📺 TWS｜テレビ東京系「超⚡️超音波」",
+    "title": "📺 TWS｜东京电视台《超⚡超音波》",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-09T03:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T00:32:11Z",
     "location": "",
-    "details": "东京电视台系列频道《超⚡超音波》\n 节目主页 https://www.tv-tokyo.co.jp/choonpa/\n官方来源 https://tws-official.jp/schedule/01fbd48e874c",
-    "source_url": "https://tws-official.jp/schedule/01fbd48e874c",
+    "details": "全员出演。东京电视台 8 月 8 日 27:30–28:00 档实际为 8 月 9 日 03:30–04:00 JST；TVer 当日 12:00 起回看。",
+    "source_url": "https://www.tv-tokyo.co.jp/choonpa/lineup/202508/26979_202508082730.html",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
+      "https://www.tv-tokyo.co.jp/choonpa/lineup/202508/26979_202508082730.html",
+      "https://tws-official.jp/news/0fd35518a00f",
       "https://tws-official.jp/schedule/01fbd48e874c"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
+    "end": "2025-08-09T04:00:00+09:00",
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.tv-tokyo.co.jp/choonpa/lineup/202508/26979_202508082730.html",
+    "time_review_status": "verified"
   },
   {
     "id": "archive-52bb85d44ac26da4d3",
     "title": "🤝 TWS｜日本巡演神奈川场演后全员欢送会",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-08-10",
-    "updated_at": "2026-11-25T01:45:12Z",
-    "location": "K-Arena 横滨",
-    "details": "日本时间。限获参加资格者。\n官方来源 https://tws-official.jp/news/cd741094197e",
+    "updated_at": "2026-12-05T00:32:11Z",
+    "location": "日本横滨 · K-Arena Yokohama",
+    "details": "当日公演结束后举行的全员欢送会；仅限抽中资格者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
     "source_type": "official",
     "historical": true,
@@ -12267,9 +12452,10 @@
     "end": "2025-08-11",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/cd741094197e"
+      "https://tws-official.jp/news/cd741094197e",
+      "https://tws-official.jp/schedule/2f534dd5cb65"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true
   },
@@ -12277,12 +12463,12 @@
     "id": "archive-69ac104277a72f9925",
     "title": "🤝 TWS｜《はじめまして》全员 Premium 签售 · 东京",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "start": "2025-08-11",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-05T00:32:11Z",
     "location": "",
-    "details": "《Nice to see you again》全员 特别 签售 · 东京\n日本时间。限获参加资格者。\n官方来源 https://tws-official.jp/news/2324d2e19fda",
+    "details": "全员迷你谈话、依次签名和拍摄；与序列号特典同日同场地但为独立活动。公开公告仅确认东京，具体会场和时刻仅通知中选者。",
     "source_url": "https://tws-official.jp/news/2324d2e19fda",
     "source_type": "official",
     "historical": true,
@@ -12290,9 +12476,10 @@
     "end": "2025-08-12",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/2324d2e19fda"
+      "https://tws-official.jp/news/2324d2e19fda",
+      "https://www.universal-music.co.jp/tws/news/2025-06-11/"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
     "concise_notes": true
@@ -12301,12 +12488,12 @@
     "id": "archive-3ece41a1ae6233b338",
     "title": "🤝 TWS｜《はじめまして》序列号特典 · 东京",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "start": "2025-08-11",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-05T00:32:11Z",
     "location": "",
-    "details": "《Nice to see you again》序列号特典 · 东京\n日本时间。可选全员谈话、欢送、个人签售或个人谈话。\n官方来源 https://tws-official.jp/news/cd741094197e",
+    "details": "日本出道单曲抽选特典：全员谈话或欢送、个人签名或谈话。东京站具体会场和时刻仅通知中选者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
     "source_type": "official",
     "historical": true,
@@ -12314,9 +12501,10 @@
     "end": "2025-08-12",
     "archive_category": "日本歌迷活动",
     "official_sources": [
-      "https://tws-official.jp/news/cd741094197e"
+      "https://tws-official.jp/news/cd741094197e",
+      "https://www.universal-music.co.jp/tws/news/2025-05-30/"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
     "concise_notes": true
@@ -12325,10 +12513,10 @@
     "id": "archive-4b66e113adf2a06022",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Ghost Hunters #2 | EP.39",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-08-12T21:00:02+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T00:32:11Z",
     "location": "https://www.youtube.com/watch?v=sPyrCIXXvN8",
     "details": "[TWS:CLUB] 幽灵猎人 #2｜EP.39",
     "source_url": "https://www.youtube.com/watch?v=sPyrCIXXvN8",
@@ -12339,12 +12527,14 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=sPyrCIXXvN8": "正片"
+      "https://www.youtube.com/watch?v=sPyrCIXXvN8": "正片",
+      "https://weverse.io/tws/media/3-206402710?hl=ko": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=sPyrCIXXvN8"
+      "https://www.youtube.com/watch?v=sPyrCIXXvN8",
+      "https://weverse.io/tws/media/3-206402710?hl=ko"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
+    "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "verified_official_publication_time",
     "concise_notes": true,
     "end_estimated": false,
@@ -12371,14 +12561,14 @@
   },
   {
     "id": "archive-87b729bbedcd2265e5",
-    "title": "🤝 TWS｜《TRY WITH US》뮤직아트 线下签售",
+    "title": "🤝 TWS｜《TRY WITH US》Music Art 公开签售 · 华城",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-17T13:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "타임테라스 동탄 A블록 지하 2층 아트리움",
-    "details": "《TRY WITH US》Music Art 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/27272",
+    "updated_at": "2026-12-05T01:31:06Z",
+    "location": "韩国华城 · Time Terrace 东滩 A 区 B2 中庭（东滩中央路 220）",
+    "details": "公开线下签售，13:30 KST；限中选者签名。官方活动公告列出具体场馆。",
     "source_url": "https://weverse.io/tws/notice/27272",
     "source_type": "official",
     "historical": true,
@@ -12387,18 +12577,22 @@
     "official_sources": [
       "https://weverse.io/tws/notice/27272"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T01:31:06Z",
+    "time_source_url": "https://weverse.io/tws/notice/27272",
+    "time_source_type": "official",
+    "time_review_status": "verified"
   },
   {
     "id": "archive-35b1d6fa6e8990affd",
-    "title": "🤝 TWS｜《TRY WITH US》뮤직코리아 线下签售",
+    "title": "🤝 TWS｜《TRY WITH US》Music Korea 最终签售 · 大田",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-17T19:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 대전",
-    "details": "《TRY WITH US》Music Korea 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/27273",
+    "updated_at": "2026-12-05T01:31:06Z",
+    "location": "",
+    "details": "大田线下最终签售，19:00 KST；具体场馆仅通知中选者。与同日华城 Music Art 为两场。",
     "source_url": "https://weverse.io/tws/notice/27273",
     "source_type": "official",
     "historical": true,
@@ -12407,16 +12601,20 @@
     "official_sources": [
       "https://weverse.io/tws/notice/27273"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T01:31:06Z",
+    "time_source_url": "https://weverse.io/tws/notice/27273",
+    "time_source_type": "official",
+    "time_review_status": "verified"
   },
   {
     "id": "archive-59adb083283905c9b0",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Last Days of Summer Break #1 | EP.40",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-08-19T21:00:01+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T01:31:06Z",
     "location": "https://www.youtube.com/watch?v=7mxtPQPmz3U",
     "details": "[TWS:CLUB] 暑假的最后一天 #1｜EP.40",
     "source_url": "https://www.youtube.com/watch?v=7mxtPQPmz3U",
@@ -12427,12 +12625,14 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=7mxtPQPmz3U": "正片"
+      "https://www.youtube.com/watch?v=7mxtPQPmz3U": "正片",
+      "https://weverse.io/tws/media/3-206894083": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=7mxtPQPmz3U"
+      "https://www.youtube.com/watch?v=7mxtPQPmz3U",
+      "https://weverse.io/tws/media/3-206894083"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
+    "time_reviewed_at": "2026-12-05T01:31:06Z",
     "time_review_status": "verified_official_publication_time",
     "concise_notes": true,
     "end_estimated": false,
@@ -12459,82 +12659,109 @@
   },
   {
     "id": "archive-39822368d28657dda7",
-    "title": "📺 TWS｜NHK Eテレ「ハングルッ！ナビ」",
+    "title": "📺 TWS｜NHK Eテレ《韩语导航》",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-21T23:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "NHK教育频道《韩语导航》\n 节目主页 https://www.nhk.jp/p/ts/1MK99JX5R5/\n官方来源 https://tws-official.jp/schedule/7ba69b4172ba",
+    "updated_at": "2026-12-05T02:01:11Z",
+    "location": "https://www.nhk.jp/p/ts/1MK99JX5R5/",
+    "details": "TWS 作为 8 月月度嘉宾，8 月 21 日 23:00 JST 正播；链接为官方节目主页。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/7ba69b4172ba"
+      "https://tws-official.jp/schedule/7ba69b4172ba",
+      "https://tws-official.jp/news/a488a02b7383",
+      "https://www.nhk.jp/p/ts/1MK99JX5R5/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T02:01:11Z",
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
+    "time_review_status": "verified"
   },
   {
     "id": "archive-ab9d4fe26ba6849cbc",
-    "title": "📺 TWS｜节目上线 · [TWS:CLUB] 여름방학의 마지막 날 #2 | EP.41",
+    "title": "📺 TWS｜[TWS:CLUB] 暑假的最后一天 #2 · EP.41",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-26T21:00:02+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T02:01:11Z",
     "location": "https://www.youtube.com/watch?v=sU-d3Tha6fw",
     "details": "TWS:CLUB：暑假的最后一天，第二部分，第41集",
     "source_url": "https://www.youtube.com/watch?v=sU-d3Tha6fw",
     "source_type": "official",
     "historical": true,
-    "end": "2025-08-26T21:29:15+09:00",
+    "end": "2025-08-26T21:29:14+09:00",
     "watch_url": "https://www.youtube.com/watch?v=sU-d3Tha6fw",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=sU-d3Tha6fw": "正片"
+      "https://www.youtube.com/watch?v=sU-d3Tha6fw": "正片",
+      "https://weverse.io/tws/media/4-207470161": "Weverse 正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=sU-d3Tha6fw"
+      "https://www.youtube.com/watch?v=sU-d3Tha6fw",
+      "https://weverse.io/tws/media/4-207470161"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T02:01:11Z",
+    "end_estimated": false,
+    "time_review_status": "verified_official_publication_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=sU-d3Tha6fw",
+    "duration_source_url": "https://www.youtube.com/watch?v=sU-d3Tha6fw",
+    "actual_duration_seconds": 1752,
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2025-08-26T05:00:02-07:00",
+      "meaning": "official digital video publication, not a live performance start"
+    }
   },
   {
     "id": "archive-c9585b5e759ab0b635",
     "title": "📺 TWS｜NHK Eテレ「ハングルッ！ナビ」",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-28T23:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T02:30:31Z",
     "location": "",
-    "details": "NHK教育频道《韩语导航》\n 节目主页 https://www.nhk.jp/p/ts/1MK99JX5R5/\n官方来源 https://tws-official.jp/schedule/7ba69b4172ba",
+    "details": "TWS 为 NHK Eテレ《韩语导航》8 月嘉宾。日本时间 23:00 开播；节目主页：https://www.nhk.jp/p/ts/1MK99JX5R5/",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/7ba69b4172ba"
+      "https://tws-official.jp/schedule/7ba69b4172ba",
+      "https://tws-official.jp/news/a488a02b7383",
+      "https://www.nhk.jp/p/ts/1MK99JX5R5/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T02:30:31Z"
   },
   {
     "id": "archive-cf514d679ee8c2e659",
     "title": "📖 TWS｜『FINEBOYS＋plus OYASUMI』",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "start": "2025-08-29",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T02:30:31Z",
     "location": "",
-    "details": "日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/a3148ddf4d2b",
-    "source_url": "https://tws-official.jp/schedule/a3148ddf4d2b",
+    "details": "TWS 登上日之出出版《FINEBOYS＋plus OYASUMI》封底，内含「おやすみTWS」专题。",
+    "source_url": "https://hinode-publishing.jp/?newbook=fineboysplus-oyasumi",
     "source_type": "official",
     "historical": true,
     "time_tbd": false,
@@ -12542,20 +12769,26 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
+      "https://hinode-publishing.jp/?newbook=fineboysplus-oyasumi",
+      "https://tws-official.jp/news/f8cf4b9b4f00",
       "https://tws-official.jp/schedule/a3148ddf4d2b"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://hinode-publishing.jp/?newbook=fineboysplus-oyasumi",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T02:30:31Z"
   },
   {
     "id": "archive-9cac14edceedf8ac5c",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Wise Health Checkup #1 | EP.42",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-09-02T21:00:02+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T03:02:52Z",
     "location": "https://www.youtube.com/watch?v=hrw60xhTmAc",
-    "details": "[TWS:CLUB] 机智的健康体检 #1｜EP.42",
+    "details": "[TWS:CLUB] 机智的健康体检 #1｜EP.42。Weverse：https://weverse.io/tws/media/3-208372331",
     "source_url": "https://www.youtube.com/watch?v=hrw60xhTmAc",
     "source_type": "official",
     "historical": true,
@@ -12564,12 +12797,14 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=hrw60xhTmAc": "正片"
+      "https://www.youtube.com/watch?v=hrw60xhTmAc": "正片",
+      "https://weverse.io/tws/media/3-208372331": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=hrw60xhTmAc"
+      "https://www.youtube.com/watch?v=hrw60xhTmAc",
+      "https://weverse.io/tws/media/3-208372331"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
+    "time_reviewed_at": "2026-12-05T03:02:52Z",
     "time_review_status": "verified_official_publication_time",
     "concise_notes": true,
     "end_estimated": false,
@@ -12596,34 +12831,39 @@
   },
   {
     "id": "archive-08616688c2679fc6e9",
-    "title": "📺 TWS｜テレビ愛知「古家正亨の韓流クラス」",
+    "title": "📺 TWS｜古家正亨的韩流课堂",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-04T00:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T03:02:52Z",
     "location": "",
-    "details": "爱知电视台《古家正亨的韩流课堂》\n 节目主页 https://tv-aichi.co.jp/hanryuclass/\n官方来源 https://tws-official.jp/schedule/5dd4a5a71022",
+    "details": "TWS 出演爱知电视台《古家正亨的韩流课堂》。官方节目表记 9 月 3 日 24:00，即 9 月 4 日 00:00（日本时间）。节目主页：https://tv-aichi.co.jp/hanryuclass/",
     "source_url": "https://tws-official.jp/schedule/5dd4a5a71022",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/5dd4a5a71022"
+      "https://tws-official.jp/schedule/5dd4a5a71022",
+      "https://tv-aichi.co.jp/hanryuclass/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/5dd4a5a71022",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T03:02:52Z"
   },
   {
     "id": "archive-4c7c4a542e8006d817",
     "title": "📺 TWS｜节目上线 · 드디어 일본 데뷔🎉 | 42분들과 ‘はじめまして’🎶 | TWS don’t STOP!",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-05T21:00:02+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-05T03:02:52Z",
     "location": "https://www.youtube.com/watch?v=qpekQOnZ8_w",
-    "details": "终于在日本出道！与42们《Nice to see you again》；《TWS don't STOP!》",
+    "details": "日本出道活动幕后｜《TWS don’t STOP!》。Weverse：https://weverse.io/tws/media/1-163972616",
     "source_url": "https://www.youtube.com/watch?v=qpekQOnZ8_w",
     "source_type": "official",
     "historical": true,
@@ -12631,26 +12871,35 @@
     "watch_url": "https://www.youtube.com/watch?v=qpekQOnZ8_w",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=qpekQOnZ8_w": "正片"
+      "https://www.youtube.com/watch?v=qpekQOnZ8_w": "正片",
+      "https://weverse.io/tws/media/1-163972616": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=qpekQOnZ8_w"
+      "https://www.youtube.com/watch?v=qpekQOnZ8_w",
+      "https://weverse.io/tws/media/1-163972616"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=qpekQOnZ8_w",
+    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-05T03:02:52Z",
+    "actual_duration_seconds": 1044,
+    "duration_source_url": "https://www.youtube.com/watch?v=qpekQOnZ8_w",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-3ea8c4c5964da8092f",
     "title": "📖 申惟｜『FINEBOYS』10月号",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-09-09",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T03:31:09Z",
     "location": "",
-    "details": "申惟｜日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/54faecee064d",
+    "details": "申惟｜日本《FINEBOYS》10 月号。TWS 连载「TWSときどき就活生」自本期开始。",
     "source_url": "https://tws-official.jp/schedule/54faecee064d",
     "source_type": "official",
     "historical": true,
@@ -12659,19 +12908,26 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/54faecee064d"
-    ]
+      "https://tws-official.jp/schedule/54faecee064d",
+      "https://tws-official.jp/news/ead8a3ae3433",
+      "https://hinode-publishing.jp/?newmag=fineboys-2025%E5%B9%B410%E6%9C%88%E5%8F%B7"
+    ],
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T03:31:09Z",
+    "time_review_status": "verified",
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/54faecee064d"
   },
   {
     "id": "archive-fcb960b60e0367d88a",
     "title": "📺 TWS｜节目上线 · [TWS:CLUB] Wise Health Checkup #2 | EP.43",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-09-09T21:00:03+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T03:31:09Z",
     "location": "https://www.youtube.com/watch?v=2t5nLkTj0HM",
-    "details": "[TWS:CLUB] 机智的健康体检 #2｜EP.43",
+    "details": "[TWS:CLUB] 机智的健康体检 #2｜EP.43。Weverse：https://weverse.io/tws/media/3-208985681",
     "source_url": "https://www.youtube.com/watch?v=2t5nLkTj0HM",
     "source_type": "official",
     "historical": true,
@@ -12680,12 +12936,14 @@
     "platform": "TWS · YouTube",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=2t5nLkTj0HM": "正片"
+      "https://www.youtube.com/watch?v=2t5nLkTj0HM": "正片",
+      "https://weverse.io/tws/media/3-208985681": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=2t5nLkTj0HM"
+      "https://www.youtube.com/watch?v=2t5nLkTj0HM",
+      "https://weverse.io/tws/media/3-208985681"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
+    "time_reviewed_at": "2026-12-05T03:31:09Z",
     "time_review_status": "verified_official_publication_time",
     "concise_notes": true,
     "end_estimated": false,
@@ -12712,14 +12970,14 @@
   },
   {
     "id": "archive-2011b02efff29133d2",
-    "title": "📖 TWS｜『anan』2463号",
+    "title": "📖 TWS｜《anan》第 2463 号 · 封底",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "start": "2025-09-17",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-05T04:03:21Z",
     "location": "",
-    "details": "日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/35de9e8ef7a7",
+    "details": "TWS 登上《anan》第 2463 号封底，内有团体专题。以日本发行日期记录。",
     "source_url": "https://tws-official.jp/schedule/35de9e8ef7a7",
     "source_type": "official",
     "historical": true,
@@ -12728,123 +12986,160 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/35de9e8ef7a7"
-    ]
+      "https://tws-official.jp/schedule/35de9e8ef7a7",
+      "https://magazineworld.jp/anan/anan-2463/",
+      "https://magazineworld.jp/newsletter/anan-mail-no-2463/"
+    ],
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/35de9e8ef7a7",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T04:03:21Z"
   },
   {
     "id": "archive-a5ec9953bdcb9709a8",
     "title": "🛍️ TWS｜品牌视频上线 · WEGO 2025 AUTUMN & WINTER with TWS",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-17T10:00:11+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T04:03:21Z",
     "location": "https://www.youtube.com/watch?v=6E9BSUXyntY",
-    "details": "官方视频上线时间（韩国时间），WEGO OFFICIAL。 正片。",
+    "details": "TWS 担任 WEGO 2025 秋冬形象模特；品牌正式宣传视频。线上先售、补单和后续门店活动按各自日期记录。",
     "source_url": "https://www.youtube.com/watch?v=6E9BSUXyntY",
     "source_type": "official",
     "historical": true,
     "end": "2025-09-17T10:00:57+09:00",
     "watch_url": "https://www.youtube.com/watch?v=6E9BSUXyntY",
     "platform": "WEGO OFFICIAL · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Tokyo",
     "archive_category": "品牌视频",
     "media_links": {
       "https://www.youtube.com/watch?v=6E9BSUXyntY": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=6E9BSUXyntY"
+      "https://www.youtube.com/watch?v=6E9BSUXyntY",
+      "https://wego.jp/blogs/news/tws_original2025",
+      "https://www.onward-hd.co.jp/release/2025/20250917_1.html",
+      "https://tws-official.jp/news/3c971b570c4a"
     ],
     "concise_notes": true
   },
   {
     "id": "archive-abf4add85c9a33a59e",
-    "title": "🎬 TWS｜'Head Shoulders Knees Toes' Official Teaser",
+    "title": "🎬 TWS｜《Head Shoulders Knees Toes》MV 预告",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-22T00:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T05:01:23Z",
     "location": "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "HYBE LABELS 正式 MV 预告，时长 19 秒。韩国时间 9 月 22 日 00:00:01（北京时间 9 月 21 日 23:00:01）发布，正片另列。",
     "source_url": "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
     "source_type": "official",
     "historical": true,
     "end": "2025-09-22T00:00:20+09:00",
     "watch_url": "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方视频预告",
     "media_links": {
-      "https://www.youtube.com/watch?v=zvlaUeJ_qFw": "预告／试听"
+      "https://www.youtube.com/watch?v=zvlaUeJ_qFw": "预告",
+      "https://weverse.io/tws/media/3-210062938": "预告"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=zvlaUeJ_qFw"
+      "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
+      "https://weverse.io/tws/media/3-210062938"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T04:32:13Z",
+    "actual_duration_seconds": 19,
+    "duration_source_url": "https://www.youtube.com/watch?v=zvlaUeJ_qFw",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-d192ee56e4b9fc0bc8",
-    "title": "🎬 TWS｜'Head Shoulders Knees Toes' Official MV",
+    "title": "🎬 TWS｜《Head Shoulders Knees Toes》正式 MV",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-22T17:58:06+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T05:01:23Z",
     "location": "https://www.youtube.com/watch?v=4eAF2boGKaA",
-    "details": "YouTube 官方视频上线。 正片。",
+    "details": "HYBE LABELS 正式 MV。YouTube 官方时间戳为韩国时间 17:58:06；另有韩国时间 18:00 的先行曲音源发行。",
     "source_url": "https://www.youtube.com/watch?v=4eAF2boGKaA",
     "source_type": "official",
     "historical": true,
-    "end": "2025-09-22T18:01:35+09:00",
+    "end": "2025-09-22T18:01:34+09:00",
     "watch_url": "https://www.youtube.com/watch?v=4eAF2boGKaA",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方视频",
     "media_links": {
       "https://www.youtube.com/watch?v=4eAF2boGKaA": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=4eAF2boGKaA"
+      "https://www.youtube.com/watch?v=4eAF2boGKaA",
+      "https://tws-official.jp/news/4397027f80ef"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=4eAF2boGKaA",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T05:01:23Z",
+    "end_estimated": false,
+    "actual_duration_seconds": 208,
+    "duration_source_url": "https://www.youtube.com/watch?v=4eAF2boGKaA",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-be147ebbf677a975b7",
-    "title": "📺 TWS｜节目上线 · 'Head Shoulders Knees Toes' (4K) | STUDIO CHOOM ORIGINAL",
+    "title": "🎤 TWS｜STUDIO CHOOM《Head Shoulders Knees Toes》舞台正片",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-24T22:01:59+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T05:01:23Z",
     "location": "https://www.youtube.com/watch?v=rOtYgXU0yZE",
-    "details": "官方视频上线时间（韩国时间），STUDIO CHOOM [스튜디오 춤]。 正片。",
+    "details": "STUDIO CHOOM ORIGINAL 官方 4K 表演正片，非预告。",
     "source_url": "https://www.youtube.com/watch?v=rOtYgXU0yZE",
     "source_type": "official",
     "historical": true,
     "end": "2025-09-24T22:05:27+09:00",
     "watch_url": "https://www.youtube.com/watch?v=rOtYgXU0yZE",
     "platform": "STUDIO CHOOM [스튜디오 춤] · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "舞台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=rOtYgXU0yZE": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=rOtYgXU0yZE"
+      "https://www.youtube.com/watch?v=rOtYgXU0yZE",
+      "https://www.youtube.com/watch?v=wPrionkwicM"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=rOtYgXU0yZE",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T05:01:23Z",
+    "end_estimated": false,
+    "actual_duration_seconds": 208,
+    "duration_source_url": "https://www.youtube.com/watch?v=rOtYgXU0yZE",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-252eb4dffddde4faf6",
     "title": "📷 TWS｜《play hard》回归日程海报",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-26T00:00:03+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1971228211481805216",
-    "details": "官方图文原帖。",
+    "details": "官方宣传日程原帖：韩国时间 9 月 26 日 00:00:03，即北京时间 9 月 25 日 23:00:03。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1971228211481805216",
     "source_type": "official",
     "historical": true,
@@ -12855,20 +13150,29 @@
       "https://x.com/TWS_PLEDIS/status/1971228211481805216": "图文原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1971228211481805216"
+      "https://x.com/TWS_PLEDIS/status/1971228211481805216",
+      "https://weverse.io/tws/notice/30310"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1971228211481805216",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-c5dd2632b8932c382b",
-    "title": "📺 TWS｜节目上线 · 일본 투어 마지막 공연! | 42와 보낸 여름의 한 페이지🌻💙 | TWS don’t STOP!",
+    "title": "📺 TWS｜《TWS don’t STOP!》日本巡演末场幕后",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-29T21:00:02+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://www.youtube.com/watch?v=8gwYpqv25hU",
-    "details": "日本巡演最后一场！与42一起写下的夏日一页；《TWS don't STOP!》",
+    "details": "全员日本巡演末场幕后视频，不是演出当日。",
     "source_url": "https://www.youtube.com/watch?v=8gwYpqv25hU",
     "source_type": "official",
     "historical": true,
@@ -12876,26 +13180,37 @@
     "watch_url": "https://www.youtube.com/watch?v=8gwYpqv25hU",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "巡演幕后",
     "media_links": {
       "https://www.youtube.com/watch?v=8gwYpqv25hU": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=8gwYpqv25hU"
+      "https://www.youtube.com/watch?v=8gwYpqv25hU",
+      "https://weverse.io/tws/media/3-210703007?hl=ko"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=8gwYpqv25hU",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 1239,
+    "duration_source_url": "https://www.youtube.com/watch?v=8gwYpqv25hU",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-81875c2e4380b3e948",
     "title": "📷 申惟｜《play hard》概念照 play mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-29T22:00:03+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1972647563808612620",
-    "details": "申惟｜《play hard》概念照 play mode",
+    "details": "申惟｜官方概念照 play mode。同组两条原帖合为一条日历记录。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1972647563808612620",
     "source_type": "official",
     "historical": true,
@@ -12903,23 +13218,35 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1972647563808612620": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1972647563808612620": "官方原帖",
+      "https://weverse.io/tws/media/2-164991823": "Weverse 官方整组相册",
+      "https://x.com/TWS_PLEDIS/status/1972647558280610027": "同组第二条官方原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1972647563808612620"
+      "https://x.com/TWS_PLEDIS/status/1972647563808612620",
+      "https://weverse.io/tws/media/2-164991823",
+      "https://x.com/TWS_PLEDIS/status/1972647558280610027"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1972647563808612620",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-51887036f066e7ff02",
     "title": "📷 道勋｜《play hard》概念照 play mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-29T22:00:56+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1972647785465061390",
-    "details": "道勋｜《play hard》概念照 play mode",
+    "details": "道勋｜官方概念照 play mode。同组两条原帖合为一条日历记录。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1972647785465061390",
     "source_type": "official",
     "historical": true,
@@ -12927,23 +13254,35 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1972647785465061390": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1972647785465061390": "官方原帖",
+      "https://weverse.io/tws/media/2-164991823": "Weverse 官方整组相册",
+      "https://x.com/TWS_PLEDIS/status/1972647779735675114": "同组第二条官方原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1972647785465061390"
+      "https://x.com/TWS_PLEDIS/status/1972647785465061390",
+      "https://weverse.io/tws/media/2-164991823",
+      "https://x.com/TWS_PLEDIS/status/1972647779735675114"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1972647785465061390",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-f726eaa1903ac80ef5",
     "title": "📷 TWS｜《play hard》概念照 play mode",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-09-29T22:01:39+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1972647966390497489",
-    "details": "官方图文原帖。",
+    "details": "TWS｜官方概念照 play mode。同组两条原帖合为一条日历记录。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1972647966390497489",
     "source_type": "official",
     "historical": true,
@@ -12951,23 +13290,35 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1972647966390497489": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1972647966390497489": "官方原帖",
+      "https://weverse.io/tws/media/2-164991823": "Weverse 官方整组相册",
+      "https://x.com/TWS_PLEDIS/status/1972647972610715684": "同组第二条官方原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1972647966390497489"
+      "https://x.com/TWS_PLEDIS/status/1972647966390497489",
+      "https://weverse.io/tws/media/2-164991823",
+      "https://x.com/TWS_PLEDIS/status/1972647972610715684"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1972647966390497489",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-e0201fdcbfa57154c8",
     "title": "📷 英宰｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:00:02+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973009946309713962",
-    "details": "英宰｜《play hard》概念照 COMPACT Ver.",
+    "details": "英宰｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973009946309713962",
     "source_type": "official",
     "historical": true,
@@ -12975,23 +13326,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973009946309713962": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973009946309713962": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973009946309713962"
+      "https://x.com/TWS_PLEDIS/status/1973009946309713962",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973009946309713962",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-e62ce44999c9d886cc",
     "title": "📷 志薰｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:00:14+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973009998117794122",
-    "details": "志薰｜《play hard》概念照 COMPACT Ver.",
+    "details": "志薰｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973009998117794122",
     "source_type": "official",
     "historical": true,
@@ -12999,23 +13360,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973009998117794122": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973009998117794122": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973009998117794122"
+      "https://x.com/TWS_PLEDIS/status/1973009998117794122",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973009998117794122",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-967b78fe6ed6457804",
     "title": "📷 韩振｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:00:26+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973010047975477337",
-    "details": "韩振｜《play hard》概念照 COMPACT Ver.",
+    "details": "韩振｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973010047975477337",
     "source_type": "official",
     "historical": true,
@@ -13023,23 +13394,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973010047975477337": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973010047975477337": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973010047975477337"
+      "https://x.com/TWS_PLEDIS/status/1973010047975477337",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973010047975477337",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-0681caa32329f70d05",
     "title": "📷 炅潣｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:00:43+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973010116959141910",
-    "details": "炅潣｜《play hard》概念照 COMPACT Ver.",
+    "details": "炅潣｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973010116959141910",
     "source_type": "official",
     "historical": true,
@@ -13047,23 +13428,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973010116959141910": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973010116959141910": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973010116959141910"
+      "https://x.com/TWS_PLEDIS/status/1973010116959141910",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973010116959141910",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-02a15ceab089b83d6b",
     "title": "📷 道勋｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:01:05+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973010211431747998",
-    "details": "道勋｜《play hard》概念照 COMPACT Ver.",
+    "details": "道勋｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973010211431747998",
     "source_type": "official",
     "historical": true,
@@ -13071,23 +13462,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973010211431747998": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973010211431747998": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973010211431747998"
+      "https://x.com/TWS_PLEDIS/status/1973010211431747998",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973010211431747998",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-34adb497e4376260fd",
     "title": "📷 申惟｜《play hard》概念照 COMPACT Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-30T22:01:33+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973010329107083615",
-    "details": "申惟｜《play hard》概念照 COMPACT Ver.",
+    "details": "申惟｜官方概念照 COMPACT Ver.。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973010329107083615",
     "source_type": "official",
     "historical": true,
@@ -13095,38 +13496,48 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973010329107083615": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973010329107083615": "官方原帖",
+      "https://weverse.io/tws/media/2-165016150": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973010329107083615"
+      "https://x.com/TWS_PLEDIS/status/1973010329107083615",
+      "https://weverse.io/tws/media/2-165016150"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973010329107083615",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-e77c094a259331b81b",
-    "title": "📺 TWS｜节目上线 · 24/7, 365🌳",
+    "title": "🎵 炅潣｜《24/7, 365》翻唱",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-10-02T17:00:03+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://www.youtube.com/watch?v=zvN5L_m9oxA",
-    "details": "炅潣｜24/7, 365🌳",
+    "details": "炅潣翻唱 elijah woods 的《24/7, 365》，TWS 官方 TWSTUDIO。",
     "source_url": "https://www.youtube.com/watch?v=zvN5L_m9oxA",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-02T17:02:03+09:00",
     "watch_url": "https://www.youtube.com/watch?v=zvN5L_m9oxA",
     "platform": "TWS · YouTube",
-    "archive_category": "网络节目",
+    "archive_category": "官方翻唱",
     "media_links": {
-      "https://www.youtube.com/watch?v=zvN5L_m9oxA": "正片"
+      "https://www.youtube.com/watch?v=zvN5L_m9oxA": "翻唱正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=zvN5L_m9oxA"
     ],
-    "time_reviewed_at": "2026-12-03T09:20:11Z",
-    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_review_status": "verified",
     "concise_notes": true,
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
@@ -13143,18 +13554,20 @@
     "remind_at_start": true,
     "members": [
       "KYUNGMIN"
-    ]
+    ],
+    "time_tbd": false,
+    "hide_time_tbd_note": false
   },
   {
     "id": "archive-f09bf27e822fdda42e",
     "title": "📷 道勋｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:00:01+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973734717125177480",
-    "details": "道勋｜《play hard》概念照 hard mode",
+    "details": "道勋｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973734717125177480",
     "source_type": "official",
     "historical": true,
@@ -13162,23 +13575,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973734717125177480": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973734717125177480": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973734717125177480"
+      "https://x.com/TWS_PLEDIS/status/1973734717125177480",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973734717125177480",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-4ee724dd1b4a428734",
     "title": "📷 志薰｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:00:33+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973734850894156162",
-    "details": "志薰｜《play hard》概念照 hard mode",
+    "details": "志薰｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973734850894156162",
     "source_type": "official",
     "historical": true,
@@ -13186,23 +13609,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973734850894156162": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973734850894156162": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973734850894156162"
+      "https://x.com/TWS_PLEDIS/status/1973734850894156162",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973734850894156162",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-840c302f913065fbce",
     "title": "📷 申惟｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:00:51+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973734926014185734",
-    "details": "申惟｜《play hard》概念照 hard mode",
+    "details": "申惟｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973734926014185734",
     "source_type": "official",
     "historical": true,
@@ -13210,23 +13643,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973734926014185734": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973734926014185734": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973734926014185734"
+      "https://x.com/TWS_PLEDIS/status/1973734926014185734",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973734926014185734",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-b09355233b0cfc919d",
     "title": "📷 英宰｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:01:16+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973735030733291991",
-    "details": "英宰｜《play hard》概念照 hard mode",
+    "details": "英宰｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973735030733291991",
     "source_type": "official",
     "historical": true,
@@ -13234,23 +13677,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973735030733291991": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973735030733291991": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973735030733291991"
+      "https://x.com/TWS_PLEDIS/status/1973735030733291991",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973735030733291991",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-6e64e39facfaede2b5",
     "title": "📷 韩振｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:01:35+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973735110043402528",
-    "details": "韩振｜《play hard》概念照 hard mode",
+    "details": "韩振｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973735110043402528",
     "source_type": "official",
     "historical": true,
@@ -13258,23 +13711,33 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973735110043402528": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973735110043402528": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973735110043402528"
+      "https://x.com/TWS_PLEDIS/status/1973735110043402528",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973735110043402528",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-7477e188e3acd5ca6e",
     "title": "📷 炅潣｜《play hard》概念照 hard mode",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-02T22:01:52+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://x.com/TWS_PLEDIS/status/1973735181443035378",
-    "details": "炅潣｜《play hard》概念照 hard mode",
+    "details": "炅潣｜官方概念照 hard mode。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1973735181443035378",
     "source_type": "official",
     "historical": true,
@@ -13282,75 +13745,107 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1973735181443035378": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1973735181443035378": "官方原帖",
+      "https://weverse.io/tws/media/2-165128074": "Weverse 官方整组相册"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1973735181443035378"
+      "https://x.com/TWS_PLEDIS/status/1973735181443035378",
+      "https://weverse.io/tws/media/2-165128074"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1973735181443035378",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-bcf658e9c63882bd28",
-    "title": "🎬 TWS｜'play hard' Concept Film : hard mode",
+    "title": "🎬 TWS｜《play hard》hard mode 概念短片（横版）",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-02T23:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://www.youtube.com/watch?v=E8AcdockTkw",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "HYBE LABELS 官方 16:9 横版，全员；另有竖屏版。",
     "source_url": "https://www.youtube.com/watch?v=E8AcdockTkw",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-02T23:00:39+09:00",
     "watch_url": "https://www.youtube.com/watch?v=E8AcdockTkw",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=E8AcdockTkw": "预告／试听"
+      "https://www.youtube.com/watch?v=E8AcdockTkw": "横版概念短片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=E8AcdockTkw"
+      "https://www.youtube.com/watch?v=E8AcdockTkw",
+      "https://weverse.io/tws/media/3-210941895"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=E8AcdockTkw",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 38,
+    "duration_source_url": "https://www.youtube.com/watch?v=E8AcdockTkw",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-86a9ebfb24c5754561",
-    "title": "🎬 TWS｜'play hard' Concept Film : hard mode",
+    "title": "🎬 TWS｜《play hard》hard mode 概念短片（竖版）",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-02T23:00:07+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:00:32Z",
     "location": "https://www.youtube.com/watch?v=2PYzUJiPtzc",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "HYBE LABELS 官方 9:16 竖版，与横版分别发布。",
     "source_url": "https://www.youtube.com/watch?v=2PYzUJiPtzc",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-02T23:00:45+09:00",
     "watch_url": "https://www.youtube.com/watch?v=2PYzUJiPtzc",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=2PYzUJiPtzc": "预告／试听"
+      "https://www.youtube.com/watch?v=2PYzUJiPtzc": "竖版概念短片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=2PYzUJiPtzc"
+      "https://www.youtube.com/watch?v=2PYzUJiPtzc",
+      "https://www.youtube.com/watch?v=E8AcdockTkw"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=2PYzUJiPtzc",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:00:32Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 38,
+    "duration_source_url": "https://www.youtube.com/watch?v=2PYzUJiPtzc",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-d13d908a195220f96f",
-    "title": "📷 TWS｜《play hard》曲目表",
+    "title": "📷 TWS｜《play hard》官方曲目表",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-04T22:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T06:32:26Z",
     "location": "https://x.com/TWS_PLEDIS/status/1974459491241664699",
-    "details": "官方图文原帖。",
+    "details": "迷你四辑《play hard》曲目表，主打曲为《OVERDRIVE》。与 10 月 13 日专辑发行和正式 MV 区分。",
     "source_url": "https://x.com/TWS_PLEDIS/status/1974459491241664699",
     "source_type": "official",
     "historical": true,
@@ -13358,342 +13853,482 @@
     "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://x.com/TWS_PLEDIS/status/1974459491241664699": "图文原帖"
+      "https://x.com/TWS_PLEDIS/status/1974459491241664699": "图文原帖",
+      "https://weverse.io/tws/media/4-210971666": "Weverse 官方图集"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/1974459491241664699"
+      "https://x.com/TWS_PLEDIS/status/1974459491241664699",
+      "https://weverse.io/tws/media/4-210971666"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/1974459491241664699",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T06:32:26Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-88167cfa770baad342",
-    "title": "🎬 TWS｜4th Mini Album 'play hard' Highlight Medley",
+    "title": "🎬 TWS｜《play hard》专辑试听串烧",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-08T22:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T07:01:21Z",
     "location": "https://www.youtube.com/watch?v=j0su4QxZEoc",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "HYBE LABELS 官方 Highlight Medley，含迷你四辑曲目试听，不是完整音源或 MV。",
     "source_url": "https://www.youtube.com/watch?v=j0su4QxZEoc",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-08T22:02:47+09:00",
+    "end": "2025-10-08T22:02:46+09:00",
     "watch_url": "https://www.youtube.com/watch?v=j0su4QxZEoc",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=j0su4QxZEoc": "预告／试听"
+      "https://www.youtube.com/watch?v=j0su4QxZEoc": "官方试听"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=j0su4QxZEoc"
+      "https://www.youtube.com/watch?v=j0su4QxZEoc",
+      "https://weverse.io/tws/media/4-210971666"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=j0su4QxZEoc",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T07:01:21Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 165,
+    "duration_source_url": "https://www.youtube.com/watch?v=j0su4QxZEoc",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-8f9a911fe20bf172db",
-    "title": "📖 韩振｜『FINEBOYS』11月号",
+    "title": "📖 韩振｜《FINEBOYS》2025 年 11 月号",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-10-09",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T07:01:21Z",
     "location": "",
-    "details": "韩振｜日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/7751a8af78ee",
+    "details": "韩振｜单独出演「TWSときどき就活生」专栏，2025 年 10 月 9 日纸刊发售、电子版同日配信；不是封面。",
     "source_url": "https://tws-official.jp/schedule/7751a8af78ee",
     "source_type": "official",
     "historical": true,
-    "time_tbd": false,
+    "time_tbd": true,
     "end": "2025-10-10",
-    "archive_category": "杂志",
+    "archive_category": "杂志发行",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/7751a8af78ee"
-    ]
+      "https://tws-official.jp/schedule/7751a8af78ee",
+      "https://hinode-publishing.jp/?newmag=fineboys-2025%E5%B9%B411%E6%9C%88%E5%8F%B7",
+      "https://dmagazine.docomo.ne.jp/item/eadd7b06cbe8d20a5ef3dec567d01bb7f1a3912bac65a61cc8a97aa600d87b49/1000/"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/schedule/7751a8af78ee",
+    "time_review_status": "no_verifiable_time",
+    "time_reviewed_at": "2026-12-05T07:01:21Z",
+    "concise_notes": true,
+    "hide_time_tbd_note": true,
+    "end_estimated": false
   },
   {
     "id": "archive-16dacf4b861bdeb6a0",
-    "title": "📺 TWS｜节目上线 · (Videodump) TWS(투어스) 'Head Shoulders Knees Toes' | STUDIO CHOOM ORIGINAL (ENG SUB)",
+    "title": "🎬 TWS｜STUDIO CHOOM《Head Shoulders Knees Toes》拍摄幕后",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-10T20:00:48+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T07:34:30Z",
     "location": "https://www.youtube.com/watch?v=Q-zj1cELXh4",
-    "details": "官方视频上线时间（韩国时间），STUDIO CHOOM [스튜디오 춤]。 正片。",
+    "details": "STUDIO CHOOM ORIGINAL 的正式拍摄花絮，时长 11:38；和舞台正片、全景版分开。",
     "source_url": "https://www.youtube.com/watch?v=Q-zj1cELXh4",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-10T20:12:26+09:00",
     "watch_url": "https://www.youtube.com/watch?v=Q-zj1cELXh4",
     "platform": "STUDIO CHOOM [스튜디오 춤] · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "节目幕后",
     "media_links": {
-      "https://www.youtube.com/watch?v=Q-zj1cELXh4": "正片"
+      "https://www.youtube.com/watch?v=Q-zj1cELXh4": "幕后正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=Q-zj1cELXh4"
+      "https://www.youtube.com/watch?v=Q-zj1cELXh4",
+      "https://www.youtube.com/watch?v=rOtYgXU0yZE",
+      "https://www.youtube.com/watch?v=3nmh02mfj7Q"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "actual_duration_seconds": 698,
+    "duration_source_url": "https://www.youtube.com/watch?v=Q-zj1cELXh4",
+    "duration_source_field": "YouTube 官方频道列表 lengthText",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-e5ce4255f50d3a685a",
-    "title": "🎬 TWS｜'OVERDRIVE' Official Teaser 1",
+    "title": "🎬 TWS｜《OVERDRIVE》MV 预告 1",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-10T22:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T07:34:30Z",
     "location": "https://www.youtube.com/watch?v=a2252NLYQwc",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "HYBE LABELS 第一支官方 MV 预告，时长 23 秒；正片另列。",
     "source_url": "https://www.youtube.com/watch?v=a2252NLYQwc",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-10T22:00:24+09:00",
     "watch_url": "https://www.youtube.com/watch?v=a2252NLYQwc",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方视频预告",
     "media_links": {
-      "https://www.youtube.com/watch?v=a2252NLYQwc": "预告／试听"
+      "https://www.youtube.com/watch?v=a2252NLYQwc": "预告"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=a2252NLYQwc"
+      "https://www.youtube.com/watch?v=a2252NLYQwc",
+      "https://weverse.io/tws/notice/30310"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=a2252NLYQwc",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T07:34:30Z",
+    "actual_duration_seconds": 23,
+    "duration_source_url": "https://www.youtube.com/watch?v=a2252NLYQwc",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-6f27b64eae66ae3f29",
-    "title": "📺 TWS｜节目上线 · [EN] [밥묵자] 새 앨범으로 돌아온 투어스 도룽이랑 영자이와 함께 순살 닭볶음탕 한 끼",
+    "title": "📺 道勋、英宰｜《吃饭吧》去骨辣炖鸡篇",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-11T21:00:13+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T07:34:30Z",
     "location": "https://www.youtube.com/watch?v=6AP3y95BMP0",
-    "details": "《吃饭吧》：和携新专辑回归的TWS道勋、英宰，一起吃一顿去骨辣炖鸡",
+    "details": "道勋、英宰做客 꼰대희 栏目《밥묵자》，官方正片，不是全员行程。",
     "source_url": "https://www.youtube.com/watch?v=6AP3y95BMP0",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-11T21:23:11+09:00",
+    "end": "2025-10-11T21:23:10+09:00",
     "watch_url": "https://www.youtube.com/watch?v=6AP3y95BMP0",
     "platform": "꼰대희 · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "网络综艺",
     "media_links": {
       "https://www.youtube.com/watch?v=6AP3y95BMP0": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=6AP3y95BMP0"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=6AP3y95BMP0",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T07:34:30Z",
+    "actual_duration_seconds": 1377,
+    "duration_source_url": "https://www.youtube.com/watch?v=6AP3y95BMP0",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-b7a9f495b4892a6937",
-    "title": "🎬 TWS｜'OVERDRIVE' Official Teaser 2",
+    "title": "🎬 TWS｜《OVERDRIVE》MV 预告 2",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-11T22:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T07:34:30Z",
     "location": "https://www.youtube.com/watch?v=CVbizX2_3Gc",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "第二支官方 MV 预告，时长 1:36；正片另列。",
     "source_url": "https://www.youtube.com/watch?v=CVbizX2_3Gc",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-11T22:01:37+09:00",
     "watch_url": "https://www.youtube.com/watch?v=CVbizX2_3Gc",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方视频预告",
     "media_links": {
-      "https://www.youtube.com/watch?v=CVbizX2_3Gc": "预告／试听"
+      "https://www.youtube.com/watch?v=CVbizX2_3Gc": "预告"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=CVbizX2_3Gc"
+      "https://www.youtube.com/watch?v=CVbizX2_3Gc",
+      "https://weverse.io/tws/media/4-211650453"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "actual_duration_seconds": 96,
+    "duration_source_url": "https://www.youtube.com/watch?v=CVbizX2_3Gc",
+    "duration_source_field": "YouTube 官方频道列表 lengthText",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-a5ace86a9d3b5d7864",
-    "title": "🎬 TWS｜'OVERDRIVE' Official MV",
+    "title": "🎬 TWS｜《OVERDRIVE》正式 MV",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-13T17:58:07+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T08:01:23Z",
     "location": "https://www.youtube.com/watch?v=TzbGBkEh9ms",
-    "details": "YouTube 官方视频上线。 正片。",
+    "details": "HYBE LABELS Official MV。YouTube 首映计时从韩国时间 17:58:07 开始，专辑音源于 18:00 发行；时长 3:29 为视频片长。",
     "source_url": "https://www.youtube.com/watch?v=TzbGBkEh9ms",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-13T18:01:36+09:00",
     "watch_url": "https://www.youtube.com/watch?v=TzbGBkEh9ms",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方 MV",
     "media_links": {
       "https://www.youtube.com/watch?v=TzbGBkEh9ms": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=TzbGBkEh9ms"
+      "https://www.youtube.com/watch?v=TzbGBkEh9ms",
+      "https://weverse.io/tws/media/3-211898132",
+      "https://weverse.io/tws/notice/30310"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=TzbGBkEh9ms",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 209,
+    "duration_source_url": "https://www.youtube.com/watch?v=TzbGBkEh9ms",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-5fe0b70f86bc904fde",
-    "title": "🎤 TWS｜《play hard》Showcase",
+    "title": "🎤 TWS｜《play hard》粉丝回归 Showcase",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-13T20:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "YES24 LIVE HALL",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30441",
+    "updated_at": "2026-12-05T08:01:23Z",
+    "location": "首尔 YES24 LIVE HALL",
+    "details": "全员，韩国时间 20:00 YES24 LIVE HALL 开场；HYBE LABELS、Weverse、TikTok 同步。YouTube 完整回看可用，串流于 22:12:22 结束（不等于现场散场）。",
     "source_url": "https://weverse.io/tws/notice/30441",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
-    "archive_category": "Showcase",
+    "archive_category": "回归 Showcase",
     "official_sources": [
-      "https://weverse.io/tws/notice/30441"
+      "https://weverse.io/tws/notice/30441",
+      "https://weverse.io/tws/notice/30637",
+      "https://www.youtube.com/watch?v=M3Iguih6LCE",
+      "https://weverse.io/tws/notice/30614?hl=ko"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30441",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "watch_url": "https://www.youtube.com/watch?v=M3Iguih6LCE",
+    "media_links": {
+      "https://www.youtube.com/watch?v=M3Iguih6LCE": "HYBE LABELS 全场官方回看"
+    }
   },
   {
     "id": "archive-ded737c02d7963f6c0",
-    "title": "📻 TWS｜电台视频上线 · 시간없어 빨리 놀자 with 투어스 (TWS) full ver. / [하하의 슈퍼라디오] | KBS 251014 방송",
+    "title": "📻 TWS｜KBS《HAHA 的 Super Radio》嘉宾回放上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-14T22:04:30+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T08:01:23Z",
     "location": "https://www.youtube.com/watch?v=ExlP7L8753c",
-    "details": "没时间了，快来玩！TWS篇完整版；《HAHA的Super Radio》2025年10月14日",
+    "details": "KBS 当晚单独发布 TWS 嘉宾环节，共 43:36；不等于下午的电台播出。",
     "source_url": "https://www.youtube.com/watch?v=ExlP7L8753c",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-14T22:48:06+09:00",
     "watch_url": "https://www.youtube.com/watch?v=ExlP7L8753c",
     "platform": "KBS CoolFM · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "电台视频",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "电台回看",
     "media_links": {
-      "https://www.youtube.com/watch?v=ExlP7L8753c": "节目回放"
+      "https://www.youtube.com/watch?v=ExlP7L8753c": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=ExlP7L8753c"
+      "https://www.youtube.com/watch?v=ExlP7L8753c",
+      "https://program.kbs.co.kr/2fm/radio/superradio/pc/index.html"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=ExlP7L8753c",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 2616,
+    "duration_source_url": "https://www.youtube.com/watch?v=ExlP7L8753c",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-6216784e178434ede3",
-    "title": "📻 TWS｜电台视频上线 · 이은지의 가요광장｜누구세요 with 투어스(TWS) KBS 251015(수) 방송",
-    "status": "confirmed",
-    "sequence": 2,
-    "all_day": false,
-    "start": "2025-10-15T13:57:30+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
-    "details": "《李恩智的歌谣广场》“你是谁”环节，TWS篇；KBS 2025年10月15日",
-    "source_url": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
-    "source_type": "official",
-    "historical": true,
-    "end": "2025-10-15T14:38:53+09:00",
-    "watch_url": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
-    "platform": "KBS CoolFM · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "电台视频",
-    "media_links": {
-      "https://www.youtube.com/watch?v=A2LKHtUm5kw": "节目片段"
-    },
-    "official_sources": [
-      "https://www.youtube.com/watch?v=A2LKHtUm5kw"
-    ],
-    "concise_notes": true
-  },
-  {
-    "id": "archive-5f6592d1e981b8dc2d",
-    "title": "📺 申惟、道勋、炅潣｜节目上线 · [ENG] 안녕하세요 투어스 신유, 도훈, 경민입니다",
+    "title": "📻 TWS｜KBS《李恩智的歌谣广场》可视电台直播",
     "status": "confirmed",
     "sequence": 3,
     "all_day": false,
+    "start": "2025-10-15T13:02:02+09:00",
+    "updated_at": "2026-12-05T08:01:23Z",
+    "location": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
+    "details": "TWS 全员作客「你是谁」。时间为 KBS 可视电台串流档；节目整档 12:00–14:00 KST。",
+    "source_url": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
+    "source_type": "official",
+    "historical": true,
+    "end": "2025-10-15T13:53:35+09:00",
+    "watch_url": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
+    "platform": "KBS CoolFM · YouTube",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "电台播出",
+    "media_links": {
+      "https://www.youtube.com/watch?v=A2LKHtUm5kw": "KBS 可视电台"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=A2LKHtUm5kw",
+      "https://www.youtube.com/watch?v=td33kMDOr8Y"
+    ],
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=A2LKHtUm5kw",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
+  },
+  {
+    "id": "archive-5f6592d1e981b8dc2d",
+    "title": "📺 申惟、道勋、炅潣｜Jonathan《早间散步》EP.10",
+    "status": "confirmed",
+    "sequence": 4,
+    "all_day": false,
     "start": "2025-10-15T18:00:03+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T08:01:23Z",
     "location": "https://www.youtube.com/watch?v=2BUkjrFtx0k",
-    "details": "申惟、道勋、炅潣｜大家好，我们是TWS的申惟、道勋、炅潣",
+    "details": "申惟、道勋、炅潣｜Jonathan 官方节目，片名列三人，道勋与炅潣为本集同行嘉宾。",
     "source_url": "https://www.youtube.com/watch?v=2BUkjrFtx0k",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-15T18:27:35+09:00",
     "watch_url": "https://www.youtube.com/watch?v=2BUkjrFtx0k",
     "platform": "조나단 · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "网络综艺",
     "media_links": {
       "https://www.youtube.com/watch?v=2BUkjrFtx0k": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=2BUkjrFtx0k"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=2BUkjrFtx0k",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 1652,
+    "duration_source_url": "https://www.youtube.com/watch?v=2BUkjrFtx0k",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-06771f37572fd88fc1",
-    "title": "📺 TWS｜节目上线 · [MOVE TO PERFORMANCE] TWS(투어스) - OVERDRIVE (4K)",
+    "title": "🎤 TWS｜M2《MOVE TO PERFORMANCE》〈OVERDRIVE〉",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-15T21:01:10+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T08:01:23Z",
     "location": "https://www.youtube.com/watch?v=VyKb0WWl6k8",
-    "details": "官方视频上线时间（韩国时间），M2。 正片。",
+    "details": "M2 官方 4K 全员表演视频，不是电视台打歌舞台。",
     "source_url": "https://www.youtube.com/watch?v=VyKb0WWl6k8",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-15T21:04:20+09:00",
+    "end": "2025-10-15T21:04:19+09:00",
     "watch_url": "https://www.youtube.com/watch?v=VyKb0WWl6k8",
     "platform": "M2 · YouTube",
-    "original_timezone": "UTC-07:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "舞台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=VyKb0WWl6k8": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=VyKb0WWl6k8"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=VyKb0WWl6k8",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false,
+    "actual_duration_seconds": 189,
+    "duration_source_url": "https://www.youtube.com/watch?v=VyKb0WWl6k8",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-f69bd98f805da3b45f",
-    "title": "🎵 TWS｜《M COUNTDOWN》打歌",
+    "title": "🎵 TWS｜《M COUNTDOWN》第 909 期打歌",
     "status": "confirmed",
-    "sequence": 3,
-    "all_day": true,
-    "start": "2025-10-16",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "all_day": false,
+    "start": "2025-10-16T18:00:00+09:00",
+    "updated_at": "2026-12-05T08:33:35Z",
     "location": "https://www.youtube.com/watch?v=oQJ-7vyrfTs",
-    "details": "'최초 공개' TWS (투어스) - OVERDRIVE #엠카운트다운 EP.909 | Mnet 251016 방송。",
+    "details": "Mnet 18:00 正播，《OVERDRIVE》回归舞台和采访。此时间是节目开播，不是 TWS 具体出场时间。",
     "source_url": "https://www.youtube.com/watch?v=oQJ-7vyrfTs",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2025-10-17",
+    "time_tbd": false,
+    "end": null,
     "watch_url": "https://www.youtube.com/watch?v=oQJ-7vyrfTs",
     "platform": "Mnet K-POP · YouTube",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=oQJ-7vyrfTs": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=oQJ-7vyrfTs": "Mnet 舞台",
+      "https://mnetplus.world/media/en/videos/68f0c3bffeee8169d194eb43": "回归采访"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=oQJ-7vyrfTs"
+      "https://www.youtube.com/watch?v=oQJ-7vyrfTs",
+      "https://www.mnetplus.world/media/en/videos/68f0d68091c7e663b3cff84a",
+      "https://weverse.io/tws/notice/30820",
+      "https://mnetplus.world/media/en/videos/68f0c3bffeee8169d194eb43"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true,
-    "concise_notes": true
+    "time_reviewed_at": "2026-12-05T08:33:35Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://www.mnetplus.world/media/en/videos/68f0d68091c7e663b3cff84a",
+    "end_estimated": false
   },
   {
     "id": "archive-c9404d2c60ad14149b",
@@ -13749,45 +14384,54 @@
   },
   {
     "id": "archive-538551521934f18c91",
-    "title": "📻 TWS｜电台视频上线 · [FULL] 머리 어깨 무릎 발 청량 결정체 ✨투어스✨와 함께하는 심 쿵 별밤 초대석💙⭐️ | 김이나의 별이 빛나는 밤에 | MBC 251016 방송",
+    "title": "📻 TWS｜《金伊娜的星光闪耀的夜晚》嘉宾视频直播",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
-    "start": "2025-10-16T23:33:26+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "start": "2025-10-16T22:30:26+09:00",
+    "updated_at": "2026-12-05T08:33:35Z",
     "location": "https://www.youtube.com/watch?v=c4-723BsQVk",
-    "details": "从头到脚都是清爽感！令人心动的TWS《星夜》嘉宾席；《金伊娜的星光闪耀的夜晚》2025年10月16日完整版",
+    "details": "MBC Radio 官方嘉宾全段 YouTube 实际直播 22:30:26–23:29:24 韩国时间。23:33:26 是归档发布时间，不是开始。未把视频段当成整个广播时段。",
     "source_url": "https://www.youtube.com/watch?v=c4-723BsQVk",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-17T00:32:37+09:00",
+    "end": "2025-10-16T23:29:24+09:00",
     "watch_url": "https://www.youtube.com/watch?v=c4-723BsQVk",
     "platform": "Mhz 므흐즈: MBC RADIO · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "电台视频",
     "media_links": {
-      "https://www.youtube.com/watch?v=c4-723BsQVk": "节目回放"
+      "https://www.youtube.com/watch?v=c4-723BsQVk": "嘉宾视频回放",
+      "https://playvod.imbc.com/Vod/VodPlay?broadcastId=1000672109027100000": "MBC 第 1269 集"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=c4-723BsQVk"
+      "https://www.youtube.com/watch?v=c4-723BsQVk",
+      "https://playvod.imbc.com/Vod/VodPlay?broadcastId=1000672109027100000"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=c4-723BsQVk",
+    "time_reviewed_at": "2026-12-05T08:33:35Z",
+    "time_review_status": "verified",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-d388573c204f1cd041",
     "title": "🎵 TWS｜《音乐银行》打歌",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2025-10-17",
-    "updated_at": "2026-11-25T01:45:12Z",
-    "location": "https://www.youtube.com/watch?v=k9bU70G76HY\nhttps://www.youtube.com/watch?v=hFNhZNx26t0",
-    "details": "OVERDRIVE - TWS (투어스) [뮤직뱅크/Music Bank] | KBS 251017 방송。\n[COMEBACK🎉] TWS トゥアス 투어스 - OVERDRIVE [Music Bank] | KBS WORLD TV 251017。 （音乐银行）\n官方来源 https://www.youtube.com/watch?v=hFNhZNx26t0",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2025-10-17T17:05:00+09:00",
+    "updated_at": "2026-12-05T08:33:35Z",
+    "location": "https://www.youtube.com/watch?v=k9bU70G76HY",
+    "details": "KBS 官方同日舞台和 KBS World 17:05 正播档；《OVERDRIVE》回归舞台。非 TWS 具体登台时间。",
     "source_url": "https://www.youtube.com/watch?v=k9bU70G76HY",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2025-10-18",
+    "time_tbd": false,
+    "end": null,
     "watch_url": "https://www.youtube.com/watch?v=k9bU70G76HY",
     "platform": "KBS Kpop · YouTube",
     "archive_category": "打歌",
@@ -13797,11 +14441,17 @@
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=k9bU70G76HY",
-      "https://www.youtube.com/watch?v=hFNhZNx26t0"
+      "https://www.youtube.com/watch?v=hFNhZNx26t0",
+      "https://weverse.io/tws/notice/30866"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-05T08:33:35Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=hFNhZNx26t0",
+    "end_estimated": false,
+    "concise_notes": true
   },
   {
     "id": "archive-d01bcbceeef041c644",
@@ -13833,43 +14483,49 @@
     "id": "archive-8183c7fddbd264e277",
     "title": "🤝 TWS｜《play hard》Weverse 视频签售",
     "status": "confirmed",
-    "sequence": 3,
-    "all_day": true,
-    "start": "2025-10-18",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "TWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30309",
-    "source_url": "https://weverse.io/tws/notice/30309",
+    "sequence": 4,
+    "all_day": false,
+    "start": "2025-10-18T19:00:00+09:00",
+    "updated_at": "2026-12-05T09:01:04Z",
+    "location": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/11180",
+    "details": "Weverse Global 公告及中签通知确认 19:00 KST 开始，六位成员各自进行一对一视频签售；每位中签者通话时段以主办通知为准，不作整场结束时间。",
+    "source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/11180",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2025-10-19",
+    "time_tbd": false,
+    "end": null,
     "archive_category": "视频签售",
     "official_sources": [
+      "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/11180",
+      "https://shop.weverse.io/en/shop/USD/artists/165/notices/11348",
       "https://weverse.io/tws/notice/30309"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true,
-    "concise_notes": true
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/11180",
+    "end_estimated": false
   },
   {
     "id": "archive-b5ff9958192abbb968",
-    "title": "📺 TWS｜节目上线 · [릴레이댄스] TWS(투어스) - OVERDRIVE (4K)",
+    "title": "📺 TWS｜M2《接力舞蹈》〈OVERDRIVE〉上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-18T17:00:41+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:01:04Z",
     "location": "https://www.youtube.com/watch?v=YD-_qALpe88",
-    "details": "TWS《OVERDRIVE》4K接力舞蹈",
+    "details": "M2 官方 4K 正片，实际片长 3:01。",
     "source_url": "https://www.youtube.com/watch?v=YD-_qALpe88",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-18T17:03:43+09:00",
+    "end": "2025-10-18T17:03:42+09:00",
     "watch_url": "https://www.youtube.com/watch?v=YD-_qALpe88",
     "platform": "M2 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=YD-_qALpe88": "正片"
@@ -13877,7 +14533,14 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=YD-_qALpe88"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=YD-_qALpe88",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-0b2276a2938545f864",
@@ -13907,21 +14570,21 @@
   },
   {
     "id": "archive-8610dd49736d0aff7d",
-    "title": "📺 TWS｜节目上线 · [SUB] “여기 좀 이상해요…” 꼰머 자아에 갇혀버린 투어스 리더의 상담소 | 아이돌 인간극장",
+    "title": "📺 TWS｜《偶像人间剧场》队长的咨询室上线",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-18T21:00:06+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:01:04Z",
     "location": "https://www.youtube.com/watch?v=avKUqCbhtGM",
-    "details": "“这里有点奇怪……”被说教型人格困住的TWS队长咨询室；《偶像人间剧场》",
+    "details": "KBS Kpop 官方正片，从韩国时间 21:00:06 起算净片长 40:03；不把直播页的结束时间当片长。",
     "source_url": "https://www.youtube.com/watch?v=avKUqCbhtGM",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-18T21:40:10+09:00",
+    "end": "2025-10-18T21:40:09+09:00",
     "watch_url": "https://www.youtube.com/watch?v=avKUqCbhtGM",
     "platform": "아이돌 인간극장 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=avKUqCbhtGM": "正片"
@@ -13929,48 +14592,65 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=avKUqCbhtGM"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=avKUqCbhtGM",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-bc4383f6f03c33305d",
-    "title": "🎵 TWS｜《人气歌谣》打歌",
+    "title": "🎤 申惟｜SBS《人气歌谣》第 1286 期主持首秀／TWS 打歌",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2025-10-19",
-    "updated_at": "2026-11-25T01:45:12Z",
-    "location": "https://www.youtube.com/watch?v=OF1VCHJFuZg\nhttps://www.youtube.com/watch?v=tcwVbBknpnk",
-    "details": "[안방1열 풀캠4K] 투어스 'OVERDRIVE' (TWS FullCam) @SBS Inkigayo 251019。\n[안방1열 풀캠4K] 투어스 'Head Shoulders Knees Toes' (TWS FullCam) @SBS Inkigayo 251019。 （人气歌谣）\n官方来源 https://www.youtube.com/watch?v=tcwVbBknpnk",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2025-10-19T15:00:00+09:00",
+    "updated_at": "2026-12-05T09:01:04Z",
+    "location": "https://www.sbs.co.kr/live/S01",
+    "details": "SBS 当日正播 15:00–16:20（韩国）。申惟首次担任固定主持，与 EJ 表演〈Replay〉；TWS 全员另有两首回归舞台。属同一期正播，沿用原 UID。",
     "source_url": "https://www.youtube.com/watch?v=OF1VCHJFuZg",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2025-10-20",
+    "time_tbd": false,
+    "end": "2025-10-19T16:20:00+09:00",
     "watch_url": "https://www.youtube.com/watch?v=OF1VCHJFuZg",
     "platform": "SBSKPOP X INKIGAYO · YouTube",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=OF1VCHJFuZg": "舞台／节目片段",
-      "https://www.youtube.com/watch?v=tcwVbBknpnk": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=OF1VCHJFuZg": "OVERDRIVE 舞台",
+      "https://www.youtube.com/watch?v=tcwVbBknpnk": "Head Shoulders Knees Toes 舞台",
+      "https://programs.sbs.co.kr/enter/gayo/clip/54768/OC476653540": "申惟与 EJ 特别舞台"
     },
     "official_sources": [
+      "https://static.cloud.sbs.co.kr/schedule/2025/10/19/SBS.json",
+      "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC476653988",
+      "https://programs.sbs.co.kr/enter/gayo/clip/54768/OC476653540",
+      "https://weverse.io/tws/notice/30918",
       "https://www.youtube.com/watch?v=OF1VCHJFuZg",
       "https://www.youtube.com/watch?v=tcwVbBknpnk"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://static.cloud.sbs.co.kr/schedule/2025/10/19/SBS.json",
+    "end_estimated": false,
+    "concise_notes": true
   },
   {
     "id": "archive-86185b59826348e399",
-    "title": "🤝 TWS｜《play hard》블루드림미디어 线下签售",
+    "title": "🤝 TWS｜《play hard》Blue Dream Media 公开签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-19T19:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "스타필드 코엑스몰 라이브플라자",
-    "details": "《play hard》Blue Dream Media 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30625",
+    "updated_at": "2026-12-05T09:01:04Z",
+    "location": "首尔 Starfield COEX Mall B2 Live Plaza",
+    "details": "Blue Dream Media 主办，韩国时间 19:00；公告地址为首尔江南区永东大路 513、COEX Mall B2 Live Plaza，为公开线下签售。",
     "source_url": "https://weverse.io/tws/notice/30625",
     "source_type": "official",
     "historical": true,
@@ -13979,33 +14659,48 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30625"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30625",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-40b1335fd04a29ed09",
-    "title": "📻 TWS｜电台视频上线 · [FULL] 러브게임 출연 소식에 내맘이 쿵 쿵!💙 TWS(투어스) 완전체 보는 라디오 | 박소현의 러브게임 | 251019",
+    "title": "📻 TWS｜朴素贤的 Love Game 嘉宾回放上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-19T20:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:01:04Z",
     "location": "https://www.youtube.com/watch?v=a-uZ_YzprS4",
-    "details": "听说要出演Love Game，我的心怦怦跳！TWS全员可视电台；《朴素贤的Love Game》2025年10月19日完整版",
+    "details": "SBS Radio 全员可视版发布于韩国时间 20:00，时长 44:38。这是独立视频回放，不是电台正播开始。",
     "source_url": "https://www.youtube.com/watch?v=a-uZ_YzprS4",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-19T20:44:39+09:00",
+    "end": "2025-10-19T20:44:38+09:00",
     "watch_url": "https://www.youtube.com/watch?v=a-uZ_YzprS4",
     "platform": "SBS Radio 에라오 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "电台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=a-uZ_YzprS4": "节目回放"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=a-uZ_YzprS4"
+      "https://www.youtube.com/watch?v=a-uZ_YzprS4",
+      "https://static.cloud.sbs.co.kr/schedule/2025/10/19/Power.json"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=a-uZ_YzprS4",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:01:04Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-457a86b6a5dd80e81a",
@@ -14063,19 +14758,19 @@
     "id": "archive-1caa5d5352816c3bea",
     "title": "📺 TWS｜节目上线 · [ENG] 연기와 똥촉이 난무하는 투어스의 마피아 댄스! | Mafia Dance | TWS (투어스) – OVERDRIVE | Dingo Music | 딩고뮤직",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-20T18:01:03+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:07:24Z",
     "location": "https://www.youtube.com/watch?v=d0NgGWudp44",
-    "details": "演技与不靠谱直觉齐飞！TWS《OVERDRIVE》黑手党舞蹈游戏；Dingo Music",
+    "details": "Dingo Music 官方《Mafia Dance》正片，全员出演，18 分 21 秒。",
     "source_url": "https://www.youtube.com/watch?v=d0NgGWudp44",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-20T18:19:25+09:00",
+    "end": "2025-10-20T18:19:24+09:00",
     "watch_url": "https://www.youtube.com/watch?v=d0NgGWudp44",
     "platform": "딩고 뮤직 / dingo music · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=d0NgGWudp44": "正片"
@@ -14083,18 +14778,25 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=d0NgGWudp44"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=d0NgGWudp44",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-5ce72827bfc9257140",
-    "title": "🎵 TWS｜《THE SHOW》预录",
+    "title": "🎵 TWS｜《THE SHOW》〈OVERDRIVE〉预录",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-21T08:05:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30952",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "首尔上岩 SBS Prism Tower",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/30952",
     "source_type": "official",
     "historical": true,
@@ -14103,18 +14805,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30952"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30952",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-e74ab74ac074b17e0f",
-    "title": "🎵 TWS｜《THE SHOW》预录",
+    "title": "🎵 TWS｜《THE SHOW》〈Head Shoulders Knees Toes〉预录",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-21T10:45:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30952",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "首尔上岩 SBS Prism Tower",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/30952",
     "source_type": "official",
     "historical": true,
@@ -14123,18 +14832,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30952"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30952",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-596c83e1fe016aa2e2",
-    "title": "🎵 TWS｜《Show Champion》预录",
+    "title": "🎵 TWS｜《Show Champion》〈OVERDRIVE〉预录",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-22T07:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30988",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "高阳市一山 MBC Dream Center",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/30988",
     "source_type": "official",
     "historical": true,
@@ -14143,18 +14859,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30988"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30988",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-8d35471f12750b7c6f",
-    "title": "🎵 TWS｜《Show Champion》预录",
+    "title": "🎵 TWS｜《Show Champion》〈Head Shoulders Knees Toes〉预录",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-22T11:20:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30988",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "高阳市一山 MBC Dream Center",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/30988",
     "source_type": "official",
     "historical": true,
@@ -14163,25 +14886,32 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30988"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30988",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-215cb4f82047b646c0",
-    "title": "📻 TWS｜电台视频上线 · [FULL] EP#167 심장이 쿵💗투어스가 돌랑이한테 고백한대!｜아이돌 라디오(IDOL RADIO) 시즌4｜MBC 251022 방송",
+    "title": "📻 TWS｜《IDOL RADIO》第四季第 167 期可视直播",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
-    "start": "2025-10-22T23:00:32+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "start": "2025-10-22T20:55:42+09:00",
+    "updated_at": "2026-12-05T09:07:24Z",
     "location": "https://www.youtube.com/watch?v=ZijRVOn2PL0",
-    "details": "心动了！TWS要向“爱豆电台”听众告白！《Idol Radio》（偶像电台）第四季第167期，2025年10月22日完整版",
+    "details": "MBC Radio 官方 YouTube 实际直播 20:55:42–22:46:32 KST；23:00:32 是归档发布时间。全员出演。",
     "source_url": "https://www.youtube.com/watch?v=ZijRVOn2PL0",
     "source_type": "official",
     "historical": true,
-    "end": "2025-10-23T00:51:37+09:00",
+    "end": "2025-10-22T22:46:32+09:00",
     "watch_url": "https://www.youtube.com/watch?v=ZijRVOn2PL0",
     "platform": "Mhz 므흐즈: MBC RADIO · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "电台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=ZijRVOn2PL0": "节目回放"
@@ -14189,23 +14919,30 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=ZijRVOn2PL0"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=ZijRVOn2PL0",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-2701c7e4f4abd1db3d",
-    "title": "🎵 TWS｜《M COUNTDOWN》打歌",
+    "title": "🎵 TWS｜《M COUNTDOWN》第 910 期打歌",
     "status": "confirmed",
-    "sequence": 3,
-    "all_day": true,
-    "start": "2025-10-23",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "all_day": false,
+    "start": "2025-10-23T18:00:00+09:00",
+    "updated_at": "2026-12-05T09:07:24Z",
     "location": "https://www.youtube.com/watch?v=xYg9Wo27sK4",
-    "details": "TWS (투어스) - OVERDRIVE #엠카운트다운 EP.910 | Mnet 251023 방송。",
+    "details": "Mnet 18:00 正播档的第 910 期团体舞台；与 14:40 预录分开。",
     "source_url": "https://www.youtube.com/watch?v=xYg9Wo27sK4",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2025-10-24",
+    "time_tbd": false,
+    "end": null,
     "watch_url": "https://www.youtube.com/watch?v=xYg9Wo27sK4",
     "platform": "Mnet K-POP · YouTube",
     "archive_category": "打歌",
@@ -14213,23 +14950,28 @@
       "https://www.youtube.com/watch?v=xYg9Wo27sK4": "舞台／节目片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=xYg9Wo27sK4"
+      "https://www.youtube.com/watch?v=xYg9Wo27sK4",
+      "https://weverse.io/tws/notice/31043"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true,
-    "concise_notes": true
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=xYg9Wo27sK4",
+    "end_estimated": false
   },
   {
     "id": "archive-98075c0f5e83f69302",
-    "title": "🤝 TWS｜《play hard》팬플리 线下签售",
+    "title": "🤝 TWS｜《play hard》Fanplee 线下签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-23T20:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 서울",
-    "details": "《play hard》Fanplee 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30624",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "",
+    "details": "主办方确认在首尔举行；具体场馆仅另行通知中签者，未填未证实场地。",
     "source_url": "https://weverse.io/tws/notice/30624",
     "source_type": "official",
     "historical": true,
@@ -14238,18 +14980,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30624"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30624",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-5a57c92e97f8ebe124",
     "title": "🤝 TWS｜《音乐银行》迷你粉丝见面会",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2025-10-24T12:40:00+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
-    "location": "",
-    "details": "官方公告列明的活动开始时间（KST）。 （音乐银行）\n官方来源 https://weverse.io/tws/notice/31069",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "首尔汝矣岛汉江公园水光舞台前广场",
+    "details": "全员参加的 12:40 KST 公开迷你粉丝见面会，独立于 17:05 音乐银行正播。",
     "source_url": "https://weverse.io/tws/notice/31069",
     "source_type": "official",
     "historical": true,
@@ -14257,18 +15006,26 @@
     "archive_category": "见面会",
     "official_sources": [
       "https://weverse.io/tws/notice/31069"
-    ]
+    ],
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31069",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "end_estimated": false
   },
   {
     "id": "archive-14324ae8eb3e5d7e51",
     "title": "📺 申惟｜节目上线 · 신유 알바생? 으응으응으으응🙂‍↔️💙 나는야 신사장✨ 절대 권력의 화끈한(?) 매점 운영을 기대하세유🎖️ #인기가요끝나면매점가요 EP.20 #TWS | SUB",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-10-24T18:55:06+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T09:07:24Z",
     "location": "https://www.youtube.com/watch?v=Fjd-rXX8axs",
-    "details": "申惟｜申惟是打工仔？不不不，我是申社长！请期待绝对权力下火热的小卖部经营；《人气歌谣结束后去小卖部》第20集",
+    "details": "申惟｜SBS 官方《人气歌谣结束后去小卖部》第 20 集，正片 41 分钟。",
     "source_url": "https://www.youtube.com/watch?v=Fjd-rXX8axs",
     "source_type": "official",
     "historical": true,
@@ -14276,7 +15033,7 @@
     "watch_url": "https://www.youtube.com/watch?v=Fjd-rXX8axs",
     "remind_at_start": true,
     "platform": "SBSKPOP X INKIGAYO · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=Fjd-rXX8axs": "正片"
@@ -14284,18 +15041,25 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=Fjd-rXX8axs"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=Fjd-rXX8axs",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-3d15dbe649a5297b55",
-    "title": "🎵 TWS｜《Show! 音乐中心》预录",
+    "title": "🎵 TWS｜《音乐中心》〈OVERDRIVE〉预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2025-10-25T09:00:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/31082",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "首尔上岩 MBC 新大楼公开大厅",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/31082",
     "source_type": "official",
     "historical": true,
@@ -14303,18 +15067,26 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/31082"
-    ]
+    ],
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31082",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "end_estimated": false
   },
   {
     "id": "archive-d17c3bbe04609ba9d6",
-    "title": "🤝 TWS｜《play hard》뮤직아트 线下签售",
+    "title": "🤝 TWS｜《play hard》Music Art 线下签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-25T18:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 서울",
-    "details": "《play hard》Music Art 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30751",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "",
+    "details": "主办方确认在首尔举行；具体场馆仅另行通知中签者，未填未证实场地。",
     "source_url": "https://weverse.io/tws/notice/30751",
     "source_type": "official",
     "historical": true,
@@ -14323,18 +15095,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30751"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30751",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-580fd877903790e2fb",
-    "title": "🎵 TWS｜《人气歌谣》预录",
+    "title": "🎵 TWS｜《人气歌谣》〈OVERDRIVE〉预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2025-10-26T10:50:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/31151",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "首尔登村洞 SBS 公开大厅",
+    "details": "保留 Weverse 原公告的预录开始时间；结束未公布，正播另列。",
     "source_url": "https://weverse.io/tws/notice/31151",
     "source_type": "official",
     "historical": true,
@@ -14342,18 +15121,26 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/31151"
-    ]
+    ],
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31151",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "end_estimated": false
   },
   {
     "id": "archive-cea3a6563e194a25af",
-    "title": "🤝 TWS｜《play hard》사운드웨이브 线下签售",
+    "title": "🤝 TWS｜《play hard》Soundwave 线下签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-26T18:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 서울",
-    "details": "《play hard》Soundwave 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30764",
+    "updated_at": "2026-12-05T09:07:24Z",
+    "location": "",
+    "details": "主办方确认在首尔举行；具体场馆仅另行通知中签者，未填未证实场地。",
     "source_url": "https://weverse.io/tws/notice/30764",
     "source_type": "official",
     "historical": true,
@@ -14362,44 +15149,59 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30764"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:07:24Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30764",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-04ab167c2f213d1128",
-    "title": "📻 TWS｜电台视频上线 · 박명수의 휘낭시에 with 투어스 full ver. / [박명수의 라디오쇼] | KBS 251030 방송",
+    "title": "📻 TWS｜《朴明秀的 Radio Show》嘉宾回放上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-30T12:00:47+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:21:44Z",
     "location": "https://www.youtube.com/watch?v=eJj_ns0xMMg",
-    "details": "《朴明秀的Radio Show》“朴明秀的费南雪”TWS篇完整版；KBS 2025年10月30日",
+    "details": "KBS 官方嘉宾视频，37 分 05 秒，发布于 12:00:47 KST；并非 11:00 的电台正播。",
     "source_url": "https://www.youtube.com/watch?v=eJj_ns0xMMg",
     "source_type": "official",
     "historical": true,
     "end": "2025-10-30T12:37:52+09:00",
     "watch_url": "https://www.youtube.com/watch?v=eJj_ns0xMMg",
     "platform": "KBS CoolFM · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "电台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=eJj_ns0xMMg": "节目回放"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=eJj_ns0xMMg"
+      "https://www.youtube.com/watch?v=eJj_ns0xMMg",
+      "https://api.kbs.co.kr/mediafactory/v1/schedule/weekly?local_station_code=00&channel_code=25&program_planned_date_from=20251030&program_planned_date_to=20251030"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:21:44Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=eJj_ns0xMMg",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-2443588c3b4039b771",
-    "title": "🤝 TWS｜《play hard》뮤직플랜트 线下签售",
+    "title": "🤝 TWS｜Musicplant「CAFE TWS 1号店」特别签售",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": true,
     "start": "2025-11-01",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 서울",
-    "details": "《play hard》Musicplant 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/30863",
+    "updated_at": "2026-12-05T09:21:44Z",
+    "location": "",
+    "details": "官方确认 11 月 1 日晚、六位成员参加，地点为首尔，中签后个别通知；公开公告没有给到具体开始分钟。",
     "source_url": "https://weverse.io/tws/notice/30863",
     "source_type": "official",
     "historical": true,
@@ -14409,21 +15211,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/30863"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T09:21:44Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/30863",
+    "end_estimated": false
   },
   {
     "id": "archive-855238f1efcfe68368",
-    "title": "🎵 TWS｜《Show! 音乐中心》预录",
+    "title": "🎵 TWS｜《音乐中心》〈OVERDRIVE〉预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2025-11-01T09:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/31307",
+    "updated_at": "2026-12-05T09:21:44Z",
+    "location": "首尔上岩 MBC 新大楼公开大厅",
+    "details": "09:30 KST 团体预录，和正播区分。",
     "source_url": "https://weverse.io/tws/notice/31307",
     "source_type": "official",
     "historical": true,
@@ -14431,25 +15237,33 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/31307"
-    ]
+    ],
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:21:44Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31307",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "end_estimated": false
   },
   {
     "id": "archive-79b75a7495f7275b72",
     "title": "🎬 TWS｜TWS TOURS in JEJU | Teaser",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-06T21:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:42:50Z",
     "location": "https://www.youtube.com/watch?v=AJwgRBSYIlY",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "TWS 官方济州旅行预告，54 秒，11 月 6 日 21:00:01 韩国时间上线。不是正片。",
     "source_url": "https://www.youtube.com/watch?v=AJwgRBSYIlY",
     "source_type": "official",
     "historical": true,
-    "end": "2025-11-06T21:00:56+09:00",
+    "end": "2025-11-06T21:00:55+09:00",
     "watch_url": "https://www.youtube.com/watch?v=AJwgRBSYIlY",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
       "https://www.youtube.com/watch?v=AJwgRBSYIlY": "预告／试听"
@@ -14457,18 +15271,25 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=AJwgRBSYIlY"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:42:50Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=AJwgRBSYIlY",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-50c630a3886f87d5bd",
     "title": "📖 道勋｜『FINEBOYS』12月号",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-11-08",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T09:42:50Z",
     "location": "",
-    "details": "道勋｜日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/549c42cd30f0",
+    "details": "道勋｜日本《FINEBOYS》2025 年 12 月号内页连载「TWSときどき就活生」，11 月 8 日发行，非封面；发行日期记全天。",
     "source_url": "https://tws-official.jp/schedule/549c42cd30f0",
     "source_type": "official",
     "historical": true,
@@ -14477,19 +15298,28 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
+      "https://tws-official.jp/news/6100b5a44fe2",
+      "https://hinode-publishing.jp/?newmag=fineboys-2025%E5%B9%B412%E6%9C%88%E5%8F%B7",
       "https://tws-official.jp/schedule/549c42cd30f0"
-    ]
+    ],
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:42:50Z",
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/6100b5a44fe2",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "end_estimated": false
   },
   {
     "id": "archive-a1df02cf393edfdfcc",
-    "title": "🤝 TWS｜《play hard》비트로드 视频签售",
+    "title": "🤝 TWS｜《play hard》Beatroad 个人视频签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-08T18:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:42:50Z",
     "location": "",
-    "details": "《play hard》Beatroad 视频签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/31109",
+    "details": "Weverse 官方公告韩国时间 18:00 开始；六位成员的一对一视频签售，各人通话 1 分钟，不能用作整场结束时间。参与者依据主办的中签通知。",
     "source_url": "https://weverse.io/tws/notice/31109",
     "source_type": "official",
     "historical": true,
@@ -14498,18 +15328,25 @@
     "official_sources": [
       "https://weverse.io/tws/notice/31109"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:42:50Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31109",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-bb9816bd3ee76567eb",
-    "title": "🤝 TWS｜《play hard》위드뮤 视频签售",
+    "title": "🤝 TWS｜《play hard》Withmuu 个人视频签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-09T18:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T09:42:50Z",
     "location": "",
-    "details": "《play hard》Withmuu 视频签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/31285",
+    "details": "Weverse 官方公告韩国时间 18:00 开始；六位成员的一对一视频签售，各人通话 1 分钟，不能用作整场结束时间。参与者依据主办的中签通知。",
     "source_url": "https://weverse.io/tws/notice/31285",
     "source_type": "official",
     "historical": true,
@@ -14518,7 +15355,14 @@
     "official_sources": [
       "https://weverse.io/tws/notice/31285"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T09:42:50Z",
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/31285",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-6a1c53aaa12fa436d6",
@@ -14550,39 +15394,47 @@
     "id": "archive-4dfb39f5b73a6aa408",
     "title": "📺 TWS｜节目上线 · TWS TOURS in JEJU | EP.1",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-13T21:00:18+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T10:01:00Z",
     "location": "https://www.youtube.com/watch?v=UvKW3sYNxds",
-    "details": "官方视频上线时间（韩国时间），TWS。 正片。",
+    "details": "TWS 全员济州旅行第 1 集正片，33 分 15 秒。预告安排韩国时间 21:00，平台上线记录为 21:00:18。",
     "source_url": "https://www.youtube.com/watch?v=UvKW3sYNxds",
     "source_type": "official",
     "historical": true,
-    "end": "2025-11-13T21:33:34+09:00",
+    "end": "2025-11-13T21:33:33+09:00",
     "watch_url": "https://www.youtube.com/watch?v=UvKW3sYNxds",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=UvKW3sYNxds": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=UvKW3sYNxds"
+      "https://www.youtube.com/watch?v=UvKW3sYNxds",
+      "https://www.youtube.com/watch?v=AJwgRBSYIlY"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T10:01:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=UvKW3sYNxds",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-6f31cd91bfb6b94834",
     "title": "📺 TWS｜节目上线 · TWS TOURS in JEJU | EP.2",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-20T21:00:02+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T11:32:00Z",
     "location": "https://www.youtube.com/watch?v=4n7hb8X2NP0",
-    "details": "官方视频上线时间（韩国时间），TWS。 正片。",
+    "details": "TWS 全员济州旅行第 2 集正片，34 分 57 秒。韩国时间 21:00 档，视频记录为 21:00:02。",
     "source_url": "https://www.youtube.com/watch?v=4n7hb8X2NP0",
     "source_type": "official",
     "historical": true,
@@ -14590,33 +15442,41 @@
     "watch_url": "https://www.youtube.com/watch?v=4n7hb8X2NP0",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=4n7hb8X2NP0": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=4n7hb8X2NP0"
+      "https://www.youtube.com/watch?v=4n7hb8X2NP0",
+      "https://www.youtube.com/watch?v=AJwgRBSYIlY"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T11:32:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=4n7hb8X2NP0",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-0e9a95fa3e3c6b6e8c",
-    "title": "🎙️ TWS｜媒体视频上线 · 투어스 앙탈 텐션 폭발💙  케미, 챌린지까지 청량토크 풀공개합니다",
+    "title": "🎙️ TWS｜Allure Korea 数字画报全员专访上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-21T21:00:58+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T12:02:10Z",
     "location": "https://www.youtube.com/watch?v=zSg-VS-_GOU",
-    "details": "TWS撒娇能量爆发！成员默契、挑战舞蹈，清爽聊天全部公开",
+    "details": "Allure Korea 官方频道的数字画报采访正片，成员互动与《OVERDRIVE》挑战，8 分 20 秒；不同于品牌成员短片。",
     "source_url": "https://www.youtube.com/watch?v=zSg-VS-_GOU",
     "source_type": "official",
     "historical": true,
-    "end": "2025-11-21T21:09:19+09:00",
+    "end": "2025-11-21T21:09:18+09:00",
     "watch_url": "https://www.youtube.com/watch?v=zSg-VS-_GOU",
     "platform": "Allure Korea · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "媒体采访／视频",
     "media_links": {
       "https://www.youtube.com/watch?v=zSg-VS-_GOU": "正片"
@@ -14624,18 +15484,25 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=zSg-VS-_GOU"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T12:02:10Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=zSg-VS-_GOU",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-febd4a472f34b35512",
     "title": "📺 TWS｜节目上线 · TWS TOURS in JEJU | EP.3",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-27T21:00:03+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T12:33:00Z",
     "location": "https://www.youtube.com/watch?v=2UCyK6lyhsM",
-    "details": "官方视频上线时间（韩国时间），TWS。 正片。",
+    "details": "全员济州旅行第 3 集正片，27 分 23 秒；官方排期韩国时间 21:00，实际视频记录 21:00:03。",
     "source_url": "https://www.youtube.com/watch?v=2UCyK6lyhsM",
     "source_type": "official",
     "historical": true,
@@ -14643,26 +15510,34 @@
     "watch_url": "https://www.youtube.com/watch?v=2UCyK6lyhsM",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=2UCyK6lyhsM": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=2UCyK6lyhsM"
+      "https://www.youtube.com/watch?v=2UCyK6lyhsM",
+      "https://www.youtube.com/watch?v=AJwgRBSYIlY"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T12:33:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=2UCyK6lyhsM",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-43b145cdaa2128b330",
     "title": "🎤 TWS｜舞台视频上线 · [#2025MAMA] TWS (투어스) X MEOVV - OVERDRIVE (Mad Water ver.) + TURN IT UP (MAMA ver.) | Mnet 251128 방송",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-28T21:26:45+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T12:33:00Z",
     "location": "https://www.youtube.com/watch?v=Q3AOPTTW71s",
-    "details": "2025 MAMA颁奖礼：TWS与MEOVV合作《OVERDRIVE》（OVERDRIVE，Mad Water版）及《TURN IT UP》（TURN IT UP，MAMA版）；Mnet 2025年11月28日",
+    "details": "Mnet 官方舞台合辑：TWS《OVERDRIVE》(Mad Water ver.) 与 MEOVV《TURN IT UP》(MAMA ver.)；此条是回看上线，不是现场起始时刻。",
     "source_url": "https://www.youtube.com/watch?v=Q3AOPTTW71s",
     "source_type": "official",
     "historical": true,
@@ -14675,7 +15550,8 @@
       "https://www.youtube.com/watch?v=Q3AOPTTW71s": "舞台／节目片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=Q3AOPTTW71s"
+      "https://www.youtube.com/watch?v=Q3AOPTTW71s",
+      "https://mnetplus.world/media/ko/videos/692993fb9db4130c7d531de6"
     ],
     "concise_notes": true
   },
@@ -14683,12 +15559,12 @@
     "id": "archive-34a66d1b6f2b3143d4",
     "title": "🎤 TWS｜舞台视频上线 · [#2025MAMA] TWS (투어스) - OVERDRIVE (Mad Water ver.) | Mnet 251128 방송",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-11-28T21:34:41+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T12:33:00Z",
     "location": "https://www.youtube.com/watch?v=lOW9Q7cRMr0",
-    "details": "2025 MAMA颁奖礼：TWS《OVERDRIVE》（OVERDRIVE，Mad Water版）；Mnet 2025年11月28日",
+    "details": "Mnet 官方 TWS 单曲舞台剪辑，4 分 53 秒；与同晚 TWS × MEOVV 合辑分别发布，保留原 UID。",
     "source_url": "https://www.youtube.com/watch?v=lOW9Q7cRMr0",
     "source_type": "official",
     "historical": true,
@@ -14701,7 +15577,8 @@
       "https://www.youtube.com/watch?v=lOW9Q7cRMr0": "舞台／节目片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=lOW9Q7cRMr0"
+      "https://www.youtube.com/watch?v=lOW9Q7cRMr0",
+      "https://mnetplus.world/media/ko/videos/6929964f5713af684168bc82"
     ],
     "concise_notes": true
   },
@@ -14709,12 +15586,12 @@
     "id": "archive-2c45fabc7b105f61fe",
     "title": "📺 TWS｜节目上线 · TWS TOURS in JEJU | EP.4",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-12-04T21:00:03+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-05T13:32:00Z",
     "location": "https://www.youtube.com/watch?v=LkbRrm1q9P8",
-    "details": "官方视频上线时间（韩国时间），TWS。 正片。",
+    "details": "全员济州旅行第 4 集正片，35 分 29 秒；官方排期韩国时间 21:00，实际视频 21:00:03。",
     "source_url": "https://www.youtube.com/watch?v=LkbRrm1q9P8",
     "source_type": "official",
     "historical": true,
@@ -14722,26 +15599,34 @@
     "watch_url": "https://www.youtube.com/watch?v=LkbRrm1q9P8",
     "remind_at_start": true,
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=LkbRrm1q9P8": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=LkbRrm1q9P8"
+      "https://www.youtube.com/watch?v=LkbRrm1q9P8",
+      "https://www.youtube.com/watch?v=AJwgRBSYIlY"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T13:32:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=LkbRrm1q9P8",
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-4b0b6dd3bd889eaa74",
     "title": "📖 志薰｜『FINEBOYS』1月号",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2025-12-09",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-05T15:03:03Z",
     "location": "",
-    "details": "志薰｜日本杂志发行（JST）。\n官方来源 https://tws-official.jp/schedule/e6a95bc2e0ef",
+    "details": "志薰登上日本杂志 2026 年 1 月号连载「TWS ときどき就活生」，日本时间 12 月 9 日发行。",
     "source_url": "https://tws-official.jp/schedule/e6a95bc2e0ef",
     "source_type": "official",
     "historical": true,
@@ -14750,26 +15635,30 @@
     "archive_category": "杂志",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://tws-official.jp/schedule/e6a95bc2e0ef"
-    ]
+      "https://tws-official.jp/schedule/e6a95bc2e0ef",
+      "https://tws-official.jp/news/9312fc15454e"
+    ],
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T15:03:03Z",
+    "concise_notes": true
   },
   {
     "id": "archive-2120bbe21802f81126",
-    "title": "📺 道勋、英宰｜节目上线 · [FPstudio] overthinking by TWS DOHOON&YOUNGJAE | 투어스 도훈&영재",
+    "title": "📺 道勋、英宰｜FPstudio《overthinking》",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2025-12-12T20:01:31+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-05T15:03:03Z",
     "location": "https://www.youtube.com/watch?v=g8B6lmFve0Q",
-    "details": "道勋、英宰｜FPstudio：道勋、英宰《overthinking》",
+    "details": "道勋、英宰合作，Fastpaper 官方影像，时长 1 分 29 秒。",
     "source_url": "https://www.youtube.com/watch?v=g8B6lmFve0Q",
     "source_type": "official",
     "historical": true,
     "end": "2025-12-12T20:03:00+09:00",
     "watch_url": "https://www.youtube.com/watch?v=g8B6lmFve0Q",
     "platform": "fastpaper 패스트페이퍼 · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=g8B6lmFve0Q": "正片"
@@ -14777,7 +15666,11 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=g8B6lmFve0Q"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T15:03:03Z",
+    "time_source_url": "https://www.youtube.com/watch?v=g8B6lmFve0Q",
+    "time_source_type": "official"
   },
   {
     "id": "archive-a86ef84a96162f6da5",
@@ -20601,13 +21494,14 @@
     "start": "2025-05-25",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "updated_at": "2026-12-04T17:02:34Z",
     "location": "",
-    "details": "可选成员的双人合影或 60 秒谈话。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
+    "details": "日本发售纪念线上活动：通过 WithLIVE Meet&Greet 指定成员线上双人合影，或进行 60 秒个人谈话。团方公告只确认 5 月 25 日；60 秒不是整场时长。",
+    "source_url": "https://tws-official.jp/news/8d33b05dd10e",
     "source_type": "official",
     "official_sources": [
+      "https://tws-official.jp/news/8d33b05dd10e",
       "https://www.universal-music.co.jp/tws/news/2025-04-03-2/"
     ],
     "original_timezone": "Asia/Tokyo",
@@ -20615,10 +21509,11 @@
     "archive_category": "日本歌迷活动",
     "time_tbd": true,
     "end": "2025-05-26",
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-04T17:02:34Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "platform": "WithLIVE Meet&Greet"
   },
   {
     "id": "archive-9002bdafb1ebb2ac23",
@@ -20626,21 +21521,22 @@
     "start": "2025-11-24",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "小分队 80 秒，个人 60 秒。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-02/",
+    "sequence": 5,
+    "updated_at": "2026-12-05T13:04:00Z",
+    "location": "WithLIVE Meet&Greet",
+    "details": "日本限定，入口为 WithLIVE Meet&Greet。指定小分队 80 秒、指定个人 60 秒，按购入渠道提供不同小分队组合；所属场次另行通知中选者。与通用序列号 B 赏合影为不同项目。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-02/",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-02/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-02/",
+      "https://tws-official.jp/news/f523a24b8811"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
     "time_tbd": true,
     "end": "2025-11-25",
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T13:04:00Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
     "concise_notes": true
@@ -20651,21 +21547,23 @@
     "start": "2025-11-24",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "序列号特典 B 赏。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
+    "sequence": 4,
+    "updated_at": "2026-12-05T13:04:00Z",
+    "location": "WithLIVE Meet&Greet",
+    "details": "《play hard》通用序列号 B 赏指定成员个人线上双人合影。中选后由官方通知参加详情；与同日另行购入应募的小分队／个人谈话分开。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-10-2/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
+      "https://tws-official.jp/news/a6ed5b9244ea",
+      "https://cdefgah.net/application/tws-4th"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
     "time_tbd": true,
     "end": "2025-11-25",
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T13:04:00Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
     "concise_notes": true
@@ -20736,19 +21634,21 @@
     "start": "2025-12-12T14:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 2,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "东京",
-    "details": "官方公布的预计开场时刻。各环节场次另行通知。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
+    "sequence": 3,
+    "updated_at": "2026-12-05T15:03:03Z",
+    "location": "",
+    "details": "全员迷你 Talk；指定成员签名、谈话及全员 Heart Touch 分场。日本时间 14:00 为官方预计总开场，具体地点和分场仅告知中选者。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-10-2/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
+      "https://tws-official.jp/news/a6ed5b9244ea"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-05T15:03:03Z"
   },
   {
     "id": "archive-c9aee1d6afe5b51c7f",
@@ -20776,21 +21676,22 @@
     "start": "2025-12-12",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "东京",
-    "details": "单独报名的双人合影活动。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-15/",
+    "sequence": 4,
+    "updated_at": "2026-12-05T15:03:03Z",
+    "location": "",
+    "details": "全员迷你 Talk 与指定成员双人合影为独立报名，同日同场地；具体场馆及时段未公开。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-15/",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-15/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-15/",
+      "https://store-annex.universal-music.co.jp/product/dsku14974/"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
     "time_tbd": true,
     "end": "2025-12-13",
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
+    "time_reviewed_at": "2026-12-05T15:03:03Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
     "concise_notes": true
@@ -20822,52 +21723,65 @@
   },
   {
     "id": "archive-417de111b802f323c8",
-    "title": "🎤 TWS｜《play hard》回归 Showcase 横滨影院直播观演",
+    "title": "🎬 TWS｜《play hard》回归 Showcase 横滨影院同步观演",
     "start": "2025-10-13T20:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 2,
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 3,
+    "updated_at": "2026-12-05T08:01:23Z",
     "location": "横滨 Lawson United Cinemas STYLE-S 港未来",
-    "details": "韩国现场演出的日本影院同步转播。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-09-30/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2025-09-30/",
+    "details": "横滨影院同步转播韩国粉丝 Showcase，本篇 20:00 JST；现场另放限定成员问候，TWS 未到影院。",
+    "source_url": "https://tws-official.jp/news/b0acbc0bc150",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-09-30/"
+      "https://tws-official.jp/news/b0acbc0bc150",
+      "https://www.universal-music.co.jp/tws/news/2025-09-30/",
+      "https://weverse.io/tws/notice/30441"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
-    "archive_category": "Showcase",
-    "concise_notes": true
+    "archive_category": "影院同步观演",
+    "concise_notes": true,
+    "end": null,
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/b0acbc0bc150",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-05T08:01:23Z",
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "end_estimated": false
   },
   {
     "id": "archive-d9fe7e7c9161c57549",
     "title": "🎬 TWS｜《BLOOM (feat. Ayumu Imazu)》动画主 PV 音源试听",
-    "start": "2025-05-30",
-    "all_day": true,
+    "start": "2025-05-30T17:00:01+09:00",
+    "all_day": false,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "updated_at": "2026-12-04T17:34:06Z",
     "location": "https://www.youtube.com/watch?v=1V0YwVWAz8o",
-    "details": "动画《ブスに花束を。》官方预告，首次公开片头曲音源。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-05-30/",
+    "details": "动画《ブスに花束を。》官方主预告首次公开 BLOOM (feat. Ayumu Imazu) 试听；不是歌曲完整上线或动画首播。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-05-30/",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-05-30/"
+      "https://www.universal-music.co.jp/tws/news/2025-05-30/",
+      "https://www.youtube.com/watch?v=1V0YwVWAz8o"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "回归物料",
-    "time_tbd": true,
-    "end": "2025-05-31",
+    "time_tbd": false,
+    "end": "2025-05-30T17:01:47+09:00",
     "watch_url": "https://www.youtube.com/watch?v=1V0YwVWAz8o",
     "media_links": {
       "https://www.youtube.com/watch?v=1V0YwVWAz8o": "预告"
     },
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true,
-    "concise_notes": true
+    "time_reviewed_at": "2026-12-04T17:34:06Z",
+    "time_review_status": "verified",
+    "hide_time_tbd_note": false,
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=1V0YwVWAz8o"
   },
   {
     "id": "archive-7c0657577304889563",
