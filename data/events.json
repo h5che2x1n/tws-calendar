@@ -266,12 +266,12 @@
     "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
     "title": "🏆 TWS（申惟、道勋、英宰、志薰、炅潣）｜2026 Asia Artist Awards DAY 2",
     "status": "confirmed",
-    "sequence": 12,
+    "sequence": 13,
     "all_day": false,
     "start": "2026-12-06T17:00:00+08:00",
-    "updated_at": "2026-12-04T14:04:31Z",
+    "updated_at": "2026-12-06T14:00:00Z",
     "location": "高雄国家体育场 · 高雄市左營區世運大道100號\nhttps://maps.apple.com/?q=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E4%B8%96%E9%81%8B%E5%A4%A7%E9%81%93100%E8%99%9F",
-    "details": "申惟、道勋、英宰、志薰、炅潣｜出演 AAA 2026 第二天。北京时间 15:00 起红毯及直播，17:00 颁奖典礼。TWS 单独出场时刻未公布。\nDisney+ 第 2 天日本字幕直播入口，须订阅，地区可用性以平台为准。\n成员变更公告：https://weverse.io/tws/notice/41531\n直播时刻：https://www.disneyplus.com/ja-jp/explore/articles/asia-artist-award-2026",
+    "details": "申惟、道勋、英宰、志薰、炅潣｜出演 AAA 2026 第二天。北京时间 15:00 起红毯及直播，17:00 颁奖典礼。TWS 单独出场时刻未公布。\nDisney+ 第 2 天日本字幕直播入口，须订阅，地区可用性以平台为准。\n成员变更公告：https://weverse.io/tws/notice/41531\n直播时刻：https://www.disneyplus.com/ja-jp/explore/articles/asia-artist-award-2026\nTWS 获 AAA 最佳艺人（歌手部门）；申惟、道勋与金宰元、文相敏合作演唱《花样男子》OST（抒情版），为典礼开场。\n官方开场舞台：https://www.youtube.com/watch?v=t3uIgOEGfHk",
     "source_url": "https://www.asiaartistawards.com/news/3246",
     "geo": [
       22.70283,
@@ -287,8 +287,14 @@
       "https://www.asiaartistawards.com/news/2026110505064567256",
       "https://www.disneyplus.com/ja-jp/explore/articles/asia-artist-award-2026",
       "https://www.disneyplus.com/ja-jp/browse/entity-2b5649ba-5528-48ae-9890-e1e463eb8ba6",
-      "https://weverse.io/tws/notice/41531"
-    ]
+      "https://weverse.io/tws/notice/41531",
+      "https://www.starnewskorea.com/star/2026/12/06/2026120617331412076",
+      "https://www.starnewskorea.com/star/2026/12/06/2026120618070926587",
+      "https://www.youtube.com/watch?v=t3uIgOEGfHk"
+    ],
+    "media_links": {
+      "https://www.youtube.com/watch?v=t3uIgOEGfHk": "官方开场舞台"
+    }
   },
   {
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
@@ -25240,5 +25246,26 @@
     },
     "end_estimated": false,
     "details": "TWS 官方 Shorts。"
+  },
+  {
+    "id": "20261219-yizhiyu-video-fansign-6",
+    "title": "🤝 TWS｜一直娱《TO US》视频签售 · 第6场",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T14:00:00+08:00",
+    "end": "2026-12-19T15:00:00+08:00",
+    "end_estimated": true,
+    "duration_category": "video_fansign",
+    "updated_at": "2026-12-06T14:00:00Z",
+    "location": "",
+    "details": "北京时间 14:00。在一直娱 APP 报名，限中选者参加。12 月 10 日 23:59 截止报名，12 月 14 日 18:00 公布中选结果。与同日 16:00 的 YES24 视频签售独立。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2129410509510484002",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2129410509510484002"
+    ],
+    "concise_notes": true
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "run_id": "daily-2026-12-06-evening",
+  "checked_at": "2026-12-06T14:00:00Z",
+  "baseline_commit": "da68234fa6a68bde45553f8d8b6e9b1113666efc",
+  "coverage_since": "2026-12-06T01:00:00Z",
+  "lookback_beijing": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse": "Official listing and media require app rendering; independent direct indexed PLEDIS notice 41531 verified; cursor not advanced for incomplete index.",
+    "official_x": "Direct and alternate totals inaccessible; indexed TWS posts checked where available, direct organizer post payload confirmed via public mirror. Full originals/reposts/quotes cursor not advanced.",
+    "japan": "TWS Japan official news and schedule checked; Dec10 release commemoration and Dec12 Music Bank Japan not duplicated.",
+    "pledis": "Official artist site and PLEDIS Weverse notice 41531; AAA five-member lineup retained.",
+    "organizers": "Official AAA program, host STARNEWS event coverage and official opening video; Yizhiyu official Chinese and X announcements agree on round 6.",
+    "broadcasters_producers": "SBS publicly announced Chanyeol as special MC; no proof of Shinyu hosting; SBSKPOP last verified UPCONO is EP7. MBC EP355 full and excerpt already present.",
+    "official_video": "TWS official recent videos, SBSKPOP channel and AAA organizer channel verified; existing Bangkok EP2 latest, stage recording linked to AAA rather than guessed stage timestamp."
+  },
+  "coverage_ends": {
+    "japan": "2026-12-06T14:00:00Z",
+    "pledis": "2026-12-06T14:00:00Z",
+    "organizers": "2026-12-06T14:00:00Z",
+    "broadcasters_producers": "2026-12-06T14:00:00Z",
+    "official_video": "2026-12-06T14:00:00Z"
+  },
+  "changes": [
+    {
+      "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
+      "type": "update_existing",
+      "sequence": 13,
+      "sources": [
+        "https://www.starnewskorea.com/star/2026/12/06/2026120617331412076",
+        "https://www.starnewskorea.com/star/2026/12/06/2026120618070926587",
+        "https://www.youtube.com/watch?v=t3uIgOEGfHk"
+      ]
+    },
+    {
+      "id": "20261219-yizhiyu-video-fansign-6",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://x.com/withfansyizhiyu/status/2129410509510484002"
+    }
+  ],
+  "pending": [
+    "12/6 Inkigayo #1334: SBS independently confirms Chanyeol as special MC; no replay/credits confirming whether Shinyu appeared. Do not add a Shinyu event.",
+    "12/6 AAA: exact TWS stage times and actual event end pending; no inferred minute from upload. Verify any additional official main-stage or award replay separately.",
+    "12/10 UPCONO S2 EP8: secondary schedule only; no official producer confirmation. 12/12 standalone Yizhiyu: no original organizer notice; do not conflate Dec14, Dec18 and Dec19.",
+    "12/29 KBS World linear 20:15 versus Hulu 20:30 not independently confirmed. Jan2 Foshan photo event and in-person fansign overlap unconfirmed; maintain one core UID."
+  ],
+  "history_staging": "No historical batches published during evening check."
+}
