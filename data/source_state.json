@@ -114,8 +114,8 @@
     "https://tws-official.jp/news/504224248cf3": "5745a53860eb972a1eb157242296ab02d4af9b21147566fe8785a67885b69582",
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
-  "manual_last_checked_at": "2026-12-05T14:04:00Z",
-  "manual_review_report": "data/reviews/2026-12-05-evening.json",
+  "manual_last_checked_at": "2026-12-06T01:00:00Z",
+  "manual_review_report": "data/reviews/2026-12-06-morning.json",
   "evening_review": {
     "checked_at": "2026-12-05T14:04:00Z",
     "baseline_commit": "256f07835a1496f7404eaf4cb413597513ee6402",
@@ -139,17 +139,27 @@
     "publication_validation": "pending Actions and public ICS readback"
   },
   "morning_review": {
-    "checked_at": "2026-12-04T01:10:00Z",
-    "baseline_commit": "6bbd1b7865df06148b6bba1a4ac0f051b3aeb5e8",
-    "report": "data/reviews/2026-12-04-morning.json",
+    "checked_at": "2026-12-06T01:00:00Z",
+    "baseline_commit": "d6b10eadc272d6c550e7a3505088b1f1d0afe813",
+    "report": "data/reviews/2026-12-06-morning.json",
     "calendar_changes": [
-      "20261203-tws-tours-bangkok-ep2",
-      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0"
+      "20261208-tws-hybe-light-stick-popup-reservation",
+      "20261209-tws-season-greetings-2027-global-release",
+      "20261204-tws-video-tkv07Y6Lg2g",
+      "20261204-tws-video-ywKDb8pL5OY"
     ],
-    "coverage": "Weverse notices, public mirror of official X originals/reposts, Japan official site, and directly affected official YouTube pages through the morning check.",
-    "publication_validation": "published_and_verified: Actions 47243523384 and morning review receipt"
+    "coverage": {
+      "weverse": "TWS notice, 41531, TWS 41049 and HYBE 41528 / reservation entry checked; notices index partly rendered.",
+      "official_x": "Direct X unavailable; checked indexed public mirrors for SBS, TWS JP and quotes/repost leads for TWS producers; exact prior links cross-checked where public; current direct timeline completeness not asserted.",
+      "japan": "TWS JP site notices, schedule, official LINE campaign and Japan regional Season’s Greetings date checked; December 12 Music Bank Japan remains independently scheduled.",
+      "pledis": "Official notices and artist channels checked; Han Jin exclusion unchanged per Weverse 41531.",
+      "organizers": "AAA official and streaming source retain Kaohsiung National Stadium, 15:00 red carpet / 17:00 main CST; current running order not known. HYBE Weverse instructions confirm 12/8 reservation.",
+      "broadcasters_producers": "SBS Inkigayo 1334 lineup, SBSKPOP UPCONO EP7 and EP8 leads, official MBC and December 12 regional grid checked; no unsupported Shinyu host slot or EP8 event.",
+      "official_video": "TWS YouTube channel, 12/5 TO US behind #2 and available SBS clips checked; RSS and verified official YT player recovered two distinct Dec4 Shorts outside historical end date; Nov30–Dec3 older clips left for historical reconciliation."
+    },
+    "publication_validation": "pending Actions and public ICS readback"
   },
-  "manual_review_status": "evening_daily_completed_deployment_pending",
+  "manual_review_status": "morning_daily_completed_deployment_pending",
   "last_verified_publication": {
     "checked_at": "2026-12-04T01:30:00Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",

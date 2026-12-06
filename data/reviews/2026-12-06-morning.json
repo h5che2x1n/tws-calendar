@@ -1,0 +1,54 @@
+{
+  "run_id": "daily-2026-12-06-morning",
+  "checked_at": "2026-12-06T01:00:00Z",
+  "baseline_commit": "d6b10eadc272d6c550e7a3505088b1f1d0afe813",
+  "coverage_since": "2026-12-05T14:04:00Z",
+  "lookback_beijing": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse": "TWS notice, 41531, TWS 41049 and HYBE 41528 / reservation entry checked; notices index partly rendered.",
+    "official_x": "Direct X unavailable; checked indexed public mirrors for SBS, TWS JP and quotes/repost leads for TWS producers; exact prior links cross-checked where public; current direct timeline completeness not asserted.",
+    "japan": "TWS JP site notices, schedule, official LINE campaign and Japan regional Season’s Greetings date checked; December 12 Music Bank Japan remains independently scheduled.",
+    "pledis": "Official notices and artist channels checked; Han Jin exclusion unchanged per Weverse 41531.",
+    "organizers": "AAA official and streaming source retain Kaohsiung National Stadium, 15:00 red carpet / 17:00 main CST; current running order not known. HYBE Weverse instructions confirm 12/8 reservation.",
+    "broadcasters_producers": "SBS Inkigayo 1334 lineup, SBSKPOP UPCONO EP7 and EP8 leads, official MBC and December 12 regional grid checked; no unsupported Shinyu host slot or EP8 event.",
+    "official_video": "TWS YouTube channel, 12/5 TO US behind #2 and available SBS clips checked; RSS and verified official YT player recovered two distinct Dec4 Shorts outside historical end date; Nov30–Dec3 older clips left for historical reconciliation."
+  },
+  "changes": [
+    {
+      "id": "20261208-tws-hybe-light-stick-popup-reservation",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://weverse.io/bts/notice/41528?hl=zh-cn"
+    },
+    {
+      "id": "20261209-tws-season-greetings-2027-global-release",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://weverse.io/tws/notice/41049?hl=ko"
+    },
+    {
+      "id": "20261204-tws-video-tkv07Y6Lg2g",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://www.youtube.com/shorts/tkv07Y6Lg2g"
+    },
+    {
+      "id": "20261204-tws-video-ywKDb8pL5OY",
+      "type": "add_new",
+      "sequence": 0,
+      "source": "https://www.youtube.com/shorts/ywKDb8pL5OY"
+    }
+  ],
+  "pending": [
+    "12/6 Inkigayo #1334: public leads say Chanyeol replaces regular hosts. No Shinyu entry exists; await SBS VOD/MC clip to confirm actual hosting before closing.",
+    "12/6 AAA actual red-carpet/performance order and exact broadcast runtime: event has not started; retain verified organizer schedule and Han Jin absence announcement.",
+    "12/10 UPCONO S2 EP8: date and names in fan schedule only, no primary producer listing found after repeat check. EP7 does not verify EP8.",
+    "12/12 Yizhiyu: no source for a standalone fansign after repeat check; Dec14/18 confirmed entries unchanged. Jan2 official TWS PHOTO EVENT and organizer Foshan fansign announcements have separate application periods; exact site, time and whether on the same on-site program are unconfirmed. Do not duplicate the core Foshan UID.",
+    "December 29 KBS World linear 20:15/20:30 conflict still not resolved; keep separate confirmed Hulu. "
+  ],
+  "history_staging": "Untouched; no historical batch merged."
+}

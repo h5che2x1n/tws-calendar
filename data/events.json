@@ -25126,5 +25126,119 @@
     "watch_url": "https://m.imbc.com/onair/mbc",
     "remind_at_start": true,
     "duration_category": "variety"
+  },
+  {
+    "updated_at": "2026-12-06T01:00:00Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "id": "20261208-tws-hybe-light-stick-popup-reservation",
+    "title": "🎟️ TWS｜HYBE 官方应援棒展 · 首尔预约开放",
+    "start": "2026-12-08T11:00:00+09:00",
+    "all_day": false,
+    "location": "https://spot.weverse.io/event/hybe-ols-popup-ys-2026",
+    "details": "北京时间 10:00 开放，先到先得。活动 12 月 15–27 日于首尔龙山举行，展出 TWS 应援棒，未公布成员到场。",
+    "source_url": "https://weverse.io/bts/notice/41528?hl=zh-cn",
+    "official_sources": [
+      "https://weverse.io/bts/notice/41528?hl=zh-cn",
+      "https://spot.weverse.io/event/hybe-ols-popup-ys-2026",
+      "https://weverse.io/txt/notice/41552"
+    ],
+    "event_type": "reservation_open",
+    "remind_at_start": true
+  },
+  {
+    "updated_at": "2026-12-06T01:00:00Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "id": "20261209-tws-season-greetings-2027-global-release",
+    "title": "🛍️ TWS｜2027 SEASON’S GREETINGS 全球版发行",
+    "start": "2026-12-09",
+    "end": "2026-12-10",
+    "all_day": true,
+    "location": "",
+    "details": "Weverse Shop Global、Shopee 和韩国销售渠道同日发行；官方未给具体时刻。不是数字正片另行发布，也不包含日本、美国或一直娱的分区发行日。",
+    "source_url": "https://weverse.io/tws/notice/41049?hl=ko",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41049?hl=ko"
+    ],
+    "event_type": "merch_release"
+  },
+  {
+    "updated_at": "2026-12-06T01:00:00Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "id": "20261204-tws-video-tkv07Y6Lg2g",
+    "title": "🎬 志薰、炅潣｜CLICK-FLICK, CLICK-FLICK",
+    "members": [
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "start": "2026-12-04T20:00:20+09:00",
+    "end": "2026-12-04T20:00:39+09:00",
+    "all_day": false,
+    "location": "https://www.youtube.com/shorts/tkv07Y6Lg2g",
+    "source_url": "https://www.youtube.com/shorts/tkv07Y6Lg2g",
+    "official_sources": [
+      "https://www.youtube.com/shorts/tkv07Y6Lg2g"
+    ],
+    "watch_url": "https://www.youtube.com/shorts/tkv07Y6Lg2g",
+    "media_links": {
+      "https://www.youtube.com/shorts/tkv07Y6Lg2g": "正片"
+    },
+    "actual_duration_seconds": 19,
+    "duration_source_url": "https://www.youtube.com/shorts/tkv07Y6Lg2g",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-12-04T03:00:20-08:00",
+      "meaning": "official digital publication"
+    },
+    "end_estimated": false,
+    "details": "TWS 官方 Shorts。"
+  },
+  {
+    "updated_at": "2026-12-06T01:00:00Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "id": "20261204-tws-video-ywKDb8pL5OY",
+    "title": "🎬 申惟、英宰｜想拍挑战但太内向的时候",
+    "members": [
+      "SHINYU",
+      "YOUNGJAE"
+    ],
+    "start": "2026-12-04T15:00:07+09:00",
+    "end": "2026-12-04T15:00:13+09:00",
+    "all_day": false,
+    "location": "https://www.youtube.com/shorts/ywKDb8pL5OY",
+    "source_url": "https://www.youtube.com/shorts/ywKDb8pL5OY",
+    "official_sources": [
+      "https://www.youtube.com/shorts/ywKDb8pL5OY"
+    ],
+    "watch_url": "https://www.youtube.com/shorts/ywKDb8pL5OY",
+    "media_links": {
+      "https://www.youtube.com/shorts/ywKDb8pL5OY": "正片"
+    },
+    "actual_duration_seconds": 6,
+    "duration_source_url": "https://www.youtube.com/shorts/ywKDb8pL5OY",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-12-03T22:00:07-08:00",
+      "meaning": "official digital publication"
+    },
+    "end_estimated": false,
+    "details": "TWS 官方 Shorts。"
   }
 ]
