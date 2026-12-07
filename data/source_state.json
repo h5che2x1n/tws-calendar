@@ -117,7 +117,11 @@
     },
     "coverage_ends": {},
     "publication_validation": {
-      "status": "pending_actions_and_public_readback"
+      "status": "verified_in_full_public_ics",
+      "checked_at": "2026-12-07T14:30:00Z",
+      "event_count": 2857,
+      "public_sha256": "55c6b2752f5b17042df22b6611bae15839a2a9a13b8edaca647d2770b81c4194",
+      "actions_run_id": 47837005504
     }
   },
   "morning_review": {
@@ -153,29 +157,29 @@
   },
   "manual_review_status": "published_verified_against_public_ics",
   "last_verified_publication": {
-    "checked_at": "2026-12-07T01:09:33Z",
+    "status": "verified_in_full_public_ics",
+    "checked_at": "2026-12-07T14:30:00Z",
+    "event_count": 2857,
+    "public_sha256": "55c6b2752f5b17042df22b6611bae15839a2a9a13b8edaca647d2770b81c4194",
+    "actions_run_id": 47837005504,
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 2852,
-    "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
-    "generated_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+    "generated_sha256": "55c6b2752f5b17042df22b6611bae15839a2a9a13b8edaca647d2770b81c4194",
     "changed_event_count": 8,
     "verified_count": 8,
     "verified_uids": [
-      "20261203-kyungmin-na-yoon-kwon-expectation@tws-calendar",
-      "archive-01b3051311dcec81b3@tws-calendar",
-      "archive-a8beb680dd3549a99f@tws-calendar",
-      "20261203-tws-sbs-upcono-s2-ep7@tws-calendar",
-      "archive-42d0837c525900f3f9@tws-calendar",
-      "archive-b11f8e2b826461823d@tws-calendar",
-      "archive-57a444ef17c7232489@tws-calendar",
-      "20261127-youngjae-itzy-lovesick-behind@tws-calendar"
+      "20261204-tws-rush-road-nanjing-announced-run@tws-calendar",
+      "20261211-tws-rush-road-tianjin-announced-run@tws-calendar",
+      "20261213-holiday-house-china-reservation-open-round-2@tws-calendar",
+      "20261220-holiday-house-china-reservation-open-round-3@tws-calendar",
+      "20261231-dohoon-mbc-gayo-daejejeon-mc@tws-calendar",
+      "20261212-dohoon-mbc-seoul-song-festival-part1@tws-calendar",
+      "249c51b0-0051-56ae-944b-abc7def48c50@tws-calendar",
+      "d02fd13c-0f75-5c46-a000-ca26eba83800@tws-calendar"
     ],
     "all_bytes_match": true,
-    "actions_run_id": 47727021949,
-    "source_commit": "534b150fbe619ed18605824bb677241c7db84b6d",
-    "actions_conclusion": "success",
-    "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    "source_commit": "2ff1d88a54e0cc8609ebba6d874adb3b20cbd84c",
+    "actions_conclusion": "success"
   },
   "manual_review_backlog": {
     "updated_at": "2026-12-07T01:04:40Z",

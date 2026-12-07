@@ -1,17 +1,17 @@
 [
   {
     "id": "20261201-tws-macau-tour-behind",
-    "title": "📺 TWS｜2026 TWS TOUR '24/7:FOR:YOU' IN MACAU Behind",
+    "title": "📺 TWS｜澳门巡演幕后",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-01T21:00:02+09:00",
-    "end": "2026-12-01T21:24:51+09:00",
+    "end": "2026-12-01T21:24:50+09:00",
     "end_estimated": false,
     "duration_category": "vlog_behind",
-    "duration_seconds": 1489,
-    "duration_source_url": "https://www.youtube.com/@TWS_PLEDIS/videos",
-    "updated_at": "2026-12-02T05:39:42Z",
+    "duration_seconds": 1488,
+    "duration_source_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+    "updated_at": "2026-12-06T20:01:59Z",
     "location": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
     "details": "澳门巡演幕后视频。\n官方正片（Weverse）：https://weverse.io/tws/media/3-244419893",
     "source_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
@@ -31,58 +31,118 @@
     ],
     "published_at": "2026-12-01T12:00:02Z",
     "remind_at_start": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=Je0KbZEkxQU",
+    "time_source_type": "official"
   },
   {
     "id": "20261123-tower-online-sign",
     "title": "🤝 TWS｜Tower Records 线上个人签售（时间待定）",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "time_tbd": true,
     "start": "2026-11-23",
     "end": "2026-11-24",
-    "updated_at": "2026-11-24T12:38:56Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "",
-    "details": "TWS 成员个人线上签售；仅限中签者。 官方仅向中签者通知举行时刻。",
+    "details": "Tower Records 成员指定线上签名会。 官方仅向中签者通知具体时刻。",
     "source_url": "https://tws-official.jp/news/1e2178c41c36",
     "official_sources": [
-      "https://tws-official.jp/news/1e2178c41c36"
-    ]
+      "https://tws-official.jp/news/1e2178c41c36",
+      "https://tower.jp/article/feature_item/2026/11/02/1001"
+    ],
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_date_exact_time_not_public",
+    "time_source_url": "https://tws-official.jp/news/1e2178c41c36",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "platform": "WithLIVE Meet & Greet",
+    "source_type": "official"
   },
   {
     "id": "20261123-hmv-online-talk",
     "title": "🤝 TWS｜HMV 线上小分队／个人聊天（时间待定）",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "time_tbd": true,
     "start": "2026-11-23",
     "end": "2026-11-24",
-    "updated_at": "2026-11-24T12:38:56Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "",
-    "details": "TWS 线上小分队与个人聊天；仅限中签者。A组：SHINYU、YOUNGJAE、KYUNGMIN；B组：DOHOON、HANJIN、JIHOON。 官方仅向中签者通知举行时刻。",
+    "details": "HMV 线上小分队或个人聊天。A 组：申惟、英宰、炅潣；B 组：道勋、韩振、志薰。 官方仅向中签者通知具体时刻。",
     "source_url": "https://tws-official.jp/news/1e2178c41c36",
     "official_sources": [
-      "https://tws-official.jp/news/1e2178c41c36"
-    ]
+      "https://tws-official.jp/news/1e2178c41c36",
+      "https://www.hmv.co.jp/news/article/261029170/"
+    ],
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_date_exact_time_not_public",
+    "time_source_url": "https://tws-official.jp/news/1e2178c41c36",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "platform": "WithLIVE Meet & Greet",
+    "source_type": "official"
   },
   {
     "id": "20261123-animate-online-photo",
     "title": "🤝 TWS｜Animate 线上双人合影（时间待定）",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": true,
     "time_tbd": true,
     "start": "2026-11-23",
     "end": "2026-11-24",
-    "updated_at": "2026-11-24T12:38:56Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "",
-    "details": "TWS 成员线上双人合影；仅限中签者。 官方仅向中签者通知举行时刻。",
+    "details": "Animate 成员指定线上双人合照。 官方仅向中签者通知具体时刻。",
     "source_url": "https://tws-official.jp/news/1e2178c41c36",
     "official_sources": [
-      "https://tws-official.jp/news/1e2178c41c36"
-    ]
+      "https://tws-official.jp/news/1e2178c41c36",
+      "https://www.animate-onlineshop.jp/pn/pd/3635882/"
+    ],
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_date_exact_time_not_public",
+    "time_source_url": "https://tws-official.jp/news/1e2178c41c36",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "platform": "WithLIVE Meet & Greet",
+    "source_type": "official"
   },
   {
     "id": "20270309-heart-touch-kansai",
@@ -122,14 +182,14 @@
   },
   {
     "id": "20261115-idol1n2d-ep80-2",
-    "title": "📺 TWS｜《돌박이일》偶像两天一夜 EP.80-2",
+    "title": "📺 TWS｜《偶像两天一夜》EP.80-2",
     "status": "confirmed",
-    "sequence": 7,
+    "sequence": 8,
     "all_day": false,
-    "start": "2026-11-15T20:00:00+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "start": "2026-11-15T20:00:10+09:00",
+    "updated_at": "2026-12-06T18:36:41Z",
     "location": "https://www.youtube.com/watch?v=W9FJ7o5LX-U",
-    "details": "TWS 出演 KBS Kpop《两天豆夜》EP.80-2。\n官方视频上线时间（韩国时间），KBS Kpop。 正片。 （两天豆夜）",
+    "details": "全员｜KBS Kpop 第 80-2 集正式首播，区别于 11/8 第 80-1 集。",
     "source_url": "https://www.youtube.com/watch?v=W9FJ7o5LX-U",
     "watch_url": "https://www.youtube.com/watch?v=W9FJ7o5LX-U",
     "remind_at_start": true,
@@ -151,7 +211,28 @@
       "field": "liveBroadcastDetails.endTimestamp",
       "value": "2026-11-15T11:49:42+00:00"
     },
-    "concise_notes": true
+    "concise_notes": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Seoul",
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=W9FJ7o5LX-U",
+    "time_source_type": "official",
+    "platform": "KBS Kpop · YouTube",
+    "time_source_reference": {
+      "field": "liveBroadcastDetails.startTimestamp",
+      "value": "2026-11-15T11:00:10+00:00"
+    }
   },
   {
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
@@ -196,22 +277,46 @@
   },
   {
     "id": "20261122-inkigayo-shinyu-mc",
-    "title": "🎤 申惟｜SBS《人气歌谣》MC",
+    "title": "🎙️ 申惟｜SBS《人气歌谣》EP.1332 主持",
     "status": "confirmed",
-    "sequence": 10,
+    "sequence": 11,
     "all_day": false,
-    "start": "2026-11-22T13:55:00+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
-    "location": "SBS 登村洞公开厅 · 서울특별시 강서구 양천로 442\nhttps://maps.apple.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EC%96%91%EC%B2%9C%EB%A1%9C%20442\nhttps://programs.sbs.co.kr/programTemplate/amp/vod/gayo1991/22000640115",
-    "details": "申惟｜担任 SBS《人气歌谣》MC。SBS 节目页公布13:55开始，TWS 公告标注14:00（韩国时间）。\nTWS 公告：https://weverse.io/tws/notice/41164",
-    "source_url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo1991/22000640115",
-    "end": "2026-11-22T15:05:00+09:00",
-    "end_estimated": true,
-    "watch_url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo1991/22000640115",
+    "start": "2026-11-22T14:05:00+09:00",
+    "updated_at": "2026-12-06T19:05:14Z",
+    "location": "SBS 登村洞公开厅",
+    "details": "申惟｜SBS 当期片段与播出表为 14:05 KST，节目安排止于 15:30；Weverse 观众公告为 14:10、签到 12:10，不采用原条目的 13:55。",
+    "source_url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000640115",
+    "end": "2026-11-22T15:30:00+09:00",
+    "end_estimated": false,
+    "watch_url": "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000640115",
     "geo": [
       37.56319,
       126.85021
-    ]
+    ],
+    "source_type": "official",
+    "official_sources": [
+      "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000640115",
+      "https://programs.sbs.co.kr/programTemplate/amp/clip/pc/OC484174226",
+      "https://weverse.io/tws/notice/41164?hl=ko",
+      "https://x.com/TWS_PLEDIS/status/2124387644641878018",
+      "https://static.cloud.sbs.co.kr/schedule/2026/11/22/SBS.json"
+    ],
+    "archive_category": "MC",
+    "event_type": "broadcast",
+    "members": [
+      "SHINYU"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://static.cloud.sbs.co.kr/schedule/2026/11/22/SBS.json",
+    "time_source_type": "official",
+    "media_links": {
+      "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000640115": "正片"
+    }
   },
   {
     "id": "20261219-yes24-video-fansign",
@@ -231,22 +336,22 @@
   },
   {
     "id": "5159e242-5af4-5e91-ab5c-80cad8690d6d",
-    "title": "📺 TWS｜《돌박이일》偶像两天一夜 EP.80-1",
+    "title": "📺 TWS｜《偶像两天一夜》EP.80-1",
     "status": "confirmed",
-    "sequence": 9,
+    "sequence": 10,
     "all_day": false,
-    "start": "2026-11-08T20:00:00+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "start": "2026-11-08T20:00:10+09:00",
+    "updated_at": "2026-12-06T18:05:37Z",
     "location": "https://www.youtube.com/watch?v=D-8RtHt_AiE",
-    "details": "TWS 出演 KBS Kpop《两天豆夜》EP.80-1。\n官方视频上线时间（韩国时间），KBS Kpop。 正片。 （两天豆夜）",
+    "details": "全员｜KBS Kpop 官方正片第一集。",
     "source_url": "https://www.youtube.com/watch?v=D-8RtHt_AiE",
     "watch_url": "https://www.youtube.com/watch?v=D-8RtHt_AiE",
     "remind_at_start": true,
-    "end": "2026-11-08T20:52:25+09:00",
+    "end": "2026-11-08T20:50:29+09:00",
     "end_estimated": false,
     "duration_category": "variety",
     "source_type": "official",
-    "archive_category": "网络节目",
+    "archive_category": "综艺",
     "media_links": {
       "https://www.youtube.com/watch?v=D-8RtHt_AiE": "正片"
     },
@@ -260,7 +365,26 @@
       "field": "liveBroadcastDetails.endTimestamp",
       "value": "2026-11-08T11:52:25+00:00"
     },
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=D-8RtHt_AiE",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "platform": "KBS Kpop · YouTube",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-08T03:00:10-08:00"
+    }
   },
   {
     "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
@@ -350,14 +474,14 @@
   },
   {
     "id": "20261126-tws-tours-bangkok-ep1",
-    "title": "📺 TWS｜TWS TOURS in BANGKOK EP.1",
+    "title": "📺 TWS｜曼谷旅行记 第一集",
     "status": "confirmed",
-    "sequence": 8,
+    "sequence": 9,
     "all_day": false,
     "start": "2026-11-26T20:00:00+09:00",
-    "updated_at": "2026-11-27T04:33:27Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://weverse.io/tws/media/1-181795658",
-    "details": "TWS曼谷旅行记 第一集\n官方预告：https://weverse.io/tws/media/0-181639003",
+    "details": "曼谷旅行记 第一集。官方预告和正片分别收录。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2123370719396626596",
     "remind_at_start": true,
     "end": "2026-11-26T20:34:11+09:00",
@@ -366,30 +490,50 @@
     "concise_notes": true,
     "watch_url": "https://www.youtube.com/watch?v=tOoCZYY2uCI",
     "media_links": {
+      "https://www.youtube.com/watch?v=tOoCZYY2uCI": "正片",
       "https://weverse.io/tws/media/1-181795658": "正片",
-      "https://www.youtube.com/watch?v=tOoCZYY2uCI": "正片"
+      "https://weverse.io/tws/media/0-181639003": "官方预告"
     },
     "duration_seconds": 2051,
-    "duration_source_url": "https://www.youtube.com/watch?v=tOoCZYY2uCI"
+    "duration_source_url": "https://www.youtube.com/watch?v=tOoCZYY2uCI",
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+    "time_source_type": "official",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+      "https://www.youtube.com/watch?v=tOoCZYY2uCI",
+      "https://weverse.io/tws/media/1-181795658"
+    ],
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "published_at": "2026-11-26T11:00:01Z",
+    "source_type": "official"
   },
   {
     "id": "20261203-tws-tours-bangkok-ep2",
-    "title": "📺 TWS｜TWS TOURS in BANGKOK EP.2",
+    "title": "📺 TWS｜曼谷旅行记 第二集",
     "status": "confirmed",
-    "sequence": 8,
+    "sequence": 9,
     "all_day": false,
     "start": "2026-12-03T20:00:00+09:00",
-    "updated_at": "2026-12-04T01:10:00Z",
+    "updated_at": "2026-12-06T20:01:59Z",
     "location": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
-    "details": "TWS曼谷旅行记 第二集\n官方正片：https://www.youtube.com/watch?v=O9SFL8K-9S0\n官方预告：https://weverse.io/tws/media/0-181639003",
-    "source_url": "https://x.com/TWS_PLEDIS/status/2128444140497338395",
+    "details": "曼谷旅行记 第二集。观看链接区分正片和官方预告。",
+    "source_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
     "remind_at_start": true,
-    "end": "2026-12-03T20:32:41+09:00",
+    "end": "2026-12-03T20:32:40+09:00",
     "end_estimated": false,
     "duration_category": "variety",
     "concise_notes": true,
     "watch_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
-    "duration_seconds": 1961,
+    "duration_seconds": 1960,
     "duration_source_url": "https://www.youtube.com/watch?v=O9SFL8K-9S0",
     "media_links": {
       "https://www.youtube.com/watch?v=O9SFL8K-9S0": "正片",
@@ -399,7 +543,20 @@
       "https://x.com/TWS_PLEDIS/status/2123370719396626596",
       "https://x.com/TWS_PLEDIS/status/2128444140497338395",
       "https://www.youtube.com/watch?v=O9SFL8K-9S0"
-    ]
+    ],
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "published_at": "2026-12-03T11:00:03Z",
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+    "time_source_type": "official"
   },
   {
     "id": "20261210-tws-tours-bangkok-ep3",
@@ -439,31 +596,76 @@
   },
   {
     "id": "20261119-call-my-name-jp-social-campaign",
-    "title": "✨ TWS｜《Call My Name》日本官方投稿活动",
+    "title": "✨ TWS｜〈Call My Name〉日本官方投稿活动",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-11-19T18:00:00+09:00",
     "end": "2026-12-02T23:59:00+09:00",
-    "updated_at": "2026-11-27T14:04:27Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://fanevent-v2.weverse.io/events/02720886a846/apply/form",
-    "details": "TikTok／Instagram 投稿抽签名色纸，限日本居民。每人仅提交一次报名表并选择一位成员；多条投稿链接须填入同一份表格。支持 TikTok 普通视频／照片模式及 Instagram Reels／动态帖子，不含 Stories。",
+    "details": "日本官方 TikTok／Instagram 投稿抽签名色纸；11/27 更新注意事项，起止不变。",
     "source_url": "https://tws-official.jp/news/39c7fb74924b",
-    "concise_notes": true
+    "concise_notes": true,
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/39c7fb74924b"
+    ],
+    "archive_category": "官方活动",
+    "event_type": "application",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Tokyo",
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/39c7fb74924b",
+    "time_source_type": "official"
   },
   {
     "id": "20261119-hmv-unit-photocard",
-    "title": "✨ TWS｜HMV《TO US》小分队小卡活动",
+    "title": "🎁 TWS｜HMV《TO US》小分队小卡 Lucky Draw",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-19T12:00:00+09:00",
     "end": "2026-11-29T23:59:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.hmv.co.jp/news/article/261117154/",
-    "details": "HMV モバガチャ购专辑赠随机小分队小卡，赠完即止，仅日本国内配送。",
+    "details": "HMV モバガチャ 11/19–29，六款小分队小卡随机、先到先得；非成员线上聊天。",
     "source_url": "https://tws-official.jp/news/64d57006892a",
-    "concise_notes": true
+    "concise_notes": true,
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/64d57006892a",
+      "https://www.hmv.co.jp/news/article/261117154/"
+    ],
+    "archive_category": "官方特典",
+    "event_type": "application",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Tokyo",
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/64d57006892a",
+    "time_source_type": "official"
   },
   {
     "id": "20261210-sodasoda-winter-special-tokyo",
@@ -486,78 +688,150 @@
     "start": "2026-11-29",
     "end": "2026-11-30",
     "location": "",
-    "details": "六位成员分别进行一对一视频签售。公告列18:00，活动时区待确认。",
+    "details": "六位成员分别开展一对一视频签售，每位中签者 1 分钟。官方写 11 月 29 日 18:00，活动条目未注明时区。",
     "source_url": "https://weverse.io/tws/notice/40592",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "time_tbd": true,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "concise_notes": true
+    "updated_at": "2026-12-06T19:34:16Z",
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_date_and_local_clock_timezone_unconfirmed",
+    "time_source_url": "https://weverse.io/tws/notice/40592?hl=ko",
+    "time_source_type": "official",
+    "official_sources": [
+      "https://weverse.io/tws/notice/40592?hl=ko",
+      "https://kr.ktown4u.com/eventinfo?eve_no=44554867"
+    ],
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20261120-shinyu-ytn-behind",
-    "title": "📺 申惟｜YTN 一日天气主播幕后",
+    "title": "🎬 申惟｜YTN 一日天气主播幕后",
     "start": "2026-11-20T19:59:58+09:00",
     "location": "https://www.youtube.com/watch?v=NOd_pmyYnLE",
-    "details": "申惟｜担任 YTN 一日天气主播的拍摄幕后。 YouTube 正片上线。",
-    "source_url": "https://weverse.io/tws/media/4-243988046",
+    "details": "申惟｜团方拍摄幕后；实际 YTN 节目是 11/12。",
+    "source_url": "https://www.youtube.com/watch?v=NOd_pmyYnLE",
     "watch_url": "https://www.youtube.com/watch?v=NOd_pmyYnLE",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
-    "updated_at": "2026-11-27T04:33:27Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "source_type": "official",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "platform": "TWS · YouTube",
     "media_links": {
       "https://www.youtube.com/watch?v=NOd_pmyYnLE": "正片"
     },
     "official_sources": [
+      "https://www.youtube.com/watch?v=NOd_pmyYnLE",
       "https://weverse.io/tws/media/4-243988046",
-      "https://www.youtube.com/watch?v=NOd_pmyYnLE"
+      "https://www.ytn.co.kr/_ln/0108_202611121501249071"
     ],
     "duration_category": "vlog_behind",
     "end": "2026-11-20T20:07:19+09:00",
     "end_estimated": false,
     "duration_seconds": 441,
-    "duration_source_url": "https://www.youtube.com/watch?v=NOd_pmyYnLE"
+    "duration_source_url": "https://www.youtube.com/watch?v=NOd_pmyYnLE",
+    "archive_category": "官方物料",
+    "event_type": "official_video",
+    "members": [
+      "SHINYU"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=NOd_pmyYnLE",
+    "time_source_type": "official",
+    "actual_duration_seconds": 441,
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-20T02:59:58-08:00"
+    }
   },
   {
     "id": "20261125-hanjin-sbs-what-an-idol",
-    "title": "📺 韩振｜《순간뽀짝 세상에 이런 아이돌이》",
+    "title": "📺 韩振｜《瞬间捕捉：世界上竟有这样的爱豆》",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2026-11-25T18:00:00+09:00",
     "end": "2026-11-25T18:23:15+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-11-27T04:33:27Z",
-    "location": "",
-    "details": "韩振｜《瞬间萌趣：世界上竟有这样的爱豆》",
-    "source_url": "https://www.youtube.com/watch?v=OFPlLz8XPJ8",
+    "updated_at": "2026-12-06T19:34:16Z",
+    "location": "https://www.youtube.com/watch?v=1-pNqEA3A_Q",
+    "details": "韩振｜SBSKPOP 正片；第 51 位嘉宾。",
+    "source_url": "https://www.youtube.com/watch?v=1-pNqEA3A_Q",
     "remind_at_start": true,
     "concise_notes": true,
     "watch_url": "https://www.youtube.com/watch?v=1-pNqEA3A_Q",
     "duration_seconds": 1395,
-    "duration_source_url": "https://www.youtube.com/watch?v=1-pNqEA3A_Q"
+    "duration_source_url": "https://www.youtube.com/watch?v=1-pNqEA3A_Q",
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/whatanIDOL/status/2123642744413303222",
+    "time_source_type": "official",
+    "members": [
+      "HANJIN"
+    ],
+    "official_sources": [
+      "https://www.youtube.com/watch?v=1-pNqEA3A_Q",
+      "https://x.com/whatanIDOL/status/2123642744413303222",
+      "https://www.youtube.com/watch?v=OFPlLz8XPJ8",
+      "https://x.com/TWS_PLEDIS/status/2125527412666777925"
+    ],
+    "media_links": {
+      "https://www.youtube.com/watch?v=1-pNqEA3A_Q": "正片",
+      "https://www.youtube.com/watch?v=OFPlLz8XPJ8": "官方预告"
+    },
+    "published_at": "2026-11-25T09:00:29Z",
+    "source_type": "official"
   },
   {
     "id": "20261127-yizhiyu-video-fansign-1",
     "title": "🤝 TWS｜一直娱《TO US》视频签售 · 第1场",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-27T20:30:00+08:00",
     "end": "2026-11-27T21:30:00+08:00",
     "end_estimated": true,
     "duration_category": "video_fansign",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "",
-    "details": "TWS《TO US》一直娱视频签售第1场，限中签者参加。",
+    "details": "一直娱《TO US》视频签售第 1 场；主办方明示北京时间 20:30，仅中签者参加。",
     "source_url": "https://x.com/withfansyizhiyu/status/2120350814082609214",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/withfansyizhiyu/status/2120350814082609214",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2120350814082609214"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20261128-everline-offline-fansign",
@@ -579,51 +853,91 @@
     "id": "20261128-yizhiyu-video-fansign-2",
     "title": "🤝 TWS｜一直娱《TO US》视频签售 · 第2场",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-28T16:00:00+08:00",
     "end": "2026-11-28T17:00:00+08:00",
     "end_estimated": true,
     "duration_category": "video_fansign",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "",
-    "details": "TWS《TO US》一直娱视频签售第2场，限中签者参加。",
+    "details": "一直娱《TO US》视频签售第 2 场；主办方明示北京时间 16:00，仅中签者参加。",
     "source_url": "https://x.com/withfansyizhiyu/status/2122162748125532224",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/withfansyizhiyu/status/2122162748125532224",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2122162748125532224"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20261121-dohoon-mbc-hangout-ep353",
-    "title": "📺 道勋｜MBC《闲着干嘛呢？》第353期",
+    "title": "📺 道勋｜MBC《闲着干嘛呢？》第 353 期 · 95 首尔歌谣祭",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-11-21T18:30:00+09:00",
     "end": "2026-11-21T19:55:00+09:00",
     "duration_category": "variety",
-    "updated_at": "2026-11-25T11:30:17Z",
-    "location": "",
-    "details": "道勋｜出演《闲着干嘛呢？》“95 MBC 首尔歌谣祭”。\n播出时段：https://www.mbceg.co.kr/schedule/cp_depart?a=g&d=2026-11-21&g=tv",
-    "source_url": "https://enews.imbc.com/m/Detail/525549",
-    "watch_url": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101379100000&progCode=1004711100000100000&type=Vod"
+    "updated_at": "2026-12-06T19:05:14Z",
+    "location": "https://playvod.imbc.com/Templete/VodView?bid=1004711101379100000",
+    "details": "道勋｜参与选曲讨论的节目，MBC 当日播表为 18:30–19:55 KST；不等于他的实际出场分钟。",
+    "source_url": "https://playvod.imbc.com/Templete/VodView?bid=1004711101379100000",
+    "watch_url": "https://playvod.imbc.com/Templete/VodView?bid=1004711101379100000",
+    "source_type": "official",
+    "official_sources": [
+      "https://playvod.imbc.com/Templete/VodView?bid=1004711101379100000",
+      "https://enews.imbc.com/m/Detail/525549",
+      "https://control.imbc.com/Schedule/TV?sDate=20261121&sType=ALL&callback=Schedule_TV_20261121"
+    ],
+    "archive_category": "电视节目",
+    "event_type": "broadcast",
+    "members": [
+      "DOHOON"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Seoul",
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://control.imbc.com/Schedule/TV?sDate=20261121&sType=ALL&callback=Schedule_TV_20261121",
+    "time_source_type": "official",
+    "media_links": {
+      "https://playvod.imbc.com/Templete/VodView?bid=1004711101379100000": "正片"
+    }
   },
   {
     "id": "20261120-tws-studio-choom-behind",
-    "title": "📺 TWS｜STUDIO CHOOM《Call My Name》拍摄幕后",
+    "title": "🎬 TWS｜STUDIO CHOOM〈Call My Name〉拍摄幕后",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2026-11-20T22:00:13+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=LMqWTEwddCw",
     "watch_url": "https://www.youtube.com/watch?v=LMqWTEwddCw",
-    "details": "TWS《Call My Name》STUDIO CHOOM ORIGINAL 拍摄幕后。 YouTube 正片上线。",
+    "details": "全员｜STUDIO CHOOM 官方拍摄幕后，原舞台与 Full Focused 各自保留。",
     "source_url": "https://www.youtube.com/watch?v=LMqWTEwddCw",
     "source_type": "official",
-    "archive_category": "网络节目",
+    "archive_category": "官方物料",
     "media_links": {
       "https://www.youtube.com/watch?v=LMqWTEwddCw": "正片"
     },
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "platform": "STUDIO CHOOM [스튜디오 춤] · YouTube",
     "official_sources": [
       "https://www.youtube.com/watch?v=LMqWTEwddCw"
@@ -635,50 +949,86 @@
     "actual_duration_seconds": 1477,
     "duration_source_url": "https://www.youtube.com/watch?v=LMqWTEwddCw",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=LMqWTEwddCw",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-20T05:00:13-08:00"
+    }
   },
   {
     "id": "20261122-youngjae-247-vlog",
-    "title": "📺 英宰｜24/7 LOG《영재의 뜨겁고 행복했던 날들》",
+    "title": "📺 英宰｜24/7 LOG《英宰那些热烈而幸福的日子》",
     "status": "confirmed",
-    "sequence": 6,
+    "sequence": 7,
     "all_day": false,
     "start": "2026-11-22T19:59:58+09:00",
-    "updated_at": "2026-11-27T04:33:27Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=MuatN39if24",
     "watch_url": "https://www.youtube.com/watch?v=MuatN39if24",
-    "source_url": "https://weverse.io/tws/media/3-244115999",
-    "details": "英宰｜24/7 LOG 英宰那些热烈而幸福的日子",
+    "source_url": "https://www.youtube.com/watch?v=MuatN39if24",
+    "details": "英宰｜团方 vlog 正片，时长取原视频。",
     "source_type": "official",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "platform": "TWS · YouTube",
     "media_links": {
       "https://www.youtube.com/watch?v=MuatN39if24": "正片"
     },
     "official_sources": [
-      "https://weverse.io/tws/media/3-244115999",
-      "https://www.youtube.com/watch?v=MuatN39if24"
+      "https://www.youtube.com/watch?v=MuatN39if24",
+      "https://weverse.io/tws/media/3-244115999"
     ],
     "duration_category": "vlog_behind",
     "concise_notes": true,
     "end": "2026-11-22T20:21:56+09:00",
     "end_estimated": false,
     "duration_seconds": 1318,
-    "duration_source_url": "https://www.youtube.com/watch?v=MuatN39if24"
+    "duration_source_url": "https://www.youtube.com/watch?v=MuatN39if24",
+    "archive_category": "官方物料",
+    "event_type": "official_video",
+    "members": [
+      "YOUNGJAE"
+    ],
+    "historical": true,
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=MuatN39if24",
+    "time_source_type": "official",
+    "actual_duration_seconds": 1318,
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-22T02:59:58-08:00"
+    }
   },
   {
     "id": "20261127-youngjae-kyungmin-would-you-record",
     "title": "📺 英宰、炅潣｜《Would You Record》",
     "status": "confirmed",
-    "sequence": 6,
+    "sequence": 7,
     "all_day": false,
     "start": "2026-11-27T18:00:00+09:00",
     "end": "2026-11-27T18:32:55+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-11-30T01:10:50Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://www.youtube.com/watch?v=OUD-I0bBNos",
-    "details": "英宰、炅潣｜出演 YOUNHA 主持的音乐访谈节目。\n官方演唱合集（10分23秒）：\nhttps://www.youtube.com/watch?v=o89YcKhvjVs",
+    "details": "英宰、炅潣｜出演 YOUNHA 主持的音乐访谈。11 月 29 日另公开演唱合集及单曲片段，见观看链接。",
     "source_url": "https://x.com/M2MPD/status/2124805160195227728",
     "watch_url": "https://www.youtube.com/watch?v=OUD-I0bBNos",
     "remind_at_start": true,
@@ -763,18 +1113,29 @@
         "duration_seconds": 126,
         "duration_source_url": "https://www.youtube.com/@MnetM2/videos"
       }
-    }
+    },
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/M2MPD/status/2124805160195227728",
+    "time_source_type": "official",
+    "official_sources": [
+      "https://x.com/M2MPD/status/2124805160195227728",
+      "https://www.youtube.com/watch?v=OUD-I0bBNos",
+      "https://x.com/M2MPD/status/2126254712806842489"
+    ],
+    "published_at": "2026-11-27T09:00:33Z",
+    "source_type": "official"
   },
   {
     "id": "20261203-kyungmin-na-yoon-kwon-expectation",
     "title": "🎵 炅潣、罗允权｜《Expectation》翻唱音源发行",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-12-03T18:00:00+09:00",
-    "updated_at": "2026-12-07T01:04:40Z",
+    "updated_at": "2026-12-07T01:30:00Z",
     "location": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
-    "details": "炅潣、罗允权｜合作翻唱《기대（Expectation）》。",
+    "details": "炅潣、罗允权｜合作翻唱《기대（Expectation）》。 音源与另列的 1theK 现场表演视频不同。",
     "source_url": "https://weverse.io/tws/notice/41221",
     "members": [
       "KYUNGMIN"
@@ -785,7 +1146,11 @@
     "time_source_url": "https://x.com/S27M_official/status/2127689180859744535",
     "official_sources": [
       "https://weverse.io/tws/notice/41221",
-      "https://x.com/S27M_official/status/2127689180859744535"
+      "https://x.com/S27M_official/status/2127689180859744535",
+      "https://weverse.io/tws/notice/41221?hl=ko",
+      "https://x.com/S27M_official/status/2126239606257639617",
+      "https://www.melon.com/song/detail.htm?songId=604165515",
+      "https://www.melon.com/album/detail.htm?albumId=15233005"
     ],
     "end": "2026-12-03T18:04:35+09:00",
     "end_estimated": false,
@@ -796,21 +1161,26 @@
     "song_name_display": "Expectation",
     "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
     "song_name_verified_at": "2026-12-07T01:04:40Z",
-    "reviewed_at": "2026-12-07T01:04:40Z"
+    "reviewed_at": "2026-12-07T01:04:40Z",
+    "media_links": {
+      "https://www.melon.com/song/detail.htm?songId=604165515": "Melon 官方发行"
+    },
+    "time_reviewed_at": "2026-12-07T01:30:00Z",
+    "time_review_status": "verified_time"
   },
   {
     "id": "20261127-tws-dream-address-live",
     "title": "💬 韩志薰｜粉丝岛屿探访特别直播",
     "status": "confirmed",
-    "sequence": 6,
+    "sequence": 7,
     "all_day": false,
     "start": "2026-11-27T20:00:03+09:00",
     "end": "2026-11-27T21:02:54+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-12-02T10:17:55Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://weverse.io/tws/live/0-181776013",
-    "details": "韩志薰｜单人直播，探访 42 在《集合啦！动物森友会》中布置的岛屿。",
+    "details": "志薰｜事前预告的《集合啦！动物森友会》粉丝岛屿探访特别直播，非临时个人直播。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2124344619714625881",
     "watch_url": "https://weverse.io/tws/live/0-181776013",
     "remind_at_start": true,
@@ -826,21 +1196,36 @@
     "members": [
       "JIHOON"
     ],
-    "display_category": "weverse_personal_live"
+    "display_category": "weverse_personal_live",
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2124344619714625881",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "source_type": "official"
   },
   {
     "id": "20261126-hybe-merch-popup-shibuya",
     "title": "🛍️ TWS｜HYBE 周边快闪店 · 涩谷",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-26T10:00:00+09:00",
     "end": "2026-12-14T21:00:00+09:00",
-    "updated_at": "2026-11-24T02:57:34Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "SHIBUYA TSUTAYA 1F–B1F · 東京都渋谷区宇田川町21-6",
     "map_query": "SHIBUYA TSUTAYA 東京都渋谷区宇田川町21-6",
-    "details": "销售 TWS 部分官方周边。每日10:00–21:00（日本时间）；1F 营业至12月8日，最后一天营业时间可能调整。",
-    "source_url": "https://tws-official.jp/news/e98bd416842d"
+    "details": "TWS 日本／首尔见面会、巡演、《NO TRAGEDY》《SODA SODA》等官方周边。每日 10:00–21:00 JST；1F 营业至 12 月 8 日，最后一天可能调整。没有成员到场公告。",
+    "source_url": "https://tws-official.jp/news/e98bd416842d",
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/e98bd416842d",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://tws-official.jp/news/e98bd416842d"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20261124-tws-weverse-lucky-store-2",
@@ -1361,41 +1746,49 @@
   },
   {
     "id": "archive-58a790bc5fc4a84d97",
-    "title": "🎵 TWS｜《Show! 音乐中心》预录",
+    "title": "🎵 TWS｜《Show! 音乐中心》预录 1 · Oh Mymy : 7s",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-27T05:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/17434",
-    "source_url": "https://weverse.io/tws/notice/17434",
+    "updated_at": "2026-12-06T20:33:09Z",
+    "location": "MBC 上岩新社屋公开厅",
+    "details": "官方预录第 1 场：《Oh Mymy : 7s》。韩国时间 05:30，不是观众签到时间。",
+    "source_url": "https://weverse.io/tws/notice/17434?hl=ko",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/17434"
-    ]
+      "https://weverse.io/tws/notice/17434?hl=ko"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17434?hl=ko",
+    "time_review_status": "verified_distinct_prerecord_slot",
+    "time_reviewed_at": "2026-12-06T20:33:09Z"
   },
   {
     "id": "archive-ec5cc56a276a9009fd",
-    "title": "🎵 TWS｜《Show! 音乐中心》预录",
+    "title": "🎵 TWS｜《Show! 音乐中心》预录 2 · 初次见面并不按计划进行",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-27T07:50:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/17434",
-    "source_url": "https://weverse.io/tws/notice/17434",
+    "updated_at": "2026-12-06T20:33:09Z",
+    "location": "MBC 上岩新社屋公开厅",
+    "details": "官方预录第 2 场：《初次见面并不按计划进行》。韩国时间 07:50，不是观众签到时间。",
+    "source_url": "https://weverse.io/tws/notice/17434?hl=ko",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/17434"
-    ]
+      "https://weverse.io/tws/notice/17434?hl=ko"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17434?hl=ko",
+    "time_review_status": "verified_distinct_prerecord_slot",
+    "time_reviewed_at": "2026-12-06T20:33:09Z"
   },
   {
     "id": "archive-bf9cfdaac18de4deec",
@@ -1455,41 +1848,49 @@
   },
   {
     "id": "archive-43a8fdc5ddf7d2c1a3",
-    "title": "🎵 TWS｜《人气歌谣》预录",
+    "title": "🎵 TWS｜《人气歌谣》预录 1 · Oh Mymy : 7s",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-28T03:40:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/17435",
-    "source_url": "https://weverse.io/tws/notice/17435",
+    "updated_at": "2026-12-06T20:33:09Z",
+    "location": "SBS 登村洞公开厅",
+    "details": "官方预录第 1 场：《Oh Mymy : 7s》。韩国时间 03:40，不是观众签到时间。",
+    "source_url": "https://weverse.io/tws/notice/17435?hl=ko",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/17435"
-    ]
+      "https://weverse.io/tws/notice/17435?hl=ko"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17435?hl=ko",
+    "time_review_status": "verified_distinct_prerecord_slot",
+    "time_reviewed_at": "2026-12-06T20:33:09Z"
   },
   {
     "id": "archive-08e06fb014e5d26ab4",
-    "title": "🎵 TWS｜《人气歌谣》预录",
+    "title": "🎵 TWS｜《人气歌谣》预录 2 · 初次见面并不按计划进行",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-28T05:20:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/17435",
-    "source_url": "https://weverse.io/tws/notice/17435",
+    "updated_at": "2026-12-06T20:33:09Z",
+    "location": "SBS 登村洞公开厅",
+    "details": "官方预录第 2 场：《初次见面并不按计划进行》。韩国时间 05:20，不是观众签到时间。",
+    "source_url": "https://weverse.io/tws/notice/17435?hl=ko",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/17435"
-    ]
+      "https://weverse.io/tws/notice/17435?hl=ko"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17435?hl=ko",
+    "time_review_status": "verified_distinct_prerecord_slot",
+    "time_reviewed_at": "2026-12-06T20:33:09Z"
   },
   {
     "id": "archive-1565f68579fadd958d",
@@ -1738,14 +2139,14 @@
   },
   {
     "id": "archive-c71e340603af5cfc4c",
-    "title": "🤝 TWS｜《Sparkling Blue》Weverse 视频签售",
-    "status": "confirmed",
-    "sequence": 3,
+    "title": "重复条目（已合并）｜🤝 TWS｜《Sparkling Blue》Weverse 视频签售",
+    "status": "cancelled",
+    "sequence": 4,
     "all_day": true,
     "start": "2024-02-02",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T22:00:45Z",
     "location": "",
-    "details": "TWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17151",
+    "details": "此全天占位与同日 20:30 KST 的影通为同一活动。只撤下重复记录；签售本身未取消。",
     "source_url": "https://weverse.io/tws/notice/17151",
     "source_type": "official",
     "historical": true,
@@ -1753,12 +2154,15 @@
     "end": "2024-02-03",
     "archive_category": "视频签售",
     "official_sources": [
-      "https://weverse.io/tws/notice/17151"
+      "https://weverse.io/tws/notice/17151?hl=ko",
+      "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740"
     ],
     "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
+    "time_review_status": "duplicate_retired_verified",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "duplicate_of": "20240202-tws-sparkling-blue-weverse-video-call",
+    "remind_at_start": false
   },
   {
     "id": "archive-4373d20f3135f926f1",
@@ -2730,27 +3134,31 @@
     "id": "archive-7d9076dddd2e35efe7",
     "title": "📺 TWS｜节目上线 · 【未公開あり】TWS日本のテレビ初インタビュー！24時間で〇〇な人は誰？【めざましテレビ】",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-03-21T18:16:28+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-07T00:02:56Z",
     "location": "https://www.youtube.com/watch?v=m5JeFWeW3pE",
-    "details": "含未公开片段：TWS首次接受日本电视采访！24小时里，谁会是做出那件事的人？《闹钟电视》",
+    "details": "六位成员接受富士《めざましテレビ》专访；此条是 3 月 21 日 18:16:28 JST 网络完整版，片长 6 分 52 秒。3 月 25 日富士官网发布附同一视频的文字版；原电视播出日期仍未确认。",
     "source_url": "https://www.youtube.com/watch?v=m5JeFWeW3pE",
     "source_type": "official",
     "historical": true,
     "end": "2024-03-21T18:23:20+09:00",
     "watch_url": "https://www.youtube.com/watch?v=m5JeFWeW3pE",
     "platform": "めざましmedia · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Tokyo",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=m5JeFWeW3pE": "正片"
+      "https://www.youtube.com/watch?v=m5JeFWeW3pE": "完整视频",
+      "https://mezamashi.media/articles/-/7820": "富士完整文字访谈"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=m5JeFWeW3pE"
+      "https://www.youtube.com/watch?v=m5JeFWeW3pE",
+      "https://mezamashi.media/articles/-/7820"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "duration_seconds": 412,
+    "duration_source_url": "https://www.youtube.com/watch?v=m5JeFWeW3pE"
   },
   {
     "id": "archive-56de0e1f76b9dec579",
@@ -3796,21 +4204,21 @@
   },
   {
     "id": "archive-f7cbcdb9b6aba06ed0",
-    "title": "📺 TWS｜节目上线 · [Gotcha37] 투어스가 최근에 멤버에게 서운했던 순간은? Random Q&A | TWS 편 | Performance37 (Behind) (ENG/JPN)",
+    "title": "📺 TWS｜《Gotcha37》随机问答",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-06-15T20:00:36+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=b-Sbl24WEaM",
-    "details": "Gotcha37随机问答：最近什么时候对成员感到委屈？TWS篇，Performance37幕后花絮（英语／日语字幕）",
+    "details": "M2《Performance37》关联幕后问答完整视频；记录官方上线。旧全天节目占位与此片为同一内容，最终合并时去重而不作取消。",
     "source_url": "https://www.youtube.com/watch?v=b-Sbl24WEaM",
     "source_type": "official",
     "historical": true,
-    "end": "2024-06-15T20:10:57+09:00",
+    "end": "2024-06-15T20:10:56+09:00",
     "watch_url": "https://www.youtube.com/watch?v=b-Sbl24WEaM",
     "platform": "M2 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=b-Sbl24WEaM": "正片"
@@ -3818,7 +4226,12 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=b-Sbl24WEaM"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=b-Sbl24WEaM",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "duration_seconds": 620,
+    "duration_source_url": "https://www.youtube.com/watch?v=b-Sbl24WEaM"
   },
   {
     "id": "archive-51a456640d8c802229",
@@ -4679,29 +5092,38 @@
   },
   {
     "id": "archive-f2d18b3a02d671432c",
-    "title": "📺 TWS｜节目上线 · [TWS COMEBACK SHOW] TWS 있잖아 오늘부터 (ENG/JPN)",
+    "title": "📺 TWS｜《TWS，听我说，从今天起》回归特别节目",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
-    "start": "2024-06-24T19:00:09+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "start": "2024-06-24T19:00:00+09:00",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=ndlWnUrM2Ow",
-    "details": "TWS COMEBACK SHOW：TWS，听我说，从今天起（英语／日语字幕）",
+    "details": "Mnet 电视和 M2 YouTube 19:00 KST 同时播出。电视编排至 21:00；实际 YouTube 串流 19:00:09–20:27:52 KST，回放 85 分 45 秒。与 21:00 的线下 Showcase 不同。",
     "source_url": "https://www.youtube.com/watch?v=ndlWnUrM2Ow",
     "source_type": "official",
     "historical": true,
-    "end": "2024-06-24T20:25:55+09:00",
+    "end": "2024-06-24T21:00:00+09:00",
     "watch_url": "https://www.youtube.com/watch?v=ndlWnUrM2Ow",
-    "platform": "M2 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "platform": "Mnet／M2",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=ndlWnUrM2Ow": "正片"
+      "https://www.youtube.com/watch?v=ndlWnUrM2Ow": "官方回放／片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=ndlWnUrM2Ow"
+      "https://www.youtube.com/watch?v=ndlWnUrM2Ow",
+      "https://www.youtube.com/watch?v=splTr9n0L54",
+      "https://mnetjp.com/timetable/mnetsmart/20240624/"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://mnetjp.com/timetable/mnetsmart/20240624/",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-03T21:35:53Z",
+    "hide_time_tbd_note": false
   },
   {
     "id": "archive-5bad4b7046895b263e",
@@ -4835,14 +5257,14 @@
   },
   {
     "id": "archive-1450478c86c625ad6d",
-    "title": "📻 TWS｜电台视频上线 · 이은지의 가요광장 with 투어스(TWS) | KBS 240626(수) 방송",
-    "status": "confirmed",
-    "sequence": 2,
+    "title": "重复条目（已合并）｜📻 TWS｜李恩智的歌谣广场",
+    "status": "cancelled",
+    "sequence": 3,
     "all_day": false,
     "start": "2024-06-26T13:57:45+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:00:38Z",
     "location": "https://www.youtube.com/watch?v=0d47Frl4tcA",
-    "details": "《李恩智的歌谣广场》TWS篇；KBS 2024年6月26日",
+    "details": "同一节目只有同一官方直播及其存档。此条是误列的独立视频上线；仅撤重，节目本身未取消。",
     "source_url": "https://www.youtube.com/watch?v=0d47Frl4tcA",
     "source_type": "official",
     "historical": true,
@@ -4857,7 +5279,9 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=0d47Frl4tcA"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "duplicate_of": "archive-eadc458d10664f2787",
+    "remind_at_start": false
   },
   {
     "id": "archive-e4eeabc22850867bdd",
@@ -4965,30 +5389,32 @@
   },
   {
     "id": "archive-2a04a7132c0ad987a3",
-    "title": "📺 TWS｜节目上线 · 투어스와의 첫 만남은 너무 어려워? 그런데 그걸 해내는 미미미누 | 인기인가요 시즌2 EP.15",
+    "title": "📺 道勋、英宰｜《受欢迎吗？》第二季第 15 期上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-06-27T17:30:07+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=Jv5HUGxU3es",
-    "details": "和TWS初次见面太难了？但Mimiminu做到了！《受欢迎吗？》第二季第15集",
+    "details": "道勋、英宰｜Mobidic《受欢迎吗？》第二季第 15 期。记录为完整正片上线，与 SBS 正式打歌节目及其他成员的节目不同。 官方首映 17:30:07–18:06:09 KST，正片 34 分 03 秒。",
     "source_url": "https://www.youtube.com/watch?v=Jv5HUGxU3es",
     "source_type": "official",
     "historical": true,
-    "end": "2024-06-27T18:04:11+09:00",
+    "end": "2024-06-27T18:04:10+09:00",
     "watch_url": "https://www.youtube.com/watch?v=Jv5HUGxU3es",
     "remind_at_start": true,
     "platform": "모비딕 Mobidic · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=Jv5HUGxU3es": "正片"
+      "https://www.youtube.com/watch?v=Jv5HUGxU3es": "官方回放／片段"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=Jv5HUGxU3es"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "duration_seconds": 2043,
+    "duration_source_url": "https://www.youtube.com/watch?v=Jv5HUGxU3es"
   },
   {
     "id": "archive-70be386664f9011027",
@@ -6567,21 +6993,21 @@
   },
   {
     "id": "archive-fe17e9cc02129225fe",
-    "title": "🛍️ TWS｜品牌视频上线 · (SUB) 막내 재중아 우리만 믿어! 우린 8개월차 경력직이니까 [투어스 팬사인회] | 밀키보이즈 EP.01",
+    "title": "🛍️ TWS｜Milky Boys EP.01 · 老幺在中，相信我们",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-09-29T20:00:46+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=m7ysBmmco6g",
-    "details": "老幺在中，相信我们！我们可是有八个月资历的前辈；TWS签售会，《Milky Boys》（牛奶男孩）第1集",
+    "details": "七星饮料官方品牌节目。TWS 六人与金在中出演；这是 9 月 29 日正片公开时间，不是片中签售的举办时间。",
     "source_url": "https://www.youtube.com/watch?v=m7ysBmmco6g",
     "source_type": "official",
     "historical": true,
     "end": "2024-09-29T20:15:52+09:00",
     "watch_url": "https://www.youtube.com/watch?v=m7ysBmmco6g",
     "platform": "칠성레이블 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "品牌视频",
     "media_links": {
       "https://www.youtube.com/watch?v=m7ysBmmco6g": "正片"
@@ -6589,7 +7015,15 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=m7ysBmmco6g"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=m7ysBmmco6g",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T00:33:50Z",
+    "duration_seconds": 906,
+    "duration_source_url": "https://www.youtube.com/watch?v=m7ysBmmco6g"
   },
   {
     "id": "archive-341d9436ff97c3ab4c",
@@ -6670,14 +7104,14 @@
   },
   {
     "id": "archive-7b0b38056aa18d2412",
-    "title": "📺 TWS｜节目上线 · [ENG] 우리 학교에 투어스가 비밀 전학생으로 나타난다면..? 🤫 | 비밀 전학생 Ep.04",
+    "title": "📺 TWS｜秘密转学生 EP.04",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-10-04T18:00:11+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=8bvDMfT2-Zg",
-    "details": "如果TWS以秘密转学生的身份来到我们学校？《秘密转学生》第4集",
+    "details": "Studio Peanut Butter 官方正片，六位成员出演；此条为线上上线，不是学校拍摄日期。",
     "source_url": "https://www.youtube.com/watch?v=8bvDMfT2-Zg",
     "source_type": "official",
     "historical": true,
@@ -6685,7 +7119,7 @@
     "watch_url": "https://www.youtube.com/watch?v=8bvDMfT2-Zg",
     "remind_at_start": true,
     "platform": "스튜디오 피넛버터 - Studio Peanut Butter · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=8bvDMfT2-Zg": "正片"
@@ -6693,7 +7127,15 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=8bvDMfT2-Zg"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=8bvDMfT2-Zg",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T01:05:56Z",
+    "duration_seconds": 2033,
+    "duration_source_url": "https://www.youtube.com/watch?v=8bvDMfT2-Zg"
   },
   {
     "id": "archive-56101033427e47e59b",
@@ -6872,21 +7314,21 @@
   },
   {
     "id": "archive-08e9c9acb2ad1d4cad",
-    "title": "📺 TWS｜节目上线 · 첫 만남은 너무 어려워… 쌍둥이 조교쌤이 새로 왔다",
+    "title": "📺 申惟、道勋｜BDNS · 新来的双胞胎助教",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-10-22T18:00:06+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=7Cb4ODiG2-8",
-    "details": "初次见面太难了……新来了双胞胎助教老师",
+    "details": "申惟、道勋出演，饰演文老师的两位助教。该时刻为正片公开，不是拍摄时间。",
     "source_url": "https://www.youtube.com/watch?v=7Cb4ODiG2-8",
     "source_type": "official",
     "historical": true,
     "end": "2024-10-22T18:09:13+09:00",
     "watch_url": "https://www.youtube.com/watch?v=7Cb4ODiG2-8",
-    "platform": "빠더너스 BDNS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "platform": "BDNS · YouTube",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=7Cb4ODiG2-8": "正片"
@@ -6894,7 +7336,13 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=7Cb4ODiG2-8"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=7Cb4ODiG2-8",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T01:35:49Z"
   },
   {
     "id": "archive-744a28ef0db365d8e0",
@@ -7428,30 +7876,38 @@
   },
   {
     "id": "archive-f8de5b86cd6159d884",
-    "title": "📺 TWS｜节目上线 · [SUB] 우리 사이 어떤 사이? 벌써 세번 만난 사이 | 재친구 Ep. 61 l 투어스 김재중",
+    "title": "📺 申惟、志薰、炅潣｜Jaefriends EP.61",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-11-21T18:00:22+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=E57nGb9THrg",
-    "details": "我们是什么关系？已经见过三次的关系！《在朋友》第61集，TWS与金在中",
+    "details": "申惟、志薰、炅潣出演金在中节目第 61 集。为 ST7 官方正片，不是此前 Milky Boys。",
     "source_url": "https://www.youtube.com/watch?v=E57nGb9THrg",
     "source_type": "official",
     "historical": true,
     "end": "2024-11-21T18:34:07+09:00",
     "watch_url": "https://www.youtube.com/watch?v=E57nGb9THrg",
     "remind_at_start": true,
-    "platform": "재친구(Jae friends) | ST7 · YouTube",
-    "original_timezone": "UTC-08:00",
+    "platform": "Jaefriends／ST7 · YouTube",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
-      "https://www.youtube.com/watch?v=E57nGb9THrg": "正片"
+      "https://www.youtube.com/watch?v=E57nGb9THrg": "视频"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=E57nGb9THrg"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=E57nGb9THrg",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T02:34:46Z",
+    "duration_seconds": 2025,
+    "duration_source_url": "https://www.youtube.com/watch?v=E57nGb9THrg"
   },
   {
     "id": "archive-02476b1e3b9daa94c1",
@@ -7845,19 +8301,19 @@
     "id": "archive-0901179768d363a05a",
     "title": "📺 TWS｜节目上线 · [SUB] 마지막 축제가 끝이 났습니다...내일 또 하자🥹 | 돌들의침묵 | 투어스(TWS) '마지막 축제'",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2024-11-27T20:00:08+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=5iei-tVb99s",
-    "details": "最后的庆典结束了……明天再来吧！《偶像们的沉默》TWS《Last Festival》篇",
+    "details": "MUPLY《石头们的沉默》回归正片。YouTube 首映 20:00:08–20:20:34 KST，正片 19 分 28 秒；同日仅日期占位不代表另一次播出。",
     "source_url": "https://www.youtube.com/watch?v=5iei-tVb99s",
     "source_type": "official",
     "historical": true,
     "end": "2024-11-27T20:19:36+09:00",
     "watch_url": "https://www.youtube.com/watch?v=5iei-tVb99s",
     "platform": "MUPLY 뮤플리 · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=5iei-tVb99s": "正片"
@@ -7865,7 +8321,15 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=5iei-tVb99s"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=5iei-tVb99s",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T03:36:01Z",
+    "end_estimated": false,
+    "duration_seconds": 1168,
+    "duration_source_url": "https://www.youtube.com/watch?v=5iei-tVb99s"
   },
   {
     "id": "archive-ec9b8e8ae1fbef9fe7",
@@ -8257,14 +8721,14 @@
   },
   {
     "id": "archive-03a55702690b4dec7c",
-    "title": "📺 申惟、道勋｜节目上线 · [SUB] 첫 만남은 계획대로 되지 않으세요~ | EP.68 투어스 신유 도훈 | 살롱드립2",
+    "title": "📺 申惟、道勋｜《Salon Drip 2》第 68 期",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2024-12-03T18:00:06+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-06T23:32:53Z",
     "location": "https://www.youtube.com/watch?v=5UGJhBUA5Yc",
-    "details": "申惟、道勋｜初次见面不如计划呢！《Salon Drip 2》（沙龙闲谈2）第68集，申惟、道勋",
+    "details": "申惟、道勋｜TEO 官方正片 32 分 59 秒；韩国当地首映窗口 18:00:06–18:34:32，与视频片长分开。",
     "source_url": "https://www.youtube.com/watch?v=5UGJhBUA5Yc",
     "source_type": "official",
     "historical": true,
@@ -8272,7 +8736,7 @@
     "watch_url": "https://www.youtube.com/watch?v=5UGJhBUA5Yc",
     "remind_at_start": true,
     "platform": "TEO 테오 · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=5UGJhBUA5Yc": "正片"
@@ -8280,7 +8744,15 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=5UGJhBUA5Yc"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=5UGJhBUA5Yc",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T04:03:47Z",
+    "end_estimated": false,
+    "duration_seconds": 1979,
+    "duration_source_url": "https://www.youtube.com/watch?v=5UGJhBUA5Yc"
   },
   {
     "id": "archive-aa80b931ff206a66ff",
@@ -10172,21 +10644,21 @@
   },
   {
     "id": "archive-51bd758ab06ee16da4",
-    "title": "🎙️ 申惟、志薰｜媒体视频上线 · 신유&지훈은 못말려 예산 편: 어른 제국의 역습 | 연고지 시즌2 5화🗺️",
+    "title": "📺 申惟、志薰｜《Hometown》第二季第 5 期",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-04-23T18:00:03+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=u_73HcWHDBU",
-    "details": "申惟、志薰｜申惟与志薰真让人操心：礼山篇——大人帝国的反击；《故乡》第二季第5集",
+    "details": "制作方 Cheil Korea 官方正片为 4/23 18:00:03 KST，申惟、志薰走访礼山，片长 23 分 19 秒；旧条写 4/25。",
     "source_url": "https://www.youtube.com/watch?v=u_73HcWHDBU",
     "source_type": "official",
     "historical": true,
-    "end": "2025-04-23T18:23:23+09:00",
+    "end": "2025-04-23T18:23:22+09:00",
     "watch_url": "https://www.youtube.com/watch?v=u_73HcWHDBU",
     "platform": "Cheil Korea 제일기획 채널일 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "媒体采访／视频",
     "media_links": {
       "https://www.youtube.com/watch?v=u_73HcWHDBU": "正片"
@@ -10194,7 +10666,16 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=u_73HcWHDBU"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "hide_time_tbd_note": false,
+    "time_source_url": "https://www.youtube.com/watch?v=u_73HcWHDBU",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "duration_seconds": 1399,
+    "duration_source_url": "https://www.youtube.com/watch?v=u_73HcWHDBU"
   },
   {
     "id": "archive-fb58979ae2706ce2cf",
@@ -10317,21 +10798,21 @@
   },
   {
     "id": "archive-8a6f77fe7e1e2b7a18",
-    "title": "📺 申惟、英宰｜节目上线 · 마음따라 육아하는 건 멋지지 않아? l TWS 신유 영재 l 꿈친구🌛",
+    "title": "📺 申惟、英宰｜《我的超人爸爸》网络企划《梦朋友》",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-04-24T20:59:07+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=to9_q-ifRLU",
-    "details": "申惟、英宰｜跟随内心带娃不是很酷吗？申惟、英宰；《梦朋友》",
+    "details": "KBS 官方 YouTube 的网络企划，两位成员出演；不当成同日的电视节目的独立播出。",
     "source_url": "https://www.youtube.com/watch?v=to9_q-ifRLU",
     "source_type": "official",
     "historical": true,
     "end": "2025-04-24T21:19:16+09:00",
     "watch_url": "https://www.youtube.com/watch?v=to9_q-ifRLU",
     "platform": "KBS 슈퍼맨이 돌아왔다 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=to9_q-ifRLU": "正片"
@@ -10339,7 +10820,16 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=to9_q-ifRLU"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "hide_time_tbd_note": false,
+    "time_source_url": "https://www.youtube.com/watch?v=to9_q-ifRLU",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "duration_seconds": 1209,
+    "duration_source_url": "https://www.youtube.com/watch?v=to9_q-ifRLU"
   },
   {
     "id": "archive-bc37140646183a01d6",
@@ -10439,14 +10929,14 @@
   },
   {
     "id": "archive-650043b34c609669e7",
-    "title": "📺 TWS｜节目上线 · (ENG) 10분에 한 번씩 싸우는 MBTI I 참가자 투어스(TWS)의 내향인 예능 캠프 | 할명수 ep.232",
+    "title": "📺 TWS｜《Halmyungsoo》第 232 期",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-04-25T17:30:10+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=Bh77kEgBGvE",
-    "details": "每十分钟就吵一次的MBTI内向型参赛者！TWS的内向人综艺营；《Halmyungsoo》（活命水）第232集",
+    "details": "六人出演 JTBC 制作组官方正片，片长 34 分 27 秒。",
     "source_url": "https://www.youtube.com/watch?v=Bh77kEgBGvE",
     "source_type": "official",
     "historical": true,
@@ -10454,7 +10944,7 @@
     "watch_url": "https://www.youtube.com/watch?v=Bh77kEgBGvE",
     "remind_at_start": true,
     "platform": "할명수 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=Bh77kEgBGvE": "正片"
@@ -10462,7 +10952,16 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=Bh77kEgBGvE"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "hide_time_tbd_note": false,
+    "time_source_url": "https://www.youtube.com/watch?v=Bh77kEgBGvE",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "duration_seconds": 2067,
+    "duration_source_url": "https://www.youtube.com/watch?v=Bh77kEgBGvE"
   },
   {
     "id": "archive-fb2f1bae06223cc499",
@@ -10551,21 +11050,21 @@
   },
   {
     "id": "archive-6497851564fe44cf23",
-    "title": "📺 TWS｜节目上线 · [SUB] 춤과 노래를 사랑하는 내향인들이 한 동아리에 모이면 생기는 일🤭 | 아이돌 인간극장",
+    "title": "📺 TWS｜《偶像人间剧场》内向人社团",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-04-26T21:00:06+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=15o3E5Toe2w",
-    "details": "喜欢跳舞和唱歌的内向人聚到同一个社团，会发生什么？《偶像人间剧场》",
+    "details": "STUDIO K 正片 4/26 21:00:06 KST 上线；旧条写 4/27，无另一期证据。",
     "source_url": "https://www.youtube.com/watch?v=15o3E5Toe2w",
     "source_type": "official",
     "historical": true,
     "end": "2025-04-26T21:27:19+09:00",
     "watch_url": "https://www.youtube.com/watch?v=15o3E5Toe2w",
     "platform": "아이돌 인간극장 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=15o3E5Toe2w": "正片"
@@ -10573,7 +11072,16 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=15o3E5Toe2w"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "hide_time_tbd_note": false,
+    "time_source_url": "https://www.youtube.com/watch?v=15o3E5Toe2w",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "duration_seconds": 1633,
+    "duration_source_url": "https://www.youtube.com/watch?v=15o3E5Toe2w"
   },
   {
     "id": "archive-21fddedc850c48587a",
@@ -10603,14 +11111,14 @@
   },
   {
     "id": "archive-5f31362b78af86e80d",
-    "title": "📺 TWS｜节目上线 · [SUB] EP.44-1 TWS | 언더커버가 되면 어떨 것 같아? 😎: 진짜 재밌을 것 같아! | 돌박이일 투어스 마음 따라 WITH US 1탄 [4K]",
+    "title": "📺 TWS｜《偶像两天一夜》第 44-1 期",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-04-27T20:00:07+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=y3lapIi7XoE",
-    "details": "《两天豆夜》第44-1集：当卧底会是什么感觉？“一定很有趣！”跟随TWS内心WITH US，第一部分",
+    "details": "KBS 官方首发 4/27 20:00 KST；第 44-1 期，非下周第 44-2 期。",
     "source_url": "https://www.youtube.com/watch?v=y3lapIi7XoE",
     "source_type": "official",
     "historical": true,
@@ -10618,7 +11126,7 @@
     "watch_url": "https://www.youtube.com/watch?v=y3lapIi7XoE",
     "remind_at_start": true,
     "platform": "KBS Kpop · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=y3lapIi7XoE": "正片"
@@ -10626,25 +11134,34 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=y3lapIi7XoE"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "hide_time_tbd_note": false,
+    "time_source_url": "https://www.youtube.com/watch?v=y3lapIi7XoE",
+    "time_source_type": "official",
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "duration_seconds": 2967,
+    "duration_source_url": "https://www.youtube.com/watch?v=y3lapIi7XoE"
   },
   {
     "id": "archive-6afb029eb8f1d3b95d",
-    "title": "📻 TWS｜电台视频上线 · [FULL] D-Day!! 러브게임에 투어스 나오길 기다렸잖아🍀 TWS(투어스) 보는 라디오 | 박소현의 러브게임 | 250427",
+    "title": "📻 TWS｜《朴素贤的 Love Game》回看上线",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-04-27T20:00:32+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T22:00:45Z",
     "location": "https://www.youtube.com/watch?v=G-UrrheLlVo",
-    "details": "终于到了这一天！一直等着TWS来Love Game；《朴素贤的Love Game》2025年4月27日完整版",
+    "details": "SBS 官方 20:00:32 KST 上线去广告/音乐的团体视频，片长 42 分 57 秒。",
     "source_url": "https://www.youtube.com/watch?v=G-UrrheLlVo",
     "source_type": "official",
     "historical": true,
-    "end": "2025-04-27T20:43:30+09:00",
+    "end": "2025-04-27T20:43:29+09:00",
     "watch_url": "https://www.youtube.com/watch?v=G-UrrheLlVo",
     "platform": "SBS Radio 에라오 · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "电台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=G-UrrheLlVo": "节目回放"
@@ -10652,7 +11169,14 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=G-UrrheLlVo"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end_estimated": false,
+    "time_tbd": false,
+    "hide_time_tbd_note": false,
+    "time_reviewed_at": "2026-12-04T11:33:51Z",
+    "time_review_status": "verified",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=G-UrrheLlVo"
   },
   {
     "id": "archive-44509275c21cc9a386",
@@ -20748,12 +21272,12 @@
     "id": "archive-1479723e0ba833f060",
     "title": "📷 TWS｜《TO US》概念照 Closer Ver. ✉",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-14T22:02:43+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T16:32:06Z",
     "location": "https://x.com/TWS_PLEDIS/status/2110355621212258579",
-    "details": "官方图文原帖。",
+    "details": "Closer 版团体概念照。计划韩国 22:00 发布，团体 X 帖实发 22:02:43；同日概念片另记。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2110355621212258579",
     "source_type": "official",
     "historical": true,
@@ -20764,46 +21288,67 @@
       "https://x.com/TWS_PLEDIS/status/2110355621212258579": "图文原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/2110355621212258579"
+      "https://x.com/TWS_PLEDIS/status/2110355621212258579",
+      "https://weverse.io/tws/media/1-180992103",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2110355621212258579",
+    "time_reviewed_at": "2026-12-06T16:32:06Z"
   },
   {
     "id": "archive-9ec71979b0cc2ee034",
     "title": "🎬 TWS｜'TO US' Concept Film : Closer Ver.",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-14T22:10:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T16:32:06Z",
     "location": "https://www.youtube.com/watch?v=n8m7xfffC4w",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "Closer 版概念片；官方预告与概念照为同一档，视频实际公开 22:10:01 KST。",
     "source_url": "https://www.youtube.com/watch?v=n8m7xfffC4w",
     "source_type": "official",
     "historical": true,
-    "end": "2026-10-14T22:10:47+09:00",
+    "end": "2026-10-14T22:10:46+09:00",
     "watch_url": "https://www.youtube.com/watch?v=n8m7xfffC4w",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=n8m7xfffC4w": "预告／试听"
+      "https://www.youtube.com/watch?v=n8m7xfffC4w": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=n8m7xfffC4w"
+      "https://www.youtube.com/watch?v=n8m7xfffC4w",
+      "https://weverse.io/tws/media/3-242654403",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=n8m7xfffC4w",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-14T06:10:01-07:00"
+    },
+    "actual_duration_seconds": 45,
+    "duration_source_url": "https://www.youtube.com/watch?v=n8m7xfffC4w",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_reviewed_at": "2026-12-06T16:32:06Z"
   },
   {
     "id": "archive-7c6039730b5f8cc24a",
     "title": "📷 英宰｜《TO US》概念照 Beyond Ver.",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-10-15T22:01:11+09:00",
-    "updated_at": "2026-11-25T11:30:17Z",
+    "updated_at": "2026-12-06T17:04:11Z",
     "location": "https://x.com/TWS_PLEDIS/status/2110717625416482902",
-    "details": "英宰｜《TO US》概念照 Beyond Ver.",
+    "details": "英宰｜Beyond 版同一轮单人概念照，两条帖相隔约一秒，合并保留原 UID。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2110717625416482902",
     "source_type": "official",
     "historical": true,
@@ -20814,35 +21359,56 @@
       "https://x.com/TWS_PLEDIS/status/2110717625416482902": "图文原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/2110717625416482902"
+      "https://x.com/TWS_PLEDIS/status/2110717625416482902",
+      "https://x.com/TWS_PLEDIS/status/2110717629874983203",
+      "https://weverse.io/tws/media/3-242702758"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2110717625416482902",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:04:11Z"
   },
   {
     "id": "archive-9eeddb3e85ceb6361c",
     "title": "🎬 TWS｜'TO US' Concept Film : Beyond Ver.",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-15T22:10:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T16:32:06Z",
     "location": "https://www.youtube.com/watch?v=tpIXS71ILkM",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "Beyond 版概念片；视频实际公开 22:10:01 KST；与概念照分开。",
     "source_url": "https://www.youtube.com/watch?v=tpIXS71ILkM",
     "source_type": "official",
     "historical": true,
-    "end": "2026-10-15T22:10:57+09:00",
+    "end": "2026-10-15T22:10:56+09:00",
     "watch_url": "https://www.youtube.com/watch?v=tpIXS71ILkM",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=tpIXS71ILkM": "预告／试听"
+      "https://www.youtube.com/watch?v=tpIXS71ILkM": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=tpIXS71ILkM"
+      "https://www.youtube.com/watch?v=tpIXS71ILkM",
+      "https://weverse.io/tws/media/2-181009199",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=tpIXS71ILkM",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-15T06:10:01-07:00"
+    },
+    "actual_duration_seconds": 55,
+    "duration_source_url": "https://www.youtube.com/watch?v=tpIXS71ILkM",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_reviewed_at": "2026-12-06T16:32:06Z"
   },
   {
     "id": "archive-f779c6ca894eb2af9f",
@@ -20872,64 +21438,94 @@
     "id": "archive-20175f5c179fef0b11",
     "title": "🎬 TWS｜'TO US' Concept Film : Everglow Ver.",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-19T22:10:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T17:04:11Z",
     "location": "https://www.youtube.com/watch?v=jqE3_WRD-yM",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "Everglow 版概念片正片；与概念照分开。",
     "source_url": "https://www.youtube.com/watch?v=jqE3_WRD-yM",
     "source_type": "official",
     "historical": true,
     "end": "2026-10-19T22:10:42+09:00",
     "watch_url": "https://www.youtube.com/watch?v=jqE3_WRD-yM",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=jqE3_WRD-yM": "预告／试听"
+      "https://www.youtube.com/watch?v=jqE3_WRD-yM": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=jqE3_WRD-yM"
+      "https://www.youtube.com/watch?v=jqE3_WRD-yM",
+      "https://weverse.io/tws/media/2-181081370",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=jqE3_WRD-yM",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-19T06:10:01-07:00"
+    },
+    "actual_duration_seconds": 41,
+    "duration_source_url": "https://www.youtube.com/watch?v=jqE3_WRD-yM",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_reviewed_at": "2026-12-06T17:04:11Z"
   },
   {
     "id": "archive-d6bd7c18d5e275b83b",
     "title": "🎬 TWS｜'TO US' Concept Film : Beside Ver.",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-20T22:10:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T17:04:11Z",
     "location": "https://www.youtube.com/watch?v=Syl9o2GjaOU",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "Beside 版概念片正片；与概念照和配置短片分开。",
     "source_url": "https://www.youtube.com/watch?v=Syl9o2GjaOU",
     "source_type": "official",
     "historical": true,
-    "end": "2026-10-20T22:10:51+09:00",
+    "end": "2026-10-20T22:10:50+09:00",
     "watch_url": "https://www.youtube.com/watch?v=Syl9o2GjaOU",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=Syl9o2GjaOU": "预告／试听"
+      "https://www.youtube.com/watch?v=Syl9o2GjaOU": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=Syl9o2GjaOU"
+      "https://www.youtube.com/watch?v=Syl9o2GjaOU",
+      "https://weverse.io/tws/media/3-242847340",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=Syl9o2GjaOU",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-20T06:10:01-07:00"
+    },
+    "actual_duration_seconds": 49,
+    "duration_source_url": "https://www.youtube.com/watch?v=Syl9o2GjaOU",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_reviewed_at": "2026-12-06T17:04:11Z"
   },
   {
     "id": "archive-be2c41869ee01124b0",
     "title": "📷 TWS｜《TO US》曲目表",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-23T22:00:03+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T17:04:11Z",
     "location": "https://x.com/TWS_PLEDIS/status/2113616443426419196",
-    "details": "官方图文原帖。",
+    "details": "《TO US》曲目表正式发布，主打「Call My Name」；与试听串烧另记。",
     "source_url": "https://x.com/TWS_PLEDIS/status/2113616443426419196",
     "source_type": "official",
     "historical": true,
@@ -20940,249 +21536,434 @@
       "https://x.com/TWS_PLEDIS/status/2113616443426419196": "图文原帖"
     },
     "official_sources": [
-      "https://x.com/TWS_PLEDIS/status/2113616443426419196"
+      "https://x.com/TWS_PLEDIS/status/2113616443426419196",
+      "https://weverse.io/tws/media/2-181126043",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2113616443426419196",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:04:11Z"
   },
   {
     "id": "archive-f31e1ff17b9791de44",
-    "title": "🎙️ 申惟、道勋、英宰、韩振、志薰、炅潣｜媒体视频上线 · 지금 당장 익명으로 문자 한 통을 보낸다면? \"일론 머스크\" 투어스와 함께한 NIGHT WITH 인터뷰 (TWS, 신유, 도훈, 영재, 한진, 지훈, 경민)",
+    "title": "🎙️ TWS｜GQ Korea「NIGHT WITH」采访",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-24T13:00:34+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T17:04:11Z",
     "location": "https://www.youtube.com/watch?v=MR24LP5-95s",
-    "details": "如果现在匿名发一条短信，你想发给谁？“埃隆·马斯克”；TWS《NIGHT WITH》（共度夜晚）专访，六位成员出演",
+    "details": "全员｜GQ Korea 采访正片；与 10/18 线上文章不同。",
     "source_url": "https://www.youtube.com/watch?v=MR24LP5-95s",
     "source_type": "official",
     "historical": true,
     "end": "2026-10-24T13:12:48+09:00",
     "watch_url": "https://www.youtube.com/watch?v=MR24LP5-95s",
     "platform": "GQ KOREA · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "媒体采访／视频",
     "media_links": {
       "https://www.youtube.com/watch?v=MR24LP5-95s": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=MR24LP5-95s"
+      "https://www.youtube.com/watch?v=MR24LP5-95s",
+      "https://x.com/TWS_PLEDIS/status/2113844319862043086"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_review_status": "verified_time",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=MR24LP5-95s",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-23T21:00:34-07:00"
+    },
+    "actual_duration_seconds": 734,
+    "duration_source_url": "https://www.youtube.com/watch?v=MR24LP5-95s",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_reviewed_at": "2026-12-06T17:04:11Z"
   },
   {
     "id": "archive-e8ab05f4f945b08c09",
-    "title": "🎬 TWS｜2nd Single Album 'TO US' Highlight Medley",
+    "title": "🎬 TWS｜《TO US》全碟试听",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-10-26T22:00:01+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T17:32:19Z",
     "location": "https://www.youtube.com/watch?v=tXvopPZFY8Y",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "三曲完整试听；与单曲试听及 11/2 正式发行区分。",
     "source_url": "https://www.youtube.com/watch?v=tXvopPZFY8Y",
     "source_type": "official",
     "historical": true,
     "end": "2026-10-26T22:01:31+09:00",
     "watch_url": "https://www.youtube.com/watch?v=tXvopPZFY8Y",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=tXvopPZFY8Y": "预告／试听"
+      "https://www.youtube.com/watch?v=tXvopPZFY8Y": "试听"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=tXvopPZFY8Y"
+      "https://www.youtube.com/watch?v=tXvopPZFY8Y",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=tXvopPZFY8Y",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:32:19Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-26T06:00:01-07:00"
+    },
+    "actual_duration_seconds": 90,
+    "duration_source_url": "https://www.youtube.com/watch?v=tXvopPZFY8Y",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-2d7a3b3743952de409",
-    "title": "🎬 TWS｜2nd Single Album 'TO US' Highlight Medley '내 이름을 불러줘'",
+    "title": "🎬 TWS｜《TO US》〈Call My Name〉单曲试听",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-10-26T22:00:23+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T17:32:19Z",
     "location": "https://www.youtube.com/watch?v=4GY09jQRVsw",
-    "details": "第2张单曲专辑 《TO US》 歌曲精华串烧 《Call My Name》",
+    "details": "主打曲单曲试听，不是 MV 或正式音源。",
     "source_url": "https://www.youtube.com/watch?v=4GY09jQRVsw",
     "source_type": "official",
     "historical": true,
     "end": "2026-10-26T22:00:51+09:00",
     "watch_url": "https://www.youtube.com/watch?v=4GY09jQRVsw",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=4GY09jQRVsw": "预告／试听"
+      "https://www.youtube.com/watch?v=4GY09jQRVsw": "试听"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=4GY09jQRVsw"
+      "https://www.youtube.com/watch?v=4GY09jQRVsw",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=4GY09jQRVsw",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:32:19Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-26T06:00:23-07:00"
+    },
+    "actual_duration_seconds": 28,
+    "duration_source_url": "https://www.youtube.com/watch?v=4GY09jQRVsw",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-27919cc93498683b76",
-    "title": "🎬 TWS｜'내 이름을 불러줘' Official Teaser 1",
+    "title": "🎬 TWS｜〈Call My Name〉MV 预告 1",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-10-28T22:00:01+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T17:32:19Z",
     "location": "https://www.youtube.com/watch?v=dEoHcQRtkwM",
-    "details": "《Call My Name》 官方预告 1",
+    "details": "第一支 MV 预告，不是 11/2 正片。",
     "source_url": "https://www.youtube.com/watch?v=dEoHcQRtkwM",
     "source_type": "official",
     "historical": true,
     "end": "2026-10-28T22:00:36+09:00",
     "watch_url": "https://www.youtube.com/watch?v=dEoHcQRtkwM",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=dEoHcQRtkwM": "预告／试听"
+      "https://www.youtube.com/watch?v=dEoHcQRtkwM": "预告"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=dEoHcQRtkwM"
+      "https://www.youtube.com/watch?v=dEoHcQRtkwM",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=dEoHcQRtkwM",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:32:19Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-28T06:00:01-07:00"
+    },
+    "actual_duration_seconds": 35,
+    "duration_source_url": "https://www.youtube.com/watch?v=dEoHcQRtkwM",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-fd1dd517cb4acaf413",
-    "title": "🎬 TWS｜'내 이름을 불러줘' Official Teaser 2",
+    "title": "🎬 TWS｜〈Call My Name〉MV 预告 2",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-10-30T22:00:06+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T17:32:19Z",
     "location": "https://www.youtube.com/watch?v=NDbVhrWOzkU",
-    "details": "《Call My Name》 官方预告 2",
+    "details": "第二支 MV 预告，不是 11/2 正片。",
     "source_url": "https://www.youtube.com/watch?v=NDbVhrWOzkU",
     "source_type": "official",
     "historical": true,
-    "end": "2026-10-30T22:00:41+09:00",
+    "end": "2026-10-30T22:00:40+09:00",
     "watch_url": "https://www.youtube.com/watch?v=NDbVhrWOzkU",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-07:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=NDbVhrWOzkU": "预告／试听"
+      "https://www.youtube.com/watch?v=NDbVhrWOzkU": "预告"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=NDbVhrWOzkU"
+      "https://www.youtube.com/watch?v=NDbVhrWOzkU",
+      "https://x.com/TWS_PLEDIS/status/2109297974735958041"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=NDbVhrWOzkU",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T17:32:19Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-10-30T06:00:06-07:00"
+    },
+    "actual_duration_seconds": 34,
+    "duration_source_url": "https://www.youtube.com/watch?v=NDbVhrWOzkU",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-58b3538a9ae90158cf",
-    "title": "🎬 TWS｜'내 이름을 불러줘' Official MV",
+    "title": "🎬 TWS｜〈Call My Name〉官方 MV",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-02T17:58:08+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T18:05:37Z",
     "location": "https://www.youtube.com/watch?v=3MPUCncZBR0",
-    "details": "《Call My Name》 官方音乐录影带",
+    "details": "YouTube 页面元数据记录 17:58:08 KST；数字专辑官方发行时点 18:00 KST，分别记录。",
     "source_url": "https://www.youtube.com/watch?v=3MPUCncZBR0",
     "source_type": "official",
     "historical": true,
     "end": "2026-11-02T18:01:25+09:00",
     "watch_url": "https://www.youtube.com/watch?v=3MPUCncZBR0",
     "platform": "HYBE LABELS · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "回归物料",
     "media_links": {
       "https://www.youtube.com/watch?v=3MPUCncZBR0": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=3MPUCncZBR0"
+      "https://www.youtube.com/watch?v=3MPUCncZBR0",
+      "https://weverse.io/tws/notice/39810",
+      "https://x.com/TWS_PLEDIS/status/2117182429610013109"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=3MPUCncZBR0",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-02T00:58:08-08:00"
+    },
+    "actual_duration_seconds": 197,
+    "duration_source_url": "https://www.youtube.com/watch?v=3MPUCncZBR0",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-360c72bc692774a2a4",
-    "title": "📺 TWS｜节目上线 · '내 이름을 불러줘' (4K) | STUDIO CHOOM ORIGINAL",
+    "title": "🎬 TWS｜STUDIO CHOOM〈Call My Name〉舞蹈正片",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-03T20:00:26+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T18:05:37Z",
     "location": "https://www.youtube.com/watch?v=h6xpzXZ2FBA",
-    "details": "TWS《Call My Name》4K原创舞台；STUDIO CHOOM",
+    "details": "STUDIO CHOOM ORIGINAL 舞蹈正片，并非官方 MV。",
     "source_url": "https://www.youtube.com/watch?v=h6xpzXZ2FBA",
     "source_type": "official",
     "historical": true,
     "end": "2026-11-03T20:03:37+09:00",
     "watch_url": "https://www.youtube.com/watch?v=h6xpzXZ2FBA",
     "platform": "STUDIO CHOOM [스튜디오 춤] · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "舞台视频",
     "media_links": {
       "https://www.youtube.com/watch?v=h6xpzXZ2FBA": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=h6xpzXZ2FBA"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_url": "https://www.youtube.com/watch?v=h6xpzXZ2FBA",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-03T03:00:26-08:00"
+    },
+    "actual_duration_seconds": 191,
+    "duration_source_url": "https://www.youtube.com/watch?v=h6xpzXZ2FBA",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "archive-c458a6f786c2cd0de4",
     "title": "🎵 TWS｜《人气歌谣》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-05T20:10:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/40697",
+    "updated_at": "2026-12-06T18:05:37Z",
+    "location": "首尔上岩 SBS Prism Tower（上岩山路 82）",
+    "details": "全员｜20:10 KST 录制〈Call My Name〉，11/8 《人气歌谣》用此预录；不是 11/5 播出。",
     "source_url": "https://weverse.io/tws/notice/40697",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/40697"
-    ]
+      "https://weverse.io/tws/notice/40697",
+      "https://weverse.io/tws/notice/40821"
+    ],
+    "time_source_url": "https://weverse.io/tws/notice/40697",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false
   },
   {
     "id": "archive-faca77394aede8e213",
-    "title": "🎵 TWS｜《音乐银行》打歌",
+    "title": "🎵 TWS｜KBS《音乐银行》回归打歌",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2026-11-06",
-    "updated_at": "2026-11-25T01:45:12Z",
-    "location": "https://www.youtube.com/watch?v=Jhb78TMm3u4",
-    "details": "[COMEBACK] TWS トゥアス 투어스 - Call My Name [Music Bank] | KBS WORLD TV 261106。 （音乐银行）",
-    "source_url": "https://www.youtube.com/watch?v=Jhb78TMm3u4",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2026-11-06T16:45:00+09:00",
+    "updated_at": "2026-12-06T18:05:37Z",
+    "location": "https://www.youtube.com/watch?v=vbYWZKghCCY",
+    "details": "全员｜团方当日公告 16:45 KST 是节目开播，KBS 曲目是〈Call My Name〉；勿套用常规 17:05。",
+    "source_url": "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=N&contents_id=K02_PS-2026192784-01-000_MFSC16&program_code=T2000-0027&program_id=PS-2026192784-01-000&section_code=04&section_id=11085&sname=vod&source=smr&stype=vod",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2026-11-07",
-    "watch_url": "https://www.youtube.com/watch?v=Jhb78TMm3u4",
+    "time_tbd": false,
+    "end": null,
+    "watch_url": "https://www.youtube.com/watch?v=vbYWZKghCCY",
     "platform": "KBS WORLD TV · YouTube",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=Jhb78TMm3u4": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=vbYWZKghCCY": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=Jhb78TMm3u4"
+      "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=N&contents_id=K02_PS-2026192784-01-000_MFSC16&program_code=T2000-0027&program_id=PS-2026192784-01-000&section_code=04&section_id=11085&sname=vod&source=smr&stype=vod",
+      "https://x.com/TWS_PLEDIS/status/2118603036440588435",
+      "https://weverse.io/tws/notice/40724",
+      "https://www.youtube.com/watch?v=vbYWZKghCCY",
+      "https://x.com/TWS_PLEDIS/status/2118633501641851001"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "time_review_status": "verified_time",
+    "hide_time_tbd_note": true,
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2118603036440588435",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "archive-da30636c2211f4eeab",
     "title": "🎵 TWS｜《音乐银行》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-06T10:40:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （音乐银行）\n官方来源 https://weverse.io/tws/notice/40724",
+    "updated_at": "2026-12-06T18:05:37Z",
+    "location": "首尔汝矣岛 KBS 别馆",
+    "details": "10:40 KST 预录〈Call My Name〉，不与 13:00 迷你见面会、稍后电视播出合并。",
     "source_url": "https://weverse.io/tws/notice/40724",
     "source_type": "official",
     "historical": true,
@@ -21190,26 +21971,61 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/40724"
-    ]
+    ],
+    "time_source_url": "https://weverse.io/tws/notice/40724",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false
   },
   {
     "id": "archive-0e0a31abd10116d009",
     "title": "🤝 TWS｜迷你粉丝见面会",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-06T13:00:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/40724",
+    "updated_at": "2026-12-06T18:05:37Z",
+    "location": "首尔汝矣岛汉江公园水光舞台前",
+    "details": "13:00 KST，户外迷你见面会；实际举办有现场录像。",
     "source_url": "https://weverse.io/tws/notice/40724",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "见面会",
     "official_sources": [
-      "https://weverse.io/tws/notice/40724"
-    ]
+      "https://weverse.io/tws/notice/40724",
+      "https://www.youtube.com/watch?v=0Qip9kXDQC4"
+    ],
+    "time_source_url": "https://weverse.io/tws/notice/40724",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "time_reviewed_at": "2026-12-06T18:05:37Z",
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "watch_url": "https://www.youtube.com/watch?v=0Qip9kXDQC4",
+    "media_links": {
+      "https://www.youtube.com/watch?v=0Qip9kXDQC4": "现场录像"
+    }
   },
   {
     "id": "archive-f7f14221a15ca7e704",
@@ -21265,48 +22081,70 @@
   },
   {
     "id": "archive-ec62092471a922821c",
-    "title": "📺 TWS｜节目上线 · #2026KGMA TWS (투어스) - 내 이름을 불러줘 + 널 따라가 (You, You) + 너의 모든 가능성이 되어줄게 | MUSIC DAY",
+    "title": "🎬 TWS｜2026 KGMA Music Day 官方舞台回放",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-11T15:48:21+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T18:36:41Z",
     "location": "https://www.youtube.com/watch?v=UpsH4_LRogg",
-    "details": "2026韩国音乐大奖音乐日：TWS《Call My Name》《You, You》《All the Possibilities》",
+    "details": "11/11 官方 YouTube 发布，表演于 11/8；保留原 UID。",
     "source_url": "https://www.youtube.com/watch?v=UpsH4_LRogg",
     "source_type": "official",
     "historical": true,
     "end": "2026-11-11T15:56:25+09:00",
     "watch_url": "https://www.youtube.com/watch?v=UpsH4_LRogg",
     "platform": "KGMA_OFFICIAL · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "颁奖物料",
     "media_links": {
       "https://www.youtube.com/watch?v=UpsH4_LRogg": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=UpsH4_LRogg"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=UpsH4_LRogg",
+    "time_source_type": "official",
+    "actual_duration_seconds": 484,
+    "duration_source_url": "https://www.youtube.com/watch?v=UpsH4_LRogg",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-10T22:48:21-08:00"
+    }
   },
   {
     "id": "archive-625ae75c63cbcb2d5b",
-    "title": "📺 TWS｜节目上线 · (Full Focused) TWS(투어스) '내 이름을 불러줘' (4K) | STUDIO CHOOM ORIGINAL",
+    "title": "🎬 TWS｜《STUDIO CHOOM》〈Call My Name〉Full Focused",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-11T20:00:26+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T18:36:41Z",
     "location": "https://www.youtube.com/watch?v=80_p6SOtcL8",
-    "details": "TWS《Call My Name》4K全景聚焦版；STUDIO CHOOM原创舞台",
+    "details": "全员｜全景版单独发布，与 11/3 原版不同。",
     "source_url": "https://www.youtube.com/watch?v=80_p6SOtcL8",
     "source_type": "official",
     "historical": true,
-    "end": "2026-11-11T20:03:11+09:00",
+    "end": "2026-11-11T20:03:10+09:00",
     "watch_url": "https://www.youtube.com/watch?v=80_p6SOtcL8",
     "remind_at_start": true,
     "platform": "STUDIO CHOOM [스튜디오 춤] · YouTube",
-    "original_timezone": "UTC-08:00",
+    "original_timezone": "Asia/Seoul",
     "archive_category": "网络节目",
     "media_links": {
       "https://www.youtube.com/watch?v=80_p6SOtcL8": "正片"
@@ -21314,175 +22152,309 @@
     "official_sources": [
       "https://www.youtube.com/watch?v=80_p6SOtcL8"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=80_p6SOtcL8",
+    "time_source_type": "official",
+    "actual_duration_seconds": 164,
+    "duration_source_url": "https://www.youtube.com/watch?v=80_p6SOtcL8",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-11T03:00:26-08:00"
+    }
   },
   {
     "id": "archive-b216bfa8c335b5d7db",
-    "title": "🎵 TWS｜《Show! 音乐中心》打歌",
+    "title": "🎵 TWS｜《Show! 音乐中心》EP.970 预录舞台播出",
     "status": "confirmed",
-    "sequence": 2,
-    "all_day": true,
-    "start": "2026-11-14",
-    "updated_at": "2026-11-26T02:01:41Z",
-    "location": "https://www.youtube.com/watch?v=W9DDlUFj130",
-    "details": "[#음중풀캠] TWS (투어스) – Call My Name FullCam | 쇼! 음악중심 | MBC261114。 （Show! 音乐中心）",
-    "source_url": "https://www.youtube.com/watch?v=W9DDlUFj130",
+    "sequence": 3,
+    "all_day": false,
+    "start": "2026-11-14T15:20:00+09:00",
+    "updated_at": "2026-12-06T18:36:41Z",
+    "location": "https://www.youtube.com/watch?v=DDNgdxLeNzE",
+    "details": "第 970 期播出团体预录舞台，非团体现场直播；未将视频上传分钟当作播出分钟。",
+    "source_url": "https://m.imbc.com/VOD/VodView?broadcastID=1000788102863100001&progCode=1000788100000100000&type=Clip",
     "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "end": "2026-11-15",
-    "watch_url": "https://www.youtube.com/watch?v=W9DDlUFj130",
+    "time_tbd": false,
+    "end": "2026-11-14T16:40:00+09:00",
+    "watch_url": "https://www.youtube.com/watch?v=DDNgdxLeNzE",
     "platform": "MBCkpop · YouTube",
     "archive_category": "打歌",
     "media_links": {
-      "https://www.youtube.com/watch?v=W9DDlUFj130": "舞台／节目片段"
+      "https://www.youtube.com/watch?v=DDNgdxLeNzE": "正片（预录舞台）",
+      "https://www.youtube.com/watch?v=W9DDlUFj130": "全员直拍"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=W9DDlUFj130"
+      "https://m.imbc.com/VOD/VodView?broadcastID=1000788102863100001&progCode=1000788100000100000&type=Clip",
+      "https://weverse.io/tws/notice/40914",
+      "https://www.youtube.com/watch?v=W9DDlUFj130",
+      "https://control.imbc.com/Schedule/TV?sDate=20261114&sType=ALL&callback=Schedule_TV_20261114"
     ],
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "hide_time_tbd_note": true,
+    "event_type": "broadcast",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_source_url": "https://control.imbc.com/Schedule/TV?sDate=20261114&sType=ALL&callback=Schedule_TV_20261114",
+    "time_source_type": "official"
   },
   {
     "id": "archive-36dd1a4f892eb9e849",
     "title": "🎵 TWS｜《Show! 音乐中心》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-14T08:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/40914",
+    "updated_at": "2026-12-06T18:36:41Z",
+    "location": "上岩 MBC 新馆公开厅",
+    "details": "上岩 MBC 08:30 KST 预录；团体没有到下午直播现场，预录舞台照常播出。",
     "source_url": "https://weverse.io/tws/notice/40914",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
-    "archive_category": "预录",
+    "archive_category": "打歌预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/40914"
-    ]
+      "https://weverse.io/tws/notice/40914",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1000788102863100001&progCode=1000788100000100000&type=Clip"
+    ],
+    "end": null,
+    "event_type": "prerecord",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://weverse.io/tws/notice/40914",
+    "time_source_type": "official"
   },
   {
     "id": "archive-507c5b286bb27b61ca",
-    "title": "📺 TWS｜节目上线 · [#MMA2026] TWS - OVERDRIVE + 널 따라가 (You, You) (4K) | #TWS #투어스 #20261114",
+    "title": "🎬 TWS｜2026 MMA Day 1 官方舞台回放",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-11-14T20:50:24+09:00",
-    "updated_at": "2026-11-26T02:01:41Z",
+    "updated_at": "2026-12-06T21:02:43Z",
     "location": "https://www.youtube.com/watch?v=yxwQ51HVJPg",
-    "details": "2026 Melon音乐颁奖礼：TWS《OVERDRIVE》与《You, You》4K舞台，2026年11月14日",
+    "details": "Melon 官方舞台回放上线；同日本式已另录。",
     "source_url": "https://www.youtube.com/watch?v=yxwQ51HVJPg",
     "source_type": "official",
     "historical": true,
-    "end": "2026-11-14T20:57:28+09:00",
+    "end": "2026-11-14T20:57:27+09:00",
     "watch_url": "https://www.youtube.com/watch?v=yxwQ51HVJPg",
     "platform": "멜론 Melon · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "网络节目",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "颁奖物料",
     "media_links": {
       "https://www.youtube.com/watch?v=yxwQ51HVJPg": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=yxwQ51HVJPg"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=yxwQ51HVJPg",
+    "time_source_type": "official",
+    "actual_duration_seconds": 423,
+    "duration_source_url": "https://www.youtube.com/watch?v=yxwQ51HVJPg",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-14T03:50:24-08:00"
+    }
   },
   {
     "id": "archive-7c4f729541df734f3c",
-    "title": "🎵 TWS｜《人气歌谣》预录",
+    "title": "🎵 TWS｜SBS《人气歌谣》回归末场联合预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-15T10:25:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/40915",
+    "updated_at": "2026-12-06T18:36:41Z",
+    "location": "SBS 登村洞公开厅",
+    "details": "全员｜〈Call My Name〉10:25 KST 联合预录，与节目播出和申惟直播主持分开。",
     "source_url": "https://weverse.io/tws/notice/40915",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
-    "archive_category": "预录",
+    "archive_category": "打歌预录",
     "official_sources": [
-      "https://weverse.io/tws/notice/40915"
-    ]
+      "https://weverse.io/tws/notice/40915",
+      "https://programs.sbs.co.kr/programTemplate/amp/vod/gayo/22000639801"
+    ],
+    "end": null,
+    "event_type": "prerecord",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://weverse.io/tws/notice/40915",
+    "time_source_type": "official"
   },
   {
     "id": "archive-a27f4f3ec423debddb",
-    "title": "🤝 TWS｜《TO US》블루드림미디어 线下签售",
+    "title": "🤝 TWS｜《TO US》Blue Dream Media 线下签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-15T19:30:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "대한민국 서울",
-    "details": "《TO US》Blue Dream Media 线下签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/40499",
-    "source_url": "https://weverse.io/tws/notice/40499",
+    "updated_at": "2026-12-06T18:36:41Z",
+    "location": "",
+    "details": "首尔线下签售，19:30 KST；具体场馆仅告知中签者。",
+    "source_url": "https://weverse.io/tws/notice/40499?hl=ko",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "线下签售",
     "official_sources": [
-      "https://weverse.io/tws/notice/40499"
+      "https://weverse.io/tws/notice/40499?hl=ko"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": null,
+    "event_type": "fansign",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T18:36:41Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://weverse.io/tws/notice/40499?hl=ko",
+    "time_source_type": "official"
   },
   {
     "id": "archive-037397732d8fce47dd",
-    "title": "🎬 TWS｜2027 Season’s Greetings · Teaser ✈️",
-    "status": "confirmed",
-    "sequence": 3,
-    "all_day": false,
-    "start": "2026-11-16T18:00:39+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
-    "location": "https://www.youtube.com/watch?v=BkmRumwBIik\nhttps://www.youtube.com/watch?v=y65t_MjLw_s",
-    "details": "年历企划官方宣传短片（预告）。\n官方来源 https://www.youtube.com/watch?v=y65t_MjLw_s",
-    "source_url": "https://www.youtube.com/watch?v=BkmRumwBIik",
-    "source_type": "official",
-    "historical": true,
-    "watch_url": "https://www.youtube.com/watch?v=BkmRumwBIik",
-    "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
-    "media_links": {
-      "https://www.youtube.com/watch?v=BkmRumwBIik": "预告",
-      "https://www.youtube.com/watch?v=y65t_MjLw_s": "预告"
-    },
-    "official_sources": [
-      "https://www.youtube.com/watch?v=BkmRumwBIik",
-      "https://www.youtube.com/watch?v=y65t_MjLw_s"
-    ],
-    "concise_notes": true,
-    "end": "2026-11-16T18:01:34+09:00",
-    "end_estimated": false,
-    "actual_duration_seconds": 55,
-    "duration_source_url": "https://www.youtube.com/watch?v=BkmRumwBIik",
-    "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
-  },
-  {
-    "id": "archive-59f9d651c22ac5cbc5",
-    "title": "🎬 申惟｜2027 Season’s Greetings · Flight Crew 🧑‍✈️",
+    "title": "🎬 TWS｜2027 年历首支预告",
     "status": "confirmed",
     "sequence": 4,
     "all_day": false,
+    "start": "2026-11-16T18:00:02+09:00",
+    "updated_at": "2026-12-06T19:05:14Z",
+    "location": "https://www.youtube.com/watch?v=y65t_MjLw_s",
+    "details": "已核实同名同为 55 秒的两个团方上传；采用团方原始宣传链接，保留已有 UID。",
+    "source_url": "https://www.youtube.com/watch?v=y65t_MjLw_s",
+    "source_type": "official",
+    "historical": true,
+    "watch_url": "https://www.youtube.com/watch?v=y65t_MjLw_s",
+    "platform": "TWS · YouTube",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
+    "media_links": {
+      "https://www.youtube.com/watch?v=y65t_MjLw_s": "官宣预告",
+      "https://www.youtube.com/watch?v=BkmRumwBIik": "同版备选"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=y65t_MjLw_s",
+      "https://www.youtube.com/watch?v=BkmRumwBIik",
+      "https://weverse.io/tws/notice/41049"
+    ],
+    "concise_notes": true,
+    "end": "2026-11-16T18:00:57+09:00",
+    "end_estimated": false,
+    "actual_duration_seconds": 55,
+    "duration_source_url": "https://www.youtube.com/watch?v=y65t_MjLw_s",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=y65t_MjLw_s",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-16T01:00:02-08:00"
+    }
+  },
+  {
+    "id": "archive-59f9d651c22ac5cbc5",
+    "title": "🎬 申惟｜2027 年历 Flight Crew 个人短片",
+    "status": "confirmed",
+    "sequence": 5,
+    "all_day": false,
     "start": "2026-11-17T18:00:08+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=AFF7_6yexrU",
-    "details": "申惟｜年历企划官方宣传短片（预告）。",
+    "details": "申惟｜官方年历企划个人片。",
     "source_url": "https://www.youtube.com/watch?v=AFF7_6yexrU",
     "source_type": "official",
     "historical": true,
     "watch_url": "https://www.youtube.com/watch?v=AFF7_6yexrU",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=AFF7_6yexrU": "预告"
+      "https://www.youtube.com/watch?v=AFF7_6yexrU": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=AFF7_6yexrU"
+      "https://www.youtube.com/watch?v=AFF7_6yexrU",
+      "https://weverse.io/tws/notice/41049"
     ],
     "concise_notes": true,
     "end": "2026-11-17T18:00:29+09:00",
@@ -21490,30 +22462,44 @@
     "actual_duration_seconds": 21,
     "duration_source_url": "https://www.youtube.com/watch?v=AFF7_6yexrU",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=AFF7_6yexrU",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-17T01:00:08-08:00"
+    }
   },
   {
     "id": "archive-0ff99a3e4aecfcc468",
-    "title": "🎬 道勋｜2027 Season’s Greetings · Flight Crew 🧑‍✈️",
+    "title": "🎬 道勋｜2027 年历 Flight Crew 个人短片",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-11-17T18:00:14+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=dXvt3CR087o",
-    "details": "道勋｜年历企划官方宣传短片（预告）。",
+    "details": "道勋｜官方年历企划个人片。",
     "source_url": "https://www.youtube.com/watch?v=dXvt3CR087o",
     "source_type": "official",
     "historical": true,
     "watch_url": "https://www.youtube.com/watch?v=dXvt3CR087o",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=dXvt3CR087o": "预告"
+      "https://www.youtube.com/watch?v=dXvt3CR087o": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=dXvt3CR087o"
+      "https://www.youtube.com/watch?v=dXvt3CR087o",
+      "https://weverse.io/tws/notice/41049"
     ],
     "concise_notes": true,
     "end": "2026-11-17T18:00:35+09:00",
@@ -21521,7 +22507,20 @@
     "actual_duration_seconds": 21,
     "duration_source_url": "https://www.youtube.com/watch?v=dXvt3CR087o",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "DOHOON"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=dXvt3CR087o",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-17T01:00:14-08:00"
+    }
   },
   {
     "id": "archive-46747aaea290335ed1",
@@ -21587,26 +22586,27 @@
   },
   {
     "id": "archive-9c6a6994d1fcf58cb3",
-    "title": "🎬 志薰｜2027 Season’s Greetings · Flight Crew 🧑‍✈️",
+    "title": "🎬 志薰｜2027 年历 Flight Crew 个人短片",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-11-17T18:00:29+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
-    "details": "志薰｜年历企划官方宣传短片（预告）。",
+    "details": "志薰｜官方年历企划个人片。",
     "source_url": "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
     "source_type": "official",
     "historical": true,
     "watch_url": "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=vjxoVTDNzPQ": "预告"
+      "https://www.youtube.com/watch?v=vjxoVTDNzPQ": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=vjxoVTDNzPQ"
+      "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
+      "https://weverse.io/tws/notice/41049"
     ],
     "concise_notes": true,
     "end": "2026-11-17T18:00:50+09:00",
@@ -21614,30 +22614,44 @@
     "actual_duration_seconds": 21,
     "duration_source_url": "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "JIHOON"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=vjxoVTDNzPQ",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-17T01:00:29-08:00"
+    }
   },
   {
     "id": "archive-acd0eb0766ebc19bfc",
-    "title": "🎬 炅潣｜2027 Season’s Greetings · Flight Crew 🧑‍✈️",
+    "title": "🎬 炅潣｜2027 年历 Flight Crew 个人短片",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-11-17T18:00:33+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=G_1zR6QOob8",
-    "details": "炅潣｜年历企划官方宣传短片（预告）。",
+    "details": "炅潣｜官方年历企划个人片。",
     "source_url": "https://www.youtube.com/watch?v=G_1zR6QOob8",
     "source_type": "official",
     "historical": true,
     "watch_url": "https://www.youtube.com/watch?v=G_1zR6QOob8",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=G_1zR6QOob8": "预告"
+      "https://www.youtube.com/watch?v=G_1zR6QOob8": "正片"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=G_1zR6QOob8"
+      "https://www.youtube.com/watch?v=G_1zR6QOob8",
+      "https://weverse.io/tws/notice/41049"
     ],
     "concise_notes": true,
     "end": "2026-11-17T18:00:53+09:00",
@@ -21645,7 +22659,20 @@
     "actual_duration_seconds": 20,
     "duration_source_url": "https://www.youtube.com/watch?v=G_1zR6QOob8",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=G_1zR6QOob8",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-17T01:00:33-08:00"
+    }
   },
   {
     "id": "archive-a6fcad778dd3bdf7a8",
@@ -21680,62 +22707,103 @@
   },
   {
     "id": "archive-3385cef971acee2bf3",
-    "title": "🎬 TWS｜2027 Season’s Greetings · Highlight Teaser",
+    "title": "🎬 TWS｜2027 年历精选预告",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
-    "start": "2026-11-18T18:00:13+09:00",
-    "updated_at": "2026-12-03T09:22:28Z",
-    "location": "https://www.youtube.com/watch?v=KBjv0nRqkFk\nhttps://www.youtube.com/watch?v=fNLR_zjbT1g",
-    "details": "年历企划官方宣传短片（预告）。\n官方来源 https://www.youtube.com/watch?v=fNLR_zjbT1g",
-    "source_url": "https://www.youtube.com/watch?v=KBjv0nRqkFk",
+    "start": "2026-11-18T18:00:14+09:00",
+    "updated_at": "2026-12-06T19:05:14Z",
+    "location": "https://www.youtube.com/watch?v=fNLR_zjbT1g",
+    "details": "团方宣传链接的 41 秒精选预告，另一个现有链接为同名版本；保留原 UID。",
+    "source_url": "https://www.youtube.com/watch?v=fNLR_zjbT1g",
     "source_type": "official",
     "historical": true,
-    "watch_url": "https://www.youtube.com/watch?v=KBjv0nRqkFk",
+    "watch_url": "https://www.youtube.com/watch?v=fNLR_zjbT1g",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "官方宣传片",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=KBjv0nRqkFk": "预告",
-      "https://www.youtube.com/watch?v=fNLR_zjbT1g": "预告"
+      "https://www.youtube.com/watch?v=fNLR_zjbT1g": "官宣预告",
+      "https://www.youtube.com/watch?v=KBjv0nRqkFk": "备选链接"
     },
     "official_sources": [
+      "https://www.youtube.com/watch?v=fNLR_zjbT1g",
       "https://www.youtube.com/watch?v=KBjv0nRqkFk",
-      "https://www.youtube.com/watch?v=fNLR_zjbT1g"
+      "https://weverse.io/tws/notice/41049"
     ],
     "concise_notes": true,
-    "end": "2026-11-18T18:00:54+09:00",
+    "end": "2026-11-18T18:00:55+09:00",
     "end_estimated": false,
     "actual_duration_seconds": 41,
-    "duration_source_url": "https://www.youtube.com/watch?v=KBjv0nRqkFk",
+    "duration_source_url": "https://www.youtube.com/watch?v=fNLR_zjbT1g",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=fNLR_zjbT1g",
+    "time_source_type": "official",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-18T01:00:14-08:00"
+    }
   },
   {
     "id": "archive-8af3468ed1acdb47e6",
-    "title": "🎬 TWS｜TWS TOURS in BANGKOK | Teaser",
+    "title": "🎬 TWS｜《曼谷旅行记》预告",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-19T19:59:56+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-06T19:05:14Z",
     "location": "https://www.youtube.com/watch?v=LzZA_i4Y-aM",
-    "details": "YouTube 官方视频上线。 预告／试听。",
+    "details": "团方预告，之后发布的各集正片单独核查。",
     "source_url": "https://www.youtube.com/watch?v=LzZA_i4Y-aM",
     "source_type": "official",
     "historical": true,
-    "end": "2026-11-19T20:01:22+09:00",
+    "end": "2026-11-19T20:01:21+09:00",
     "watch_url": "https://www.youtube.com/watch?v=LzZA_i4Y-aM",
     "platform": "TWS · YouTube",
-    "original_timezone": "UTC-08:00",
-    "archive_category": "回归物料",
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "官方物料",
     "media_links": {
-      "https://www.youtube.com/watch?v=LzZA_i4Y-aM": "预告／试听"
+      "https://www.youtube.com/watch?v=LzZA_i4Y-aM": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=LzZA_i4Y-aM"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "time_reviewed_at": "2026-12-06T19:05:14Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=LzZA_i4Y-aM",
+    "time_source_type": "official",
+    "actual_duration_seconds": 85,
+    "duration_source_url": "https://www.youtube.com/watch?v=LzZA_i4Y-aM",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-19T02:59:56-08:00"
+    }
   },
   {
     "id": "archive-86b391deed3bbcc67a",
@@ -23195,15 +24263,15 @@
   },
   {
     "id": "20261127-momeok-shinyu-jihoon",
-    "title": "📺 申惟、志薰｜《모먹티비》",
+    "title": "📺 申惟、志薰｜《모먹티비》EP.40",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-11-27T22:00:00+09:00",
     "end": "2026-11-27T22:24:22+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "updated_at": "2026-11-27T14:04:27Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://www.youtube.com/watch?v=tRrjG1BWuXA",
     "watch_url": "https://www.youtube.com/watch?v=tRrjG1BWuXA",
     "details": "申惟、志薰｜出演梁世灿主持的饮食综艺《모먹티비》EP.40，挑战柿饼卷料理比赛。",
@@ -23214,20 +24282,35 @@
     },
     "duration_seconds": 1462,
     "duration_source_url": "https://www.youtube.com/watch?v=tRrjG1BWuXA",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=tRrjG1BWuXA",
+    "time_source_type": "official",
+    "members": [
+      "SHINYU",
+      "JIHOON"
+    ],
+    "official_sources": [
+      "https://www.youtube.com/post/Ugkxxour1A_tSuG0wr1zXlq-tNY9TDdFdgbM",
+      "https://www.youtube.com/watch?v=tRrjG1BWuXA",
+      "https://x.com/TWS_PLEDIS/status/2126315113200202148"
+    ],
+    "published_at": "2026-11-27T13:00:32Z",
+    "source_type": "official"
   },
   {
     "id": "20261127-sbskpop-snack-bar-ep25",
     "title": "📺 TWS｜《人气歌谣结束后去小卖部》第二季 EP.25",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-27T19:00:00+09:00",
     "end": "2026-11-27T19:29:58+09:00",
-    "updated_at": "2026-11-28T08:19:07Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://www.youtube.com/watch?v=A1Y6Fdo_ODE",
     "watch_url": "https://www.youtube.com/watch?v=A1Y6Fdo_ODE",
-    "details": "TWS 参加《人气歌谣结束后去小卖部》第二季第 25 集。",
+    "details": "TWS｜SBS 公告以 19:00 KST 为正片公开时刻；YouTube 首映页面较早开启，不是正片开始。",
     "source_url": "https://x.com/kpop_sbs/status/2126247355104346112",
     "media_links": {
       "https://www.youtube.com/watch?v=A1Y6Fdo_ODE": "正片"
@@ -23241,9 +24324,23 @@
     "official_sources": [
       "https://x.com/kpop_sbs/status/2125515333712969787",
       "https://x.com/kpop_sbs/status/2126247355104346112",
-      "https://www.youtube.com/watch?v=A1Y6Fdo_ODE"
+      "https://www.youtube.com/watch?v=A1Y6Fdo_ODE",
+      "https://x.com/kpop_sbs/status/2125877234481430600"
     ],
-    "original_timezone": "Asia/Seoul"
+    "original_timezone": "Asia/Seoul",
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/kpop_sbs/status/2126247355104346112",
+    "time_source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20270102-yizhiyu-foshan-fansign",
@@ -23275,31 +24372,42 @@
   },
   {
     "id": "20261129-shinyu-inkigayo-mc",
-    "title": "📺 申惟｜SBS《인기가요》MC",
+    "title": "🎙️ 申惟｜SBS《人气歌谣》EP.1333 主持",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-29T15:25:00+09:00",
-    "end": "2026-11-29T16:29:42+09:00",
-    "end_estimated": true,
+    "end": "2026-11-29T16:40:00+09:00",
+    "end_estimated": false,
     "duration_category": "inkigayo",
-    "updated_at": "2026-11-30T01:10:50Z",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "SBS 등촌동 공개홀",
     "members": [
       "SHINYU"
     ],
-    "details": "申惟｜SBS《人气歌谣》第1333期主持。",
-    "source_url": "https://weverse.io/tws/notice/41364",
+    "details": "申惟｜SBS 节目表为 15:25–16:40 KST；官方回放剪辑长度 1:04:42，与电视编排时段不同。",
+    "source_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
     "watch_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
     "duration_seconds": 3882,
     "duration_source_url": "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
     "duration_basis": "official_vod_runtime",
-    "end_basis": "broadcast_start_plus_vod_runtime_not_verified_live_end",
+    "end_basis": "official_broadcast_schedule",
     "media_links": {
       "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461": "官方完整回放"
-    }
+    },
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://static.cloud.sbs.co.kr/schedule/2026/11/29/SBS.json",
+    "time_source_type": "official",
+    "official_sources": [
+      "https://static.cloud.sbs.co.kr/schedule/2026/11/29/SBS.json",
+      "https://programs.sbs.co.kr/enter/gayo/vod/54767/22000640461",
+      "https://weverse.io/tws/notice/41364?hl=ko",
+      "https://x.com/TWS_PLEDIS/status/2126944249094574372"
+    ],
+    "source_type": "official"
   },
   {
     "id": "20270110-golden-disc-awards-day2",
@@ -23611,17 +24719,17 @@
   },
   {
     "id": "20261128-tws-to-us-promotion-behind-1",
-    "title": "📺 TWS｜[TWS:ERIES] 'TO US' 활동 비하인드 #1",
+    "title": "📺 TWS｜《TO US》宣传活动幕后 第一集",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-11-28T21:00:01+09:00",
-    "end": "2026-11-28T21:23:02+09:00",
+    "end": "2026-11-28T21:23:01+09:00",
     "end_estimated": false,
     "duration_category": "vlog_behind",
-    "duration_seconds": 1381,
-    "duration_source_url": "https://www.youtube.com/@TWS_PLEDIS/videos",
-    "updated_at": "2026-11-29T01:09:07Z",
+    "duration_seconds": 1380,
+    "duration_source_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+    "updated_at": "2026-12-06T19:34:16Z",
     "location": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
     "details": "《TO US》宣传活动幕后第 1 集。",
     "source_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
@@ -23639,7 +24747,19 @@
       "https://x.com/TWS_PLEDIS/status/2126647295236096310"
     ],
     "published_at": "2026-11-28T12:00:01Z",
-    "remind_at_start": true
+    "remind_at_start": true,
+    "time_reviewed_at": "2026-12-06T19:34:16Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=ZlaGHQVybEY",
+    "time_source_type": "official",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "20261229-music-bank-japan-day1-hulu",
@@ -23925,10 +25045,10 @@
     "id": "20261202-dohoon-damiani-photocall",
     "title": "💎 道勋｜DAMIANI 年末派对拍照活动",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-12-02T18:00:00+09:00",
-    "updated_at": "2026-12-03T01:02:21Z",
+    "updated_at": "2026-12-06T20:01:59Z",
     "members": [
       "DOHOON"
     ],
@@ -23938,21 +25058,24 @@
     "source_url": "https://www.youtube.com/watch?v=6g_Jv_qlfWc",
     "source_type": "primary_media",
     "confirmation_status": "attendance_confirmed_by_original_onsite_video",
-    "details": "道勋｜出席 DAMIANI 年末派对拍照活动。\n网传时间：18:00（韩国时间；未获官方确认）。\n时间出处：https://theqoo.net/tws/4414288251\n现场视频（Dispatch）：https://www.youtube.com/watch?v=6g_Jv_qlfWc\n现场视频（iMBC）：https://www.youtube.com/watch?v=ButQgpTlvOs",
+    "details": "道勋｜出席 DAMIANI 年末派对拍照活动。品牌与到场媒体确认活动和地点；18:00 KST 仍为网传时间，媒体视频发布时间不是活动开场。",
     "media_links": {
-      "https://www.youtube.com/watch?v=6g_Jv_qlfWc": "现场视频（Dispatch 官方频道，非活动全程）",
-      "https://www.youtube.com/watch?v=ButQgpTlvOs": "现场视频（iMBC 官方频道，非活动全程）"
+      "https://www.youtube.com/watch?v=6g_Jv_qlfWc": "Dispatch 现场视频",
+      "https://www.youtube.com/watch?v=ButQgpTlvOs": "iMBC 现场视频",
+      "https://www.instagram.com/p/DghfeqJCNvO/": "DAMIANI 活动回顾"
     },
     "concise_notes": true,
     "official_sources": [
+      "https://www.instagram.com/p/DghfeqJCNvO/",
       "https://www.youtube.com/watch?v=6g_Jv_qlfWc",
       "https://www.youtube.com/watch?v=ButQgpTlvOs"
     ],
     "supporting_sources": [
-      "https://www.topstarnews.net/news/articleView.html?idxno=16291596"
+      "https://www.topstarnews.net/news/articleView.html?idxno=16291637",
+      "https://www.slist.kr/news/articleView.html?idxno=786610"
     ],
-    "time_reviewed_at": "2026-12-03T01:02:21Z",
-    "time_review_status": "user_shared_rumor_time_pending_official_confirmation",
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "exact_time_unconfirmed_attendance_confirmed",
     "time_source_type": "rumor",
     "time_source_reference": "用户于2026-11-25提供的12月2日站台安排原文：일정 : 12월 2일 수요일 오후 6시；未取得该时间的官方原帖或媒体排期。",
     "time_confirmation_status": "unconfirmed",
@@ -23960,9 +25083,9 @@
   },
   {
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
-    "updated_at": "2026-12-02T15:27:41Z",
+    "updated_at": "2026-12-06T20:01:59Z",
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
@@ -23980,26 +25103,32 @@
     "watch_url": "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
     "location": "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
     "platform": "TWS 官方 YouTube / Weverse",
-    "details": "道勋｜TWSTUDIO 翻唱作品 2-5-1。\n官方正片：https://weverse.io/tws/media/0-181866773",
+    "details": "道勋｜TWSTUDIO 翻唱《2-5-1》。",
     "media_links": {
       "https://www.youtube.com/watch?v=8Jy7pMjQx5Q": "正片",
       "https://weverse.io/tws/media/0-181866773": "正片"
     },
     "official_sources": [
       "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
-      "https://x.com/TWS_PLEDIS/status/2128096844421157192"
+      "https://x.com/TWS_PLEDIS/status/2128096844421157192",
+      "https://weverse.io/tws/media/0-181866773"
     ],
     "confirmation_status": "official_video_metadata_verified",
     "song_name_display": "2-5-1",
     "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/000NBRGV2tj3t2",
     "song_name_verified_at": "2026-12-07T01:04:40Z",
-    "reviewed_at": "2026-12-07T01:04:40Z"
+    "reviewed_at": "2026-12-07T01:04:40Z",
+    "published_at": "2026-12-02T12:00:04Z",
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
+    "time_source_type": "official"
   },
   {
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 2,
     "all_day": false,
-    "updated_at": "2026-12-02T15:27:41Z",
+    "updated_at": "2026-12-07T02:00:00Z",
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
@@ -24010,19 +25139,34 @@
       "KYUNGMIN"
     ],
     "start": "2026-12-02T22:30:00+09:00",
-    "end": "2026-12-02T23:30:00+09:00",
-    "end_estimated": true,
+    "end": "2026-12-02T23:20:00+09:00",
+    "end_estimated": false,
     "duration_category": "variety",
     "source_url": "https://x.com/TWS_PLEDIS/status/2128111958964805795",
     "location": "",
     "platform": "Mnet",
-    "details": "英宰、炅潣｜出演 YOUNHA 主持的音乐访谈节目，Mnet 电视播出。\n已发布网络正片：https://www.youtube.com/watch?v=OUD-I0bBNos",
+    "details": "英宰、炅潣｜出演《Would You Record》第 6 集。Mnet 节目表排档为北京时间 21:30–22:20；所附为 11 月 27 日已上线的网络正片，不是电视直播入口。",
     "watch_url": "https://www.youtube.com/watch?v=OUD-I0bBNos",
     "media_links": {
       "https://www.youtube.com/watch?v=OUD-I0bBNos": "此前发布的网络正片；非电视直播入口"
     },
     "related_event_id": "20261127-youngjae-kyungmin-would-you-record",
-    "confirmation_status": "official_artist_broadcast_announcement_verified"
+    "confirmation_status": "official_artist_broadcast_announcement_verified",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2128111958964805795"
+    ],
+    "time_reviewed_at": "2026-12-07T02:00:00Z",
+    "time_review_status": "verified_airtime_epg_scheduled_end",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2128111958964805795",
+    "time_source_type": "official",
+    "end_source_type": "schedule",
+    "end_source_url": "https://korean.bbinfo.us/schedule/MNET/2026-12-02",
+    "end_source_reference": {
+      "program": "우쥬레코드(6회)",
+      "channel": "MNET",
+      "field": "BroadcastEvent.endDate",
+      "value": "2026-12-02T23:20:00+09:00"
+    }
   },
   {
     "status": "confirmed",
@@ -24057,14 +25201,14 @@
   },
   {
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
-    "updated_at": "2026-12-03T09:30:26Z",
+    "updated_at": "2026-12-06T20:01:59Z",
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
     "id": "20261203-kyungmin-na-yoon-kwon-beyond-studio",
-    "title": "📺 炅潣｜Beyond the Studio · 야외녹음실",
+    "title": "📺 炅潣、罗允权｜《期待》户外录音室",
     "members": [
       "KYUNGMIN"
     ],
@@ -24073,20 +25217,20 @@
     "location": "https://www.youtube.com/watch?v=sjtcd5u2prg",
     "watch_url": "https://www.youtube.com/watch?v=sjtcd5u2prg",
     "platform": "1theK Live · YouTube",
-    "details": "炅潣｜与罗允权出演《Beyond the Studio》（户外录音室）。\n官方预告：https://www.youtube.com/watch?v=7vRmjMwJDH4",
+    "details": "炅潣｜与罗允权在 1theK《户外录音室》演唱《期待》。",
     "media_links": {
-      "https://www.youtube.com/watch?v=sjtcd5u2prg": "正片",
-      "https://www.youtube.com/watch?v=7vRmjMwJDH4": "预告",
-      "https://www.youtube.com/@1theKLive": "官方播放频道"
+      "https://www.youtube.com/watch?v=sjtcd5u2prg": "表演正片",
+      "https://www.youtube.com/watch?v=7vRmjMwJDH4": "官方预告"
     },
     "official_sources": [
-      "https://x.com/1theK/status/2128051565139202406",
+      "https://www.youtube.com/watch?v=sjtcd5u2prg",
       "https://www.youtube.com/watch?v=7vRmjMwJDH4",
-      "https://www.youtube.com/watch?v=sjtcd5u2prg"
+      "https://x.com/TWS_PLEDIS/status/2128421485937369110",
+      "https://x.com/1theK/status/2128051565139202406"
     ],
     "confirmation_status": "official_full_video_verified",
-    "time_reviewed_at": "2026-12-03T09:30:26Z",
-    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "verified_time",
     "time_source_type": "official",
     "time_source_url": "https://www.youtube.com/watch?v=sjtcd5u2prg",
     "time_confirmation_status": "official_publication_verified",
@@ -24096,7 +25240,8 @@
     "actual_duration_seconds": 294,
     "duration_source_url": "https://www.youtube.com/watch?v=sjtcd5u2prg",
     "duration_source_field": "videoDetails.lengthSeconds",
-    "time_source_reference": "playerMicroformatRenderer.publishDate (official digital video release)"
+    "time_source_reference": "playerMicroformatRenderer.publishDate (official digital video release)",
+    "duration_seconds": 294
   },
   {
     "status": "confirmed",
@@ -25624,12 +26769,12 @@
     "id": "20240202-tws-sparkling-blue-weverse-video-call",
     "title": "🤝 TWS｜《Sparkling Blue》Weverse 影通",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-02-02T20:30:00+09:00",
-    "updated_at": "2026-12-03T16:40:39Z",
+    "updated_at": "2026-12-06T22:00:45Z",
     "location": "",
-    "details": "《Sparkling Blue》预购者视频通话签售，仅中签者通过 KakaoTalk 参加。\n官方公告：https://shop.weverse.io/ko/shop/JPY/artists/165/events/740",
+    "details": "预购者视频通话签售，限中签者通过 KakaoTalk 参加。官方公告的每名成员 1 分钟、每位粉丝共 6 分钟，并不是整场签售长度。",
     "source_url": "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740",
     "source_type": "official",
     "historical": true,
@@ -25638,10 +26783,19 @@
     "time_source_type": "official",
     "time_source_url": "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740",
     "official_sources": [
-      "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740"
+      "https://shop.weverse.io/ko/shop/JPY/artists/165/events/740",
+      "https://weverse.io/tws/notice/17151"
     ],
     "concise_notes": true,
-    "original_timezone": "Asia/Seoul"
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "20240229-tws-bff-mv-shoot-sketch",
@@ -25815,17 +26969,17 @@
   },
   {
     "id": "20261203-tws-celine-cheongdam-flagship-appearance",
-    "title": "📸 TWS｜CELINE 首尔清潭旗舰店站台",
+    "title": "📸 申惟、道勋、英宰、志薰、炅潣｜CELINE 首尔清潭旗舰店站台",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "time_tbd": true,
     "start": "2026-12-03",
     "end": "2026-12-04",
-    "updated_at": "2026-12-04T16:10:24Z",
+    "updated_at": "2026-12-06T20:01:59Z",
     "location": "CELINE 首尔清潭旗舰店 · 首尔江南区狎鸥亭路 466",
     "map_query": "CELINE Seoul Cheongdam Flagship 466 Apgujeong-ro Gangnam-gu Seoul",
-    "details": "申惟、道勋、英宰、志薰、炅潣｜CELINE 首尔清潭旗舰店品牌活动。12 月 3 日现场物料与成员帖确认日期，12 月 4 日为团方发布相关品牌帖，不是第二场。开场时刻未公开。\n现场报道：https://www.instagram.com/p/Dge-DPbzuyQ/\n炅潣当天发帖：https://weverse.io/tws/artist/1-181912180?hl=ko",
+    "details": "申惟、道勋、英宰、志薰、炅潣｜12 月 3 日出席 CELINE 首尔清潭旗舰店品牌活动；12 月 4 日的团方帖是回顾，不是第二场。官方未公布开场时刻。\n现场报道：https://www.instagram.com/p/Dge-DPbzuyQ/",
     "source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko",
     "source_type": "official",
     "official_sources": [
@@ -25833,7 +26987,8 @@
       "https://weverse.io/tws/artist/1-181961684?hl=ko",
       "https://stores.celine.com/ko_kr/seoul/466-apgujeong-ro-gangnam-gu",
       "https://weverse.io/tws/notice/41531?hl=zh-cn",
-      "https://www.instagram.com/p/DghLCAamD6N/"
+      "https://www.instagram.com/p/DghLCAamD6N/",
+      "https://stores.celine.com/ko_kr/home"
     ],
     "media_links": {
       "https://www.instagram.com/p/Dge-DPbzuyQ/": "Daily Fashion News 现场",
@@ -25847,10 +27002,17 @@
     "archive_category": "品牌站台",
     "historical": true,
     "hide_time_tbd_note": true,
-    "time_reviewed_at": "2026-12-04T16:10:24Z",
-    "time_review_status": "no_verifiable_time",
+    "time_reviewed_at": "2026-12-06T20:01:59Z",
+    "time_review_status": "verified_date_exact_time_not_public",
     "time_source_type": "official_date_only",
-    "time_source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko"
+    "time_source_url": "https://weverse.io/tws/artist/1-181912180?hl=ko",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "JIHOON",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "20261218-yizhiyu-video-fansign-5",
