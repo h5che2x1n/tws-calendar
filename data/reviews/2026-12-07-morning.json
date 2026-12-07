@@ -1,0 +1,48 @@
+{
+  "run_id": "daily-2026-12-07-morning",
+  "checked_at": "2026-12-07T01:00:00Z",
+  "baseline_commit": "be3881410d87c155a5f34c7dabfd2aaa27d81ac0",
+  "coverage_since": "2026-12-06T14:00:00Z",
+  "lookback_beijing": [
+    "2026-12-01",
+    "2026-12-07"
+  ],
+  "status": "validated_locally_pending_actions_and_public_ics",
+  "source_coverage": {
+    "weverse": "TWS official media list through TO US Behind #2 and exact notices 41531, 41374/41375 and shared 41596 read; official notice index not populated, so no cursor advanced.",
+    "official_x": "Official global and producer mirror stream, standalone reposts and linked original payload 2129584778823536816 checked; direct originals/reposts/quotes cannot be certified complete, so no cursor advanced.",
+    "japan": "TWS Japan official news and schedule read; Dec 27 TBS first uncut broadcast already recorded, Dec 10 commemoration and Dec 12 Music Bank unchanged.",
+    "pledis": "Official TWS page, PLEDIS health notice and direct media index; Han Jin absence still retained for the Dec 6 AAA event.",
+    "organizers": "StarNews and official AAA sources checked, official awards confirmed separately from recorded stage; Yizhiyu current fifth/sixth rounds and Foshan source rechecked.",
+    "broadcasters_producers": "SBS #1334 public broadcast clips and SBSKPOP special host announcement checked; no verified Shinyu role. UPCONO and separate KBS World timetable conflict still pending.",
+    "official_video": "Verified official AAA video titles, channels, runtime, and publish timestamps from player metadata, including both 7-minute versions of same Dec 6 group stage; kept links on the original event."
+  },
+  "coverage_ends": {
+    "japan": "2026-12-07T01:00:00Z",
+    "pledis": "2026-12-07T01:00:00Z",
+    "organizers": "2026-12-07T01:00:00Z",
+    "broadcasters_producers": "2026-12-07T01:00:00Z",
+    "official_video": "2026-12-07T01:00:00Z"
+  },
+  "changes": [
+    {
+      "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
+      "type": "update_existing",
+      "sequence": 14,
+      "sources": [
+        "https://x.com/TWS_PLEDIS/status/2129584778823536816",
+        "https://www.starnewskorea.com/en/music/2026/12/06/2026120617402140995",
+        "https://www.youtube.com/watch?v=XBXRfh2wzzM",
+        "https://www.youtube.com/watch?v=vvgXFnASXmQ"
+      ]
+    }
+  ],
+  "pending": [
+    "12/6 Inkigayo #1334: Chanyeol special host documented by SBS. Shinyu appearance not proven; no calendar item.",
+    "12/6 AAA: precise TWS performance minute and actual ceremony end still unverified; both videos are replays, not live start evidence.",
+    "12/10 UPCONO EP8 and EP7 participants: no independent producer evidence for unconfirmed fields.",
+    "12/12 separate Yizhiyu: no original organizer post. 1/2 Foshan PHOTO EVENT separately advertised but time, venue and whether same physical program still unclear; retain existing main UID.",
+    "12/29 KBS World detail says 20:15 JST tentative; daily grid previously says 20:30 JST, not resolved. Separately confirmed Hulu retained."
+  ],
+  "history_staging": "No historical batches included."
+}
