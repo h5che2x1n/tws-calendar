@@ -109,7 +109,13 @@
       "broadcasters_producers": "SBS publicly announced Chanyeol as special MC; no proof of Shinyu hosting; SBSKPOP last verified UPCONO is EP7. MBC EP355 full and excerpt already present.",
       "official_video": "TWS official recent videos, SBSKPOP channel and AAA organizer channel verified; existing Bangkok EP2 latest, stage recording linked to AAA rather than guessed stage timestamp."
     },
-    "publication_validation": "pending Actions and public ICS readback"
+    "publication_validation": {
+      "status": "verified_in_full_public_ics",
+      "checked_at": "2026-12-07T01:09:33Z",
+      "event_count": 2852,
+      "actions_run_id": 47727021949,
+      "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e"
+    }
   },
   "morning_review": {
     "checked_at": "2026-12-07T01:00:00Z",
@@ -134,30 +140,50 @@
       "broadcasters_producers": "2026-12-07T01:00:00Z",
       "official_video": "2026-12-07T01:00:00Z"
     },
-    "publication_validation": "pending Actions and public ICS readback"
+    "publication_validation": {
+      "status": "verified_in_full_public_ics",
+      "checked_at": "2026-12-07T01:09:33Z",
+      "event_count": 2852,
+      "actions_run_id": 47727021949,
+      "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e"
+    }
   },
-  "manual_review_status": "validated_locally_pending_actions_and_public_ics",
+  "manual_review_status": "published_verified_against_public_ics",
   "last_verified_publication": {
-    "checked_at": "2026-12-04T01:30:00Z",
+    "checked_at": "2026-12-07T01:09:33Z",
     "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
     "http_status": 200,
-    "event_count": 1265,
-    "public_sha256": "52ec23a0c3dcfd49855c33fbeed0a8920743f6b4502aa169659e9e1f686d903f",
-    "actions_run_id": 47243523384,
+    "event_count": 2852,
+    "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+    "generated_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+    "changed_event_count": 8,
+    "verified_count": 8,
+    "verified_uids": [
+      "20261203-kyungmin-na-yoon-kwon-expectation@tws-calendar",
+      "archive-01b3051311dcec81b3@tws-calendar",
+      "archive-a8beb680dd3549a99f@tws-calendar",
+      "20261203-tws-sbs-upcono-s2-ep7@tws-calendar",
+      "archive-42d0837c525900f3f9@tws-calendar",
+      "archive-b11f8e2b826461823d@tws-calendar",
+      "archive-57a444ef17c7232489@tws-calendar",
+      "20261127-youngjae-itzy-lovesick-behind@tws-calendar"
+    ],
+    "all_bytes_match": true,
+    "actions_run_id": 47727021949,
+    "source_commit": "534b150fbe619ed18605824bb677241c7db84b6d",
     "actions_conclusion": "success",
-    "report": "data/reviews/2026-12-04-morning.json",
-    "changed_event_count": 2,
-    "verified_count": 2
+    "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
   },
   "manual_review_backlog": {
     "updated_at": "2026-12-07T01:04:40Z",
     "report": "data/reviews/2026-12-07-backlog-reconciliation.json",
-    "time_unresolved_count": 260,
+    "time_unresolved_count": 374,
     "history_exhaustive": false,
     "next_scope": [
       "Resolve documented primary-source blockers and missing fields; first timeline pass is reported through2026-12-03 in latest log.",
       "Reconcile and publish the separate task complete163-new/129-correction draft using latest main, retaining all UID identities."
-    ]
+    ],
+    "count_scope": "Current published structured records with time_tbd=true; does not imply every date-only event needs an exact time."
   },
   "backlog_reconciliation": {
     "checked_at": "2026-12-07T01:04:40Z",
@@ -181,6 +207,7 @@
       "archive-57a444ef17c7232489"
     ],
     "history_exhaustive": false,
-    "all_backlog_evidence_resolved": false
+    "all_backlog_evidence_resolved": false,
+    "publication_verified_at": "2026-12-07T01:09:33Z"
   }
 }

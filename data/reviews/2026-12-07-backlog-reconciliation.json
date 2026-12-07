@@ -646,7 +646,30 @@
       "20261127-youngjae-itzy-lovesick-behind@tws-calendar"
     ],
     "generated_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
-    "public_ics": "pending Actions/readback"
+    "public_ics": {
+      "checked_at": "2026-12-07T01:09:33Z",
+      "url": "https://h5che2x1n.github.io/tws-calendar/tws.ics",
+      "http_status": 200,
+      "event_count": 2852,
+      "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+      "generated_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+      "changed_event_count": 8,
+      "verified_count": 8,
+      "verified_uids": [
+        "20261203-kyungmin-na-yoon-kwon-expectation@tws-calendar",
+        "archive-01b3051311dcec81b3@tws-calendar",
+        "archive-a8beb680dd3549a99f@tws-calendar",
+        "20261203-tws-sbs-upcono-s2-ep7@tws-calendar",
+        "archive-42d0837c525900f3f9@tws-calendar",
+        "archive-b11f8e2b826461823d@tws-calendar",
+        "archive-57a444ef17c7232489@tws-calendar",
+        "20261127-youngjae-itzy-lovesick-behind@tws-calendar"
+      ],
+      "all_bytes_match": true,
+      "actions_run_id": 47727021949,
+      "source_commit": "534b150fbe619ed18605824bb677241c7db84b6d",
+      "actions_conclusion": "success"
+    }
   },
   "integration_baseline_commit": "5acac7bc5ad4fe4cabba9556f190adf8d99a66c9"
 }
