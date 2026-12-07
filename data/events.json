@@ -306,12 +306,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 10,
+    "sequence": 11,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-11-29T01:09:07Z",
+    "updated_at": "2026-12-07T14:00:00Z",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -319,25 +319,34 @@
     ],
     "end": "2026-12-12T21:00:00+09:00",
     "end_estimated": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.music-bank.jp/",
+      "https://prtimes.jp/main/html/rd/p/000000147.000058351.html"
+    ]
   },
   {
     "id": "d02fd13c-0f75-5c46-a000-ca26eba83800",
     "title": "🎬 TWS｜RUSH ROAD 日本 VR FEST 上映",
     "status": "confirmed",
-    "sequence": 8,
+    "sequence": 9,
     "all_day": true,
     "start": "2026-12-25",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-07T14:00:00Z",
     "location": "109 Cinemas Premium 新宿 · 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-29-1%20%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC",
-    "details": "TWS VR 作品上映；具体场次以影院公布为准。",
+    "details": "TWS《RUSH ROAD》VR 放映，非成员到场。12 月 25–31 日每天 4 场，日本时间 14:45／16:20／17:55／19:30（北京时间 13:45／15:20／16:55／18:30）。\n影院排片：https://109cinemas.net/premiumshinjuku/news/10158.html\n票务：https://l-tike.com/cinema/mevent/?mid=798193",
     "source_url": "https://tws-official.jp/news/86f987f2f9fc",
     "end": "2027-01-01",
     "geo": [
       35.69585,
       139.70056
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "official_sources": [
+      "https://tws-official.jp/news/86f987f2f9fc",
+      "https://109cinemas.net/premiumshinjuku/news/10158.html",
+      "https://l-tike.com/cinema/mevent/?mid=798193"
+    ]
   },
   {
     "id": "20261126-tws-tours-bangkok-ep1",
@@ -25932,19 +25941,21 @@
     "id": "20261212-dohoon-mbc-seoul-song-festival-part1",
     "title": "📺 道勋｜MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛上篇",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-12T18:30:00+09:00",
-    "updated_at": "2026-12-05T14:04:00Z",
+    "updated_at": "2026-12-07T14:00:00Z",
     "location": "https://m.imbc.com/onair/mbc",
-    "details": "道勋与郑允浩组成 DEUX 组合；MBC 排定正赛上篇 18:30–19:55（韩国时间）。为节目播出，不是同日现场或道勋单独出场时刻。",
+    "details": "道勋与郑允浩组成 DEUX 组合；MBC 排定正赛上篇 18:30–19:55（韩国时间）。为节目播出，不是同日现场或道勋单独出场时刻。\nMBC 官宣道勋与郑允浩在正赛合作翻唱 DEUX《나를 돌아봐》，未公布个人段落时刻。\n正赛预告：https://enews.imbc.com/News/RetrieveNewsInfo/527220",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
     "official_sources": [
       "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12",
       "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
-      "https://enews.imbc.com/News/RetrieveNewsInfo/527037"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527037",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527220",
+      "https://m.imbc.com/program/1004711100000100000"
     ],
     "concise_notes": true,
     "end": "2026-12-12T19:55:00+09:00",
@@ -26086,5 +26097,125 @@
       "https://x.com/withfansyizhiyu/status/2129410509510484002"
     ],
     "concise_notes": true
+  },
+  {
+    "id": "20261204-tws-rush-road-nanjing-announced-run",
+    "title": "🎬 TWS｜《RUSH ROAD》VR 展期 · 南京",
+    "start": "2026-12-04",
+    "end": "2026-12-07",
+    "all_day": true,
+    "sequence": 0,
+    "status": "confirmed",
+    "historical": false,
+    "updated_at": "2026-12-07T14:00:00Z",
+    "time_tbd": false,
+    "original_timezone": "Asia/Shanghai",
+    "source_url": "https://www.sina.cn/news/detail/5365184862097263.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5365184862097263.html",
+      "https://sina.cn/news/detail/5365185193971171.html"
+    ],
+    "archive_category": "影院放映",
+    "details": "AmazeVR 公告为北京时间 12 月 04 日至 12 月 06 日（含）；为 VR 放映，非成员到场。具体场馆和逐场时刻待核。",
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_review_status": "date_verified",
+    "time_reviewed_at": "2026-12-07T07:30:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.sina.cn/news/detail/5365184862097263.html"
+  },
+  {
+    "id": "20261211-tws-rush-road-tianjin-announced-run",
+    "title": "🎬 TWS｜《RUSH ROAD》VR 展期 · 天津",
+    "start": "2026-12-11",
+    "end": "2026-12-14",
+    "all_day": true,
+    "sequence": 0,
+    "status": "confirmed",
+    "historical": false,
+    "updated_at": "2026-12-07T14:00:00Z",
+    "time_tbd": false,
+    "original_timezone": "Asia/Shanghai",
+    "source_url": "https://www.sina.cn/news/detail/5365184862097263.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5365184862097263.html",
+      "https://sina.cn/news/detail/5365185193971171.html"
+    ],
+    "archive_category": "影院放映",
+    "details": "AmazeVR 公告为北京时间 12 月 11 日至 12 月 13 日（含）；为 VR 放映，非成员到场。具体场馆和逐场时刻待核。",
+    "end_estimated": false,
+    "concise_notes": true,
+    "time_review_status": "date_verified",
+    "time_reviewed_at": "2026-12-07T07:30:00Z",
+    "time_source_type": "official",
+    "time_source_url": "https://www.sina.cn/news/detail/5365184862097263.html"
+  },
+  {
+    "id": "20261213-holiday-house-china-reservation-open-round-2",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 京沪深快闪第二轮预约",
+    "start": "2026-12-13T12:00:00+08:00",
+    "sequence": 0,
+    "status": "confirmed",
+    "all_day": false,
+    "original_timezone": "Asia/Shanghai",
+    "location": "一直娱快闪微信小程序",
+    "details": "北京、上海、深圳同一时刻开放预约，可约 12 月 19–25 日 的到店场次；这不是快闪开幕或成员到场。",
+    "source_url": "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+      "https://weverse.io/tws/notice/41374?hl=zh-cn"
+    ],
+    "remind_at_start": true,
+    "time_tbd": false,
+    "concise_notes": true,
+    "updated_at": "2026-12-07T14:00:00Z"
+  },
+  {
+    "id": "20261220-holiday-house-china-reservation-open-round-3",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 京沪深快闪第三轮预约",
+    "start": "2026-12-20T12:00:00+08:00",
+    "sequence": 0,
+    "status": "confirmed",
+    "all_day": false,
+    "original_timezone": "Asia/Shanghai",
+    "location": "一直娱快闪微信小程序",
+    "details": "北京、上海、深圳同一时刻开放预约，可约 12 月 26–27 日 的到店场次；这不是快闪开幕或成员到场。",
+    "source_url": "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+      "https://weverse.io/tws/notice/41374?hl=zh-cn"
+    ],
+    "remind_at_start": true,
+    "time_tbd": false,
+    "concise_notes": true,
+    "updated_at": "2026-12-07T14:00:00Z"
+  },
+  {
+    "id": "20261231-dohoon-mbc-gayo-daejejeon-mc",
+    "title": "🎤 道勋｜2026 MBC 歌谣大祭典：SHOUT OUT 主持",
+    "start": "2026-12-31T20:50:00+09:00",
+    "original_timezone": "Asia/Seoul",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆、结束时间或独立观看入口。本条不等于确认 TWS 全团舞台。",
+    "platform": "MBC",
+    "source_type": "official",
+    "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
+    "official_sources": [
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527273"
+    ],
+    "concise_notes": true,
+    "time_tbd": false,
+    "remind_at_start": true,
+    "time_review_status": "verified",
+    "time_source_type": "official",
+    "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
+    "time_reviewed_at": "2026-12-07T10:00:00Z",
+    "updated_at": "2026-12-07T14:00:00Z"
   }
 ]

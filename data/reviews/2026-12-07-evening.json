@@ -1,0 +1,50 @@
+{
+  "run_id": "2026-12-07-evening",
+  "checked_at": "2026-12-07T14:00:00Z",
+  "baseline_commit": "a0cbb9dcdd80a94ccc6420738f7eb67b1f42d4c1",
+  "coverage_since": "Last confirmed per-source cursors in source_state.json; incomplete sources not advanced.",
+  "lookback_beijing": [
+    "2026-12-01",
+    "2026-12-07"
+  ],
+  "source_coverage": {
+    "weverse": "索引仅返回页面外壳；尝试公告、媒体和已知条目链接，没有将索引标作完整覆盖。",
+    "official_x": "直接主页和公开镜像返回 403；韩中英索引检查可见原创、转发线索，引用和转发未完整覆盖，不推进游标。",
+    "japan": "读日本官网 NEWS、SCHEDULE 与当前 Music Bank、影院官方排片、LAWSON；未发现已确认日期/场地改期。",
+    "pledis": "读 PLEDIS TWS 官页及已识别通知；没将 12 月 3 日公告的缺席范围外推至下周。",
+    "organizers": "AMAZE / Star4Life、京沪深预约原公告、Music Bank 主办方、109 Cinemas / Lawson；两站 VR 仅确定城市和展期。",
+    "broadcasters_producers": "iMBC 核验道勋年末主持及与郑允浩正赛选曲；SBS、KBS/Hulu、UPCONO 公开索引未确认额外变更。",
+    "official_video": "TWS 官方视频页可达，视频列表未完整提取；按主题搜官方 TWS、SBSKPOP、AAA 和 KGMA 公开视频，未确认额外正片，不推进完整游标。"
+  },
+  "coverage_ends": {},
+  "pending": {
+    "UPCONO_S2_EP8": "未找到制作方确认，未录入。",
+    "Yizhiyu_Dec12_extra": "无主办方原公告，未录入。",
+    "KBSWorld_Dec29": "详情与节目表不一致；Hulu 的独立时段保留。",
+    "RUSH_ROAD_Nanjing_Tianjin": "具体场馆及场次时刻仍待证。",
+    "official_X_Weverse": "公开访问不完整，后续续查。"
+  },
+  "history_staging": "Independent midnight release; unchanged by this commit.",
+  "status": "ready_for_public_readback",
+  "changes": {
+    "added": [
+      "20261204-tws-rush-road-nanjing-announced-run@tws-calendar",
+      "20261211-tws-rush-road-tianjin-announced-run@tws-calendar",
+      "20261213-holiday-house-china-reservation-open-round-2@tws-calendar",
+      "20261220-holiday-house-china-reservation-open-round-3@tws-calendar",
+      "20261231-dohoon-mbc-gayo-daejejeon-mc@tws-calendar"
+    ],
+    "revised": [
+      "20261212-dohoon-mbc-seoul-song-festival-part1@tws-calendar",
+      "249c51b0-0051-56ae-944b-abc7def48c50@tws-calendar",
+      "d02fd13c-0f75-5c46-a000-ca26eba83800@tws-calendar"
+    ],
+    "removed": []
+  },
+  "validation": {
+    "events_before": 2852,
+    "events_expected": 2857,
+    "tests_passed": 48,
+    "expected_ics_sha256": "55c6b2752f5b17042df22b6611bae15839a2a9a13b8edaca647d2770b81c4194"
+  }
+}

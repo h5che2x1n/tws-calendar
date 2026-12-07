@@ -93,28 +93,31 @@
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
   "manual_review_report": "data/reviews/2026-12-06-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-06T14:00:00Z",
-    "baseline_commit": "da68234fa6a68bde45553f8d8b6e9b1113666efc",
-    "report": "data/reviews/2026-12-06-evening.json",
+    "checked_at": "2026-12-07T14:00:00Z",
+    "baseline_commit": "a0cbb9dcdd80a94ccc6420738f7eb67b1f42d4c1",
+    "report": "data/reviews/2026-12-07-evening.json",
     "calendar_changes": [
-      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
-      "20261219-yizhiyu-video-fansign-6"
+      "20261204-tws-rush-road-nanjing-announced-run",
+      "20261211-tws-rush-road-tianjin-announced-run",
+      "20261213-holiday-house-china-reservation-open-round-2",
+      "20261220-holiday-house-china-reservation-open-round-3",
+      "20261231-dohoon-mbc-gayo-daejejeon-mc",
+      "20261212-dohoon-mbc-seoul-song-festival-part1",
+      "249c51b0-0051-56ae-944b-abc7def48c50",
+      "d02fd13c-0f75-5c46-a000-ca26eba83800"
     ],
     "coverage": {
-      "weverse": "Official listing and media require app rendering; independent direct indexed PLEDIS notice 41531 verified; cursor not advanced for incomplete index.",
-      "official_x": "Direct and alternate totals inaccessible; indexed TWS posts checked where available, direct organizer post payload confirmed via public mirror. Full originals/reposts/quotes cursor not advanced.",
-      "japan": "TWS Japan official news and schedule checked; Dec10 release commemoration and Dec12 Music Bank Japan not duplicated.",
-      "pledis": "Official artist site and PLEDIS Weverse notice 41531; AAA five-member lineup retained.",
-      "organizers": "Official AAA program, host STARNEWS event coverage and official opening video; Yizhiyu official Chinese and X announcements agree on round 6.",
-      "broadcasters_producers": "SBS publicly announced Chanyeol as special MC; no proof of Shinyu hosting; SBSKPOP last verified UPCONO is EP7. MBC EP355 full and excerpt already present.",
-      "official_video": "TWS official recent videos, SBSKPOP channel and AAA organizer channel verified; existing Bangkok EP2 latest, stage recording linked to AAA rather than guessed stage timestamp."
+      "weverse": "索引仅返回页面外壳；尝试公告、媒体和已知条目链接，没有将索引标作完整覆盖。",
+      "official_x": "直接主页和公开镜像返回 403；韩中英索引检查可见原创、转发线索，引用和转发未完整覆盖，不推进游标。",
+      "japan": "读日本官网 NEWS、SCHEDULE 与当前 Music Bank、影院官方排片、LAWSON；未发现已确认日期/场地改期。",
+      "pledis": "读 PLEDIS TWS 官页及已识别通知；没将 12 月 3 日公告的缺席范围外推至下周。",
+      "organizers": "AMAZE / Star4Life、京沪深预约原公告、Music Bank 主办方、109 Cinemas / Lawson；两站 VR 仅确定城市和展期。",
+      "broadcasters_producers": "iMBC 核验道勋年末主持及与郑允浩正赛选曲；SBS、KBS/Hulu、UPCONO 公开索引未确认额外变更。",
+      "official_video": "TWS 官方视频页可达，视频列表未完整提取；按主题搜官方 TWS、SBSKPOP、AAA 和 KGMA 公开视频，未确认额外正片，不推进完整游标。"
     },
+    "coverage_ends": {},
     "publication_validation": {
-      "status": "verified_in_full_public_ics",
-      "checked_at": "2026-12-07T01:09:33Z",
-      "event_count": 2852,
-      "actions_run_id": 47727021949,
-      "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e"
+      "status": "pending_actions_and_public_readback"
     }
   },
   "morning_review": {
