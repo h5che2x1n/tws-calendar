@@ -758,14 +758,14 @@
   },
   {
     "id": "20261203-kyungmin-na-yoon-kwon-expectation",
-    "title": "🎵 炅潣、罗允权｜《期待》翻唱音源发行",
+    "title": "🎵 炅潣、罗允权｜《Expectation》翻唱音源发行",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-12-03T18:00:00+09:00",
-    "updated_at": "2026-12-03T01:02:21Z",
-    "location": "",
-    "details": "炅潣、罗允权｜炅潣与罗允权合作翻唱《기대（期待）》。",
+    "updated_at": "2026-12-07T01:04:40Z",
+    "location": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
+    "details": "炅潣、罗允权｜合作翻唱《기대（Expectation）》。",
     "source_url": "https://weverse.io/tws/notice/41221",
     "members": [
       "KYUNGMIN"
@@ -777,7 +777,17 @@
     "official_sources": [
       "https://weverse.io/tws/notice/41221",
       "https://x.com/S27M_official/status/2127689180859744535"
-    ]
+    ],
+    "end": "2026-12-03T18:04:35+09:00",
+    "end_estimated": false,
+    "actual_duration_seconds": 275,
+    "duration_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
+    "duration_source_field": "QQ Music song interval for songmid 001QCNYW0aUvR0",
+    "watch_url": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
+    "song_name_display": "Expectation",
+    "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
+    "song_name_verified_at": "2026-12-07T01:04:40Z",
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "20261127-tws-dream-address-live",
@@ -12064,14 +12074,14 @@
   },
   {
     "id": "archive-01b3051311dcec81b3",
-    "title": "📺 炅潣｜节目上线 · 好きだから。🩵 #TWS #KYUNGMIN #TWSTUDIO",
+    "title": "🎵 炅潣｜TWS:TUDIO ·《因为我喜欢你。》",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": false,
     "start": "2025-07-26T21:00:05+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-07T01:04:40Z",
     "location": "https://www.youtube.com/watch?v=Bx5xZsH4VtM",
-    "details": "炅潣｜TWS:TUDIO｜好きだから。 - ユイカ",
+    "details": "炅潣｜翻唱『ユイカ』《好きだから。（因为我喜欢你。）》。",
     "source_url": "https://www.youtube.com/watch?v=Bx5xZsH4VtM",
     "source_type": "official",
     "historical": true,
@@ -12103,7 +12113,11 @@
     "remind_at_start": true,
     "members": [
       "KYUNGMIN"
-    ]
+    ],
+    "song_name_display": "因为我喜欢你。",
+    "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/004U4TUC0mqItn",
+    "song_name_verified_at": "2026-12-07T01:04:40Z",
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "archive-64e57ab4ce9d1988a2",
@@ -18247,14 +18261,14 @@
   },
   {
     "id": "archive-a8beb680dd3549a99f",
-    "title": "📺 TWS｜节目上线 · 기쁨, 슬픔, 아름다운 마음☀️",
+    "title": "🎵 英宰｜TWS:TUDIO · Joy, Sorrow, A Beautiful Heart",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-05-07T18:00:31+09:00",
-    "updated_at": "2026-12-03T09:20:11Z",
+    "updated_at": "2026-12-07T01:04:40Z",
     "location": "https://www.youtube.com/watch?v=wwT86s3nqpQ",
-    "details": "英宰｜TWS:TUDIO｜기쁨, 슬픔, 아름다운 마음 - AKMU",
+    "details": "英宰｜翻唱 AKMU《기쁨, 슬픔, 아름다운 마음（Joy, Sorrow, A Beautiful Heart）》。",
     "source_url": "https://www.youtube.com/watch?v=wwT86s3nqpQ",
     "source_type": "official",
     "historical": true,
@@ -18286,7 +18300,11 @@
     "remind_at_start": true,
     "members": [
       "YOUNGJAE"
-    ]
+    ],
+    "song_name_display": "Joy, Sorrow, A Beautiful Heart",
+    "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/004WWeZk3kf5I0",
+    "song_name_verified_at": "2026-12-07T01:04:40Z",
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "archive-a50fac46478d2e0f6b",
@@ -23962,7 +23980,11 @@
       "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
       "https://x.com/TWS_PLEDIS/status/2128096844421157192"
     ],
-    "confirmation_status": "official_video_metadata_verified"
+    "confirmation_status": "official_video_metadata_verified",
+    "song_name_display": "2-5-1",
+    "song_name_source_url": "https://y.qq.com/n/ryqq_v2/songDetail/000NBRGV2tj3t2",
+    "song_name_verified_at": "2026-12-07T01:04:40Z",
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "status": "confirmed",
@@ -25722,15 +25744,15 @@
   },
   {
     "id": "20261203-tws-sbs-upcono-s2-ep7",
-    "title": "📺 TWS｜SBSKPOP《UPCONO 2》EP.7",
+    "title": "📺 申惟、英宰、炅潣｜SBSKPOP《UPCONO 2》EP.7",
     "start": "2026-12-03T19:00:07+09:00",
     "end": "2026-12-03T19:19:50+09:00",
-    "updated_at": "2026-12-04T14:04:31Z",
+    "updated_at": "2026-12-07T01:04:40Z",
     "all_day": false,
-    "sequence": 0,
+    "sequence": 1,
     "status": "confirmed",
     "location": "https://www.youtube.com/watch?v=88rwuxsJbPQ",
-    "details": "SBSKPOP 正片，时长 19 分 43 秒。节目官方文案仅标注 TWS；公开节目索引列申惟、英宰、炅潣，官方逐员名单待核。",
+    "details": "申惟、英宰、炅潣｜与 RESCENE 进行歌唱对决，正片 19 分 43 秒。",
     "source_url": "https://www.youtube.com/watch?v=88rwuxsJbPQ",
     "official_sources": [
       "https://www.youtube.com/watch?v=88rwuxsJbPQ",
@@ -25740,7 +25762,26 @@
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
-    "watch_url": "https://www.youtube.com/watch?v=88rwuxsJbPQ"
+    "watch_url": "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+    "members": [
+      "SHINYU",
+      "YOUNGJAE",
+      "KYUNGMIN"
+    ],
+    "member_verification": {
+      "method": "Direct visual review of the official episode and SBSKPOP promotional photograph.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+        "https://x.com/kpop_sbs/status/2128076727192789362"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z"
+    },
+    "actual_duration_seconds": 1183,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "remind_at_start": true,
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "20261204-kyungmin-na-yoon-kwon-beyond-studio-making",

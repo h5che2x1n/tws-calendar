@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-25T13:10:12Z",
+  "checked_at": "2026-12-07T01:04:40Z",
   "source": "QQ Music track titles and album track lists",
   "policy": "优先使用QQ音乐曲目名字段中的官方中文名；无中文名时使用已核实英文名，不自行直译。读取失败不等于无中文名。",
   "songs": [
@@ -451,6 +451,67 @@
         "https://y.qq.com/n/ryqq_v2/songDetail/0020kcQ33og1ws"
       ],
       "checked_at": "2026-11-25T13:10:12Z"
+    },
+    {
+      "qq_music_title": "2-5-1",
+      "display_name": "2-5-1",
+      "artists": [
+        "Crush (크러쉬)"
+      ],
+      "album": "FANG",
+      "source_urls": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/000NBRGV2tj3t2"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z",
+      "qq_songmid": "000NBRGV2tj3t2",
+      "recording_duration_seconds": 154,
+      "verification_method": "QQ Music public search response, code=0; matched songmid, singer and album; duration belongs to this recording only."
+    },
+    {
+      "qq_music_title": "好きだから。 (因为我喜欢你。)",
+      "display_name": "因为我喜欢你。",
+      "artists": [
+        "『ユイカ』"
+      ],
+      "album": "好きだから。",
+      "source_urls": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/004U4TUC0mqItn"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z",
+      "qq_songmid": "004U4TUC0mqItn",
+      "recording_duration_seconds": 298,
+      "verification_method": "QQ Music public search response, code=0; matched songmid, singer and album; duration belongs to this recording only."
+    },
+    {
+      "qq_music_title": "기쁨, 슬픔, 아름다운 마음 (Joy, Sorrow, A Beautiful Heart)",
+      "display_name": "Joy, Sorrow, A Beautiful Heart",
+      "artists": [
+        "AKMU (악동뮤지션)"
+      ],
+      "album": "개화 (flowering)",
+      "source_urls": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/004WWeZk3kf5I0"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z",
+      "qq_songmid": "004WWeZk3kf5I0",
+      "recording_duration_seconds": 276,
+      "verification_method": "QQ Music public search response, code=0; matched songmid, singer and album; duration belongs to this recording only."
+    },
+    {
+      "qq_music_title": "기대 (Expectation)",
+      "display_name": "Expectation",
+      "artists": [
+        "罗允权",
+        "경민"
+      ],
+      "album": "기대 (expectation)",
+      "source_urls": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z",
+      "qq_songmid": "001QCNYW0aUvR0",
+      "recording_duration_seconds": 275,
+      "verification_method": "QQ Music public search response, code=0; matched songmid, singer and album; duration belongs to this recording only."
     }
   ],
   "retired_note_translations": {

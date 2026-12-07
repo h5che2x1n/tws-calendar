@@ -1,0 +1,652 @@
+{
+  "checked_at": "2026-12-07T01:04:40Z",
+  "baseline_commit": "be3881410d87c155a5f34c7dabfd2aaa27d81ac0",
+  "scope": "Reconcile outstanding items explicitly carried by latest GitHub maintenance log and published source_state; preserve other task unpublished batches.",
+  "counts": {
+    "added": 1,
+    "corrected": 7,
+    "metadata_only": 1,
+    "deleted_uids": 0,
+    "source_state_pending_resolved": 6,
+    "source_state_pending_remaining": 7
+  },
+  "changes": [
+    {
+      "event_id": "archive-42d0837c525900f3f9",
+      "action": "corrected",
+      "evidence": [
+        "https://x.com/cx_mezamashi/status/1763496906586767377"
+      ],
+      "changed_fields": [
+        "source_type",
+        "title",
+        "official_sources",
+        "time_review_status",
+        "original_timezone",
+        "sequence",
+        "time_reviewed_at",
+        "details",
+        "date_source_reference",
+        "updated_at",
+        "source_url",
+        "reviewed_at"
+      ],
+      "previous_sequence": 1,
+      "sequence": 2
+    },
+    {
+      "event_id": "20261202-dohoon-twstudio-2-5-1",
+      "action": "metadata_only",
+      "evidence": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/000NBRGV2tj3t2"
+      ],
+      "changed_fields": [
+        "song_name_verified_at",
+        "song_name_display",
+        "song_name_source_url",
+        "reviewed_at"
+      ],
+      "previous_sequence": 0,
+      "sequence": 0
+    },
+    {
+      "event_id": "archive-01b3051311dcec81b3",
+      "action": "corrected",
+      "evidence": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/004U4TUC0mqItn",
+        "https://www.youtube.com/watch?v=Bx5xZsH4VtM"
+      ],
+      "changed_fields": [
+        "title",
+        "sequence",
+        "details",
+        "song_name_verified_at",
+        "song_name_display",
+        "updated_at",
+        "song_name_source_url",
+        "reviewed_at"
+      ],
+      "previous_sequence": 5,
+      "sequence": 6
+    },
+    {
+      "event_id": "archive-a8beb680dd3549a99f",
+      "action": "corrected",
+      "evidence": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/004WWeZk3kf5I0",
+        "https://www.youtube.com/watch?v=wwT86s3nqpQ"
+      ],
+      "changed_fields": [
+        "title",
+        "sequence",
+        "details",
+        "song_name_verified_at",
+        "song_name_display",
+        "updated_at",
+        "song_name_source_url",
+        "reviewed_at"
+      ],
+      "previous_sequence": 4,
+      "sequence": 5
+    },
+    {
+      "event_id": "20261203-kyungmin-na-yoon-kwon-expectation",
+      "action": "corrected",
+      "evidence": [
+        "https://y.qq.com/n/ryqq_v2/songDetail/001QCNYW0aUvR0",
+        "https://weverse.io/tws/notice/41221"
+      ],
+      "changed_fields": [
+        "watch_url",
+        "title",
+        "end",
+        "end_estimated",
+        "sequence",
+        "location",
+        "details",
+        "song_name_verified_at",
+        "actual_duration_seconds",
+        "song_name_display",
+        "duration_source_url",
+        "updated_at",
+        "song_name_source_url",
+        "reviewed_at",
+        "duration_source_field"
+      ],
+      "previous_sequence": 3,
+      "sequence": 4
+    },
+    {
+      "event_id": "20261203-tws-sbs-upcono-s2-ep7",
+      "action": "corrected",
+      "evidence": [
+        "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+        "https://x.com/kpop_sbs/status/2128076727192789362"
+      ],
+      "changed_fields": [
+        "title",
+        "end_estimated",
+        "remind_at_start",
+        "sequence",
+        "details",
+        "actual_duration_seconds",
+        "member_verification",
+        "duration_source_url",
+        "updated_at",
+        "members",
+        "reviewed_at",
+        "duration_source_field"
+      ],
+      "previous_sequence": 0,
+      "sequence": 1
+    },
+    {
+      "event_id": "20261127-youngjae-itzy-lovesick-behind",
+      "action": "added",
+      "evidence": [
+        "https://www.youtube.com/watch?v=c0ft5iPAQPM"
+      ],
+      "sequence": 0
+    },
+    {
+      "event_id": "archive-b11f8e2b826461823d",
+      "action": "corrected",
+      "evidence": [
+        "https://sina.cn/news/detail/5314911379133633.html"
+      ],
+      "changed_fields": [
+        "time_source_url",
+        "time_tbd",
+        "time_source_reference",
+        "hide_time_tbd_note",
+        "end",
+        "time_review_status",
+        "original_timezone",
+        "end_estimated",
+        "sequence",
+        "time_reviewed_at",
+        "details",
+        "time_source_type",
+        "start",
+        "updated_at",
+        "all_day",
+        "duration_category",
+        "reviewed_at"
+      ],
+      "previous_sequence": 1,
+      "sequence": 2
+    },
+    {
+      "event_id": "archive-57a444ef17c7232489",
+      "action": "corrected",
+      "evidence": [
+        "https://sina.cn/news/detail/5314911379133633.html"
+      ],
+      "changed_fields": [
+        "time_source_url",
+        "time_tbd",
+        "time_source_reference",
+        "hide_time_tbd_note",
+        "end",
+        "time_review_status",
+        "original_timezone",
+        "end_estimated",
+        "sequence",
+        "time_reviewed_at",
+        "details",
+        "time_source_type",
+        "start",
+        "updated_at",
+        "all_day",
+        "duration_category",
+        "reviewed_at"
+      ],
+      "previous_sequence": 1,
+      "sequence": 2
+    }
+  ],
+  "resolved_source_state_items": [
+    {
+      "key": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+      "previous": {
+        "title": "CHAERYEONG Lovesick BEHIND #1 - possible Youngjae cameo",
+        "reason": "Fan reports identify Youngjae; official upload and date verified, but appearance and segment runtime not independently verified. YouTube playback requires sign-in; no calendar event added.",
+        "first_seen": "2026-11-29T01:09:07Z",
+        "last_checked_at": "2026-12-03T01:02:21Z"
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    },
+    {
+      "key": "https://x.com/kpop_sbs/status/2128076727192789362",
+      "previous": {
+        "title": "UPCONO Season2 EP7 - exact TWS participants",
+        "reason": "Official full video and timestamp were published; official text credits group only. Third-party credits Shinyu/Youngjae/Kyungmin as tentative. Retain pending official per-member verification.",
+        "first_seen": "2026-12-02T15:27:41Z",
+        "last_checked_at": "2026-12-04T14:04:31Z",
+        "candidate_members": [
+          "SHINYU",
+          "YOUNGJAE",
+          "KYUNGMIN"
+        ],
+        "candidate_start": "2026-12-03T19:00:00+09:00",
+        "watch_channel": "https://www.youtube.com/@SBSKPOP",
+        "event_id": "20261203-tws-sbs-upcono-s2-ep7",
+        "official_sources": [
+          "https://www.youtube.com/watch?v=88rwuxsJbPQ",
+          "https://x.com/kpop_sbs/status/2128076727192789362",
+          "https://x.com/kpop_sbs/status/2128429249971556488"
+        ]
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=8Jy7pMjQx5Q",
+      "previous": {
+        "title": "2-5-1 QQ Music title mapping",
+        "reason": "PLEDIS official cover description confirms 2-5-1 by Crush. QQ Music title source not obtained; preserve verified original numeric title and recheck QQ official name.",
+        "first_seen": "2026-12-02T15:27:41Z",
+        "last_checked_at": "2026-12-03T01:02:21Z",
+        "event_id": "20261202-dohoon-twstudio-2-5-1"
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    },
+    {
+      "key": "https://weverse.io/tws/notice/41221",
+      "previous": {
+        "title": "KYUNGMIN / Na Yoon Kwon 기대 song-name and release watch link",
+        "reason": "Dec 3 official 1theK full live clip now available: https://www.youtube.com/watch?v=sjtcd5u2prg; official description uses Expectation. QQ Music exact track/version title remains unverified. Do not use live clip runtime as the separate audio single duration.",
+        "first_seen": "2026-12-03T01:02:21Z",
+        "last_checked_at": "2026-12-03T09:33:07Z"
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=Bx5xZsH4VtM",
+      "previous": {
+        "title": "📺 炅潣｜节目上线 · 好きだから。🩵 #TWS #KYUNGMIN #TWSTUDIO — QQ Music song-name review",
+        "reason": "Official TWS video confirms song and member; unverified self-translated Chinese song name removed. QQ exact track/version Chinese name and official English fallback remain to be verified; original credited song title retained.",
+        "event_id": "archive-01b3051311dcec81b3",
+        "first_seen": "2026-12-03T09:33:07Z",
+        "last_checked_at": "2026-12-03T09:33:07Z"
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=wwT86s3nqpQ",
+      "previous": {
+        "title": "📺 TWS｜节目上线 · 기쁨, 슬픔, 아름다운 마음☀️ — QQ Music song-name review",
+        "reason": "Official TWS video confirms song and member; unverified self-translated Chinese song name removed. QQ exact track/version Chinese name and official English fallback remain to be verified; original credited song title retained.",
+        "event_id": "archive-a8beb680dd3549a99f",
+        "first_seen": "2026-12-03T09:33:07Z",
+        "last_checked_at": "2026-12-03T09:33:07Z"
+      },
+      "resolved_at": "2026-12-07T01:04:40Z",
+      "report": "data/reviews/2026-12-07-backlog-reconciliation.json"
+    }
+  ],
+  "fuji_original_broadcast": {
+    "event_id": "archive-42d0837c525900f3f9",
+    "date": "2024-03-02",
+    "source_url": "https://x.com/cx_mezamashi/status/1763496906586767377",
+    "independent_network_edition": {
+      "event_id": "archive-7d9076dddd2e35efe7",
+      "date": "2024-03-21",
+      "source_url": "https://www.youtube.com/watch?v=m5JeFWeW3pE"
+    },
+    "decision": "Two editions remain separate. Television segment minute not inferred from full-show start or network upload."
+  },
+  "remaining_pending": {
+    "https://www.instagram.com/begins_official_/": {
+      "title": "BeginS Olive Young sale promotional message",
+      "reason": "Exact official reel DgRBmPbBTNl is now readable and confirms a TWS promotional message, not an in-person sale appearance. Official page metadata labels Nov 26, 2026, while public fan post labels Nov 28 and caption says D-1 for Nov29-Dec5 sale. No trusted exact upload timestamp recovered. Keep candidate outside calendar until publication-date discrepancy is resolved.",
+      "first_seen": "2026-11-29T01:09:07Z",
+      "last_checked_at": "2026-12-07T01:04:40Z",
+      "official_sources": [
+        "https://www.instagram.com/reel/DgRBmPbBTNl/"
+      ],
+      "candidate_dates": [
+        "2026-11-26",
+        "2026-11-28"
+      ]
+    },
+    "https://www.kbsworld.co.jp/program/detail?prSn=1974": {
+      "title": "Music Bank Japan DAY1 television start-time conflict",
+      "reason": "Re-read both official pages Dec7: program detail still says Dec29 20:15-23:20 JST, daily grid explicitly places IDOL Booth at20:15 and Music Bank DAY1 at20:30-23:20. Broadcaster sources still disagree. Preserve separately confirmed Hulu20:30 slot; do not silently choose one TV time.",
+      "first_seen": "2026-11-29T01:09:07Z",
+      "last_checked_at": "2026-12-07T01:04:40Z",
+      "official_sources": [
+        "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+        "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229"
+      ]
+    },
+    "https://www.youtube.com/watch?v=6g_Jv_qlfWc": {
+      "title": "DOHOON DAMIANI photocall exact start time",
+      "reason": "Rechecked Dec7: contemporaneous media confirms Dec2 afternoon attendance, but article/video publication is not the photocall start. Existing clearly labelled fan time18:00 KST retained; exact official/media event start not established.",
+      "event_id": "20261202-dohoon-damiani-photocall",
+      "first_seen": "2026-12-02T10:17:55Z",
+      "last_checked_at": "2026-12-07T01:04:40Z"
+    },
+    "https://weverse.io/tws/media/4-244419016": {
+      "title": "[TWS:42] TWS with 42 : 11월의 신유가요📱(+🐺)",
+      "reason": "Rechecked Dec7: official announcement confirms Shinyu membership item; direct Weverse only serves application shell. Fan index names Dohoon but underlying paid/member content, format and publication timestamp are not independently readable. Do not infer participant from wolf emoji or use announcement timestamp as content start.",
+      "first_seen": "2026-12-03T01:02:21Z",
+      "last_checked_at": "2026-12-07T01:04:40Z"
+    },
+    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010325531": {
+      "title": "2026-12-06 Inkigayo SHINYU attendance",
+      "reason": "Rechecked Dec7: SBS confirms Chanyeol special MC for Dec6 #1334. Generic search returns the episode under Shinyu but is not episode-specific attendance evidence. No independently verified Shinyu host clip/credits; no new event.",
+      "last_checked_at": "2026-12-07T01:04:40Z"
+    },
+    "event:archive-b11f8e2b826461823d": {
+      "event_id": "archive-b11f8e2b826461823d",
+      "title": "2026-07-08 Yizhiyu online fansign organizer notice",
+      "reason": "A traceable fan calendar supplies19:00 China time, displayed with rumor label. No original organizer announcement recovered; event confirmation is not upgraded.",
+      "first_seen": "2026-12-07T01:04:40Z",
+      "last_checked_at": "2026-12-07T01:04:40Z",
+      "candidate_sources": [
+        "https://sina.cn/news/detail/5314911379133633.html"
+      ]
+    },
+    "event:archive-57a444ef17c7232489": {
+      "event_id": "archive-57a444ef17c7232489",
+      "title": "2026-07-13 Yizhiyu online fansign organizer notice",
+      "reason": "A traceable fan calendar supplies19:00 China time, displayed with rumor label. No original organizer announcement recovered; event confirmation is not upgraded.",
+      "first_seen": "2026-12-07T01:04:40Z",
+      "last_checked_at": "2026-12-07T01:04:40Z",
+      "candidate_sources": [
+        "https://sina.cn/news/detail/5314911379133633.html"
+      ]
+    }
+  },
+  "additional_log_blockers": [
+    {
+      "key": "2024-09-21-yizhiyu-beijing",
+      "status": "rechecked_primary_notice_not_found",
+      "evidence": [
+        "https://www.youtube.com/watch?v=f7C6UNiZL5M",
+        "https://www.paxnet.co.kr/WWW/data/researchCenter/attach/20250327082756792.pdf"
+      ],
+      "decision": "Secondary airport coverage and securities retrospective corroborate date/city, but not organizer original, exact start or venue. Do not turn airport departure into fansign start or claim official confirmation."
+    },
+    {
+      "key": "korean-vr-screenings",
+      "status": "run_date_distinguished_from_individual_screenings",
+      "evidence": [
+        "https://www.joonganggroup.com/newsroom/press/view?pno=3860",
+        "https://weverse.io/tws/notice/33455"
+      ],
+      "decision": "March4 COEX opening verified separately from later reissues; not evidence for every later cinema date or individual screening. Daily cinema slots and later reissue original notices still require evidence."
+    },
+    {
+      "key": "unpublished-audit-drafts",
+      "status": "unavailable_as_complete_repository_diff",
+      "reference": "docs/maintenance-progress.md, 2026-12-07 08:30 and04:30 entries",
+      "decision": "Latest log reports163 new and129 corrections including17 duplicates in separate task drafts. Complete draft files are not on current main; older history-audit-progress branch only has early batches. Do not recreate, discard or claim to have published this diff from counts alone."
+    },
+    {
+      "key": "remaining-time-and-venue-details",
+      "status": "source_limited_or_not_published",
+      "decision": "Private fansign venues, VIP segments, actual artist stage minutes, broadcast segment minutes and paper-release hours remain field-level unknowns. Whole-program start is not artist entrance; upload is not event start. Keep existing verified date/venue and no invented missing fields."
+    }
+  ],
+  "source_access_checks": {
+    "weverse_date_placeholders": [
+      {
+        "url": "https://weverse.io/tws/notice/17151",
+        "ids": [
+          "archive-c71e340603af5cfc4c"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/17586",
+        "ids": [
+          "20240207-tws-show-champion-stage"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/17640",
+        "ids": [
+          "20240217-tws-mini-fanmeeting"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/18691",
+        "ids": [
+          "20240413-tws-ntv-music-recording",
+          "20240417-tws-ntv-music-recording"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/20560",
+        "ids": [
+          "archive-0489632c011f3c44b7"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/22642",
+        "ids": [
+          "concert-04c56a5fa6d4ebd0"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/24625",
+        "ids": [
+          "20250117-tws-sparkling-days-azit-pop-up"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/25149",
+        "ids": [
+          "20250228-tws-deco-kit-global-release"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/30441?hl=ko",
+        "ids": [
+          "20250926-tws-play-hard-showcase-preorder-raffle",
+          "20251008-tws-play-hard-showcase-membership-raffle"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/30863",
+        "ids": [
+          "archive-2443588c3b4039b771"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/33172",
+        "ids": [
+          "archive-ecd725800044ec7e73",
+          "archive-4ecda840fdf6e1d64f"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35299",
+        "ids": [
+          "archive-ab79c620b02b404ab2"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35357?hl=ko",
+        "ids": [
+          "archive-3e2697f87a17d4f518"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35401",
+        "ids": [
+          "archive-9e93d28acc7927910d"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35457",
+        "ids": [
+          "archive-74a38c940fa4f0f515"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35775",
+        "ids": [
+          "20260528-tws-withus-seoul-tour-physical-release"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35863",
+        "ids": [
+          "20260516-tws-musiccore-mini-fanmeeting"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/35877",
+        "ids": [
+          "20260518-tws-bangkok-singapore-ticket-details"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/36441",
+        "ids": [
+          "20260605-tws-dream-with-us-release-notice"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/40592",
+        "ids": [
+          "20261129-ktown4u-video-fansign"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      },
+      {
+        "url": "https://weverse.io/tws/notice/41374",
+        "ids": [
+          "20261210-holiday-house-popup-kaohsiung",
+          "20261217-holiday-house-popup-taipei",
+          "20261217-holiday-house-popup-lewisville",
+          "20261217-holiday-house-popup-paris",
+          "20261218-holiday-house-popup-mexico-city",
+          "20261230-holiday-house-popup-hong-kong",
+          "20270109-holiday-house-popup-yokohama",
+          "20270109-holiday-house-popup-fukuoka",
+          "20270109-holiday-house-popup-osaka"
+        ],
+        "body": null,
+        "page_bytes": 6337
+      }
+    ],
+    "official_youtube": {
+      "upcono": {
+        "video_id": "88rwuxsJbPQ",
+        "channel_id": "UCS_hnpJLQTvBkqALgapi_4g",
+        "seconds": 1183
+      },
+      "youngjae_cameo": {
+        "video_id": "c0ft5iPAQPM",
+        "channel_id": "UCDhM2k2Cua-JdobAh5moMFg",
+        "seconds": 2453
+      }
+    },
+    "qq_music": [
+      {
+        "songmid": "000NBRGV2tj3t2",
+        "title": "2-5-1",
+        "display": "2-5-1",
+        "recording_seconds": 154
+      },
+      {
+        "songmid": "004U4TUC0mqItn",
+        "title": "好きだから。 (因为我喜欢你。)",
+        "display": "因为我喜欢你。",
+        "recording_seconds": 298
+      },
+      {
+        "songmid": "004WWeZk3kf5I0",
+        "title": "기쁨, 슬픔, 아름다운 마음 (Joy, Sorrow, A Beautiful Heart)",
+        "display": "Joy, Sorrow, A Beautiful Heart",
+        "recording_seconds": 276
+      },
+      {
+        "songmid": "001QCNYW0aUvR0",
+        "title": "기대 (Expectation)",
+        "display": "Expectation",
+        "recording_seconds": 275
+      }
+    ],
+    "instagram": "Exact public official reel caption accessible; timestamp discrepancy retained. No login bypass used."
+  },
+  "history_exhaustive": false,
+  "all_backlog_evidence_resolved": false,
+  "validation": {
+    "unit_tests": {
+      "passed": 48,
+      "command": "python -m unittest discover -s tests -v"
+    },
+    "data_checks": [
+      "No deleted UID; exactly one new UID.",
+      "Seven changed ICS blocks each increment sequence once.",
+      "Metadata-only song-name verification leaves the ICS block and sequence unchanged.",
+      "Six runtimes match their own recording rather than a different source recording.",
+      "Two provisional fansign times retain rumor labels and China UTC+08 offset.",
+      "Fuji television and subsequent network edition remain distinct.",
+      "Every ICS physical line is at most75 UTF-8 bytes.",
+      "Dec7 morning task data and watermark preserved."
+    ],
+    "baseline_public_event_count": 2851,
+    "generated_event_count": 2852,
+    "changed_uids": [
+      "20261203-kyungmin-na-yoon-kwon-expectation@tws-calendar",
+      "archive-01b3051311dcec81b3@tws-calendar",
+      "archive-a8beb680dd3549a99f@tws-calendar",
+      "20261203-tws-sbs-upcono-s2-ep7@tws-calendar",
+      "archive-42d0837c525900f3f9@tws-calendar",
+      "archive-b11f8e2b826461823d@tws-calendar",
+      "archive-57a444ef17c7232489@tws-calendar",
+      "20261127-youngjae-itzy-lovesick-behind@tws-calendar"
+    ],
+    "generated_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e",
+    "public_ics": "pending Actions/readback"
+  },
+  "integration_baseline_commit": "5acac7bc5ad4fe4cabba9556f190adf8d99a66c9"
+}

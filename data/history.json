@@ -2710,22 +2710,32 @@
   },
   {
     "id": "archive-42d0837c525900f3f9",
-    "title": "📺 TWS｜闹钟电视",
+    "title": "📺 TWS｜富士《めざましどようび》（闹钟星期六）",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
     "start": "2024-03-02",
     "end": "2024-03-03",
-    "updated_at": "2026-11-25T01:45:12Z",
+    "updated_at": "2026-12-07T01:04:40Z",
     "location": "",
-    "details": "",
-    "source_url": "https://zh.wikipedia.org/wiki/TWS%E5%BD%B1%E8%A6%96%E4%BD%9C%E5%93%81%E5%88%97%E8%A1%A8",
-    "source_type": "community_archive",
+    "details": "TWS 六位成员接受林佑香采访。",
+    "source_url": "https://x.com/cx_mezamashi/status/1763496906586767377",
+    "source_type": "official",
     "historical": true,
     "time_tbd": true,
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_reviewed_at": "2026-12-07T01:04:40Z",
+    "time_review_status": "official_broadcast_date_verified_segment_time_unavailable",
+    "hide_time_tbd_note": true,
+    "official_sources": [
+      "https://x.com/cx_mezamashi/status/1763496906586767377"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "date_source_reference": {
+      "account": "cx_mezamashi",
+      "posted_at": "2024-03-01T09:30:01Z",
+      "meaning": "Official preview explicitly announces the interview for Saturday March 2."
+    },
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "archive-04ef6b4fdf92ebe652",
@@ -6563,39 +6573,55 @@
     "id": "archive-b11f8e2b826461823d",
     "title": "🤝 TWS｜一直娱线上签售 2.0",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2026-07-08",
-    "end": "2026-07-09",
-    "updated_at": "2026-11-25T01:45:12Z",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2026-07-08T19:00:00+08:00",
+    "end": "2026-07-08T20:00:00+08:00",
+    "updated_at": "2026-12-07T01:04:40Z",
     "location": "",
-    "details": "",
+    "details": "一直娱线上视频签售。网传时间（未获官方确认）：北京时间 19:00。",
     "source_url": "https://www.sina.cn/news/detail/5250295636691566.html",
     "source_type": "community_archive",
     "historical": true,
-    "time_tbd": true,
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-07T01:04:40Z",
+    "time_review_status": "traceable_fan_time_pending_organizer",
+    "end_estimated": true,
+    "duration_category": "video_fansign",
+    "original_timezone": "Asia/Shanghai",
+    "time_source_type": "rumor",
+    "time_source_url": "https://sina.cn/news/detail/5314911379133633.html",
+    "time_source_reference": {
+      "meaning": "Public fan July calendar states both July 8 and July 13 at 19:00 China time; organizer original not found."
+    },
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "archive-57a444ef17c7232489",
     "title": "🤝 TWS｜一直娱线上签售 3.0",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2026-07-13",
-    "end": "2026-07-14",
-    "updated_at": "2026-11-25T01:45:12Z",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2026-07-13T19:00:00+08:00",
+    "end": "2026-07-13T20:00:00+08:00",
+    "updated_at": "2026-12-07T01:04:40Z",
     "location": "",
-    "details": "",
+    "details": "一直娱线上视频签售。网传时间（未获官方确认）：北京时间 19:00。",
     "source_url": "https://www.sina.cn/news/detail/5250295636691566.html",
     "source_type": "community_archive",
     "historical": true,
-    "time_tbd": true,
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-07T01:04:40Z",
+    "time_review_status": "traceable_fan_time_pending_organizer",
+    "end_estimated": true,
+    "duration_category": "video_fansign",
+    "original_timezone": "Asia/Shanghai",
+    "time_source_type": "rumor",
+    "time_source_url": "https://sina.cn/news/detail/5314911379133633.html",
+    "time_source_reference": {
+      "meaning": "Public fan July calendar states both July 8 and July 13 at 19:00 China time; organizer original not found."
+    },
+    "reviewed_at": "2026-12-07T01:04:40Z"
   },
   {
     "id": "archive-5ab0f441a04a38e2c5",
@@ -62004,6 +62030,57 @@
     "watch_url": "https://www.youtube.com/watch?v=UBnz_azdv_w",
     "media_links": {
       "https://www.youtube.com/watch?v=UBnz_azdv_w": "正片"
+    }
+  },
+  {
+    "id": "20261127-youngjae-itzy-lovesick-behind",
+    "title": "📺 英宰｜彩领《Lovesick》幕后 #1（出镜）",
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-07T01:04:40Z",
+    "all_day": false,
+    "start": "2026-11-27T18:59:58+09:00",
+    "end": "2026-11-27T19:40:51+09:00",
+    "end_estimated": false,
+    "actual_duration_seconds": 2453,
+    "duration_scope": "full official upload; cameo is only one segment",
+    "duration_source_url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "details": "英宰｜与彩领拍摄《Lovesick》《Call My Name》挑战的幕后片段。完整版 40 分 53 秒，英宰片段在约 36 分钟后。",
+    "source_url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=c0ft5iPAQPM"
+    ],
+    "watch_url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+    "location": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+    "members": [
+      "YOUNGJAE"
+    ],
+    "archive_category": "网络节目",
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=c0ft5iPAQPM",
+    "time_source_reference": {
+      "field": "microformat.playerMicroformatRenderer.publishDate",
+      "value": "2026-11-27T01:59:58-08:00",
+      "meaning": "Official upload publication, not the filming time."
+    },
+    "time_reviewed_at": "2026-12-07T01:04:40Z",
+    "time_review_status": "verified_official_publication_time",
+    "remind_at_start": true,
+    "member_verification": {
+      "method": "Official video storyboard reviewed: Youngjae appears and is explicitly captioned as TWS Youngjae.",
+      "approximate_segment_minutes": [
+        36,
+        39
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=c0ft5iPAQPM"
+      ],
+      "checked_at": "2026-12-07T01:04:40Z"
     }
   }
 ]
