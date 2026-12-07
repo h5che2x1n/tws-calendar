@@ -1,5 +1,13 @@
 # TWS 日历维护进度
 
+## 2026-12-07 14:30（北京时间）｜历史草稿逐条对账与待核更新
+
+- 出道至 12 月 3 日的历史范围已走完首轮；#165、#166 仍是最新两批已验证暂存。重新构建午夜版并逐条对比公开 ICS：**新增 167 条、修订 129 条、删除 0 条**，预览共 3,019 条，无重复 UID，48 项测试通过。两场一直娱影通仍无主办方原公告，保留现有网传时刻标签，不用草稿覆盖。
+- [News1 现场图](https://www.news1.kr/photos/8244634) 核实道勋参加 12 月 2 日清潭 Casa Damiani 拍照活动；与在 SJ Kunst Halle 举办的 [20:00 韩国时间晚宴](https://dafanew.com/Ccelebrity/?bmode=view&idx=176773629) 是两场活动，未核实道勋出席晚宴，不能用晚宴时间补拍照活动。拍照活动 18:00 韩国时间仍标网传，CELINE 精确开场仍待证。
+- 12 月 29 日日本 KBS World 同一档转播在[节目页](https://kbsworld.co.jp/program/detail?prSn=1974)与[当天节目表](https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229)分别显示 20:15、20:30（日本时间），暂不确认电视档；[Hulu 的独立观看档](https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/)仍为日本时间 20:30–23:20。
+- [团体官号](https://x.com/TWS_PLEDIS/status/2123370719396626596)确认《曼谷旅行记》第 3 集 12 月 10 日北京时间 19:00，现有订阅已收录，正片链接待上线；[制作方频道](https://www.youtube.com/channel/UCS_hnpJLQTvBkqALgapi_4g)暂未找到《UPCONO》第 8 集官方预告，不把二手排期写入订阅。
+- 本轮只更新进度日志，[公开 ICS](https://h5che2x1n.github.io/tws-calendar/tws.ics)回读仍为 2,852 条。22:00 日常检查后，以当时的主分支重新对账，午夜发布后验证 Actions 和公开 ICS。
+
 ## 2026-12-07 12:30（北京时间）｜两支官方幕后补录与午夜发布演练
 
 - 核实 [Antenna 圭贤《CONTINUE》幕后](https://www.youtube.com/watch?v=rvRN2CA6fa0) 有炅潣及 TWS 后台同框；[AND2BLE《Sequence 02: Attraction》挑战幕后](https://www.youtube.com/watch?v=amOicr_dsNw) 有道勋、炅潣分别出镜。两条按各自官方正片上线时间及实际片长暂存，不算现场行程，也不重复计算曾发布的挑战短片。
