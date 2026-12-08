@@ -1,0 +1,82 @@
+{
+  "updated_at": "2026-12-08T04:04:32Z",
+  "debut": "2024-01-22",
+  "last_anniversary": 7,
+  "day_milestone_cutoff_exclusive": "2031-01-24",
+  "day_milestone_interval": 1000,
+  "birthday_years": [
+    2024,
+    2031
+  ],
+  "debut_source": "https://www.pledis.co.kr/ko/artist/detail/TWS/profile/",
+  "day_1000_source": "https://weverse.io/tws/artist/4-242761706",
+  "birthday_source": "https://tws-official.jp/profile",
+  "members": [
+    {
+      "key": "shinyu",
+      "name": "申惟",
+      "month_day": "11-07",
+      "original_year": 2026,
+      "original_id": "f4e3db96-e4dc-591f-9e47-b1b9f20b6442"
+    },
+    {
+      "key": "dohoon",
+      "name": "金道勋",
+      "month_day": "01-30",
+      "original_year": 2027,
+      "original_id": "6455b60c-3837-51f3-bef3-886894aac326",
+      "legacy_id": "20260130-tws-dohoon-birthday"
+    },
+    {
+      "key": "youngjae",
+      "name": "崔英宰",
+      "month_day": "05-31",
+      "original_year": 2027,
+      "original_id": "a58320f4-cc2c-5c14-87db-54a23f07d7f3"
+    },
+    {
+      "key": "hanjin",
+      "name": "韩振",
+      "month_day": "01-05",
+      "original_year": 2027,
+      "original_id": "1ee620e8-1569-5728-a36c-c45b146f5dd4",
+      "legacy_id": "20260105-tws-hanjin-birthday-2026"
+    },
+    {
+      "key": "jihoon",
+      "name": "韩志薰",
+      "month_day": "03-28",
+      "original_year": 2027,
+      "original_id": "844890ed-6df2-522b-b77d-3b36a4240f2c"
+    },
+    {
+      "key": "kyungmin",
+      "name": "李炅潣",
+      "month_day": "10-02",
+      "original_year": 2027,
+      "original_id": "0002e53f-3737-5b02-8e9f-57c1eafe3ac2",
+      "legacy_id": "20261002-tws-kyungmin-birthday"
+    }
+  ],
+  "retired_duplicate_ids": [
+    "archive-1450478c86c625ad6d",
+    "archive-28770a05329f8f148c",
+    "archive-43d720fc67281fc67e",
+    "archive-45d14add5096eaeac1",
+    "archive-4f0bd5df1d28d340f0",
+    "archive-5261d8634ffae2f078",
+    "archive-5bf9ead723b93b0b23",
+    "archive-67200a59570140f99f",
+    "archive-69904b7dabd26b18ed",
+    "archive-750cb1d5652d7162b6",
+    "archive-8ce34815326cffe3bc",
+    "archive-c15a891c95ca9bfbd9",
+    "archive-c3f4faf19194c42400",
+    "archive-c71e340603af5cfc4c",
+    "archive-d4b5598f8cbe69f7a9",
+    "archive-ed3de496ebc7fb5594",
+    "archive-fbbed7170281ed3ad6",
+    "history-20250104-golden-disc",
+    "history-20251128-mama"
+  ]
+}

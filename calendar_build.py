@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse, quote_plus
 from venue_maps import map_location
 from note_format import format_notes
+from calendar_milestones import apply_milestones
 
 
 def escape(value):
@@ -250,7 +251,7 @@ def clean_original(block):
     return result
 
 
-def build(events, original=None):
+def build(events, original=None, *, excluded_ids=()):
     lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//TWS Calendar//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:TWS 官方行程']
     seen = set()
     for e in events:
@@ -348,8 +349,9 @@ def build(events, original=None):
                 lines += ['BEGIN:VALARM', trigger, 'ACTION:DISPLAY', 'DESCRIPTION:' + escape(e['title'] + ' 开始'), 'END:VALARM']
         lines.append('END:VEVENT')
     if original is not None:
+        blocked_uids = {item + '@tws-calendar' for item in seen.union(excluded_ids)}
         for uid, block in original_events(original):
-            if uid not in {item + '@tws-calendar' for item in seen}:
+            if uid not in blocked_uids:
                 lines.extend(block)
     lines.append('END:VCALENDAR')
     return ('\r\n'.join(map(fold, lines)) + '\r\n').encode('utf-8')
@@ -363,6 +365,8 @@ if __name__ == '__main__':
         raise ValueError('events must be an array')
     Path('site').mkdir(exist_ok=True)
     original = Path('data/original.ics').read_text(encoding='utf-8')
-    Path('site/tws.ics').write_bytes(build(events, original))
+    config = json.loads(Path('data/calendar_milestones.json').read_text(encoding='utf-8'))
+    events, excluded = apply_milestones(events, original_events(original), config)
+    Path('site/tws.ics').write_bytes(build(events, original, excluded_ids=excluded))
 
 
