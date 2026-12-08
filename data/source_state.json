@@ -125,34 +125,25 @@
     }
   },
   "morning_review": {
-    "checked_at": "2026-12-07T01:00:00Z",
-    "baseline_commit": "be3881410d87c155a5f34c7dabfd2aaa27d81ac0",
-    "report": "data/reviews/2026-12-07-morning.json",
+    "checked_at": "2026-12-08T01:00:00Z",
+    "baseline_commit": "5e45e95fad66f91eef5145ee2c08f648cbcb3080",
+    "report": "data/reviews/2026-12-08-morning.json",
     "calendar_changes": [
-      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0"
+      "20261207-tws-bangkok-singapore-tour-behind",
+      "20261207-dohoon-mbc-seoul-song-festival-prelim-video"
     ],
     "coverage": {
-      "weverse": "TWS official media list through TO US Behind #2 and exact notices 41531, 41374/41375 and shared 41596 read; official notice index not populated, so no cursor advanced.",
-      "official_x": "Official global and producer mirror stream, standalone reposts and linked original payload 2129584778823536816 checked; direct originals/reposts/quotes cannot be certified complete, so no cursor advanced.",
-      "japan": "TWS Japan official news and schedule read; Dec 27 TBS first uncut broadcast already recorded, Dec 10 commemoration and Dec 12 Music Bank unchanged.",
-      "pledis": "Official TWS page, PLEDIS health notice and direct media index; Han Jin absence still retained for the Dec 6 AAA event.",
-      "organizers": "StarNews and official AAA sources checked, official awards confirmed separately from recorded stage; Yizhiyu current fifth/sixth rounds and Foshan source rechecked.",
-      "broadcasters_producers": "SBS #1334 public broadcast clips and SBSKPOP special host announcement checked; no verified Shinyu role. UPCONO and separate KBS World timetable conflict still pending.",
-      "official_video": "Verified official AAA video titles, channels, runtime, and publish timestamps from player metadata, including both 7-minute versions of same Dec 6 group stage; kept links on the original event."
+      "weverse": "媒体列表与两条正片详情可读取；公告列表可索引，无法保证公告完整。",
+      "official_x": "搜索索引与公开镜像可见原创、独立转发及回复视图；官方主页无法直接访问，引用及日本账号未完整覆盖。",
+      "japan": "读日本官网新闻与日程，以及 Music Bank 主办方当前公告，未确认新增改期或取消。",
+      "pledis": "核对 PLEDIS TWS 官页与公开通知索引，未确认额外变动。",
+      "organizers": "已知 Music Bank、日本和 Weverse 活动交叉比对；未确认额外新行程。",
+      "broadcasters_producers": "核对 SBS、MBC/KBS 与制作方公开结果；MBC 预赛选手揭面合辑由节目官方 YouTube 核实。",
+      "official_video": "核对所发现的 TWS、MBC、TXT 官方视频的频道、题名与元数据；新增两条正片。"
     },
-    "coverage_ends": {
-      "japan": "2026-12-07T01:00:00Z",
-      "pledis": "2026-12-07T01:00:00Z",
-      "organizers": "2026-12-07T01:00:00Z",
-      "broadcasters_producers": "2026-12-07T01:00:00Z",
-      "official_video": "2026-12-07T01:00:00Z"
-    },
+    "coverage_ends": {},
     "publication_validation": {
-      "status": "verified_in_full_public_ics",
-      "checked_at": "2026-12-07T01:09:33Z",
-      "event_count": 2852,
-      "actions_run_id": 47727021949,
-      "public_sha256": "f3f8b80bdd4e0738e8bb0ae357b407dcaab2b1790318f429b1edc3f68cfc8a4e"
+      "status": "pending_public_readback"
     }
   },
   "manual_review_status": "published_verified_against_public_ics",

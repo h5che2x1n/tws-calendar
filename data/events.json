@@ -27379,5 +27379,55 @@
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
     "updated_at": "2026-12-07T14:00:00Z"
+  },
+  {
+    "id": "20261207-tws-bangkok-singapore-tour-behind",
+    "title": "📺 TWS｜曼谷与新加坡巡演幕后",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-07T20:00:05+09:00",
+    "updated_at": "2026-12-08T01:00:00Z",
+    "location": "https://www.youtube.com/watch?v=zgBKUFOpKWo",
+    "details": "全员巡演幕后正片，39 分 20 秒。",
+    "source_url": "https://www.youtube.com/watch?v=zgBKUFOpKWo",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=zgBKUFOpKWo",
+      "https://weverse.io/tws/media/4-244681232"
+    ],
+    "concise_notes": true,
+    "end": "2026-12-07T20:39:25+09:00",
+    "watch_url": "https://www.youtube.com/watch?v=zgBKUFOpKWo",
+    "media_links": {
+      "https://www.youtube.com/watch?v=zgBKUFOpKWo": "正片"
+    },
+    "remind_at_start": true
+  },
+  {
+    "id": "20261207-dohoon-mbc-seoul-song-festival-prelim-video",
+    "title": "📺 道勋｜MBC《闲着干嘛呢？》首尔歌谣祭预赛公开版",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-07T22:35:03+09:00",
+    "end": "2026-12-07T23:46:26+09:00",
+    "updated_at": "2026-12-08T01:00:00Z",
+    "location": "https://www.youtube.com/watch?v=VxzDg-Cb3_w",
+    "details": "道勋｜‘95 MBC 首尔歌谣祭预赛选手揭面合辑。道勋演唱《넌 언제나》（你总是），官方视频 54:16 起。此条记录合辑上线，非电视首播或正赛。",
+    "source_url": "https://www.youtube.com/watch?v=VxzDg-Cb3_w",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=VxzDg-Cb3_w",
+      "https://m.imbc.com/wiz/ent/hangoutwithyoo/95gayo/"
+    ],
+    "concise_notes": true,
+    "watch_url": "https://www.youtube.com/watch?v=VxzDg-Cb3_w&t=3256s",
+    "media_links": {
+      "https://www.youtube.com/watch?v=VxzDg-Cb3_w": "正片"
+    },
+    "remind_at_start": true
   }
 ]
