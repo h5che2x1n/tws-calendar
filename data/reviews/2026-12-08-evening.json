@@ -1,0 +1,39 @@
+{
+  "run_id": "2026-12-08-evening",
+  "checked_at": "2026-12-08T14:00:00Z",
+  "baseline_commit": "59bd94a18bb900c82b2de135ea0e228d29fea718",
+  "lookback_beijing": [
+    "2026-12-02",
+    "2026-12-08"
+  ],
+  "coverage_since": "从早间轮次检查可见官方更新，并补查已发现的一周内正片遗漏。",
+  "source_coverage": {
+    "weverse": "看公告、媒体、年历发行和 Musicplant 正文；已知档期未确认有变更，公告完整性未获验证。",
+    "official_x": "全球官方账号公开索引和镜像的原创、转发与回复画面已查；原站不可访问，未验证引用、日本账号完整覆盖。",
+    "japan": "看日本官网新闻及日程、Music Bank 主办方与 KBS World 条目；未确认现场改期。",
+    "pledis": "已查可公开索引的团方公告，未确认当期新增或取消；未证实全栏目覆盖。",
+    "organizers": "核对 Musicplant、Music Bank 和 KGMA；KGMA 主办方发布独立采访正片。",
+    "broadcasters_producers": "核查 SBS、MBC、KBS、节目制作方及日韩平台；SBS MC 剪辑核实，KBS World 与 Hulu 分别对照。",
+    "official_video": "核验两条独立官方正片的频道、播放元数据、原时区、片长与成员；休宁凯年末派对为预告。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261207-tws-kgma-2026-backstage-interview-full",
+      "20261208-shinyu-inkigayo-mc-concepts-challenges"
+    ],
+    "updated": [],
+    "canceled": []
+  },
+  "pending": [
+    "休宁凯年末派对正片时刻、UP CONO 2 EP8 仍缺制作方确认；未新增。",
+    "KBS World 12 月 29 日节目详情 20:15、日本官网首页 20:30（日本时间），重查仍冲突；保留已确认 Hulu 20:30 时段，不把两个平台时刻合并。",
+    "近期部分签售及品牌候选未见新的一手可核资料。"
+  ],
+  "validation": {
+    "tests_passed": 51,
+    "local_ics_count": 3067,
+    "local_ics_sha256": "16e103aa55f9258bd9f086a089ae909e2966f4d03f8f5e741e93965caf75e3bb"
+  },
+  "status": "verified_locally_pending_public_readback"
+}

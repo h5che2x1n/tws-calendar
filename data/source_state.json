@@ -93,35 +93,25 @@
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
   "manual_review_report": "data/reviews/2026-12-06-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-07T14:00:00Z",
-    "baseline_commit": "a0cbb9dcdd80a94ccc6420738f7eb67b1f42d4c1",
-    "report": "data/reviews/2026-12-07-evening.json",
+    "checked_at": "2026-12-08T14:00:00Z",
+    "baseline_commit": "59bd94a18bb900c82b2de135ea0e228d29fea718",
+    "report": "data/reviews/2026-12-08-evening.json",
     "calendar_changes": [
-      "20261204-tws-rush-road-nanjing-announced-run",
-      "20261211-tws-rush-road-tianjin-announced-run",
-      "20261213-holiday-house-china-reservation-open-round-2",
-      "20261220-holiday-house-china-reservation-open-round-3",
-      "20261231-dohoon-mbc-gayo-daejejeon-mc",
-      "20261212-dohoon-mbc-seoul-song-festival-part1",
-      "249c51b0-0051-56ae-944b-abc7def48c50",
-      "d02fd13c-0f75-5c46-a000-ca26eba83800"
+      "20261207-tws-kgma-2026-backstage-interview-full",
+      "20261208-shinyu-inkigayo-mc-concepts-challenges"
     ],
     "coverage": {
-      "weverse": "索引仅返回页面外壳；尝试公告、媒体和已知条目链接，没有将索引标作完整覆盖。",
-      "official_x": "直接主页和公开镜像返回 403；韩中英索引检查可见原创、转发线索，引用和转发未完整覆盖，不推进游标。",
-      "japan": "读日本官网 NEWS、SCHEDULE 与当前 Music Bank、影院官方排片、LAWSON；未发现已确认日期/场地改期。",
-      "pledis": "读 PLEDIS TWS 官页及已识别通知；没将 12 月 3 日公告的缺席范围外推至下周。",
-      "organizers": "AMAZE / Star4Life、京沪深预约原公告、Music Bank 主办方、109 Cinemas / Lawson；两站 VR 仅确定城市和展期。",
-      "broadcasters_producers": "iMBC 核验道勋年末主持及与郑允浩正赛选曲；SBS、KBS/Hulu、UPCONO 公开索引未确认额外变更。",
-      "official_video": "TWS 官方视频页可达，视频列表未完整提取；按主题搜官方 TWS、SBSKPOP、AAA 和 KGMA 公开视频，未确认额外正片，不推进完整游标。"
+      "weverse": "看公告、媒体、年历发行和 Musicplant 正文；已知档期未确认有变更，公告完整性未获验证。",
+      "official_x": "全球官方账号公开索引和镜像的原创、转发与回复画面已查；原站不可访问，未验证引用、日本账号完整覆盖。",
+      "japan": "看日本官网新闻及日程、Music Bank 主办方与 KBS World 条目；未确认现场改期。",
+      "pledis": "已查可公开索引的团方公告，未确认当期新增或取消；未证实全栏目覆盖。",
+      "organizers": "核对 Musicplant、Music Bank 和 KGMA；KGMA 主办方发布独立采访正片。",
+      "broadcasters_producers": "核查 SBS、MBC、KBS、节目制作方及日韩平台；SBS MC 剪辑核实，KBS World 与 Hulu 分别对照。",
+      "official_video": "核验两条独立官方正片的频道、播放元数据、原时区、片长与成员；休宁凯年末派对为预告。"
     },
     "coverage_ends": {},
     "publication_validation": {
-      "status": "verified_in_full_public_ics",
-      "checked_at": "2026-12-07T14:30:00Z",
-      "event_count": 2857,
-      "public_sha256": "55c6b2752f5b17042df22b6611bae15839a2a9a13b8edaca647d2770b81c4194",
-      "actions_run_id": 47837005504
+      "status": "pending_public_readback"
     }
   },
   "morning_review": {

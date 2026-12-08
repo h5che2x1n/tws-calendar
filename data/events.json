@@ -27429,5 +27429,53 @@
       "https://www.youtube.com/watch?v=VxzDg-Cb3_w": "正片"
     },
     "remind_at_start": true
+  },
+  {
+    "id": "20261207-tws-kgma-2026-backstage-interview-full",
+    "title": "📺 TWS｜2026 KGMA 幕后采访完整版",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-07T10:37:32+09:00",
+    "end": "2026-12-07T10:39:42+09:00",
+    "details": "全员｜主办方发布的 2 分 10 秒幕后采访，独立于 11 月 8 日典礼及舞台回看。",
+    "source_url": "https://www.youtube.com/watch?v=bmIExD_mcgQ",
+    "watch_url": "https://www.youtube.com/watch?v=bmIExD_mcgQ",
+    "location": "https://www.youtube.com/watch?v=bmIExD_mcgQ",
+    "media_links": {
+      "https://www.youtube.com/watch?v=bmIExD_mcgQ": "正片"
+    },
+    "original_timezone": "Asia/Seoul",
+    "source_type": "official",
+    "remind_at_start": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=bmIExD_mcgQ"
+    ],
+    "concise_notes": true,
+    "updated_at": "2026-12-08T14:00:00Z"
+  },
+  {
+    "id": "20261208-shinyu-inkigayo-mc-concepts-challenges",
+    "title": "📺 申惟｜SBS《人气歌谣》MC 造型与挑战合辑",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-08T10:00:23+09:00",
+    "end": "2026-12-08T10:15:00+09:00",
+    "details": "申惟与 EJ、Yihyun 的官方 MC 片段合辑；此条为视频上线，不代表新一期节目播出。",
+    "source_url": "https://www.youtube.com/watch?v=MhiIPKW6wJw",
+    "watch_url": "https://www.youtube.com/watch?v=MhiIPKW6wJw",
+    "location": "https://www.youtube.com/watch?v=MhiIPKW6wJw",
+    "media_links": {
+      "https://www.youtube.com/watch?v=MhiIPKW6wJw": "正片"
+    },
+    "original_timezone": "Asia/Seoul",
+    "source_type": "official",
+    "remind_at_start": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=MhiIPKW6wJw"
+    ],
+    "concise_notes": true,
+    "updated_at": "2026-12-08T14:00:00Z"
   }
 ]
