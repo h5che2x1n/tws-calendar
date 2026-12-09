@@ -1,0 +1,38 @@
+{
+  "run_id": "2026-12-09-morning",
+  "checked_at": "2026-12-09T01:00:00Z",
+  "baseline_commit": "f9b9e1befffc795e5b90005362f70449d35e0469",
+  "lookback_beijing": [
+    "2026-12-03",
+    "2026-12-09"
+  ],
+  "coverage_since": "检查昨日、上次晚间已核后的可见变化与未覆盖线索，不将部分访问标作全量。",
+  "source_coverage": {
+    "weverse": "公告正文官方搜索索引确认年历正片北京时间 09:00；发行公告确认约 39 分钟；正片需数字兑换码，未直接播放。复核媒体列表及 Musicplant 正文。",
+    "official_x": "核全球账号镜像原创、转发、回复；原站及日本账号不可完整访问，不推进来源游标。",
+    "japan": "查日本官网新闻和日程、Music Bank 主办方，未验证额外改期。",
+    "pledis": "查看公开官页及可索引公告，未确认新增档期。",
+    "organizers": "复核 Musicplant 今晚签售及 Music Bank 已知现场信息；Musicplant 未公布具体场馆。",
+    "broadcasters_producers": "查韩中英索引及 SBSKPOP、节目制作方和电视台候选；未确认新的出演或正片。",
+    "official_video": "团方频道页未返回完整列表；Weverse 核得年历正片，链接至官方观看平台，非实体商品发行。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261209-tws-season-greetings-2027-vod"
+    ],
+    "updated": [],
+    "canceled": []
+  },
+  "pending": [
+    "休宁凯年末派对正片时刻与 UP CONO 2 EP8 尚缺制作方确认。",
+    "KBS World 12/29 节目详情与首页时刻不一致，保留与现有 Hulu 条目区分，待播出方明确。",
+    "部分签售与品牌候选没有可复核的一手来源；没有据此取消。"
+  ],
+  "validation": {
+    "tests_passed": 51,
+    "local_ics_count": 3068,
+    "local_ics_sha256": "b1ee2544eee818ac3ee07c010e6a984e0e220d33bc0b18af9ae87d5000bcae7d"
+  },
+  "status": "verified_locally_pending_public_readback"
+}

@@ -27477,5 +27477,27 @@
     ],
     "concise_notes": true,
     "updated_at": "2026-12-08T14:00:00Z"
+  },
+  {
+    "id": "20261209-tws-season-greetings-2027-vod",
+    "title": "📺 TWS｜2027 Season’s Greetings 正片",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-09T10:00:00+09:00",
+    "end": "2026-12-09T10:39:00+09:00",
+    "updated_at": "2026-12-09T01:00:00Z",
+    "location": "https://weverse.io/tws/media",
+    "watch_url": "https://weverse.io/tws/media",
+    "details": "全员年历企划正片，约 39 分钟。登录 Weverse，用套装附带的数字兑换码解锁；这不是实体年历发行时间。",
+    "source_url": "https://weverse.io/tws/notice/41541",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41541",
+      "https://weverse.io/tws/notice/41049"
+    ],
+    "concise_notes": true,
+    "remind_at_start": true
   }
 ]

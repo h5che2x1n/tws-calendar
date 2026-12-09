@@ -115,21 +115,20 @@
     }
   },
   "morning_review": {
-    "checked_at": "2026-12-08T01:00:00Z",
-    "baseline_commit": "5e45e95fad66f91eef5145ee2c08f648cbcb3080",
-    "report": "data/reviews/2026-12-08-morning.json",
+    "checked_at": "2026-12-09T01:00:00Z",
+    "baseline_commit": "f9b9e1befffc795e5b90005362f70449d35e0469",
+    "report": "data/reviews/2026-12-09-morning.json",
     "calendar_changes": [
-      "20261207-tws-bangkok-singapore-tour-behind",
-      "20261207-dohoon-mbc-seoul-song-festival-prelim-video"
+      "20261209-tws-season-greetings-2027-vod"
     ],
     "coverage": {
-      "weverse": "媒体列表与两条正片详情可读取；公告列表可索引，无法保证公告完整。",
-      "official_x": "搜索索引与公开镜像可见原创、独立转发及回复视图；官方主页无法直接访问，引用及日本账号未完整覆盖。",
-      "japan": "读日本官网新闻与日程，以及 Music Bank 主办方当前公告，未确认新增改期或取消。",
-      "pledis": "核对 PLEDIS TWS 官页与公开通知索引，未确认额外变动。",
-      "organizers": "已知 Music Bank、日本和 Weverse 活动交叉比对；未确认额外新行程。",
-      "broadcasters_producers": "核对 SBS、MBC/KBS 与制作方公开结果；MBC 预赛选手揭面合辑由节目官方 YouTube 核实。",
-      "official_video": "核对所发现的 TWS、MBC、TXT 官方视频的频道、题名与元数据；新增两条正片。"
+      "weverse": "公告正文官方搜索索引确认年历正片北京时间 09:00；发行公告确认约 39 分钟；正片需数字兑换码，未直接播放。复核媒体列表及 Musicplant 正文。",
+      "official_x": "核全球账号镜像原创、转发、回复；原站及日本账号不可完整访问，不推进来源游标。",
+      "japan": "查日本官网新闻和日程、Music Bank 主办方，未验证额外改期。",
+      "pledis": "查看公开官页及可索引公告，未确认新增档期。",
+      "organizers": "复核 Musicplant 今晚签售及 Music Bank 已知现场信息；Musicplant 未公布具体场馆。",
+      "broadcasters_producers": "查韩中英索引及 SBSKPOP、节目制作方和电视台候选；未确认新的出演或正片。",
+      "official_video": "团方频道页未返回完整列表；Weverse 核得年历正片，链接至官方观看平台，非实体商品发行。"
     },
     "coverage_ends": {},
     "publication_validation": {
