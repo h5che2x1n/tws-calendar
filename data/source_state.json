@@ -94,26 +94,16 @@
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
   "manual_review_report": "data/reviews/2026-12-06-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-08T14:00:00Z",
-    "baseline_commit": "59bd94a18bb900c82b2de135ea0e228d29fea718",
-    "report": "data/reviews/2026-12-08-evening.json",
-    "calendar_changes": [
-      "20261207-tws-kgma-2026-backstage-interview-full",
-      "20261208-shinyu-inkigayo-mc-concepts-challenges"
+    "checked_at": "2026-12-09T13:59:50Z",
+    "report": "data/reviews/2026-12-09-evening.json",
+    "added_event_ids": [
+      "20261208-kyungmin-na-yoon-kwon-dingo-killing-voice-2",
+      "20261209-kyungmin-na-yoon-kwon-expectation-recording-behind",
+      "20261209-dohoon-kyungmin-hueningkai-year-end-party-ep1",
+      "20261210-tws-sbs-upcono-s2-ep8"
     ],
-    "coverage": {
-      "weverse": "看公告、媒体、年历发行和 Musicplant 正文；已知档期未确认有变更，公告完整性未获验证。",
-      "official_x": "全球官方账号公开索引和镜像的原创、转发与回复画面已查；原站不可访问，未验证引用、日本账号完整覆盖。",
-      "japan": "看日本官网新闻及日程、Music Bank 主办方与 KBS World 条目；未确认现场改期。",
-      "pledis": "已查可公开索引的团方公告，未确认当期新增或取消；未证实全栏目覆盖。",
-      "organizers": "核对 Musicplant、Music Bank 和 KGMA；KGMA 主办方发布独立采访正片。",
-      "broadcasters_producers": "核查 SBS、MBC、KBS、节目制作方及日韩平台；SBS MC 剪辑核实，KBS World 与 Hulu 分别对照。",
-      "official_video": "核验两条独立官方正片的频道、播放元数据、原时区、片长与成员；休宁凯年末派对为预告。"
-    },
-    "coverage_ends": {},
-    "publication_validation": {
-      "status": "pending_public_readback"
-    }
+    "updated_event_ids": [],
+    "status": "verified_locally_pending_public_readback"
   },
   "morning_review": {
     "checked_at": "2026-12-09T01:00:00Z",

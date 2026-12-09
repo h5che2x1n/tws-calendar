@@ -27499,5 +27499,128 @@
     ],
     "concise_notes": true,
     "remind_at_start": true
+  },
+  {
+    "id": "20261208-kyungmin-na-yoon-kwon-dingo-killing-voice-2",
+    "title": "🎵 炅潣、罗允权｜Dingo Music《Killing Voice》Part 2",
+    "start": "2026-12-08T18:00:00+09:00",
+    "updated_at": "2026-12-09T13:59:50Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/watch?v=jAwIsFGWmnM&t=840s",
+    "details": "炅潣、罗允权｜合唱《期待》，从正片 14:00 开始。与 1theK 户外录音室舞台分开。",
+    "source_url": "https://x.com/dingo_official/status/2130225894182830233",
+    "official_sources": [
+      "https://x.com/dingo_official/status/2130225894182830233",
+      "https://www.youtube.com/watch?v=jAwIsFGWmnM"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "KYUNGMIN"
+    ],
+    "remind_at_start": true,
+    "watch_url": "https://www.youtube.com/watch?v=jAwIsFGWmnM&t=840s",
+    "media_links": {
+      "https://www.youtube.com/watch?v=jAwIsFGWmnM&t=840s": "正片"
+    },
+    "end": "2026-12-08T18:16:25+09:00",
+    "actual_duration_seconds": 985,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=jAwIsFGWmnM",
+    "duration_source_field": "YouTube final chapter endTimeMs (985000)"
+  },
+  {
+    "id": "20261209-kyungmin-na-yoon-kwon-expectation-recording-behind",
+    "title": "🎬 炅潣、罗允权｜《期待》录音幕后",
+    "start": "2026-12-09T18:00:07+09:00",
+    "updated_at": "2026-12-09T13:59:50Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/watch?v=pjTsJWgfFHs",
+    "details": "炅潣、罗允权｜S27M 发布的录音棚幕后，10 分 57 秒。不是 1theK 户外录音室拍摄花絮。",
+    "source_url": "https://www.youtube.com/watch?v=pjTsJWgfFHs",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=pjTsJWgfFHs",
+      "https://x.com/S27M_official/status/2130588278852407766"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "KYUNGMIN"
+    ],
+    "remind_at_start": true,
+    "watch_url": "https://www.youtube.com/watch?v=pjTsJWgfFHs",
+    "media_links": {
+      "https://www.youtube.com/watch?v=pjTsJWgfFHs": "正片"
+    },
+    "end": "2026-12-09T18:11:04+09:00",
+    "actual_duration_seconds": 657,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=pjTsJWgfFHs",
+    "duration_source_field": "videoDetails.lengthSeconds"
+  },
+  {
+    "id": "20261209-dohoon-kyungmin-hueningkai-year-end-party-ep1",
+    "title": "📺 道勋、炅潣｜休宁凯的朋友们也扑通扑通 · 年末派对 EP.1",
+    "start": "2026-12-09T21:00:00+09:00",
+    "updated_at": "2026-12-09T13:59:50Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/watch?v=xTJz0067DhM",
+    "details": "道勋、炅潣｜这个村子里人人都是休宁凯的朋友。年末派对特别篇正片，30 分 17 秒。",
+    "source_url": "https://www.youtube.com/watch?v=xTJz0067DhM",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=xTJz0067DhM",
+      "https://www.youtube.com/watch?v=tm-6s84JTKw"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "DOHOON",
+      "KYUNGMIN"
+    ],
+    "remind_at_start": true,
+    "watch_url": "https://www.youtube.com/watch?v=xTJz0067DhM",
+    "media_links": {
+      "https://www.youtube.com/watch?v=xTJz0067DhM": "正片"
+    },
+    "end": "2026-12-09T21:30:17+09:00",
+    "actual_duration_seconds": 1817,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=xTJz0067DhM",
+    "duration_source_field": "videoDetails.lengthSeconds"
+  },
+  {
+    "id": "20261210-tws-sbs-upcono-s2-ep8",
+    "title": "📺 申惟、英宰、炅潣｜SBSKPOP《UPCONO 2》EP.8",
+    "start": "2026-12-10T19:00:00+09:00",
+    "updated_at": "2026-12-09T13:59:50Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/@SBSKPOP",
+    "details": "申惟、英宰、炅潣｜SBSKPOP 公布第 8 集播出时间。正片链接尚未发布，先保留官方节目频道。",
+    "source_url": "https://x.com/kpop_sbs/status/2130603747911045389",
+    "official_sources": [
+      "https://x.com/kpop_sbs/status/2130603747911045389"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "SHINYU",
+      "YOUNGJAE",
+      "KYUNGMIN"
+    ],
+    "remind_at_start": true,
+    "duration_category": "variety",
+    "end_estimated": true
   }
 ]

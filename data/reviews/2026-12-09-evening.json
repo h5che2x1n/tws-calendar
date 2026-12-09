@@ -1,0 +1,46 @@
+{
+  "run_id": "2026-12-09-evening",
+  "checked_at": "2026-12-09T13:59:50Z",
+  "baseline_commit": "651cc620e6ba5e55a1a0ea6c763ff592377f5452",
+  "lookback_beijing": [
+    "2026-12-03",
+    "2026-12-09"
+  ],
+  "coverage_since": "从 12 月 9 日早轮覆盖点补查，并纳入可确认的遗漏；本轮不推进未确认完整的游标。",
+  "source_coverage": {
+    "weverse": "公告清单直连为应用外壳；复读公开索引/公告，年历与 Musicplant 无改期，不推进清单游标。",
+    "official_x": "全球团号的原创、转发和回复透过索引与镜像检查；X 原站与日本账号、引用未证实完整覆盖，不推进游标。",
+    "japan": "读取日本官网日程/新闻与东京活动原文；会报 12/9 只改咨询说明；东京不公开具体时间与场馆。",
+    "pledis": "核查可见站点和公开公告索引，未确认新增或取消；未证实全栏覆盖。",
+    "organizers_brands": "复核 YES24 官方与 Musicplant 活动、东京及近期签售和品牌候选，无已确认档期变动。",
+    "broadcasters_producers": "查询 SBSKPOP、KBS World、节目制作方；SBS EP.8 照片及公告确认排期；KBS 电视排期冲突留待核。",
+    "official_video": "直接读取 TWS、TXT、SBSKPOP 官方频道和 Dingo、S27M、TXT 正片元数据，检查近期候选去重。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261208-kyungmin-na-yoon-kwon-dingo-killing-voice-2",
+      "20261209-kyungmin-na-yoon-kwon-expectation-recording-behind",
+      "20261209-dohoon-kyungmin-hueningkai-year-end-party-ep1",
+      "20261210-tws-sbs-upcono-s2-ep8"
+    ],
+    "updated": [],
+    "canceled": []
+  },
+  "pending": [
+    "12/16 休宁凯特别篇 EP.2 有节目时间，单集 TWS 出演仍待确证。",
+    "UPCONO 2 EP.8 已录排期，下一轮补正片链接与片长；曼谷 EP.3 官方频道未见正片。",
+    "ILLIT 挑战幕后及 xikers 幕后关联片段有公开视频与观众线索，片内成员或时刻未完成独立核实，暂不新增。",
+    "KBS World 12/29 节目详情仍标 20:15 JST；先前节目表 20:30 尚未澄清，不动 Hulu 既有档期。",
+    "未见额外签售或上海品牌候选的可复核主办方信息。"
+  ],
+  "status": "verified_locally_pending_public_readback",
+  "validation": {
+    "tests_passed": 51,
+    "local_ics_count": 3072,
+    "local_ics_sha256": "af4bc9b5d290482b31a385527e1bc46c86fd2d84323b3d4fb5739d3f6166d42a",
+    "added_count": 4,
+    "modified_count": 0,
+    "removed_count": 0
+  }
+}
