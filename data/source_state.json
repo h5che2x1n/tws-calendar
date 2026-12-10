@@ -106,20 +106,21 @@
     "status": "verified_locally_pending_public_readback"
   },
   "morning_review": {
-    "checked_at": "2026-12-09T01:00:00Z",
-    "baseline_commit": "f9b9e1befffc795e5b90005362f70449d35e0469",
-    "report": "data/reviews/2026-12-09-morning.json",
+    "checked_at": "2026-12-10T01:03:51Z",
+    "baseline_commit": "45fcd69794306f45730f08fff9280a45ee1d7533",
+    "report": "data/reviews/2026-12-10-morning.json",
     "calendar_changes": [
-      "20261209-tws-season-greetings-2027-vod"
+      "20261209-shinyu-hyeri-call-my-name-challenge",
+      "20261210-tws-vr-fest-109-shinjuku-tag-live-label"
     ],
     "coverage": {
-      "weverse": "公告正文官方搜索索引确认年历正片北京时间 09:00；发行公告确认约 39 分钟；正片需数字兑换码，未直接播放。复核媒体列表及 Musicplant 正文。",
-      "official_x": "核全球账号镜像原创、转发、回复；原站及日本账号不可完整访问，不推进来源游标。",
-      "japan": "查日本官网新闻和日程、Music Bank 主办方，未验证额外改期。",
-      "pledis": "查看公开官页及可索引公告，未确认新增档期。",
-      "organizers": "复核 Musicplant 今晚签售及 Music Bank 已知现场信息；Musicplant 未公布具体场馆。",
-      "broadcasters_producers": "查韩中英索引及 SBSKPOP、节目制作方和电视台候选；未确认新的出演或正片。",
-      "official_video": "团方频道页未返回完整列表；Weverse 核得年历正片，链接至官方观看平台，非实体商品发行。"
+      "weverse": "公告列表和媒体直连仅应用外壳，检索官方公告正文；Musicplant 及已知档期无改期依据。不推进未覆盖游标。",
+      "official_x": "原站两账号 403；逐项看全球和日本账号可见原创、转发、回复与引用线索；日本账号转发影院新品，同一合拍短片跨平台去重；不把镜像当完整覆盖。",
+      "japan": "复查官网新闻和日程；双白金认证非行程，东京活动具体时刻仅参加者可知；VR 放映档期不因联动新品变更。",
+      "pledis": "公告官页可访问但未返回条目，复核索引，不推进游标。",
+      "organizers_brands": "主办方核对 Music Bank 现场、109 新宿联动、AmazeVR 天津及签售；天津场馆尚无新增可靠依据。",
+      "broadcasters_producers": "复查 SBSKPOP、KBS World、MBC 等；KBS World 电视仍有 20:15 与 20:30 JST 冲突，Hulu 不动；节目预告未冒充正片。",
+      "official_video": "读 TWS、SBSKPOP、TXT 官方频道，TWS Shorts 正片核实 11 秒与官方公开时刻。"
     },
     "coverage_ends": {},
     "publication_validation": {

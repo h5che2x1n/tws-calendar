@@ -27622,5 +27622,57 @@
     "remind_at_start": true,
     "duration_category": "variety",
     "end_estimated": true
+  },
+  {
+    "id": "20261209-shinyu-hyeri-call-my-name-challenge",
+    "title": "🎬 申惟｜与李惠利合拍《Call My Name》挑战",
+    "start": "2026-12-09T17:00:19+09:00",
+    "end": "2026-12-09T17:00:30+09:00",
+    "all_day": false,
+    "location": "https://www.youtube.com/shorts/JjIfKY99WaM",
+    "watch_url": "https://www.youtube.com/shorts/JjIfKY99WaM",
+    "details": "申惟｜与李惠利合拍《Call My Name》舞蹈挑战。",
+    "source_url": "https://www.youtube.com/shorts/JjIfKY99WaM",
+    "official_sources": [
+      "https://www.youtube.com/shorts/JjIfKY99WaM",
+      "https://x.com/TWS_PLEDIS/status/2130573325541978362",
+      "https://www.instagram.com/reel/DguGc03JBK0/"
+    ],
+    "members": [
+      "SHINYU"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "actual_duration_seconds": 11,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/JjIfKY99WaM",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "remind_at_start": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "concise_notes": true,
+    "updated_at": "2026-12-10T01:03:51Z"
+  },
+  {
+    "id": "20261210-tws-vr-fest-109-shinjuku-tag-live-label",
+    "title": "🛍️ TWS｜VR FEST 2026 限定罐装饮料发售 · 新宿",
+    "start": "2026-12-10",
+    "end": "2027-01-15",
+    "all_day": true,
+    "location": "109 Cinemas Premium Shinjuku，9 楼 POST CREDIT",
+    "details": "VR FEST 2026 官方联动，TWS 款共两种设计。12 月 10 日至 1 月 14 日限量销售，售完即止，购买无需电影票。不是成员到场，也不是 TWS 的 VR 放映档期。",
+    "source_url": "https://x.com/109_PREMIUM_SJ/status/2130565658111103064",
+    "official_sources": [
+      "https://x.com/109_PREMIUM_SJ/status/2130565658111103064",
+      "https://tws-official.jp/news/86f987f2f9fc"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "event_type": "merch_release",
+    "remind_at_start": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "source_type": "official",
+    "concise_notes": true,
+    "updated_at": "2026-12-10T01:03:51Z"
   }
 ]
