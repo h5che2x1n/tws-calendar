@@ -238,12 +238,12 @@
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 2／申惟 MC",
     "status": "confirmed",
-    "sequence": 12,
+    "sequence": 13,
     "all_day": false,
     "start": "2026-12-25T17:30:00+09:00",
-    "updated_at": "2026-12-05T01:03:10Z",
-    "location": "KINTEX · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c",
+    "updated_at": "2026-12-10T14:00:01Z",
+    "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
+    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw",
     "source_url": "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
     "geo": [
       37.66889,
@@ -254,7 +254,8 @@
       "https://news.sbs.co.kr/news/endPage.do?gubun=95&newsId=N1008837439&serviceDt=",
       "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
       "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03",
-      "https://help-origin.unext.jp/info-video/detail/info250c"
+      "https://help-origin.unext.jp/info-video/detail/info250c",
+      "https://weverse.io/tws/notice/41784?hl=zh-tw"
     ],
     "concise_notes": true,
     "watch_url": "https://www.sbs.co.kr/live"
@@ -562,19 +563,29 @@
     "id": "20261210-tws-tours-bangkok-ep3",
     "title": "📺 TWS｜TWS TOURS in BANGKOK EP.3",
     "status": "confirmed",
-    "sequence": 7,
+    "sequence": 8,
     "all_day": false,
     "start": "2026-12-10T20:00:00+09:00",
-    "updated_at": "2026-11-28T08:19:07Z",
-    "location": "",
-    "details": "TWS《TWS TOURS in BANGKOK》第 3 集。\n官方预告：https://weverse.io/tws/media/0-181639003",
-    "source_url": "https://x.com/TWS_PLEDIS/status/2123370719396626596",
+    "updated_at": "2026-12-10T14:00:01Z",
+    "location": "https://www.youtube.com/watch?v=S0kgJyE2O9c",
+    "details": "曼谷旅行记 第三集，正片 31 分 44 秒。\n官方预告：https://weverse.io/tws/media/0-181639003",
+    "source_url": "https://www.youtube.com/watch?v=S0kgJyE2O9c",
     "remind_at_start": true,
-    "end": "2026-12-10T21:00:00+09:00",
-    "end_estimated": true,
+    "end": "2026-12-10T20:31:44+09:00",
+    "end_estimated": false,
     "duration_category": "variety",
     "concise_notes": true,
-    "watch_url": "https://www.youtube.com/@TWS_PLEDIS"
+    "watch_url": "https://www.youtube.com/watch?v=S0kgJyE2O9c",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=S0kgJyE2O9c",
+      "https://x.com/TWS_PLEDIS/status/2130980855824916666",
+      "https://x.com/TWS_PLEDIS/status/2123370719396626596"
+    ],
+    "actual_duration_seconds": 1904,
+    "duration_source_url": "https://www.youtube.com/watch?v=S0kgJyE2O9c",
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul"
   },
   {
     "id": "20261217-tws-tours-bangkok-ep4",
@@ -27601,14 +27612,16 @@
     "id": "20261210-tws-sbs-upcono-s2-ep8",
     "title": "📺 申惟、英宰、炅潣｜SBSKPOP《UPCONO 2》EP.8",
     "start": "2026-12-10T19:00:00+09:00",
-    "updated_at": "2026-12-09T13:59:50Z",
+    "updated_at": "2026-12-10T14:00:01Z",
     "all_day": false,
-    "sequence": 0,
+    "sequence": 1,
     "status": "confirmed",
-    "location": "https://www.youtube.com/@SBSKPOP",
-    "details": "申惟、英宰、炅潣｜SBSKPOP 公布第 8 集播出时间。正片链接尚未发布，先保留官方节目频道。",
-    "source_url": "https://x.com/kpop_sbs/status/2130603747911045389",
+    "location": "https://www.youtube.com/watch?v=485SoCbcfjE",
+    "details": "申惟、英宰、炅潣｜与 RESCENE 进行肢体猜词对决，正片 16 分 38 秒。",
+    "source_url": "https://www.youtube.com/watch?v=485SoCbcfjE",
     "official_sources": [
+      "https://www.youtube.com/watch?v=485SoCbcfjE",
+      "https://x.com/kpop_sbs/status/2130965803319308472",
       "https://x.com/kpop_sbs/status/2130603747911045389"
     ],
     "source_type": "official",
@@ -27621,7 +27634,12 @@
     ],
     "remind_at_start": true,
     "duration_category": "variety",
-    "end_estimated": true
+    "end_estimated": false,
+    "watch_url": "https://www.youtube.com/watch?v=485SoCbcfjE",
+    "end": "2026-12-10T19:16:38+09:00",
+    "actual_duration_seconds": 998,
+    "duration_source_url": "https://www.youtube.com/watch?v=485SoCbcfjE",
+    "duration_source_field": "videoDetails.lengthSeconds"
   },
   {
     "id": "20261209-shinyu-hyeri-call-my-name-challenge",
@@ -27674,5 +27692,58 @@
     "source_type": "official",
     "concise_notes": true,
     "updated_at": "2026-12-10T01:03:51Z"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-10T14:00:01Z",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "remind_at_start": true,
+    "id": "20261210-shinyu-jihoon-kyungmin-bread-unnie-volleyball-ep15",
+    "title": "📺 申惟、志薰、炅潣｜金软景《배좋좋》排球节目 EP.15",
+    "start": "2026-12-10T18:00:29+09:00",
+    "end": "2026-12-10T18:33:43+09:00",
+    "location": "https://www.youtube.com/watch?v=IctDPmseY3o",
+    "watch_url": "https://www.youtube.com/watch?v=IctDPmseY3o",
+    "details": "申惟、志薰、炅潣｜与金软景打排球，第二次见面。正片 33 分 14 秒。",
+    "source_url": "https://www.youtube.com/watch?v=IctDPmseY3o",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=IctDPmseY3o",
+      "https://x.com/TWS_PLEDIS/status/2130951110903189785"
+    ],
+    "members": [
+      "SHINYU",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "actual_duration_seconds": 1994,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=IctDPmseY3o",
+    "duration_source_field": "videoDetails.lengthSeconds"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-10T14:00:01Z",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "remind_at_start": true,
+    "id": "20261211-tws-sbs-gayo-daejeon-2026-audience-application",
+    "title": "🎟️ TWS｜SBS 歌谣大战 DAY 2 · Weverse 观众报名",
+    "start": "2026-12-11T16:00:00+09:00",
+    "end": "2026-12-11T16:10:00+09:00",
+    "location": "",
+    "details": "北京时间 15:00–15:10，经 TWS Weverse 公告内报名，限符合条件的 42 Membership（GL）会员，30 个名额先到先得。此条为报名，不是演出或集合。",
+    "source_url": "https://weverse.io/tws/notice/41784?hl=zh-tw",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41784?hl=zh-tw"
+    ],
+    "event_type": "application",
+    "end_estimated": false
   }
 ]

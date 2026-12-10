@@ -1,0 +1,46 @@
+{
+  "run_id": "2026-12-10-evening",
+  "checked_at": "2026-12-10T14:00:01Z",
+  "baseline_commit": "fedb58acab19b5fbcc4fa016a78fb7b8afc7e737",
+  "lookback_beijing": [
+    "2026-12-04",
+    "2026-12-10"
+  ],
+  "coverage_since": "复核早间以来的可见官方变化并补查缺口；未完整覆盖的来源不推进游标。",
+  "source_coverage": {
+    "weverse": "直接列表为应用外壳；从官方 X 发现 41784，Weverse 官方正文索引核到歌谣大战观众报名、场馆和签到。清单完整性未证实。",
+    "official_x": "全球与日本账号原站 403；读可见官方原创、引用和转发镜像，核实 SBS、TBS 及 TWS 正片；不推进完整覆盖游标。",
+    "japan": "读官网新闻、日程和东京 SODA SODA 原文；具体会场和时刻未公开，机场内容不作为独立活动。",
+    "pledis": "官网公告页未载出列表条目，检索可见公告。",
+    "organizers_brands": "复核 Music Bank 主办方、东京活动及公开签售；没有可证实的改期或取消。",
+    "broadcasters_producers": "核对 SBSKPOP、金软景官方节目和 TBS；TBS 此次转发为预告，12/27 原档期未变。",
+    "official_video": "官方播放器核实 SBS 与 TWS 正片、金软景排球节目和片长、原时区、出演名单。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261210-shinyu-jihoon-kyungmin-bread-unnie-volleyball-ep15",
+      "20261211-tws-sbs-gayo-daejeon-2026-audience-application"
+    ],
+    "updated": [
+      "20261210-tws-sbs-upcono-s2-ep8",
+      "20261210-tws-tours-bangkok-ep3",
+      "90f52657-8b3a-58d7-9839-6f2d04163eb3"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "KBS World 12/29 日本电视时刻冲突留待澄清；Hulu 独立。",
+    "12/16 休宁凯 EP.2 尚无单集成员确认；ILLIT 与 xikers 后台相关片段证据不足。",
+    "东京都内冬季活动的详细场馆和时刻只对参加者公布，未填猜测。"
+  ],
+  "status": "verified_locally_pending_public_readback",
+  "validation": {
+    "tests_passed": 51,
+    "local_ics_count": 3076,
+    "local_ics_sha256": "980ac84707bd0d3f6430a8600b5369cfc89ff4ced5c52f5ae1048fd5513c8059",
+    "added_count": 2,
+    "modified_count": 3,
+    "removed_count": 0
+  }
+}

@@ -94,16 +94,29 @@
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
   "manual_review_report": "data/reviews/2026-12-06-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-09T13:59:50Z",
-    "report": "data/reviews/2026-12-09-evening.json",
-    "added_event_ids": [
-      "20261208-kyungmin-na-yoon-kwon-dingo-killing-voice-2",
-      "20261209-kyungmin-na-yoon-kwon-expectation-recording-behind",
-      "20261209-dohoon-kyungmin-hueningkai-year-end-party-ep1",
-      "20261210-tws-sbs-upcono-s2-ep8"
+    "checked_at": "2026-12-10T14:00:01Z",
+    "baseline_commit": "fedb58acab19b5fbcc4fa016a78fb7b8afc7e737",
+    "report": "data/reviews/2026-12-10-evening.json",
+    "calendar_changes": [
+      "20261210-shinyu-jihoon-kyungmin-bread-unnie-volleyball-ep15",
+      "20261211-tws-sbs-gayo-daejeon-2026-audience-application",
+      "20261210-tws-sbs-upcono-s2-ep8",
+      "20261210-tws-tours-bangkok-ep3",
+      "90f52657-8b3a-58d7-9839-6f2d04163eb3"
     ],
-    "updated_event_ids": [],
-    "status": "verified_locally_pending_public_readback"
+    "coverage": {
+      "weverse": "直接列表为应用外壳；从官方 X 发现 41784，Weverse 官方正文索引核到歌谣大战观众报名、场馆和签到。清单完整性未证实。",
+      "official_x": "全球与日本账号原站 403；读可见官方原创、引用和转发镜像，核实 SBS、TBS 及 TWS 正片；不推进完整覆盖游标。",
+      "japan": "读官网新闻、日程和东京 SODA SODA 原文；具体会场和时刻未公开，机场内容不作为独立活动。",
+      "pledis": "官网公告页未载出列表条目，检索可见公告。",
+      "organizers_brands": "复核 Music Bank 主办方、东京活动及公开签售；没有可证实的改期或取消。",
+      "broadcasters_producers": "核对 SBSKPOP、金软景官方节目和 TBS；TBS 此次转发为预告，12/27 原档期未变。",
+      "official_video": "官方播放器核实 SBS 与 TWS 正片、金软景排球节目和片长、原时区、出演名单。"
+    },
+    "coverage_ends": {},
+    "publication_validation": {
+      "status": "pending_public_readback"
+    }
   },
   "morning_review": {
     "checked_at": "2026-12-10T01:03:51Z",
