@@ -251,7 +251,9 @@ def clean_original(block):
     return result
 
 
-def build(events, original=None, *, excluded_ids=()):
+def build(events, original=None, *, excluded_ids=(), short_video_markers=None):
+    # Reviewed legacy video IDs only; never infer format from runtime or linked teasers.
+    short_video_markers = short_video_markers or {}
     lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//TWS Calendar//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:TWS 官方行程']
     seen = set()
     for e in events:
@@ -268,6 +270,11 @@ def build(events, original=None, *, excluded_ids=()):
             if url.scheme != 'https' or not url.netloc:
                 raise ValueError('source must be an HTTPS URL')
         updated = timestamp(e['updated_at'])
+        summary, sequence = e['title'], e['sequence']
+        if uid in short_video_markers and not summary.startswith('🎶 '):
+            updated = max(updated, timestamp(short_video_markers[uid]))
+            sequence += 1
+            summary = '🎶 ' + re.sub(r'^(?:🎬|📺|🛍️|🎙️|📣|🎵|🎤)\s+', '', summary, count=1)
         display_all_day = e['all_day'] is True
         local_start = local_end = None
         if e['all_day'] is True:
@@ -310,7 +317,7 @@ def build(events, original=None, *, excluded_ids=()):
             url = urlparse(e['watch_url'])
             if url.scheme != 'https' or not url.netloc:
                 raise ValueError('watch_url must be HTTPS')
-        lines += ['BEGIN:VEVENT', 'UID:' + uid + '@tws-calendar', 'DTSTAMP:' + fmt(updated), 'LAST-MODIFIED:' + fmt(updated), 'SEQUENCE:' + str(e['sequence']), startline]
+        lines += ['BEGIN:VEVENT', 'UID:' + uid + '@tws-calendar', 'DTSTAMP:' + fmt(updated), 'LAST-MODIFIED:' + fmt(updated), 'SEQUENCE:' + str(sequence), startline]
         if endline:
             lines.append(endline)
         location = e.get('location', '').split('\nhttps://maps.apple.com/', 1)[0]
@@ -339,7 +346,7 @@ def build(events, original=None, *, excluded_ids=()):
             lines.append('GEO:' + str(lat) + ';' + str(lon))
             params = ';X-ADDRESS="' + parameter(address) + '"' if sep and address else ''
             lines.append('X-APPLE-STRUCTURED-LOCATION;VALUE=URI' + params + ';X-APPLE-RADIUS=100;X-TITLE="' + parameter(label) + '":geo:' + str(lat) + ',' + str(lon))
-        lines += ['SUMMARY:' + escape(e['title']), 'DESCRIPTION:' + escape(desc)]
+        lines += ['SUMMARY:' + escape(summary), 'DESCRIPTION:' + escape(desc)]
         lines.append('STATUS:' + ('CANCELLED' if e['status'] == 'cancelled' else 'CONFIRMED'))
         if e.get('remind_at_start'):
             if e['all_day']:
@@ -367,6 +374,10 @@ if __name__ == '__main__':
     original = Path('data/original.ics').read_text(encoding='utf-8')
     config = json.loads(Path('data/calendar_milestones.json').read_text(encoding='utf-8'))
     events, excluded = apply_milestones(events, original_events(original), config)
-    Path('site/tws.ics').write_bytes(build(events, original, excluded_ids=excluded))
+    marker_config = json.loads(Path('data/short_video_markers.json').read_text(encoding='utf-8'))
+    short_video_markers = {uid: entry['updated_at'] for uid, entry in marker_config.items()}
+    Path('site/tws.ics').write_bytes(build(
+        events, original, excluded_ids=excluded, short_video_markers=short_video_markers,
+    ))
 
 
