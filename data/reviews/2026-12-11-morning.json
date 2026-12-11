@@ -1,0 +1,44 @@
+{
+  "run_id": "2026-12-11-morning",
+  "checked_at": "2026-12-11T01:03:11Z",
+  "baseline_commit": "54c102a390d09255cdbef2f8e2f7c0c8ecb5bcf5",
+  "lookback_beijing": [
+    "2026-12-05",
+    "2026-12-11"
+  ],
+  "coverage_since": "核查昨日及各来源上次实际覆盖以来，部分覆盖不推进游标。",
+  "source_coverage": {
+    "weverse": "公告列表直连仅应用外壳，交叉查公开公告索引，12/11 SBS 报名仍为北京时间 15:00–15:10。",
+    "official_x": "原站两团号 403，复核中日账号公开索引、镜像可见原创及转发、引用线索；不等同全量覆盖。",
+    "japan": "查官网新闻和日历及 Music Bank 日本主办方；确认 DAY 1 追加售票，不是演出改期。",
+    "pledis": "公告页面可开但未返回条目，补查可索引公告。",
+    "organizers_brands": "Music Bank 主办方与 Pia 售票链接，AmazeVR 天津与近期签售，未确认额外改期或取消。",
+    "broadcasters_producers": "复查 SBSKPOP、KBS、MBC 和相关节目。没有核实其他日期变更。",
+    "official_video": "读取 TWS 和 SBSKPOP 官方频道；核对 TWS Shorts 正片、成员、上传时间和片长。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261210-dohoon-kiss-my-soul",
+      "20261210-jihoon-sawadika",
+      "20261211-tws-music-bank-japan-extra-seats-sale"
+    ],
+    "updated": [],
+    "canceled": []
+  },
+  "pending": [
+    "天津 RUSH ROAD 仍缺可靠场馆及场次。",
+    "KBS World 12/29 两个官方开播时间待澄清；已有 Hulu 行程不动。",
+    "道勋《Study Group 2》客串线索待制作方及具体播出场次；未添置任意日期。",
+    "休宁凯特别篇 EP.2 及 ILLIT、xikers 幕后片段的 TWS 出演证据仍需补核。"
+  ],
+  "status": "verified_locally_pending_public_readback",
+  "validation": {
+    "tests_passed": 51,
+    "local_ics_count": 3079,
+    "local_ics_sha256": "404358dd5b07bcbf65d04dbc54a5e1d3996783210173572912e6ca07167dca57",
+    "added_count": 3,
+    "modified_count": 0,
+    "removed_count": 0
+  }
+}

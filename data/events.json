@@ -27745,5 +27745,84 @@
     ],
     "event_type": "application",
     "end_estimated": false
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-11T01:03:11Z",
+    "all_day": false,
+    "source_type": "official",
+    "concise_notes": true,
+    "id": "20261210-dohoon-kiss-my-soul",
+    "title": "🎬 道勋｜Kiss my soul",
+    "start": "2026-12-10T22:00:28+09:00",
+    "end": "2026-12-10T22:00:44+09:00",
+    "original_timezone": "Asia/Seoul",
+    "location": "https://www.youtube.com/shorts/5RwNn5l4_9g",
+    "watch_url": "https://www.youtube.com/shorts/5RwNn5l4_9g",
+    "details": "道勋｜TWS 官方短片，16 秒。",
+    "members": [
+      "DOHOON"
+    ],
+    "source_url": "https://www.youtube.com/shorts/5RwNn5l4_9g",
+    "official_sources": [
+      "https://www.youtube.com/shorts/5RwNn5l4_9g",
+      "https://x.com/TWS_PLEDIS/status/2131011215480836201"
+    ],
+    "actual_duration_seconds": 16,
+    "end_estimated": false,
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "duration_source_url": "https://www.youtube.com/shorts/5RwNn5l4_9g",
+    "remind_at_start": false
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-11T01:03:11Z",
+    "all_day": false,
+    "source_type": "official",
+    "concise_notes": true,
+    "id": "20261210-jihoon-sawadika",
+    "title": "🎬 志薰｜SaWaDiKa",
+    "start": "2026-12-10T21:00:29+09:00",
+    "end": "2026-12-10T21:00:59+09:00",
+    "original_timezone": "Asia/Seoul",
+    "location": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
+    "watch_url": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
+    "details": "志薰｜TWS 官方短片，30 秒。",
+    "members": [
+      "JIHOON"
+    ],
+    "source_url": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
+    "official_sources": [
+      "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
+      "https://x.com/TWS_PLEDIS/status/2130996124731482502"
+    ],
+    "actual_duration_seconds": 30,
+    "end_estimated": false,
+    "duration_source_field": "videoDetails.lengthSeconds",
+    "duration_source_url": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
+    "remind_at_start": false
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-11T01:03:11Z",
+    "all_day": false,
+    "source_type": "official",
+    "concise_notes": true,
+    "id": "20261211-tws-music-bank-japan-extra-seats-sale",
+    "title": "🎟️ TWS｜日本音银音乐节设备开放席开售",
+    "start": "2026-12-11T12:00:00+09:00",
+    "original_timezone": "Asia/Tokyo",
+    "location": "https://w.pia.jp/t/musicbank-gf2026/",
+    "details": "北京时间 11:00 开售，先到先得，售完即止。TWS 出演 12 月 12 日 DAY 1；该场最晚售至当天北京时间 16:00。部分座位视线可能受设备遮挡。此条为追加售票，不是演出。",
+    "source_url": "https://music-bank.jp/#tk_btn",
+    "official_sources": [
+      "https://music-bank.jp/#tk_btn",
+      "https://w.pia.jp/t/musicbank-gf2026/"
+    ],
+    "event_type": "ticket_sale",
+    "remind_at_start": true
   }
 ]
