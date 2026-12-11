@@ -391,12 +391,12 @@
     "id": "4b09c55b-86f8-57c4-a2b1-e6341fd221b0",
     "title": "🏆 TWS（申惟、道勋、英宰、志薰、炅潣）｜2026 Asia Artist Awards DAY 2",
     "status": "confirmed",
-    "sequence": 14,
+    "sequence": 15,
     "all_day": false,
     "start": "2026-12-06T17:00:00+08:00",
-    "updated_at": "2026-12-07T01:00:00Z",
+    "updated_at": "2026-12-11T14:01:47Z",
     "location": "高雄国家体育场 · 高雄市左營區世運大道100號\nhttps://maps.apple.com/?q=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B7%A6%E7%87%9F%E5%8D%80%E4%B8%96%E9%81%8B%E5%A4%A7%E9%81%93100%E8%99%9F",
-    "details": "申惟、道勋、英宰、志薰、炅潣｜出演 AAA 2026 第二天。北京时间 15:00 起红毯及直播，17:00 颁奖典礼。TWS 单独出场时刻未公布。\nDisney+ 第 2 天日本字幕直播入口，须订阅，地区可用性以平台为准。\n成员变更公告：https://weverse.io/tws/notice/41531\n直播时刻：https://www.disneyplus.com/ja-jp/explore/articles/asia-artist-award-2026\nTWS 获 AAA 最佳艺人（歌手部门）、最佳舞蹈表演；申惟、道勋与金宰元、文相敏合作演唱《花样男子》OST（抒情版），为典礼开场。\n官方开场舞台：https://www.youtube.com/watch?v=t3uIgOEGfHk\n团体舞台《Call My Name》《Nice to see you again》官方回看：https://www.youtube.com/watch?v=XBXRfh2wzzM\n主办方全景直拍：https://www.youtube.com/watch?v=vvgXFnASXmQ",
+    "details": "申惟、道勋、英宰、志薰、炅潣｜出演 AAA 2026 第二天。北京时间 15:00 起红毯及直播，17:00 颁奖典礼。TWS 单独出场时刻未公布。\nDisney+ 第 2 天日本字幕直播入口，须订阅，地区可用性以平台为准。\n成员变更公告：https://weverse.io/tws/notice/41531\n直播时刻：https://www.disneyplus.com/ja-jp/explore/articles/asia-artist-award-2026\nTWS 获 AAA 最佳艺人（歌手部门）、最佳舞蹈表演；申惟、道勋与金宰元、文相敏合作演唱《花样男子》OST（抒情版），为典礼开场。\n官方开场舞台：https://www.youtube.com/watch?v=t3uIgOEGfHk\n团体舞台《Call My Name》《Nice to see you again》官方回看：https://www.youtube.com/watch?v=XBXRfh2wzzM\n主办方全景直拍：https://www.youtube.com/watch?v=vvgXFnASXmQ\n申惟官方个人机位：https://www.youtube.com/watch?v=jUzfUJNygpw\n道勋官方个人机位：https://www.youtube.com/watch?v=jz6UfHgvfAA",
     "source_url": "https://www.asiaartistawards.com/news/3246",
     "geo": [
       22.70283,
@@ -419,12 +419,16 @@
       "https://x.com/TWS_PLEDIS/status/2129584778823536816",
       "https://www.starnewskorea.com/en/music/2026/12/06/2026120617402140995",
       "https://www.youtube.com/watch?v=XBXRfh2wzzM",
-      "https://www.youtube.com/watch?v=vvgXFnASXmQ"
+      "https://www.youtube.com/watch?v=vvgXFnASXmQ",
+      "https://www.youtube.com/watch?v=jUzfUJNygpw",
+      "https://www.youtube.com/watch?v=jz6UfHgvfAA"
     ],
     "media_links": {
       "https://www.youtube.com/watch?v=t3uIgOEGfHk": "官方开场舞台",
       "https://www.youtube.com/watch?v=XBXRfh2wzzM": "团体舞台官方回看",
-      "https://www.youtube.com/watch?v=vvgXFnASXmQ": "主办方全景直拍"
+      "https://www.youtube.com/watch?v=vvgXFnASXmQ": "主办方全景直拍",
+      "https://www.youtube.com/watch?v=jUzfUJNygpw": "申惟官方个人机位",
+      "https://www.youtube.com/watch?v=jz6UfHgvfAA": "道勋官方个人机位"
     }
   },
   {
@@ -24776,18 +24780,18 @@
     "id": "20261229-music-bank-japan-day1-hulu",
     "title": "📺 TWS｜Music Bank Global Festival 日本 DAY 1 · Hulu 播出",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-29T20:30:00+09:00",
     "end": "2026-12-29T23:20:00+09:00",
     "end_estimated": false,
     "duration_category": "year_end",
     "duration_seconds": 10200,
-    "duration_source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
-    "updated_at": "2026-11-29T01:09:07Z",
-    "location": "https://www.hulu.jp/",
-    "watch_url": "https://www.hulu.jp/",
-    "details": "12 月 12 日日本场 DAY 1 的定时录播，TWS 出演；需日本区 Hulu 月费会员，节目观看页待公布。部分歌曲可能因版权删减。\n同日另有 KBS World 电视播出，时刻见节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974",
+    "duration_source_url": "https://www.hulu.jp/livetv/1226109/889-1-942844",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "https://www.hulu.jp/livetv/1226109/889-1-942844",
+    "watch_url": "https://www.hulu.jp/livetv/1226109/889-1-942844",
+    "details": "12 月 12 日日本场 DAY 1 的定时录播，TWS 出演；需日本区 Hulu 月费会员。部分歌曲可能因版权删减。\n同日另有 KBS World 电视播出，时刻见节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974",
     "source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
     "source_type": "official",
     "original_timezone": "Asia/Tokyo",
@@ -24797,7 +24801,8 @@
     "official_sources": [
       "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
       "https://www.kbsworld.co.jp/program/detail?prSn=1974",
-      "https://www.music-bank.jp/"
+      "https://www.music-bank.jp/",
+      "https://www.hulu.jp/livetv/1226109/889-1-942844"
     ]
   },
   {
@@ -27824,5 +27829,135 @@
     ],
     "event_type": "ticket_sale",
     "remind_at_start": true
+  },
+  {
+    "id": "20261211-tws-to-us-challenge-behind-1",
+    "title": "📺 TWS｜《TO US》挑战拍摄幕后 #1",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-11T20:00:06+09:00",
+    "end": "2026-12-11T20:27:41+09:00",
+    "end_estimated": false,
+    "duration_seconds": 1655,
+    "duration_source_url": "https://www.youtube.com/watch?v=zx2LUU3emTQ",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "https://www.youtube.com/watch?v=zx2LUU3emTQ",
+    "watch_url": "https://www.youtube.com/watch?v=zx2LUU3emTQ",
+    "source_url": "https://www.youtube.com/watch?v=zx2LUU3emTQ",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "details": "《TO US》挑战拍摄幕后第 1 集，TWS 官方正片。",
+    "concise_notes": true,
+    "media_links": {
+      "https://www.youtube.com/watch?v=zx2LUU3emTQ": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=zx2LUU3emTQ"
+    ],
+    "remind_at_start": true
+  },
+  {
+    "id": "20261211-dingo-citypop-car-live-3",
+    "title": "📺 道勋、英宰、志薰、炅潣｜Dingo CITYPOP CAR LIVE 3",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-11T22:00:13+09:00",
+    "end": "2026-12-11T22:06:56+09:00",
+    "end_estimated": false,
+    "duration_seconds": 403,
+    "duration_source_url": "https://www.youtube.com/watch?v=E5myuUITbek",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "https://www.youtube.com/watch?v=E5myuUITbek",
+    "watch_url": "https://www.youtube.com/watch?v=E5myuUITbek",
+    "source_url": "https://www.youtube.com/watch?v=E5myuUITbek",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "Dingo Music · YouTube",
+    "details": "道勋、英宰、志薰、炅潣｜Dingo Music 官方现场正片，演唱《Call My Name》《初次见面并不按计划进行》的 City Pop 改编版。",
+    "concise_notes": true,
+    "media_links": {
+      "https://www.youtube.com/watch?v=E5myuUITbek": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=E5myuUITbek",
+      "https://x.com/tws_pledis/status/2131383500515213418"
+    ],
+    "remind_at_start": true
+  },
+  {
+    "id": "20261211-shinyu-jihoon-kyungmin-kim-yeon-koung-call-my-name",
+    "title": "🎶 申惟、志薰、炅潣｜与金软景合拍《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-11T18:00:01+09:00",
+    "end": "2026-12-11T18:00:15+09:00",
+    "end_estimated": false,
+    "duration_seconds": 14,
+    "duration_source_url": "https://www.youtube.com/shorts/mgvzgoL2aSA",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "https://www.youtube.com/shorts/mgvzgoL2aSA",
+    "watch_url": "https://www.youtube.com/shorts/mgvzgoL2aSA",
+    "source_url": "https://www.youtube.com/shorts/mgvzgoL2aSA",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "金软景 · YouTube Shorts",
+    "details": "申惟、志薰、炅潣｜金软景官方频道发布的《Call My Name》挑战短视频，与排球节目正片分开。",
+    "concise_notes": true,
+    "media_links": {
+      "https://www.youtube.com/shorts/mgvzgoL2aSA": "官方短视频"
+    },
+    "official_sources": [
+      "https://www.youtube.com/shorts/mgvzgoL2aSA"
+    ]
+  },
+  {
+    "id": "20270124-tws-japan-tour-yokohama-uncut-tbs-repeat",
+    "title": "📺 TWS｜日本巡演横滨最终场全曲无删减电视重播",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-24T22:00:00+09:00",
+    "end": "2027-01-25T01:10:00+09:00",
+    "end_estimated": false,
+    "duration_seconds": 11400,
+    "duration_source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "",
+    "source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "platform": "TBS Channel 1",
+    "remind_at_start": true,
+    "concise_notes": true,
+    "details": "TBS Channel 1 重播 2026 日本巡演横滨最终场全曲无删减版。需日本付费订阅。原首播为 12 月 27 日。",
+    "related_event_id": "3d7acdd8-257a-5ae2-af3e-209bff77d5e6",
+    "official_sources": [
+      "https://www.tbs.co.jp/tbs-ch/item/o3070/"
+    ]
+  },
+  {
+    "id": "20270103-yizhiyu-foshan-fansign",
+    "title": "🤝 TWS｜一直娱《TO US》佛山线下签售及合影（时间待定）",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "time_tbd": true,
+    "start": "2027-01-03",
+    "end": "2027-01-04",
+    "updated_at": "2026-12-11T14:01:47Z",
+    "location": "",
+    "source_url": "https://x.com/withfansyizhiyu/status/2129818188389228699",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "details": "一直娱公告 1 月 3 日佛山线下签售，另发同日合影活动公告。具体会场及分场时间尚未公开核实。\n合影公告：https://x.com/withfansyizhiyu/status/2130542971317576130",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2129818188389228699",
+      "https://x.com/withfansyizhiyu/status/2130542971317576130"
+    ]
   }
 ]

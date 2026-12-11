@@ -1,0 +1,38 @@
+{
+  "run_id": "2026-12-11-evening",
+  "checked_at": "2026-12-11T14:01:47Z",
+  "baseline_commit": "18ac64e5afc95d9cfb5f127e06c74955887680f7",
+  "coverage_since": "早间轮次及此前未成功覆盖来源，部分覆盖不推进游标。",
+  "source_coverage": {
+    "weverse": "公告/媒体直连仍为应用外壳，核对公开公告和索引，SBS 报名时刻不变，不视为完整覆盖。",
+    "official_x": "原站 403，核对可见中日账号原创、转发及引用线索，并以制作方节目页与播放器复核；不推进完整游标。",
+    "japan": "核对日本官网新闻日程、Music Bank Japan 主办方和售票，没有证实改期。",
+    "pledis": "官网目录未载公告正文，核对官号和可索引公告。",
+    "organizers_brands": "一直娱官方贴确认 1/3 佛山活动日期，精确场次时间待官方；复查 Music Bank、AAA、AmazeVR 和其他签售。",
+    "broadcasters_producers": "核对 SBSKPOP、MBC、KBS World、Hulu、TBS、Dingo、金软景与 STARNEWS。节目录播与现场日期分开。",
+    "official_video": "TWS 官方普通视频、Shorts 及 SBSKPOP 可见列表已读；官方播放器复核两条正片、金软景短视频和 AAA 个人机位。IG 列表仅登录壳，TikTok 未载视频列表。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261211-tws-to-us-challenge-behind-1",
+      "20261211-dingo-citypop-car-live-3",
+      "20261211-shinyu-jihoon-kyungmin-kim-yeon-koung-call-my-name",
+      "20270124-tws-japan-tour-yokohama-uncut-tbs-repeat",
+      "20270103-yizhiyu-foshan-fansign"
+    ],
+    "updated": [
+      "20261229-music-bank-japan-day1-hulu",
+      "4b09c55b-86f8-57c4-a2b1-e6341fd221b0"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "KBS World 12/29 节目详情与节目表仍不同；不改 KBS 时间，不影响 Hulu。",
+    "天津 RUSH ROAD 场馆及逐场时刻待核；不动既有日期。",
+    "12/15 一直娱影通第四场仍缺公开官方原帖，暂不录入；1/3 佛山时刻、具体会场和是否有独立合影场次待核。",
+    "12/18《空房大声》申惟、道勋及 12/19 道勋 MBC 按具体集次待制作方；12/12 MBC 已入历。",
+    "DIP IG Reel、英宰 IG 帖不可读取正文；休宁凯 EP.2、ILLIT、xikers 出演及《Study Group 2》客串仍须补核。"
+  ],
+  "status": "pending_public_readback"
+}
