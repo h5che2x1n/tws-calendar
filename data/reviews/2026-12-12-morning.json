@@ -1,0 +1,30 @@
+{
+  "run_id": "2026-12-12-morning",
+  "checked_at": "2026-12-12T00:58:02Z",
+  "baseline_commit": "5d3f5d69d79db8039018b4fea8aedec2007230f9",
+  "coverage_since": "昨日及上一成功覆盖点以来，受限来源不推进游标。",
+  "source_coverage": {
+    "weverse": "列表直连未载出公告；可见公告索引复查 SBS、签售。",
+    "official_x": "中日原站 403，核可见原创、转发、引用，含 TBS 观众抽奖。",
+    "japan": "日本官网、Music Bank 主办方，确认 16:00 北京整场开演，不是 TWS 登台。",
+    "pledis": "列表只返回应用外壳；重查已知活动索引。",
+    "organizers_brands": "核查票务、佛山签售原公告、天津 AmazeVR，未发现可核新时刻。",
+    "broadcasters_producers": "核 TBS 首播抽奖原文、MBC 节目表、Hulu/KBS World、SBSKPOP 与《空房大声》公开线索。",
+    "official_video": "核对 TWS Shorts、普通视频和 SBSKPOP 频道；IG、TikTok 列表仍未完整获得。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [],
+    "updated": [
+      "3d7acdd8-257a-5ae2-af3e-209bff77d5e6"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "12/12 Music Bank 日本场 TWS 登台时刻及可看正片待发布，主办方说明不公开节目表。",
+    "天津 RUSH ROAD 具体场馆、12/15 一直娱第四场原公告和 1/3 佛山开场时间继续待核。",
+    "《空房大声》申惟道勋的确切集次、12/19 MBC、休宁凯 EP.2 以及 ILLIT/xikers 出演实际片段仍待补证。",
+    "KBS World 12/29 节目表与详情仍有 15 分钟差异，不用 Hulu 时间替代。"
+  ],
+  "status": "pending_public_readback"
+}

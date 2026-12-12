@@ -24267,14 +24267,18 @@
     "id": "3d7acdd8-257a-5ae2-af3e-209bff77d5e6",
     "title": "📺 TWS｜日本巡演全曲无删减电视首播",
     "status": "confirmed",
-    "sequence": 8,
+    "sequence": 9,
     "all_day": false,
     "start": "2026-12-27T22:00:00+09:00",
     "end": "2026-12-28T01:10:00+09:00",
-    "updated_at": "2026-11-25T01:08:14Z",
+    "updated_at": "2026-12-12T00:58:02Z",
     "location": "",
-    "details": "TBS Channel 1 播出 2026 日本巡演最终场全曲无删减版；需日本付费订阅。",
-    "source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/"
+    "details": "TBS Channel 1 播出 2026 日本巡演最终场全曲无删减版；需日本付费订阅。\nTBS 首播观众签名礼品抽奖：填写道勋在安可后台喊的话，申请截至北京时间 2027 年 1 月 31 日 22:59。\n抽奖说明与申请入口：https://www.tbs.co.jp/tbs-ch/present/twspre_202612/",
+    "source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/",
+    "official_sources": [
+      "https://www.tbs.co.jp/tbs-ch/item/o3070/",
+      "https://www.tbs.co.jp/tbs-ch/present/twspre_202612/"
+    ]
   },
   {
     "id": "20261127-momeok-shinyu-jihoon",

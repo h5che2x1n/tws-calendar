@@ -122,22 +122,20 @@
     }
   },
   "morning_review": {
-    "checked_at": "2026-12-11T01:03:11Z",
-    "baseline_commit": "54c102a390d09255cdbef2f8e2f7c0c8ecb5bcf5",
-    "report": "data/reviews/2026-12-11-morning.json",
+    "checked_at": "2026-12-12T00:58:02Z",
+    "baseline_commit": "5d3f5d69d79db8039018b4fea8aedec2007230f9",
+    "report": "data/reviews/2026-12-12-morning.json",
     "calendar_changes": [
-      "20261210-dohoon-kiss-my-soul",
-      "20261210-jihoon-sawadika",
-      "20261211-tws-music-bank-japan-extra-seats-sale"
+      "3d7acdd8-257a-5ae2-af3e-209bff77d5e6"
     ],
     "coverage": {
-      "weverse": "公告列表直连仅应用外壳，交叉查公开公告索引，12/11 SBS 报名仍为北京时间 15:00–15:10。",
-      "official_x": "原站两团号 403，复核中日账号公开索引、镜像可见原创及转发、引用线索；不等同全量覆盖。",
-      "japan": "查官网新闻和日历及 Music Bank 日本主办方；确认 DAY 1 追加售票，不是演出改期。",
-      "pledis": "公告页面可开但未返回条目，补查可索引公告。",
-      "organizers_brands": "Music Bank 主办方与 Pia 售票链接，AmazeVR 天津与近期签售，未确认额外改期或取消。",
-      "broadcasters_producers": "复查 SBSKPOP、KBS、MBC 和相关节目。没有核实其他日期变更。",
-      "official_video": "读取 TWS 和 SBSKPOP 官方频道；核对 TWS Shorts 正片、成员、上传时间和片长。"
+      "weverse": "列表直连未载出公告；可见公告索引复查 SBS、签售。",
+      "official_x": "中日原站 403，核可见原创、转发、引用，含 TBS 观众抽奖。",
+      "japan": "日本官网、Music Bank 主办方，确认 16:00 北京整场开演，不是 TWS 登台。",
+      "pledis": "列表只返回应用外壳；重查已知活动索引。",
+      "organizers_brands": "核查票务、佛山签售原公告、天津 AmazeVR，未发现可核新时刻。",
+      "broadcasters_producers": "核 TBS 首播抽奖原文、MBC 节目表、Hulu/KBS World、SBSKPOP 与《空房大声》公开线索。",
+      "official_video": "核对 TWS Shorts、普通视频和 SBSKPOP 频道；IG、TikTok 列表仍未完整获得。"
     },
     "coverage_ends": {},
     "publication_validation": {
