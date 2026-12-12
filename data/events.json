@@ -24626,20 +24626,24 @@
     "id": "20261218-holiday-house-popup-mexico-city",
     "title": "🛍️ TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP · 墨西哥城",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
-    "time_tbd": true,
+    "time_tbd": false,
     "start": "2026-12-18",
     "end": "2027-01-04",
-    "updated_at": "2026-11-28T08:19:07Z",
-    "location": "C. RÍO ELBA 20",
-    "details": "TWS 官方年历企划展及周边销售；未公布成员到场安排。",
+    "updated_at": "2026-12-12T13:58:03Z",
+    "location": "C. Río Elba 20, Cuauhtémoc, 06500, Ciudad de México",
+    "details": "当地营业 10:00–20:00，12 月 25 日与 1 月 1 日闭店。可提前预约或现场登记候补；未公布成员到场。\n预约：https://hybeseasonsgreetingsinmexicocity.eventbrite.com.mx",
     "source_url": "https://weverse.io/tws/notice/41374",
     "original_timezone": "America/Mexico_City",
     "concise_notes": true,
     "map_query": "Calle Rio Elba 20 Mexico City Mexico",
     "event_type": "merch_popup",
-    "source_type": "official"
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41374",
+      "https://weverse.io/tws/notice/41808?hl=zh-cn"
+    ]
   },
   {
     "id": "20261230-holiday-house-popup-hong-kong",
@@ -27123,12 +27127,12 @@
     "id": "20261212-dohoon-mbc-seoul-song-festival-part1",
     "title": "📺 道勋｜MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛上篇",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-12T18:30:00+09:00",
-    "updated_at": "2026-12-07T14:00:00Z",
-    "location": "https://m.imbc.com/onair/mbc",
-    "details": "道勋与郑允浩组成 DEUX 组合；MBC 排定正赛上篇 18:30–19:55（韩国时间）。为节目播出，不是同日现场或道勋单独出场时刻。\nMBC 官宣道勋与郑允浩在正赛合作翻唱 DEUX《나를 돌아봐》，未公布个人段落时刻。\n正赛预告：https://enews.imbc.com/News/RetrieveNewsInfo/527220",
+    "updated_at": "2026-12-12T13:58:03Z",
+    "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101385100000&progCode=1004711100000100000&type=Vod",
+    "details": "道勋｜团方确认出演正赛上篇（第 356 集）。上篇公布的八首竞演曲不含道勋、郑允浩的 DEUX《나를 돌아봐》合唱舞台；请勿把上篇回看当成完整合唱。\n上篇官方回看（依平台限制）：https://m.imbc.com/VOD/VodView?broadcastID=1004711101385100000&progCode=1004711100000100000&type=Vod",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-12",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
@@ -27137,11 +27141,14 @@
       "https://playvod.imbc.com/Templete/VodView?bid=1004711101384100000",
       "https://enews.imbc.com/News/RetrieveNewsInfo/527037",
       "https://enews.imbc.com/News/RetrieveNewsInfo/527220",
-      "https://m.imbc.com/program/1004711100000100000"
+      "https://m.imbc.com/program/1004711100000100000",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101385100000&progCode=1004711100000100000&type=Vod",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527893",
+      "https://x.com/TWS_PLEDIS/status/2131675435671101458"
     ],
     "concise_notes": true,
     "end": "2026-12-12T19:55:00+09:00",
-    "watch_url": "https://m.imbc.com/onair/mbc",
+    "watch_url": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101385100000&progCode=1004711100000100000&type=Vod",
     "remind_at_start": true,
     "duration_category": "variety"
   },
@@ -27962,6 +27969,86 @@
     "official_sources": [
       "https://x.com/withfansyizhiyu/status/2129818188389228699",
       "https://x.com/withfansyizhiyu/status/2130542971317576130"
+    ]
+  },
+  {
+    "id": "20261212-dohoon-kim-hee-seon-call-my-name",
+    "title": "🎶 道勋｜与金喜善合拍《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-12T21:00:29+09:00",
+    "source_url": "https://www.youtube.com/shorts/HBmX0FqHGj0",
+    "source_type": "official",
+    "updated_at": "2026-12-12T13:58:03Z",
+    "details": "道勋｜与金喜善合拍《Call My Name》挑战；同一短片也在 Instagram Reels 发布。\nInstagram Reels：https://www.instagram.com/reel/Dg2QPHapRd1/",
+    "location": "https://www.youtube.com/shorts/HBmX0FqHGj0",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "end": "2026-12-12T21:00:40+09:00",
+    "end_estimated": false,
+    "duration_seconds": 11,
+    "duration_source_url": "https://www.youtube.com/shorts/HBmX0FqHGj0",
+    "platform": "TWS · YouTube Shorts",
+    "watch_url": "https://www.youtube.com/shorts/HBmX0FqHGj0",
+    "official_sources": [
+      "https://www.youtube.com/shorts/HBmX0FqHGj0",
+      "https://www.instagram.com/reel/Dg2QPHapRd1/",
+      "https://x.com/TWS_PLEDIS/status/2131720931081142372"
+    ],
+    "media_links": {
+      "https://www.youtube.com/shorts/HBmX0FqHGj0": "官方短视频",
+      "https://www.instagram.com/reel/Dg2QPHapRd1/": "官方 Reels"
+    }
+  },
+  {
+    "id": "20261219-mbc-seoul-song-festival-part2",
+    "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T18:30:00+09:00",
+    "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
+    "source_type": "official",
+    "updated_at": "2026-12-12T13:58:03Z",
+    "details": "道勋、郑允浩｜MBC 已确认二人合唱 DEUX《나를 돌아봐》为正赛曲目。上篇公布的舞台不含这首；预计在下篇第 357 集播出，具体段落及正片链接待核。此为电视播出，不是当天现场演出。\n下篇预告：https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Prevod",
+    "location": "https://m.imbc.com/onair/mbc",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "end": "2026-12-19T19:55:00+09:00",
+    "end_estimated": false,
+    "duration_category": "variety",
+    "watch_url": "https://m.imbc.com/onair/mbc",
+    "remind_at_start": true,
+    "related_event_id": "20261212-dohoon-mbc-seoul-song-festival-part1",
+    "official_sources": [
+      "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
+      "https://kjmbc.co.kr/Timetable/TV/2026-12-19",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Prevod",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527893",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527220"
+    ]
+  },
+  {
+    "id": "20261214-holiday-house-mexico-city-reservation-open",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 墨西哥城快闪开放预约",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-13T20:00:00-06:00",
+    "source_url": "https://weverse.io/tws/notice/41808?hl=zh-cn",
+    "source_type": "official",
+    "updated_at": "2026-12-12T13:58:03Z",
+    "details": "北京时间 12 月 14 日 10:00 开放预约（墨西哥城当地 12 月 13 日 20:00）；可预约到店场次，不是成员到场或快闪开幕。",
+    "location": "https://hybeseasonsgreetingsinmexicocity.eventbrite.com.mx",
+    "original_timezone": "America/Mexico_City",
+    "concise_notes": true,
+    "watch_url": "https://hybeseasonsgreetingsinmexicocity.eventbrite.com.mx",
+    "remind_at_start": true,
+    "event_type": "reservation_open",
+    "related_event_id": "20261218-holiday-house-popup-mexico-city",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41808?hl=zh-cn"
     ]
   }
 ]

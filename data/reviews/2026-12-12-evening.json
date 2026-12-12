@@ -1,0 +1,35 @@
+{
+  "run_id": "2026-12-12-evening",
+  "checked_at": "2026-12-12T13:58:03Z",
+  "baseline_commit": "f78162990db4382795b56c871176ed6b78c020c3",
+  "coverage_since": "早间覆盖点后，部分未成功来源补查且不推进游标。",
+  "source_coverage": {
+    "weverse": "原公告列表未完整加载；社区索引与 41808 原文核实墨西哥城快闪详情。",
+    "official_x": "原站受限，核对全球及日本官号可见原创、转发、引用及可索引链接。",
+    "japan": "复查官网日程、Music Bank 东京主办方和录播安排，未取得正式演出回看。",
+    "pledis": "官方公告页只返回应用外壳，查可索引内容。",
+    "organizers_brands": "复查 HYBE、Eventbrite 预约指引、一直娱、AmazeVR 及东京主办方。",
+    "broadcasters_producers": "MBC 第 356 集回看、第 357 集预告和两地节目表交叉查证；复查 SBSKPOP、KBS/Hulu 与家大声线索。",
+    "official_video": "读取 TWS 常规节目与 Shorts、SBSKPOP；核实道勋与金喜善短视频并跨平台去重。IG、TikTok 列表覆盖不全。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261212-dohoon-kim-hee-seon-call-my-name",
+      "20261219-mbc-seoul-song-festival-part2",
+      "20261214-holiday-house-mexico-city-reservation-open"
+    ],
+    "updated": [
+      "20261212-dohoon-mbc-seoul-song-festival-part1",
+      "20261218-holiday-house-popup-mexico-city"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "12/19 节目档期确认；仍无独立官方完整合唱链接或实际段落时间。",
+    "东京 Music Bank 尚无官方当日完整舞台；12/29 KBS World 详情和节目表仍不同，Hulu 不受影响。",
+    "天津 RUSH ROAD 场馆／场次、一直娱 12/15 影通原帖与佛山时刻待核。",
+    "12/18 家大声申惟、道勋及休宁凯 EP.2 具体成员，待可核制作方内容；DIP IG 未能读取正文。"
+  ],
+  "status": "pending_public_readback"
+}
