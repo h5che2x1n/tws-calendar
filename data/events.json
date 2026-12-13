@@ -28050,5 +28050,28 @@
     "official_sources": [
       "https://weverse.io/tws/notice/41808?hl=zh-cn"
     ]
+  },
+  {
+    "id": "20261214-sbskpop-all-access-gayo-day2-entry-deadline",
+    "title": "🎟️ SBSKPOP ALL ACCESS｜DAY 2 观众抽签截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-14T23:59:00+09:00",
+    "updated_at": "2026-12-13T01:03:58Z",
+    "location": "https://forms.gle/mrqqgWGnP8nLMq7a9",
+    "source_url": "https://x.com/kpop_sbs/status/2127312173764432214",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "watch_url": "https://forms.gle/mrqqgWGnP8nLMq7a9",
+    "event_type": "application_deadline",
+    "related_event_id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+    "details": "SBS 歌谣大战 DAY 2 观众票抽签，北京时间 12 月 14 日 22:59 截止。DAY 2 抽 30 人，每人 1 张；限 SBSKPOP ALL ACCESS 频道会员，须完成会员帖投票并提交截图。12 月 18 日公布结果。与 Weverse 观众报名和正式演出是不同事项。\nDAY 2 会员投票帖：https://www.youtube.com/post/UgkxMttGL75I6TqtZWgjVH8ddN8dS3ovfNeg",
+    "official_sources": [
+      "https://x.com/kpop_sbs/status/2127312173764432214",
+      "https://x.com/kpop_sbs/status/2131316810666463334",
+      "https://forms.gle/mrqqgWGnP8nLMq7a9"
+    ]
   }
 ]
