@@ -435,12 +435,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 11,
+    "sequence": 12,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-12-07T14:00:00Z",
+    "updated_at": "2026-12-13T14:00:21Z",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》及翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -28073,5 +28073,47 @@
       "https://x.com/kpop_sbs/status/2131316810666463334",
       "https://forms.gle/mrqqgWGnP8nLMq7a9"
     ]
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-13T14:00:21Z",
+    "location": "",
+    "source_url": "https://www.sina.cn/news/detail/5374893857178220.html",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5374893857178220.html"
+    ],
+    "id": "20261226-yizhiyu-video-fansign-7",
+    "title": "🤝 TWS｜一直娱《TO US》视频签售 · 第7场",
+    "start": "2026-12-26T19:30:00+08:00",
+    "end": "2026-12-26T20:30:00+08:00",
+    "end_estimated": true,
+    "details": "一直娱《TO US》第 7 场视频通话签名会，北京时间 12 月 26 日 19:30 开始。12 月 15 日 23:59 报名截止，12 月 18 日 18:00 在一直娱官方 App「中选名单」公布结果。来源为一直娱认证微博公告的新浪展示页。"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-13T14:00:21Z",
+    "location": "",
+    "source_url": "https://www.sina.cn/news/detail/5374893857178220.html",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5374893857178220.html"
+    ],
+    "id": "20261215-yizhiyu-video-fansign-7-deadline",
+    "title": "🎟️ TWS｜一直娱《TO US》第7场视频签售报名截止",
+    "start": "2026-12-15T23:59:00+08:00",
+    "end": "2026-12-16T00:00:00+08:00",
+    "end_estimated": true,
+    "event_type": "application_deadline",
+    "related_event_id": "20261226-yizhiyu-video-fansign-7",
+    "details": "一直娱《TO US》第 7 场视频签售，北京时间 12 月 15 日 23:59 报名截止。12 月 18 日 18:00 在一直娱官方 App「中选名单」公布结果；活动 12 月 26 日 19:30 开始。来源为一直娱认证微博公告的新浪展示页。"
   }
 ]

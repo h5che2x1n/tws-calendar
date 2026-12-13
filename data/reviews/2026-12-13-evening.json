@@ -1,0 +1,31 @@
+{
+  "run_id": "2026-12-13-evening",
+  "checked_at": "2026-12-13T14:00:21Z",
+  "baseline_commit": "e2c3d3bda7a1cc0155d60ed947ca4b0112ba6a87",
+  "coverage_since": "本日早间实际覆盖点以来，同时补查遗漏；不可完整读取来源不推进游标。",
+  "source_coverage": {
+    "weverse": "公告及艺人页为应用外壳；用可见索引补查，未完整覆盖。",
+    "official_x": "中日团号正文未读取，检索可见帖、转发及引用线索，未完整覆盖。",
+    "japan": "检查日本官网新闻、日程及 Music Bank 主办方，未发现已确认改期或取消。",
+    "pledis": "列表未获得正文，补查公开索引。",
+    "organizers_brands": "核实一直娱认证公告第 7 场及报名截止。",
+    "broadcasters_producers": "核查 SBSKPOP、MBC、家大声和 Hulu/KBS World；Newsen 现场报道证实东京曲目。",
+    "official_video": "查看 TWS 和 SBSKPOP 官方 YouTube、TUIDE 线索；IG/Reels 与 TikTok 未完整覆盖。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261226-yizhiyu-video-fansign-7",
+      "20261215-yizhiyu-video-fansign-7-deadline"
+    ],
+    "updated": [
+      "249c51b0-0051-56ae-944b-abc7def48c50"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "东京 Music Bank 暂无已核官方舞台全片；翻唱具体成员待补证；12 月 29 日 KBS TV 开播时刻冲突，Hulu 时刻未变。",
+    "家大声出演、TUIDE 韩振挑战片段、12 月 19 日 MBC 道勋段落、休宁凯 EP.2 成员，以及一直娱第 4 场原帖仍待补证。"
+  ],
+  "status": "pending_public_readback"
+}

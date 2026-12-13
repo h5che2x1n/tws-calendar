@@ -96,24 +96,22 @@
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
   "manual_review_report": "data/reviews/2026-12-06-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-12T13:58:03Z",
-    "baseline_commit": "f78162990db4382795b56c871176ed6b78c020c3",
-    "report": "data/reviews/2026-12-12-evening.json",
+    "checked_at": "2026-12-13T14:00:21Z",
+    "baseline_commit": "e2c3d3bda7a1cc0155d60ed947ca4b0112ba6a87",
+    "report": "data/reviews/2026-12-13-evening.json",
     "calendar_changes": [
-      "20261212-dohoon-kim-hee-seon-call-my-name",
-      "20261219-mbc-seoul-song-festival-part2",
-      "20261214-holiday-house-mexico-city-reservation-open",
-      "20261212-dohoon-mbc-seoul-song-festival-part1",
-      "20261218-holiday-house-popup-mexico-city"
+      "20261226-yizhiyu-video-fansign-7",
+      "20261215-yizhiyu-video-fansign-7-deadline",
+      "249c51b0-0051-56ae-944b-abc7def48c50"
     ],
     "coverage": {
-      "weverse": "原公告列表未完整加载；社区索引与 41808 原文核实墨西哥城快闪详情。",
-      "official_x": "原站受限，核对全球及日本官号可见原创、转发、引用及可索引链接。",
-      "japan": "复查官网日程、Music Bank 东京主办方和录播安排，未取得正式演出回看。",
-      "pledis": "官方公告页只返回应用外壳，查可索引内容。",
-      "organizers_brands": "复查 HYBE、Eventbrite 预约指引、一直娱、AmazeVR 及东京主办方。",
-      "broadcasters_producers": "MBC 第 356 集回看、第 357 集预告和两地节目表交叉查证；复查 SBSKPOP、KBS/Hulu 与家大声线索。",
-      "official_video": "读取 TWS 常规节目与 Shorts、SBSKPOP；核实道勋与金喜善短视频并跨平台去重。IG、TikTok 列表覆盖不全。"
+      "weverse": "公告及艺人页为应用外壳；用可见索引补查，未完整覆盖。",
+      "official_x": "中日团号正文未读取，检索可见帖、转发及引用线索，未完整覆盖。",
+      "japan": "检查日本官网新闻、日程及 Music Bank 主办方，未发现已确认改期或取消。",
+      "pledis": "列表未获得正文，补查公开索引。",
+      "organizers_brands": "核实一直娱认证公告第 7 场及报名截止。",
+      "broadcasters_producers": "核查 SBSKPOP、MBC、家大声和 Hulu/KBS World；Newsen 现场报道证实东京曲目。",
+      "official_video": "查看 TWS 和 SBSKPOP 官方 YouTube、TUIDE 线索；IG/Reels 与 TikTok 未完整覆盖。"
     },
     "coverage_ends": {},
     "publication_validation": {
