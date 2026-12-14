@@ -1,0 +1,34 @@
+{
+  "run_id": "2026-12-14-morning",
+  "checked_at": "2026-12-14T00:58:14Z",
+  "baseline_commit": "33efbc6154eb065b122e776f760478f85e0fc81b",
+  "coverage_since": "昨日及上次实际覆盖点以来，附核官方 Shorts 列表漏项；不可完整读取来源不推进游标。",
+  "source_coverage": {
+    "weverse": "公告列表和艺人页返回应用外壳；补查可见公告及墨西哥城与 SBS 活动。",
+    "official_x": "中日团号原站受限；镜像及公开检索仅部分可见，原帖／转发／引用不算完整覆盖。",
+    "japan": "查日本官网新闻、日历和东京音乐银行主办方。",
+    "pledis": "官方列表未见可用正文，补核公开索引。",
+    "organizers_brands": "复核一直娱第 3、4、7 场、HYBE 快闪和 SBS 活动，未核新改期。",
+    "broadcasters_producers": "核 SBSKPOP、KBS、MBC、Hulu 及家大声制作方。",
+    "official_video": "核实 TWS 官方频道 Shorts 6 个漏项及准确发布时间、片长；Instagram 和 TikTok 列表未全读。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261202-tws-youtube-short-evyRDlDuIjs",
+      "20261203-tws-youtube-short-054Vz539Pdk",
+      "20261206-tws-youtube-short-gbGmczWTpPA",
+      "20261206-tws-youtube-short-f7-Dc7oTAcw",
+      "20261207-tws-youtube-short-EIVojWx4uIA",
+      "20261208-tws-youtube-short-F2gmPqkPRPk"
+    ],
+    "updated": [],
+    "canceled": []
+  },
+  "pending": [
+    "一直娱第 4 场尚未核到主办方原帖。",
+    "家大声 EP.14、休宁凯 EP.2 成员，TUIDE 韩振挑战段落、ILLIT 志薰及 xikers 道勋幕后段落待官方证据。",
+    "东京 Music Bank 官方完整舞台及 KBS TV 12/29 开播差异未解决。"
+  ],
+  "status": "pending_public_readback"
+}

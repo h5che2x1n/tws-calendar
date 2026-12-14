@@ -119,20 +119,25 @@
     }
   },
   "morning_review": {
-    "checked_at": "2026-12-13T01:03:58Z",
-    "baseline_commit": "691382e7336da2c68902277714db3db5f0d473f7",
-    "report": "data/reviews/2026-12-13-morning.json",
+    "checked_at": "2026-12-14T00:58:14Z",
+    "baseline_commit": "33efbc6154eb065b122e776f760478f85e0fc81b",
+    "report": "data/reviews/2026-12-14-morning.json",
     "calendar_changes": [
-      "20261214-sbskpop-all-access-gayo-day2-entry-deadline"
+      "20261202-tws-youtube-short-evyRDlDuIjs",
+      "20261203-tws-youtube-short-054Vz539Pdk",
+      "20261206-tws-youtube-short-gbGmczWTpPA",
+      "20261206-tws-youtube-short-f7-Dc7oTAcw",
+      "20261207-tws-youtube-short-EIVojWx4uIA",
+      "20261208-tws-youtube-short-F2gmPqkPRPk"
     ],
     "coverage": {
-      "weverse": "列表应用外壳；核可见公告、墨西哥城及 SBS Weverse 条目，未确认变动。",
-      "official_x": "直读中日团号 403；核可见原创、转发及引用线索，SBSKPOP 官方帖确认会员抽签。",
-      "japan": "核官方新闻、日历、东京 Music Bank 主办方；未确认改期或取消。",
-      "pledis": "官方列表未取得正文；补核官方索引。",
-      "organizers_brands": "核查 HYBE 快闪、一直娱、Music Bank 和 VR 展期线索。",
-      "broadcasters_producers": "核对 SBSKPOP 会员抽签、MBC 与 Hulu/KBS World，未给东京粉丝拍摄链接标成官方。",
-      "official_video": "读 TWS 官方列表、SBSKPOP、TUIDE 播放页，IG／TikTok 列表未获得完整覆盖。"
+      "weverse": "公告列表和艺人页返回应用外壳；补查可见公告及墨西哥城与 SBS 活动。",
+      "official_x": "中日团号原站受限；镜像及公开检索仅部分可见，原帖／转发／引用不算完整覆盖。",
+      "japan": "查日本官网新闻、日历和东京音乐银行主办方。",
+      "pledis": "官方列表未见可用正文，补核公开索引。",
+      "organizers_brands": "复核一直娱第 3、4、7 场、HYBE 快闪和 SBS 活动，未核新改期。",
+      "broadcasters_producers": "核 SBSKPOP、KBS、MBC、Hulu 及家大声制作方。",
+      "official_video": "核实 TWS 官方频道 Shorts 6 个漏项及准确发布时间、片长；Instagram 和 TikTok 列表未全读。"
     },
     "coverage_ends": {},
     "publication_validation": {

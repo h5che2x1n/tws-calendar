@@ -28115,5 +28115,125 @@
     "event_type": "application_deadline",
     "related_event_id": "20261226-yizhiyu-video-fansign-7",
     "details": "一直娱《TO US》第 7 场视频签售，北京时间 12 月 15 日 23:59 报名截止。12 月 18 日 18:00 在一直娱官方 App「中选名单」公布结果；活动 12 月 26 日 19:30 开始。来源为一直娱认证微博公告的新浪展示页。"
+  },
+  {
+    "id": "20261202-tws-youtube-short-evyRDlDuIjs",
+    "title": "🎶 炅潣 × CORTIS JUHOON｜《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-02T17:30:36+09:00",
+    "end": "2026-12-02T17:31:07+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/evyRDlDuIjs",
+    "details": "炅潣与 CORTIS JUHOON 合拍《Call My Name》挑战。",
+    "source_url": "https://www.youtube.com/shorts/evyRDlDuIjs",
+    "watch_url": "https://www.youtube.com/shorts/evyRDlDuIjs",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/evyRDlDuIjs"
+    ]
+  },
+  {
+    "id": "20261203-tws-youtube-short-054Vz539Pdk",
+    "title": "🎶 TWS｜这里是世外桃源吗？",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-03T21:00:22+09:00",
+    "end": "2026-12-03T21:00:32+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/054Vz539Pdk",
+    "details": "TWS 官方旅行短片，原题「여기가 무릉도원이세요」。",
+    "source_url": "https://www.youtube.com/shorts/054Vz539Pdk",
+    "watch_url": "https://www.youtube.com/shorts/054Vz539Pdk",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/054Vz539Pdk"
+    ]
+  },
+  {
+    "id": "20261206-tws-youtube-short-gbGmczWTpPA",
+    "title": "🎶 英宰、炅潣｜操控 Tanglz 玩偶",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-06T14:00:22+09:00",
+    "end": "2026-12-06T14:00:30+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/gbGmczWTpPA",
+    "details": "英宰、炅潣出演，原题「탱글즈 조종하기」。",
+    "source_url": "https://www.youtube.com/shorts/gbGmczWTpPA",
+    "watch_url": "https://www.youtube.com/shorts/gbGmczWTpPA",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/gbGmczWTpPA"
+    ]
+  },
+  {
+    "id": "20261206-tws-youtube-short-f7-Dc7oTAcw",
+    "title": "🎶 申惟、道勋 × 文相敏、金宰元｜花样 F4",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-06T23:55:33+09:00",
+    "end": "2026-12-06T23:55:54+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/f7-Dc7oTAcw",
+    "details": "申惟、道勋与文相敏、金宰元合拍，原题「꽃보다 F4」。",
+    "source_url": "https://www.youtube.com/shorts/f7-Dc7oTAcw",
+    "watch_url": "https://www.youtube.com/shorts/f7-Dc7oTAcw",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/f7-Dc7oTAcw"
+    ]
+  },
+  {
+    "id": "20261207-tws-youtube-short-EIVojWx4uIA",
+    "title": "🎶 TWS｜We Made It to Song of the Year!",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-07T14:30:39+09:00",
+    "end": "2026-12-07T14:30:52+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/EIVojWx4uIA",
+    "details": "TWS 官方发布的《OVERDRIVE》年度歌曲主题短片。",
+    "source_url": "https://www.youtube.com/shorts/EIVojWx4uIA",
+    "watch_url": "https://www.youtube.com/shorts/EIVojWx4uIA",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/EIVojWx4uIA"
+    ]
+  },
+  {
+    "id": "20261208-tws-youtube-short-F2gmPqkPRPk",
+    "title": "🎶 志薰、炅潣 × 尹敬浩｜《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-08T15:00:14+09:00",
+    "end": "2026-12-08T15:00:28+09:00",
+    "updated_at": "2026-12-14T00:58:14Z",
+    "location": "https://www.youtube.com/shorts/F2gmPqkPRPk",
+    "details": "志薰、炅潣与演员 Yoon Kyung-ho 合拍《Call My Name》挑战。",
+    "source_url": "https://www.youtube.com/shorts/F2gmPqkPRPk",
+    "watch_url": "https://www.youtube.com/shorts/F2gmPqkPRPk",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/F2gmPqkPRPk"
+    ]
   }
 ]
