@@ -24594,20 +24594,24 @@
     "id": "20261217-holiday-house-popup-lewisville",
     "title": "🛍️ TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP · Lewisville",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
-    "time_tbd": true,
+    "time_tbd": false,
     "start": "2026-12-17",
     "end": "2027-01-08",
-    "updated_at": "2026-11-28T08:19:07Z",
-    "location": "KPOP BESTIE TX",
-    "details": "TWS 官方年历企划展及周边销售；未公布成员到场安排。",
+    "updated_at": "2026-12-14T16:50:58Z",
+    "location": "KPOP Bestie Texas · 2401 S Stemmons Fwy #1096, Lewisville, TX 75067, USA",
+    "details": "当地周一至周六 10:00–19:00、周日 10:00–18:00；12 月 25 日和 1 月 1 日闭店。不接受提前预约，直接到店，满员时现场排队。未公布成员到场。\n详细公告：https://weverse.io/tws/notice/41805",
     "source_url": "https://weverse.io/tws/notice/41374",
     "original_timezone": "America/Chicago",
     "concise_notes": true,
-    "map_query": "KPOP BESTIE TX Lewisville Texas USA",
+    "map_query": "2401 S Stemmons Fwy #1096 Lewisville TX 75067 USA",
     "event_type": "merch_popup",
-    "source_type": "official"
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/tws/notice/41374",
+      "https://weverse.io/tws/notice/41805"
+    ]
   },
   {
     "id": "20261217-holiday-house-popup-paris",

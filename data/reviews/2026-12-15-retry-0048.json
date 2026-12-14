@@ -1,0 +1,21 @@
+{
+  "run_id": "2026-12-15-retry-0048",
+  "checked_at": "2026-12-14T16:50:58Z",
+  "baseline_commit": "4627cc0aa01ef03f81f608e64ed028f59c653aa8",
+  "changes": {
+    "added": [],
+    "updated": [
+      "20261217-holiday-house-popup-lewisville"
+    ],
+    "canceled": []
+  },
+  "coverage": {
+    "weverse_notice": "已通过登录浏览验证 12 月 14 日晚间缺口中的近期公告列表并核实得州详情。",
+    "official_x": "读可见官方账号原创与转发的公开索引，未确认全量引用与转发。",
+    "pledis_instagram_tiktok": "仅部分公开条目，未确认完整覆盖。"
+  },
+  "pending": [
+    "X 原站完整列表、PLEDIS、Instagram/TikTok 完整列表"
+  ],
+  "status": "pending_public_readback"
+}
