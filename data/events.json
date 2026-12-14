@@ -435,12 +435,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 12,
+    "sequence": 13,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-12-13T14:00:21Z",
+    "updated_at": "2026-12-14T14:05:39Z",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》及翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》《Call My Name》；申惟、道勋、英宰、炅潣合作翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410\n日本官方回顾：https://x.com/TWS_PLEDIS_JP/status/2132309621138456833\n翻唱阵容报道：https://www.newspub.kr/content?aid=6108c5a8eb03b3083cb8d035&category=3&dark=0&mid=64228c8d4253772c8f85e320&nid=6b1f4da4d2d4c30221ac9e48\nKBS 官方先行直拍（仅《恋爱的条件》舞台，非整场回放）：https://www.youtube.com/watch?v=SMwdcuPJn68",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -451,8 +451,14 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.music-bank.jp/",
-      "https://prtimes.jp/main/html/rd/p/000000147.000058351.html"
-    ]
+      "https://prtimes.jp/main/html/rd/p/000000147.000058351.html",
+      "https://x.com/TWS_PLEDIS_JP/status/2132309621138456833",
+      "https://www.youtube.com/watch?v=SMwdcuPJn68"
+    ],
+    "watch_url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
+    "media_links": {
+      "https://www.youtube.com/watch?v=SMwdcuPJn68": "KBS 官方先行公开直拍"
+    }
   },
   {
     "id": "d02fd13c-0f75-5c46-a000-ca26eba83800",
@@ -27390,13 +27396,14 @@
     "original_timezone": "Asia/Seoul",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 0,
-    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆、结束时间或独立观看入口。本条不等于确认 TWS 全团舞台。",
+    "sequence": 1,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆、结束时间或独立观看入口。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027",
     "platform": "MBC",
     "source_type": "official",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "official_sources": [
-      "https://enews.imbc.com/News/RetrieveNewsInfo/527273"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
+      "https://enews.imbc.com/News/ViewAmp/528027"
     ],
     "concise_notes": true,
     "time_tbd": false,
@@ -27405,7 +27412,7 @@
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
-    "updated_at": "2026-12-07T14:00:00Z"
+    "updated_at": "2026-12-14T14:05:39Z"
   },
   {
     "id": "20261207-tws-bangkok-singapore-tour-behind",
@@ -28234,6 +28241,104 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.youtube.com/shorts/F2gmPqkPRPk"
+    ]
+  },
+  {
+    "id": "20261214-tws-our-2026-memories-short",
+    "title": "🎶 TWS｜Our 2026 Memories",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-14T20:00:12+09:00",
+    "end": "2026-12-14T20:01:06+09:00",
+    "updated_at": "2026-12-14T14:05:39Z",
+    "location": "https://www.youtube.com/shorts/4_WSTwF2CBE",
+    "details": "TWS 官方 2026 年度回顾短片。",
+    "duration_seconds": 54,
+    "duration_source_url": "https://www.youtube.com/shorts/4_WSTwF2CBE",
+    "source_url": "https://www.youtube.com/shorts/4_WSTwF2CBE",
+    "watch_url": "https://www.youtube.com/shorts/4_WSTwF2CBE",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/4_WSTwF2CBE",
+      "https://www.youtube.com/shorts/4_WSTwF2CBE"
+    ]
+  },
+  {
+    "id": "20261214-shinyu-twice-mina-call-my-name-short",
+    "title": "🎶 申惟 × TWICE MINA｜《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-14T17:00:23+09:00",
+    "end": "2026-12-14T17:00:34+09:00",
+    "updated_at": "2026-12-14T14:05:39Z",
+    "location": "https://www.youtube.com/shorts/MvjViS0DWHk",
+    "details": "申惟与 TWICE MINA 合拍。\nInstagram Reels：https://www.instagram.com/reel/Dg6-ccWJhOs/",
+    "duration_seconds": 11,
+    "duration_source_url": "https://www.youtube.com/shorts/MvjViS0DWHk",
+    "source_url": "https://www.youtube.com/shorts/MvjViS0DWHk",
+    "watch_url": "https://www.youtube.com/shorts/MvjViS0DWHk",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/MvjViS0DWHk",
+      "https://x.com/TWS_PLEDIS/status/2132385268804325885",
+      "https://www.instagram.com/reel/Dg6-ccWJhOs/"
+    ],
+    "media_links": {
+      "https://www.youtube.com/shorts/MvjViS0DWHk": "官方短视频",
+      "https://www.instagram.com/reel/Dg6-ccWJhOs/": "官方 Reels"
+    }
+  },
+  {
+    "id": "20261214-kyungmin-na-yoonkwon-killing-voice-filming-behind",
+    "title": "🎬 炅潣、罗允权｜《期待》Killing Voice 拍摄幕后",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-14T18:00:10+09:00",
+    "end": "2026-12-14T18:06:10+09:00",
+    "updated_at": "2026-12-14T14:05:39Z",
+    "location": "https://www.youtube.com/watch?v=XgRys9b9Z-8",
+    "details": "炅潣和罗允权出演；这是 Killing Voice 拍摄幕后，与此前发布的录音室幕后不同。",
+    "duration_seconds": 360,
+    "duration_source_url": "https://www.youtube.com/watch?v=XgRys9b9Z-8",
+    "source_url": "https://www.youtube.com/watch?v=XgRys9b9Z-8",
+    "watch_url": "https://www.youtube.com/watch?v=XgRys9b9Z-8",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/watch?v=XgRys9b9Z-8",
+      "https://x.com/S27M_official/status/2132400210445754517"
+    ]
+  },
+  {
+    "id": "20270103-tws-golden-disc-choeaedol-voting-deadline",
+    "title": "🗳️ TWS｜金唱片奖 CHOEAEDOL 人气奖投票截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-03T23:30:00+09:00",
+    "end": "2027-01-03T23:31:00+09:00",
+    "end_estimated": true,
+    "updated_at": "2026-12-14T14:05:39Z",
+    "location": "https://www.myloveidol.com/awards/gda2026",
+    "details": "第 41 届金唱片奖 CHOEAEDOL 人气奖投票于北京时间 1 月 3 日 22:30 截止。通过 CHOEAEDOL（최애돌）App 的金唱片奖投票页给 TWS 投票。这是投票截止时间，不是典礼或演出。",
+    "source_url": "https://www.goldendisc.co.kr/ko/vote",
+    "watch_url": "https://www.myloveidol.com/awards/gda2026",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "event_type": "application_deadline",
+    "official_sources": [
+      "https://www.goldendisc.co.kr/ko/vote",
+      "https://x.com/TWS_PLEDIS/status/2132379709967339924",
+      "https://www.myloveidol.com/awards/gda2026"
     ]
   }
 ]

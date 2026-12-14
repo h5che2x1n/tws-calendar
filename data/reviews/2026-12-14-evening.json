@@ -1,0 +1,34 @@
+{
+  "run_id": "2026-12-14-evening",
+  "checked_at": "2026-12-14T14:05:39Z",
+  "baseline_commit": "5f4a97538f8cdf3e17a964b9ef488d09b400b812",
+  "coverage_since": "早间实际覆盖点以来并补查已知线索；部分来源不推进游标。",
+  "source_coverage": {
+    "weverse": "直接公告列表为应用外壳；复核公开索引和相关已知活动。",
+    "official_x": "中日团号直接受限；通过公开镜像核实原创、转发等部分可见帖子。",
+    "japan": "核对日本官网新闻、日历及 Music Bank 主办方。",
+    "pledis": "公告列表未取得可用正文，补查公开索引。",
+    "organizers_brands": "复核金唱片官方规则、一直娱与快闪。",
+    "broadcasters_producers": "核 MBC、SBSKPOP、KBS Kpop、Hulu、KBS World、S27M 及家大声。",
+    "official_video": "比对 TWS 官方 Shorts、TWS 与 SBS/KBS 普通视频列表和播放器；IG、TikTok 未完整覆盖。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20261214-tws-our-2026-memories-short",
+      "20261214-shinyu-twice-mina-call-my-name-short",
+      "20261214-kyungmin-na-yoonkwon-killing-voice-filming-behind",
+      "20270103-tws-golden-disc-choeaedol-voting-deadline"
+    ],
+    "updated": [
+      "20261231-dohoon-mbc-gayo-daejejeon-mc",
+      "249c51b0-0051-56ae-944b-abc7def48c50"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "东京整场回放未核到；已核 KBS 官方《恋爱的条件》直拍。KBS World 12/29 电视开播差异仍待复核。",
+    "一直娱第4场原帖、家大声 EP.14 正式嘉宾名单、休宁凯 EP.2 成员、TUIDE 韩振片段待补证。"
+  ],
+  "status": "pending_public_readback"
+}
