@@ -28503,5 +28503,33 @@
     "duration_category": "variety",
     "end_estimated": true,
     "remind_at_start": true
+  },
+  {
+    "id": "20261215-tws-jihoon-nintendo-pado-beehive-short",
+    "title": "🎶 韩志薰｜《集合啦！动物森友会》：波岛是养蜂场？！",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-15T18:00:10+09:00",
+    "end": "2026-12-15T18:01:28+09:00",
+    "updated_at": "2026-12-15T11:19:34Z",
+    "location": "https://www.youtube.com/shorts/Nkh2SqLalX8",
+    "details": "志薰出演 Nintendo Switch 2《集合啦！动物森友会》官方合作短片（原文标注广告），片长约 1 分 18 秒。",
+    "source_url": "https://www.youtube.com/shorts/Nkh2SqLalX8",
+    "watch_url": "https://www.youtube.com/shorts/Nkh2SqLalX8",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/Nkh2SqLalX8"
+    ],
+    "media_links": {
+      "https://www.youtube.com/shorts/Nkh2SqLalX8": "官方 YouTube Shorts"
+    },
+    "members": [
+      "JIHOON"
+    ],
+    "duration_seconds": 78,
+    "duration_source_url": "https://www.youtube.com/shorts/Nkh2SqLalX8"
   }
 ]
