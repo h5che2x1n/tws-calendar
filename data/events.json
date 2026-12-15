@@ -28497,12 +28497,12 @@
     "id": "20261215-tws-kyungmin-riize-eunseok-call-my-name-short",
     "title": "🎶 炅潣 × RIIZE EUNSEOK｜《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
-    "start": "2026-12-15T19:01:00+09:00",
-    "updated_at": "2026-12-15T12:50:40Z",
+    "start": "2026-12-15T19:00:10+09:00",
+    "updated_at": "2026-12-15T19:20:50Z",
     "location": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
-    "details": "炅潣与 RIIZE 成员 EUNSEOK 合拍；时间为 TWS 官号分享时间（北京时间 18:01），非 Reels 精确上传时刻。\n官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719404231249251604（11 秒）",
+    "details": "炅潣与 RIIZE 成员 EUNSEOK 合拍；时间按已核实的 Reels 发布时间（北京时间 18:00:10）。\n官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719404231249251604（11 秒）\n同款官方 YouTube Shorts：https://www.youtube.com/shorts/XYelM_UhIsA",
     "source_url": "https://x.com/TWS_PLEDIS/status/2132778177944780936",
     "watch_url": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
     "source_type": "official",
@@ -28511,16 +28511,18 @@
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2132778177944780936",
       "https://www.instagram.com/reel/Dg9w4DIpnM8/",
-      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604"
+      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604",
+      "https://www.youtube.com/shorts/XYelM_UhIsA"
     ],
     "media_links": {
       "https://www.instagram.com/reel/Dg9w4DIpnM8/": "官方 Reels",
-      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604": "官方 TikTok"
+      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604": "官方 TikTok",
+      "https://www.youtube.com/shorts/XYelM_UhIsA": "TWS 官方 YouTube Shorts"
     },
     "members": [
       "KYUNGMIN"
     ],
-    "end": "2026-12-15T19:01:11+09:00",
+    "end": "2026-12-15T19:00:21+09:00",
     "duration_seconds": 11,
     "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7719404231249251604"
   },
@@ -28703,13 +28705,13 @@
     "id": "20261215-tws-shinyu-kyungmin-youngjae-dohoon-love-options-reel",
     "title": "🎶 申惟、炅潣、英宰、道勋｜那样的男生就在这里",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
-    "start": "2026-12-15T22:00:10+09:00",
-    "end": "2026-12-15T22:00:45+09:00",
-    "updated_at": "2026-12-15T14:48:31Z",
+    "start": "2026-12-15T22:00:07+09:00",
+    "end": "2026-12-15T22:00:42+09:00",
+    "updated_at": "2026-12-15T19:20:50Z",
     "location": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
-    "details": "TWS 官方 Instagram Reels；原文「그런 남자들 여기 있잖아」，帖文标注申惟、炅潣、英宰、道勋，片长约 35 秒。\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719432589408210228",
+    "details": "原文「그런 남자들 여기 있잖아」，帖文标注申惟、炅潣、英宰、道勋，片长约 35 秒；按已核实的 YouTube Shorts 公开时间（北京时间 21:00:07）。\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719432589408210228\n同款官方 YouTube Shorts：https://www.youtube.com/shorts/VBIAJcDzS_U",
     "source_url": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
     "watch_url": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
     "source_type": "official",
@@ -28717,11 +28719,13 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
-      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228"
+      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228",
+      "https://www.youtube.com/shorts/VBIAJcDzS_U"
     ],
     "media_links": {
       "https://www.instagram.com/reel/Dg-FeUlJ4DD/": "官方 Instagram Reels",
-      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228": "TWS 官方 TikTok（同款短片）"
+      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228": "TWS 官方 TikTok（同款短片）",
+      "https://www.youtube.com/shorts/VBIAJcDzS_U": "TWS 官方 YouTube Shorts"
     },
     "members": [
       "SHINYU",
