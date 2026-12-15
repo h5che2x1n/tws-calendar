@@ -24454,22 +24454,24 @@
     "id": "20270110-golden-disc-awards-day2",
     "title": "🏆 TWS｜第41届 Golden Disc Awards DAY 2",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2027-01-10T18:00:00+07:00",
     "end": "2027-01-10T22:00:00+07:00",
     "end_estimated": true,
     "duration_category": "year_end",
-    "updated_at": "2026-11-27T04:33:27Z",
+    "updated_at": "2026-12-15T15:49:16Z",
     "location": "越南河内 · Vietnam Exposition Center 特设室外舞台",
     "map_query": "Vietnam Exposition Center Hanoi Vietnam",
-    "details": "TWS 出演第41届 Golden Disc Awards 第二天。\n典礼时间：https://www.goldendisc.co.kr/en/about",
+    "details": "TWS 出演第41届 Golden Disc Awards 第二天。\n典礼时间：https://www.goldendisc.co.kr/en/about\n官方票务平台 MAISEAT 确认 TWS 为 1 月 10 日 DAY 2 阵容；典礼北京时间 19:00（河内 18:00），TWS 单独登场时刻未公布。\n日本 ABEMA 公告两天免费同步直播，含红毯与颁奖典礼；具体播放入口待公布。\nABEMA 公告：https://times.abema.tv/articles/-/10295331?page=1\nMAISEAT 阵容公告：https://en.prnasia.com/story/archive/5116737_AE16737_0",
     "source_url": "https://x.com/_GoldenDisc/status/2125822126074806662",
     "source_type": "official",
     "original_timezone": "Asia/Ho_Chi_Minh",
     "official_sources": [
       "https://x.com/_GoldenDisc/status/2125822126074806662",
-      "https://www.goldendisc.co.kr/en/about"
+      "https://www.goldendisc.co.kr/en/about",
+      "https://times.abema.tv/articles/-/10295331?page=1",
+      "https://en.prnasia.com/story/archive/5116737_AE16737_0"
     ]
   },
   {
