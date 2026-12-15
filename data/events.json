@@ -28014,13 +28014,13 @@
     "id": "20261212-dohoon-kim-hee-seon-call-my-name",
     "title": "🎶 道勋｜与金喜善合拍《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-12T21:00:29+09:00",
     "source_url": "https://www.youtube.com/shorts/HBmX0FqHGj0",
     "source_type": "official",
-    "updated_at": "2026-12-12T13:58:03Z",
-    "details": "道勋｜与金喜善合拍《Call My Name》挑战；同一短片也在 Instagram Reels 发布。\nInstagram Reels：https://www.instagram.com/reel/Dg2QPHapRd1/",
+    "updated_at": "2026-12-15T18:50:08Z",
+    "details": "道勋｜与金喜善合拍《Call My Name》挑战；同一短片也在 Instagram Reels 发布。\nInstagram Reels：https://www.instagram.com/reel/Dg2QPHapRd1/\n金喜善经纪公司 Hinge Entertainment 发布的挑战版本：https://www.instagram.com/ent.hinge/reel/Dg61nRaRfdB/",
     "location": "https://www.youtube.com/shorts/HBmX0FqHGj0",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
@@ -28033,11 +28033,13 @@
     "official_sources": [
       "https://www.youtube.com/shorts/HBmX0FqHGj0",
       "https://www.instagram.com/reel/Dg2QPHapRd1/",
-      "https://x.com/TWS_PLEDIS/status/2131720931081142372"
+      "https://x.com/TWS_PLEDIS/status/2131720931081142372",
+      "https://www.instagram.com/ent.hinge/reel/Dg61nRaRfdB/"
     ],
     "media_links": {
       "https://www.youtube.com/shorts/HBmX0FqHGj0": "官方短视频",
-      "https://www.instagram.com/reel/Dg2QPHapRd1/": "官方 Reels"
+      "https://www.instagram.com/reel/Dg2QPHapRd1/": "官方 Reels",
+      "https://www.instagram.com/ent.hinge/reel/Dg61nRaRfdB/": "Hinge Entertainment 官方 Reels"
     }
   },
   {
