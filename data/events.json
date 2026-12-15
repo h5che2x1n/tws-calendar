@@ -28432,12 +28432,12 @@
     "id": "20261215-tws-hanjin-niziu-miihi-call-my-name-short",
     "title": "🎶 韩振 × NiziU MIIHI｜《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-15T16:31:00+09:00",
-    "updated_at": "2026-12-15T09:18:00Z",
+    "updated_at": "2026-12-15T12:50:40Z",
     "location": "https://www.instagram.com/reel/Dg9fxu1p3mz/",
-    "details": "韩振与 NiziU 成员 MIIHI 合拍。时间采用 TWS 官号首次公开分享的时间（北京时间 15:31）；YouTube Shorts 版片长 11 秒。\nYouTube Shorts：https://www.youtube.com/shorts/AXFMfWrLF44",
+    "details": "韩振与 NiziU 成员 MIIHI 合拍。时间采用 TWS 官号首次公开分享的时间（北京时间 15:31）；YouTube Shorts 版片长 11 秒。\nYouTube Shorts：https://www.youtube.com/shorts/AXFMfWrLF44\n官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719423678630464769",
     "source_url": "https://x.com/TWS_PLEDIS/status/2132750063042703625",
     "watch_url": "https://www.instagram.com/reel/Dg9fxu1p3mz/",
     "source_type": "official",
@@ -28447,11 +28447,13 @@
       "https://x.com/TWS_PLEDIS/status/2132750063042703625",
       "https://x.com/TWS_PLEDIS/status/2132740251336818736",
       "https://www.instagram.com/reel/Dg9fxu1p3mz/",
-      "https://www.youtube.com/shorts/AXFMfWrLF44"
+      "https://www.youtube.com/shorts/AXFMfWrLF44",
+      "https://www.tiktok.com/@tws_pledis/video/7719423678630464769"
     ],
     "media_links": {
       "https://www.instagram.com/reel/Dg9fxu1p3mz/": "官方 Reels",
-      "https://www.youtube.com/shorts/AXFMfWrLF44": "官方 YouTube Shorts"
+      "https://www.youtube.com/shorts/AXFMfWrLF44": "官方 YouTube Shorts",
+      "https://www.tiktok.com/@tws_pledis/video/7719423678630464769": "官方 TikTok"
     },
     "end": "2026-12-15T16:31:11+09:00",
     "duration_seconds": 11,
@@ -28461,12 +28463,12 @@
     "id": "20261215-tws-kyungmin-riize-eunseok-call-my-name-short",
     "title": "🎶 炅潣 × RIIZE EUNSEOK｜《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-15T19:01:00+09:00",
-    "updated_at": "2026-12-15T10:49:52Z",
+    "updated_at": "2026-12-15T12:50:40Z",
     "location": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
-    "details": "炅潣与 RIIZE 成员 EUNSEOK 合拍；时间为 TWS 官号分享时间（北京时间 18:01），非 Reels 精确上传时刻。",
+    "details": "炅潣与 RIIZE 成员 EUNSEOK 合拍；时间为 TWS 官号分享时间（北京时间 18:01），非 Reels 精确上传时刻。\n官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719404231249251604（11 秒）",
     "source_url": "https://x.com/TWS_PLEDIS/status/2132778177944780936",
     "watch_url": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
     "source_type": "official",
@@ -28474,14 +28476,19 @@
     "concise_notes": true,
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2132778177944780936",
-      "https://www.instagram.com/reel/Dg9w4DIpnM8/"
+      "https://www.instagram.com/reel/Dg9w4DIpnM8/",
+      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/Dg9w4DIpnM8/": "官方 Reels"
+      "https://www.instagram.com/reel/Dg9w4DIpnM8/": "官方 Reels",
+      "https://www.tiktok.com/@tws_pledis/video/7719404231249251604": "官方 TikTok"
     },
     "members": [
       "KYUNGMIN"
-    ]
+    ],
+    "end": "2026-12-15T19:01:11+09:00",
+    "duration_seconds": 11,
+    "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7719404231249251604"
   },
   {
     "id": "20261218-tws-shinyu-dohoon-binzip-daesung",
@@ -28546,13 +28553,13 @@
     "id": "20261215-tws-dohoon-nct-wish-riku-lets-goooo-short",
     "title": "🎶 道勋 × NCT WISH RIKU｜Let’s goooo",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-15T17:01:04+09:00",
     "end": "2026-12-15T17:01:20+09:00",
-    "updated_at": "2026-12-15T11:48:34Z",
+    "updated_at": "2026-12-15T12:50:40Z",
     "location": "https://www.youtube.com/shorts/8BogbXr973M",
-    "details": "道勋和 NCT WISH 的 RIKU 合拍；采用 NCT WISH 官方 YouTube Shorts 发布时间，北京时间 16:01:04，片长 16 秒。同一短片不重复建档。",
+    "details": "道勋和 NCT WISH 的 RIKU 合拍；采用 NCT WISH 官方 YouTube Shorts 发布时间，北京时间 16:01:04，片长 16 秒。同一短片不重复建档。\n官方 TikTok：https://www.tiktok.com/@official_nct/video/7719437067654040884",
     "source_url": "https://www.youtube.com/shorts/8BogbXr973M",
     "watch_url": "https://www.youtube.com/shorts/8BogbXr973M",
     "source_type": "official",
@@ -28560,10 +28567,12 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.youtube.com/shorts/8BogbXr973M",
-      "https://x.com/nctwishofficial/status/2132748037932089756"
+      "https://x.com/nctwishofficial/status/2132748037932089756",
+      "https://www.tiktok.com/@official_nct/video/7719437067654040884"
     ],
     "media_links": {
-      "https://www.youtube.com/shorts/8BogbXr973M": "NCT WISH 官方 YouTube Shorts"
+      "https://www.youtube.com/shorts/8BogbXr973M": "NCT WISH 官方 YouTube Shorts",
+      "https://www.tiktok.com/@official_nct/video/7719437067654040884": "官方 TikTok"
     },
     "members": [
       "DOHOON"
