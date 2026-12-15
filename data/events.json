@@ -28446,5 +28446,62 @@
     "end": "2026-12-15T16:31:11+09:00",
     "duration_seconds": 11,
     "duration_source_url": "https://www.youtube.com/shorts/AXFMfWrLF44"
+  },
+  {
+    "id": "20261215-tws-kyungmin-riize-eunseok-call-my-name-short",
+    "title": "🎶 炅潣 × RIIZE EUNSEOK｜《Call My Name》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-15T19:01:00+09:00",
+    "updated_at": "2026-12-15T10:49:52Z",
+    "location": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
+    "details": "炅潣与 RIIZE 成员 EUNSEOK 合拍；时间为 TWS 官号分享时间（北京时间 18:01），非 Reels 精确上传时刻。",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2132778177944780936",
+    "watch_url": "https://www.instagram.com/reel/Dg9w4DIpnM8/",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2132778177944780936",
+      "https://www.instagram.com/reel/Dg9w4DIpnM8/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reel/Dg9w4DIpnM8/": "官方 Reels"
+    },
+    "members": [
+      "KYUNGMIN"
+    ]
+  },
+  {
+    "id": "20261218-tws-shinyu-dohoon-binzip-daesung",
+    "title": "📺 申惟、道勋｜《빈집대성》（空屋大声）特别主持",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-18T18:00:00+09:00",
+    "updated_at": "2026-12-15T10:49:52Z",
+    "location": "https://www.youtube.com/@ZIP_DS",
+    "details": "节目官号预告申惟、道勋参与，北京时间 12 月 18 日 17:00 公布；当前为官方频道入口，正片链接和片长待公布。",
+    "source_url": "https://x.com/zip_ds/status/2132762592590647768",
+    "watch_url": "https://www.youtube.com/@ZIP_DS",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://x.com/zip_ds/status/2132762592590647768",
+      "https://www.youtube.com/@ZIP_DS"
+    ],
+    "media_links": {
+      "https://x.com/zip_ds/status/2132762592590647768": "官方节目预告",
+      "https://www.youtube.com/@ZIP_DS": "官方频道（非正片）"
+    },
+    "members": [
+      "SHINYU",
+      "DOHOON"
+    ],
+    "duration_category": "variety",
+    "end_estimated": true,
+    "remind_at_start": true
   }
 ]
