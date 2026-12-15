@@ -28421,12 +28421,12 @@
     "id": "20261215-tws-hanjin-niziu-miihi-call-my-name-short",
     "title": "🎶 韩振 × NiziU MIIHI｜《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-15T16:31:00+09:00",
-    "updated_at": "2026-12-15T08:48:00Z",
+    "updated_at": "2026-12-15T09:18:00Z",
     "location": "https://www.instagram.com/reel/Dg9fxu1p3mz/",
-    "details": "韩振与 NiziU 成员 MIIHI 合拍。时间采用 TWS 官号首次公开分享的时间（北京时间 15:31）；Reel 本身的精确上传时刻和片长未核实。",
+    "details": "韩振与 NiziU 成员 MIIHI 合拍。时间采用 TWS 官号首次公开分享的时间（北京时间 15:31）；YouTube Shorts 版片长 11 秒。\nYouTube Shorts：https://www.youtube.com/shorts/AXFMfWrLF44",
     "source_url": "https://x.com/TWS_PLEDIS/status/2132750063042703625",
     "watch_url": "https://www.instagram.com/reel/Dg9fxu1p3mz/",
     "source_type": "official",
@@ -28435,10 +28435,15 @@
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2132750063042703625",
       "https://x.com/TWS_PLEDIS/status/2132740251336818736",
-      "https://www.instagram.com/reel/Dg9fxu1p3mz/"
+      "https://www.instagram.com/reel/Dg9fxu1p3mz/",
+      "https://www.youtube.com/shorts/AXFMfWrLF44"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/Dg9fxu1p3mz/": "官方 Reels"
-    }
+      "https://www.instagram.com/reel/Dg9fxu1p3mz/": "官方 Reels",
+      "https://www.youtube.com/shorts/AXFMfWrLF44": "官方 YouTube Shorts"
+    },
+    "end": "2026-12-15T16:31:11+09:00",
+    "duration_seconds": 11,
+    "duration_source_url": "https://www.youtube.com/shorts/AXFMfWrLF44"
   }
 ]
