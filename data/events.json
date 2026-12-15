@@ -28597,5 +28597,61 @@
     },
     "event_type": "application_deadline",
     "related_event_id": "20270103-yizhiyu-foshan-fansign"
+  },
+  {
+    "id": "20261215-tvbsteatime-shinyu-sbs-gayo-promo-reel",
+    "title": "🎶 申惟｜TVBS《SBS 歌谣大战》直播宣传",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-15T11:03:48+08:00",
+    "end": "2026-12-15T11:04:03+08:00",
+    "updated_at": "2026-12-15T12:21:12Z",
+    "location": "https://www.instagram.com/reel/Dg9BNiJhnas/",
+    "details": "TVBS 娱乐头条发布的 15 秒直播宣传，帖子标记「AI content」；不是 SBS 官方的 MC 预告，也不是正片。",
+    "source_url": "https://www.instagram.com/reel/Dg9BNiJhnas/",
+    "watch_url": "https://www.instagram.com/reel/Dg9BNiJhnas/",
+    "source_type": "official",
+    "original_timezone": "Asia/Taipei",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.instagram.com/reel/Dg9BNiJhnas/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reel/Dg9BNiJhnas/": "官方 Instagram Reels"
+    },
+    "members": [
+      "SHINYU"
+    ],
+    "duration_seconds": 15,
+    "duration_source_url": "https://www.instagram.com/reel/Dg9BNiJhnas/"
+  },
+  {
+    "id": "20261214-hinge-dohoon-kim-heeseon-challenge-behind-reel",
+    "title": "🎶 道勋 × 金喜善｜挑战拍摄幕后",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-14T16:06:08+09:00",
+    "end": "2026-12-14T16:07:07+09:00",
+    "updated_at": "2026-12-15T12:21:12Z",
+    "location": "https://www.instagram.com/reel/Dg64ErPvjLM/",
+    "details": "Hinge Magazine 官方账号发布的合拍幕后，和正式挑战短片不是同一支视频。",
+    "source_url": "https://www.instagram.com/reel/Dg64ErPvjLM/",
+    "watch_url": "https://www.instagram.com/reel/Dg64ErPvjLM/",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.instagram.com/reel/Dg64ErPvjLM/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reel/Dg64ErPvjLM/": "官方 Instagram Reels"
+    },
+    "members": [
+      "DOHOON"
+    ],
+    "duration_seconds": 59,
+    "duration_source_url": "https://www.instagram.com/reel/Dg64ErPvjLM/"
   }
 ]
