@@ -437,12 +437,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 13,
+    "sequence": 14,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-12-14T14:05:39Z",
+    "updated_at": "2026-12-15T11:48:34Z",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》《Call My Name》；申惟、道勋、英宰、炅潣合作翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410\n日本官方回顾：https://x.com/TWS_PLEDIS_JP/status/2132309621138456833\n翻唱阵容报道：https://www.newspub.kr/content?aid=6108c5a8eb03b3083cb8d035&category=3&dark=0&mid=64228c8d4253772c8f85e320&nid=6b1f4da4d2d4c30221ac9e48\nKBS 官方先行直拍（仅《恋爱的条件》舞台，非整场回放）：https://www.youtube.com/watch?v=SMwdcuPJn68",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》《Call My Name》；申惟、道勋、英宰、炅潣合作翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410\n日本官方回顾：https://x.com/TWS_PLEDIS_JP/status/2132309621138456833\n翻唱阵容报道：https://www.newspub.kr/content?aid=6108c5a8eb03b3083cb8d035&category=3&dark=0&mid=64228c8d4253772c8f85e320&nid=6b1f4da4d2d4c30221ac9e48\nKBS 官方先行直拍（仅《恋爱的条件》舞台，非整场回放）：https://www.youtube.com/watch?v=SMwdcuPJn68\nKBS《恋爱的条件》申惟直拍：https://www.youtube.com/watch?v=GpdDUVNXR7E\nKBS《恋爱的条件》道勋直拍：https://www.youtube.com/watch?v=hzdl6Gq2m_w\nKBS《恋爱的条件》英宰直拍：https://www.youtube.com/watch?v=uE2csiitM_I\nKBS《恋爱的条件》炅潣直拍：https://www.youtube.com/watch?v=gSdGTktde_E\nKBS《恋爱的条件》4K Bonus 机位：https://www.youtube.com/watch?v=5uCJP9vjCZA",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -455,11 +455,21 @@
       "https://www.music-bank.jp/",
       "https://prtimes.jp/main/html/rd/p/000000147.000058351.html",
       "https://x.com/TWS_PLEDIS_JP/status/2132309621138456833",
-      "https://www.youtube.com/watch?v=SMwdcuPJn68"
+      "https://www.youtube.com/watch?v=SMwdcuPJn68",
+      "https://www.youtube.com/watch?v=GpdDUVNXR7E",
+      "https://www.youtube.com/watch?v=hzdl6Gq2m_w",
+      "https://www.youtube.com/watch?v=uE2csiitM_I",
+      "https://www.youtube.com/watch?v=gSdGTktde_E",
+      "https://www.youtube.com/watch?v=5uCJP9vjCZA"
     ],
     "watch_url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
     "media_links": {
-      "https://www.youtube.com/watch?v=SMwdcuPJn68": "KBS 官方先行公开直拍"
+      "https://www.youtube.com/watch?v=SMwdcuPJn68": "KBS 官方先行公开直拍",
+      "https://www.youtube.com/watch?v=GpdDUVNXR7E": "KBS 申惟直拍",
+      "https://www.youtube.com/watch?v=hzdl6Gq2m_w": "KBS 道勋直拍",
+      "https://www.youtube.com/watch?v=uE2csiitM_I": "KBS 英宰直拍",
+      "https://www.youtube.com/watch?v=gSdGTktde_E": "KBS 炅潣直拍",
+      "https://www.youtube.com/watch?v=5uCJP9vjCZA": "KBS 4K Bonus 机位"
     }
   },
   {
@@ -27967,18 +27977,18 @@
     "id": "20270103-yizhiyu-foshan-fansign",
     "title": "🤝 TWS｜一直娱《TO US》佛山线下签售及合影（时间待定）",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "time_tbd": true,
     "start": "2027-01-03",
     "end": "2027-01-04",
-    "updated_at": "2026-12-11T14:01:47Z",
+    "updated_at": "2026-12-15T11:48:34Z",
     "location": "",
     "source_url": "https://x.com/withfansyizhiyu/status/2129818188389228699",
     "source_type": "official",
     "original_timezone": "Asia/Shanghai",
     "concise_notes": true,
-    "details": "一直娱公告 1 月 3 日佛山线下签售，另发同日合影活动公告。具体会场及分场时间尚未公开核实。\n合影公告：https://x.com/withfansyizhiyu/status/2130542971317576130",
+    "details": "一直娱公告 1 月 3 日佛山线下签售，另发同日合影活动公告。具体会场及分场时间尚未公开核实。\n合影公告：https://x.com/withfansyizhiyu/status/2130542971317576130\n线下签售与合影须分别报名，均于北京时间 12 月 16 日 23:59 截止、12 月 22 日 18:00 公布结果。",
     "official_sources": [
       "https://x.com/withfansyizhiyu/status/2129818188389228699",
       "https://x.com/withfansyizhiyu/status/2130542971317576130"
@@ -28531,5 +28541,61 @@
     ],
     "duration_seconds": 78,
     "duration_source_url": "https://www.youtube.com/shorts/Nkh2SqLalX8"
+  },
+  {
+    "id": "20261215-tws-dohoon-nct-wish-riku-lets-goooo-short",
+    "title": "🎶 道勋 × NCT WISH RIKU｜Let’s goooo",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-15T17:01:04+09:00",
+    "end": "2026-12-15T17:01:20+09:00",
+    "updated_at": "2026-12-15T11:48:34Z",
+    "location": "https://www.youtube.com/shorts/8BogbXr973M",
+    "details": "道勋和 NCT WISH 的 RIKU 合拍；采用 NCT WISH 官方 YouTube Shorts 发布时间，北京时间 16:01:04，片长 16 秒。同一短片不重复建档。",
+    "source_url": "https://www.youtube.com/shorts/8BogbXr973M",
+    "watch_url": "https://www.youtube.com/shorts/8BogbXr973M",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.youtube.com/shorts/8BogbXr973M",
+      "https://x.com/nctwishofficial/status/2132748037932089756"
+    ],
+    "media_links": {
+      "https://www.youtube.com/shorts/8BogbXr973M": "NCT WISH 官方 YouTube Shorts"
+    },
+    "members": [
+      "DOHOON"
+    ],
+    "duration_seconds": 16,
+    "duration_source_url": "https://www.youtube.com/shorts/8BogbXr973M"
+  },
+  {
+    "id": "20261216-yizhiyu-foshan-jan3-applications-deadline",
+    "title": "🎟️ TWS｜一直娱《TO US》佛山签售及合影报名截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-16T23:59:00+08:00",
+    "end": "2026-12-17T00:00:00+08:00",
+    "end_estimated": true,
+    "updated_at": "2026-12-15T11:48:34Z",
+    "location": "一直娱官方 App",
+    "details": "1 月 3 日佛山线下签售与合影须分别报名，均于北京时间 12 月 16 日 23:59 截止，12 月 22 日 18:00 公布结果。线下签售 12 月 7 日 14:00 开放，合影 12 月 9 日 14:00 开放。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2129818188389228699",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2129818188389228699",
+      "https://x.com/withfansyizhiyu/status/2130542971317576130"
+    ],
+    "media_links": {
+      "https://x.com/withfansyizhiyu/status/2129818188389228699": "线下签售公告",
+      "https://x.com/withfansyizhiyu/status/2130542971317576130": "合影活动公告"
+    },
+    "event_type": "application_deadline",
+    "related_event_id": "20270103-yizhiyu-foshan-fansign"
   }
 ]
