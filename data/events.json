@@ -27824,8 +27824,8 @@
   },
   {
     "status": "confirmed",
-    "sequence": 1,
-    "updated_at": "2026-12-15T14:20:27Z",
+    "sequence": 2,
+    "updated_at": "2026-12-15T14:48:31Z",
     "all_day": false,
     "source_type": "official",
     "concise_notes": true,
@@ -27836,7 +27836,7 @@
     "original_timezone": "Asia/Seoul",
     "location": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
     "watch_url": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
-    "details": "志薰｜TWS 官方短片，30 秒。\n同款官方 Instagram Reels：https://www.instagram.com/reel/DgxHVWkJR3x/",
+    "details": "志薰｜TWS 官方短片，30 秒。\n同款官方 Instagram Reels：https://www.instagram.com/reel/DgxHVWkJR3x/\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7717643922255793428",
     "members": [
       "JIHOON"
     ],
@@ -27844,7 +27844,8 @@
     "official_sources": [
       "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
       "https://x.com/TWS_PLEDIS/status/2130996124731482502",
-      "https://www.instagram.com/reel/DgxHVWkJR3x/"
+      "https://www.instagram.com/reel/DgxHVWkJR3x/",
+      "https://www.tiktok.com/@tws_pledis/video/7717643922255793428"
     ],
     "actual_duration_seconds": 30,
     "end_estimated": false,
@@ -27852,7 +27853,8 @@
     "duration_source_url": "https://www.youtube.com/shorts/ZLs7EGIXeyQ",
     "remind_at_start": false,
     "media_links": {
-      "https://www.instagram.com/reel/DgxHVWkJR3x/": "TWS 官方 Instagram Reels（同款短片）"
+      "https://www.instagram.com/reel/DgxHVWkJR3x/": "TWS 官方 Instagram Reels（同款短片）",
+      "https://www.tiktok.com/@tws_pledis/video/7717643922255793428": "TWS 官方 TikTok（同款短片）"
     }
   },
   {
@@ -28239,13 +28241,13 @@
     "id": "20261207-tws-youtube-short-EIVojWx4uIA",
     "title": "🎶 TWS｜We Made It to Song of the Year!",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-07T14:30:39+09:00",
     "end": "2026-12-07T14:30:52+09:00",
-    "updated_at": "2026-12-15T14:20:27Z",
+    "updated_at": "2026-12-15T14:48:31Z",
     "location": "https://www.youtube.com/shorts/EIVojWx4uIA",
-    "details": "TWS 官方发布的《OVERDRIVE》年度歌曲主题短片。\n同款官方 Instagram Reels：https://www.instagram.com/reel/DgorshJJZ0_/",
+    "details": "TWS 官方发布的《OVERDRIVE》年度歌曲主题短片。\n同款官方 Instagram Reels：https://www.instagram.com/reel/DgorshJJZ0_/\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7716421679160839445",
     "source_url": "https://www.youtube.com/shorts/EIVojWx4uIA",
     "watch_url": "https://www.youtube.com/shorts/EIVojWx4uIA",
     "source_type": "official",
@@ -28253,10 +28255,12 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.youtube.com/shorts/EIVojWx4uIA",
-      "https://www.instagram.com/reel/DgorshJJZ0_/"
+      "https://www.instagram.com/reel/DgorshJJZ0_/",
+      "https://www.tiktok.com/@tws_pledis/video/7716421679160839445"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/DgorshJJZ0_/": "TWS 官方 Instagram Reels（同款短片）"
+      "https://www.instagram.com/reel/DgorshJJZ0_/": "TWS 官方 Instagram Reels（同款短片）",
+      "https://www.tiktok.com/@tws_pledis/video/7716421679160839445": "TWS 官方 TikTok（同款短片）"
     }
   },
   {
@@ -28312,13 +28316,13 @@
     "id": "20261214-shinyu-twice-mina-call-my-name-short",
     "title": "🎶 申惟 × TWICE MINA｜《Call My Name》挑战",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-14T17:00:23+09:00",
     "end": "2026-12-14T17:00:34+09:00",
-    "updated_at": "2026-12-14T14:05:39Z",
+    "updated_at": "2026-12-15T14:48:31Z",
     "location": "https://www.youtube.com/shorts/MvjViS0DWHk",
-    "details": "申惟与 TWICE MINA 合拍。\nInstagram Reels：https://www.instagram.com/reel/Dg6-ccWJhOs/",
+    "details": "申惟与 TWICE MINA 合拍。\nInstagram Reels：https://www.instagram.com/reel/Dg6-ccWJhOs/\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7718994472561921300",
     "duration_seconds": 11,
     "duration_source_url": "https://www.youtube.com/shorts/MvjViS0DWHk",
     "source_url": "https://www.youtube.com/shorts/MvjViS0DWHk",
@@ -28329,11 +28333,13 @@
     "official_sources": [
       "https://www.youtube.com/shorts/MvjViS0DWHk",
       "https://x.com/TWS_PLEDIS/status/2132385268804325885",
-      "https://www.instagram.com/reel/Dg6-ccWJhOs/"
+      "https://www.instagram.com/reel/Dg6-ccWJhOs/",
+      "https://www.tiktok.com/@tws_pledis/video/7718994472561921300"
     ],
     "media_links": {
       "https://www.youtube.com/shorts/MvjViS0DWHk": "官方短视频",
-      "https://www.instagram.com/reel/Dg6-ccWJhOs/": "官方 Reels"
+      "https://www.instagram.com/reel/Dg6-ccWJhOs/": "官方 Reels",
+      "https://www.tiktok.com/@tws_pledis/video/7718994472561921300": "TWS 官方 TikTok（同款短片）"
     }
   },
   {
@@ -28691,23 +28697,25 @@
     "id": "20261215-tws-shinyu-kyungmin-youngjae-dohoon-love-options-reel",
     "title": "🎶 申惟、炅潣、英宰、道勋｜那样的男生就在这里",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-15T22:00:10+09:00",
     "end": "2026-12-15T22:00:45+09:00",
-    "updated_at": "2026-12-15T13:21:24Z",
+    "updated_at": "2026-12-15T14:48:31Z",
     "location": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
-    "details": "TWS 官方 Instagram Reels；原文「그런 남자들 여기 있잖아」，帖文标注申惟、炅潣、英宰、道勋，片长约 35 秒。",
+    "details": "TWS 官方 Instagram Reels；原文「그런 남자들 여기 있잖아」，帖文标注申惟、炅潣、英宰、道勋，片长约 35 秒。\n同款官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719432589408210228",
     "source_url": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
     "watch_url": "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
     "official_sources": [
-      "https://www.instagram.com/reel/Dg-FeUlJ4DD/"
+      "https://www.instagram.com/reel/Dg-FeUlJ4DD/",
+      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/Dg-FeUlJ4DD/": "官方 Instagram Reels"
+      "https://www.instagram.com/reel/Dg-FeUlJ4DD/": "官方 Instagram Reels",
+      "https://www.tiktok.com/@tws_pledis/video/7719432589408210228": "TWS 官方 TikTok（同款短片）"
     },
     "members": [
       "SHINYU",
