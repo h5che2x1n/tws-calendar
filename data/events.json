@@ -28366,5 +28366,55 @@
     "official_sources": [
       "https://x.com/HYBE_MERCH/status/2128715932046352546"
     ]
+  },
+  {
+    "id": "20261230-tws-hanteo-voting-round1-deadline",
+    "title": "🗳️ TWS｜Hanteo 音乐奖首轮投票截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-30T23:59:00+09:00",
+    "end": "2026-12-31T00:00:00+09:00",
+    "end_estimated": true,
+    "updated_at": "2026-12-15T08:18:00Z",
+    "location": "https://awards.hanteo.com/2026/vote?l=ko",
+    "details": "TWS 获 HANTEO TOP 10 本奖及人气奖提名。首轮：北京时间 12 月 18 日 10:00 至 12 月 30 日 22:59。投票平台：Whosfan、Mnet Plus、coogoong。这是投票截止，不是颁奖典礼或已确认出演。\n官方投票指南：https://whosfan.com/contents/6b17528405539e4a363dfd7c",
+    "source_url": "https://awards.hanteo.com/2026/vote?l=ko",
+    "watch_url": "https://awards.hanteo.com/2026/vote?l=ko",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "event_type": "application_deadline",
+    "official_sources": [
+      "https://awards.hanteo.com/2026/vote?l=ko",
+      "https://whosfan.com/contents/6b17528405539e4a363dfd7c",
+      "https://x.com/Hanteo_HMAs/status/2132358767404839309",
+      "https://x.com/Hanteo_HMAs/status/2132372842528514249"
+    ]
+  },
+  {
+    "id": "20270114-tws-hanteo-voting-final-deadline",
+    "title": "🗳️ TWS｜Hanteo 音乐奖决选投票截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-14T23:59:00+09:00",
+    "end": "2027-01-15T00:00:00+09:00",
+    "end_estimated": true,
+    "updated_at": "2026-12-15T08:18:00Z",
+    "location": "https://awards.hanteo.com/2026/vote?l=ko",
+    "details": "TWS 获 HANTEO TOP 10 本奖及人气奖提名。决选：北京时间 12 月 31 日 10:00 至 1 月 14 日 22:59。投票平台：Whosfan、Mnet Plus、coogoong。这是投票截止，不是颁奖典礼或已确认出演。\n官方投票指南：https://whosfan.com/contents/6b17528405539e4a363dfd7c",
+    "source_url": "https://awards.hanteo.com/2026/vote?l=ko",
+    "watch_url": "https://awards.hanteo.com/2026/vote?l=ko",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "event_type": "application_deadline",
+    "official_sources": [
+      "https://awards.hanteo.com/2026/vote?l=ko",
+      "https://whosfan.com/contents/6b17528405539e4a363dfd7c",
+      "https://x.com/Hanteo_HMAs/status/2132358767404839309",
+      "https://x.com/Hanteo_HMAs/status/2132372842528514249"
+    ]
   }
 ]
