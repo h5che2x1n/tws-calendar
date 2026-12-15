@@ -28787,23 +28787,27 @@
     "id": "20261215-niziu-miihi-hanjin-jolly-jolly-reel",
     "title": "🎶 韩振 × NiziU MIIHI｜《Jolly Jolly》挑战",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
-    "start": "2026-12-15T19:02:31+09:00",
-    "end": "2026-12-15T19:02:47+09:00",
-    "updated_at": "2026-12-15T16:19:36Z",
+    "start": "2026-12-15T19:00:04+09:00",
+    "end": "2026-12-15T19:00:20+09:00",
+    "updated_at": "2026-12-15T16:48:52Z",
     "location": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
-    "details": "NiziU 官方账号发的《Jolly Jolly》挑战，和同日两人的《Call My Name》不是同一支短片。片长约 16 秒。",
+    "details": "NiziU 官方账号发的《Jolly Jolly》挑战，和同日两人的《Call My Name》不是同一支短片。片长约 16 秒。 同款也发在 YouTube Shorts 和 TikTok；时间按目前核实最早的 YouTube Shorts 发布时间。",
     "source_url": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
     "watch_url": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
     "source_type": "official",
     "original_timezone": "Asia/Tokyo",
     "concise_notes": true,
     "official_sources": [
-      "https://www.instagram.com/reel/Dg9xEVlyzlQ/"
+      "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
+      "https://www.youtube.com/shorts/uZuTDSlQdF4",
+      "https://www.tiktok.com/@niziu_official/video/7719469377631849748"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/Dg9xEVlyzlQ/": "NiziU 官方 Instagram Reels"
+      "https://www.instagram.com/reel/Dg9xEVlyzlQ/": "NiziU 官方 Instagram Reels",
+      "https://www.youtube.com/shorts/uZuTDSlQdF4": "NiziU 官方 YouTube Shorts",
+      "https://www.tiktok.com/@niziu_official/video/7719469377631849748": "NiziU 官方 TikTok"
     },
     "members": [
       "HANJIN"
