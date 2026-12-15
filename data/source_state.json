@@ -122,25 +122,21 @@
     }
   },
   "morning_review": {
-    "checked_at": "2026-12-14T00:58:14Z",
-    "baseline_commit": "33efbc6154eb065b122e776f760478f85e0fc81b",
-    "report": "data/reviews/2026-12-14-morning.json",
+    "checked_at": "2026-12-15T01:05:00Z",
+    "baseline_commit": "699a43024a1c558e3754a7d4e85a325966e44207",
+    "report": "data/reviews/2026-12-15-morning.json",
     "calendar_changes": [
-      "20261202-tws-youtube-short-evyRDlDuIjs",
-      "20261203-tws-youtube-short-054Vz539Pdk",
-      "20261206-tws-youtube-short-gbGmczWTpPA",
-      "20261206-tws-youtube-short-f7-Dc7oTAcw",
-      "20261207-tws-youtube-short-EIVojWx4uIA",
-      "20261208-tws-youtube-short-F2gmPqkPRPk"
+      "20270122-tws-twimi-42-forest-shanghai-popup",
+      "20261214-tws-our-2026-memories-short"
     ],
     "coverage": {
-      "weverse": "公告列表和艺人页返回应用外壳；补查可见公告及墨西哥城与 SBS 活动。",
-      "official_x": "中日团号原站受限；镜像及公开检索仅部分可见，原帖／转发／引用不算完整覆盖。",
-      "japan": "查日本官网新闻、日历和东京音乐银行主办方。",
-      "pledis": "官方列表未见可用正文，补核公开索引。",
-      "organizers_brands": "复核一直娱第 3、4、7 场、HYBE 快闪和 SBS 活动，未核新改期。",
-      "broadcasters_producers": "核 SBSKPOP、KBS、MBC、Hulu 及家大声制作方。",
-      "official_video": "核实 TWS 官方频道 Shorts 6 个漏项及准确发布时间、片长；Instagram 和 TikTok 列表未全读。"
+      "weverse": "近期公告已在凌晨登录实读；本轮公开入口仍只返回应用外壳，复核可见公告，未推进公告列表的实际覆盖点。",
+      "official_x": "全球及日本团号公开镜像核原创和转发，完整引用和转发仍不可证明。",
+      "japan": "复核日本官网 NEWS 与 SCHEDULE；12/14 配送及客服休假非成员行程。",
+      "pledis": "官方公告列表无可用条目；检索补查但窗口未读全。",
+      "organizers_brands": "复核 HYBE MERCH 与 KPOPMERCH 官方上海排期及一直娱活动来源，上海细则未官宣。",
+      "broadcasters_producers": "复核 SBS、KBS、MBC、TBS 与官方节目候选，未发现可确认的时刻变化。",
+      "official_video": "复核官方已知发布及公开索引；核实年度回顾同款链接，完整 IG/TikTok 列表未读全。"
     },
     "coverage_ends": {},
     "publication_validation": {

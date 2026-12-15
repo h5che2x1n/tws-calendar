@@ -28251,13 +28251,13 @@
     "id": "20261214-tws-our-2026-memories-short",
     "title": "🎶 TWS｜Our 2026 Memories",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-14T20:00:12+09:00",
     "end": "2026-12-14T20:01:06+09:00",
-    "updated_at": "2026-12-14T14:05:39Z",
+    "updated_at": "2026-12-15T01:05:00Z",
     "location": "https://www.youtube.com/shorts/4_WSTwF2CBE",
-    "details": "TWS 官方 2026 年度回顾短片。",
+    "details": "TWS 官方 2026 年度回顾短片。\nInstagram Reels：https://www.instagram.com/tws_pledis/reel/Dg7S9HLJ2cP/\nTikTok：https://vt.tiktok.com/ZSGAmrDRE/",
     "duration_seconds": 54,
     "duration_source_url": "https://www.youtube.com/shorts/4_WSTwF2CBE",
     "source_url": "https://www.youtube.com/shorts/4_WSTwF2CBE",
@@ -28267,7 +28267,9 @@
     "concise_notes": true,
     "official_sources": [
       "https://www.youtube.com/shorts/4_WSTwF2CBE",
-      "https://www.youtube.com/shorts/4_WSTwF2CBE"
+      "https://www.instagram.com/tws_pledis/reel/Dg7S9HLJ2cP/",
+      "https://vt.tiktok.com/ZSGAmrDRE/",
+      "https://x.com/TWS_PLEDIS/status/2132430663630586169"
     ]
   },
   {
@@ -28343,6 +28345,25 @@
       "https://www.goldendisc.co.kr/ko/vote",
       "https://x.com/TWS_PLEDIS/status/2132379709967339924",
       "https://www.myloveidol.com/awards/gda2026"
+    ]
+  },
+  {
+    "id": "20270122-tws-twimi-42-forest-shanghai-popup",
+    "title": "🛍️ TWS｜TWIMI「42 Forest」上海快闪",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2027-01-22",
+    "end": "2027-02-01",
+    "updated_at": "2026-12-15T01:05:00Z",
+    "location": "上海合生汇（HOPSON ONE SHANGHAI）",
+    "details": "TWS 官方角色 TWIMI 快闪，1 月 22–31 日（北京时间）。具体楼层、营业时间、商品及预约规则待官宣；未公布成员到场。",
+    "source_url": "https://x.com/HYBE_MERCH/status/2128715932046352546",
+    "source_type": "official",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "official_sources": [
+      "https://x.com/HYBE_MERCH/status/2128715932046352546"
     ]
   }
 ]

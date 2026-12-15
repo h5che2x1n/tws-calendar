@@ -1,0 +1,34 @@
+{
+  "run_id": "2026-12-15-morning",
+  "checked_at": "2026-12-15T01:05:00Z",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "699a43024a1c558e3754a7d4e85a325966e44207",
+  "coverage": {
+    "weverse": "近期公告已在凌晨登录实读；本轮公开入口仍只返回应用外壳，复核可见公告，未推进公告列表的实际覆盖点。",
+    "official_x": "全球及日本团号公开镜像核原创和转发，完整引用和转发仍不可证明。",
+    "japan": "复核日本官网 NEWS 与 SCHEDULE；12/14 配送及客服休假非成员行程。",
+    "pledis": "官方公告列表无可用条目；检索补查但窗口未读全。",
+    "organizers_brands": "复核 HYBE MERCH 与 KPOPMERCH 官方上海排期及一直娱活动来源，上海细则未官宣。",
+    "broadcasters_producers": "复核 SBS、KBS、MBC、TBS 与官方节目候选，未发现可确认的时刻变化。",
+    "official_video": "复核官方已知发布及公开索引；核实年度回顾同款链接，完整 IG/TikTok 列表未读全。"
+  },
+  "coverage_ends": {},
+  "changes": {
+    "added": [
+      "20270122-tws-twimi-42-forest-shanghai-popup"
+    ],
+    "updated": [
+      "20261214-tws-our-2026-memories-short"
+    ],
+    "canceled": []
+  },
+  "pending": [
+    "一直娱 12 月 15 日视频签售 19:00 北京时间只有粉丝汇总，未找到主办方原公告，暂不加入。",
+    "KBS World Music Bank Japan DAY1 播出时刻冲突仍待核。",
+    "《家大声》12 月 18 日与休宁凯年末派对 EP.2 逐期嘉宾仍待官方细节。",
+    "X 转引、PLEDIS、IG/TikTok 及凌晨已读后的 Weverse 公告列表窗口交既有 30 分钟任务补查。"
+  ],
+  "publication_validation": {
+    "status": "pending_public_readback"
+  }
+}
