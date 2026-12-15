@@ -238,12 +238,12 @@
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 2／申惟 MC",
     "status": "confirmed",
-    "sequence": 14,
+    "sequence": 15,
     "all_day": false,
     "start": "2026-12-25T17:30:00+09:00",
-    "updated_at": "2026-12-15T07:48:00Z",
+    "updated_at": "2026-12-15T09:48:00Z",
     "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
+    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390\n申惟个人 MC 预告（非正片）：https://x.com/kpop_sbs/status/2132732640176562366",
     "source_url": "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
     "geo": [
       37.66889,
@@ -256,7 +256,8 @@
       "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03",
       "https://help-origin.unext.jp/info-video/detail/info250c",
       "https://weverse.io/tws/notice/41784?hl=zh-tw",
-      "https://news.tvbs.com.tw/entertainment/jk-pop/4062390"
+      "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
+      "https://x.com/kpop_sbs/status/2132732640176562366"
     ],
     "concise_notes": true,
     "watch_url": "https://www.sbs.co.kr/live"
