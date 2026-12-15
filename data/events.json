@@ -28585,13 +28585,13 @@
     "id": "20261215-tws-dohoon-nct-wish-riku-lets-goooo-short",
     "title": "🎶 道勋 × NCT WISH RIKU｜Let’s goooo",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-15T17:01:04+09:00",
     "end": "2026-12-15T17:01:20+09:00",
-    "updated_at": "2026-12-15T12:50:40Z",
+    "updated_at": "2026-12-15T16:19:36Z",
     "location": "https://www.youtube.com/shorts/8BogbXr973M",
-    "details": "道勋和 NCT WISH 的 RIKU 合拍；采用 NCT WISH 官方 YouTube Shorts 发布时间，北京时间 16:01:04，片长 16 秒。同一短片不重复建档。\n官方 TikTok：https://www.tiktok.com/@official_nct/video/7719437067654040884",
+    "details": "道勋和 NCT WISH 的 RIKU 合拍；采用 NCT WISH 官方 YouTube Shorts 发布时间，北京时间 16:01:04，片长 16 秒。同一短片不重复建档。\n官方 TikTok：https://www.tiktok.com/@official_nct/video/7719437067654040884\n同款官方 Instagram Reels：https://www.instagram.com/reel/Dg9jCrjRXx4/",
     "source_url": "https://www.youtube.com/shorts/8BogbXr973M",
     "watch_url": "https://www.youtube.com/shorts/8BogbXr973M",
     "source_type": "official",
@@ -28600,11 +28600,13 @@
     "official_sources": [
       "https://www.youtube.com/shorts/8BogbXr973M",
       "https://x.com/nctwishofficial/status/2132748037932089756",
-      "https://www.tiktok.com/@official_nct/video/7719437067654040884"
+      "https://www.tiktok.com/@official_nct/video/7719437067654040884",
+      "https://www.instagram.com/reel/Dg9jCrjRXx4/"
     ],
     "media_links": {
       "https://www.youtube.com/shorts/8BogbXr973M": "NCT WISH 官方 YouTube Shorts",
-      "https://www.tiktok.com/@official_nct/video/7719437067654040884": "官方 TikTok"
+      "https://www.tiktok.com/@official_nct/video/7719437067654040884": "官方 TikTok",
+      "https://www.instagram.com/reel/Dg9jCrjRXx4/": "NCT WISH 官方 Instagram Reels（同款短片）"
     },
     "members": [
       "DOHOON"
@@ -28780,5 +28782,33 @@
     },
     "duration_seconds": 1022,
     "duration_source_url": "https://www.youtube.com/watch?v=2elsv7nF914"
+  },
+  {
+    "id": "20261215-niziu-miihi-hanjin-jolly-jolly-reel",
+    "title": "🎶 韩振 × NiziU MIIHI｜《Jolly Jolly》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-15T19:02:31+09:00",
+    "end": "2026-12-15T19:02:47+09:00",
+    "updated_at": "2026-12-15T16:19:36Z",
+    "location": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
+    "details": "NiziU 官方账号发的《Jolly Jolly》挑战，和同日两人的《Call My Name》不是同一支短片。片长约 16 秒。",
+    "source_url": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
+    "watch_url": "https://www.instagram.com/reel/Dg9xEVlyzlQ/",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.instagram.com/reel/Dg9xEVlyzlQ/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reel/Dg9xEVlyzlQ/": "NiziU 官方 Instagram Reels"
+    },
+    "members": [
+      "HANJIN"
+    ],
+    "duration_seconds": 16,
+    "duration_source_url": "https://www.instagram.com/reel/Dg9xEVlyzlQ/"
   }
 ]
