@@ -29074,5 +29074,37 @@
       "https://www.m2urecord.com/board/product/read.html?board_no=1&no=11148",
       "https://www.m2urecord.com/web/upload/NNEditor/20261104/copy-1793754390-5BM2U5D20121720TWS202nd20Single20Album20E28098TO20USE2809920ED8CACEC82ACEC9DB8ED9A8C20EAB3B5ECA780.jpg"
     ]
+  },
+  {
+    "id": "20261216-tws-dohoon-nct-wish-riku-call-my-name-short",
+    "title": "🎶 道勋 × NCT WISH RIKU｜Call My Name",
+    "status": "confirmed",
+    "sequence": 1,
+    "all_day": false,
+    "start": "2026-12-16T19:01:05+09:00",
+    "end": "2026-12-16T19:01:17+09:00",
+    "updated_at": "2026-12-16T10:31:54Z",
+    "location": "https://www.instagram.com/reels/DhAVuvopiHU/",
+    "details": "道勋与 NCT WISH RIKU 合拍《Call My Name》挑战，片长 12 秒；时间采用 TWS 官方 X 公布时间（北京时间 18:01:05），不是录制时间。与 12 月 15 日《Let’s goooo》为不同短片。\n官方 TikTok：https://www.tiktok.com/@tws_pledis/video/7719503853716016405",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2133140348176380370",
+    "watch_url": "https://www.instagram.com/reels/DhAVuvopiHU/",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2133140348176380370",
+      "https://www.instagram.com/reels/DhAVuvopiHU/",
+      "https://www.tiktok.com/@tws_pledis/video/7719503853716016405"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reels/DhAVuvopiHU/": "TWS 官方 Instagram Reels",
+      "https://www.tiktok.com/@tws_pledis/video/7719503853716016405": "TWS 官方 TikTok（同款短片）",
+      "https://x.com/TWS_PLEDIS/status/2133140348176380370": "TWS 官方 X（发布通知及视频）"
+    },
+    "members": [
+      "DOHOON"
+    ],
+    "duration_seconds": 12,
+    "duration_source_url": "https://x.com/TWS_PLEDIS/status/2133140348176380370"
   }
 ]
