@@ -238,12 +238,12 @@
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 2／申惟 MC",
     "status": "confirmed",
-    "sequence": 17,
+    "sequence": 18,
     "all_day": false,
     "start": "2026-12-25T17:30:00+09:00",
-    "updated_at": "2026-12-15T21:19:27Z",
+    "updated_at": "2026-12-16T04:01:26Z",
     "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390\n申惟个人 MC 预告（非正片）：https://x.com/kpop_sbs/status/2132732640176562366\nSBSKPOP 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=E8jKVC2YNjU\n申惟个人 MC 预告 · SBS 歌谣大战官方 Instagram Reels（同一预告，非正片）：https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/",
+    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390\n申惟个人 MC 预告（非正片）：https://x.com/kpop_sbs/status/2132732640176562366\nSBSKPOP 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=E8jKVC2YNjU\n申惟个人 MC 预告 · SBS 歌谣大战官方 Instagram Reels（同一预告，非正片）：https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/\nSBS Entertainment 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=GdCl2NTmVs8",
     "source_url": "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
     "geo": [
       37.66889,
@@ -259,13 +259,15 @@
       "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
       "https://x.com/kpop_sbs/status/2132732640176562366",
       "https://www.youtube.com/watch?v=E8jKVC2YNjU",
-      "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/"
+      "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/",
+      "https://www.youtube.com/watch?v=GdCl2NTmVs8"
     ],
     "concise_notes": true,
     "watch_url": "https://www.sbs.co.kr/live",
     "media_links": {
       "https://www.youtube.com/watch?v=E8jKVC2YNjU": "申惟个人 MC 预告 · SBSKPOP 官方 YouTube",
-      "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/": "申惟个人 MC 预告 · 官方 Instagram Reels"
+      "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/": "申惟个人 MC 预告 · 官方 Instagram Reels",
+      "https://www.youtube.com/watch?v=GdCl2NTmVs8": "申惟个人 MC 预告 · SBS Entertainment 官方 YouTube"
     }
   },
   {
@@ -482,12 +484,12 @@
     "id": "d02fd13c-0f75-5c46-a000-ca26eba83800",
     "title": "🎬 TWS｜RUSH ROAD 日本 VR FEST 上映",
     "status": "confirmed",
-    "sequence": 9,
+    "sequence": 10,
     "all_day": true,
     "start": "2026-12-25",
-    "updated_at": "2026-12-07T14:00:00Z",
+    "updated_at": "2026-12-16T04:01:26Z",
     "location": "109 Cinemas Premium 新宿 · 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-29-1%20%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC",
-    "details": "TWS《RUSH ROAD》VR 放映，非成员到场。12 月 25–31 日每天 4 场，日本时间 14:45／16:20／17:55／19:30（北京时间 13:45／15:20／16:55／18:30）。\n影院排片：https://109cinemas.net/premiumshinjuku/news/10158.html\n票务：https://l-tike.com/cinema/mevent/?mid=798193",
+    "details": "TWS《RUSH ROAD》VR 放映，非成员到场。12 月 25–31 日每天 4 场，日本时间 14:45／16:20／17:55／19:30（北京时间 13:45／15:20／16:55／18:30）。\n影院排片：https://109cinemas.net/premiumshinjuku/news/10158.html\n票务：https://l-tike.com/cinema/mevent/?mid=798193\n影院限定饮料：12 月 10 日至 1 月 14 日在 9 楼 POST CREDIT 发售 TWS 两款标签，800 日元／罐，无需影票，售完即止。影院公告：https://109cinemas.net/premiumshinjuku/news/10183.html",
     "source_url": "https://tws-official.jp/news/86f987f2f9fc",
     "end": "2027-01-01",
     "geo": [
@@ -498,7 +500,8 @@
     "official_sources": [
       "https://tws-official.jp/news/86f987f2f9fc",
       "https://109cinemas.net/premiumshinjuku/news/10158.html",
-      "https://l-tike.com/cinema/mevent/?mid=798193"
+      "https://l-tike.com/cinema/mevent/?mid=798193",
+      "https://109cinemas.net/premiumshinjuku/news/10183.html"
     ]
   },
   {
