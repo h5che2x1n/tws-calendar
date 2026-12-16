@@ -28536,12 +28536,12 @@
     "id": "20261218-tws-shinyu-dohoon-binzip-daesung",
     "title": "📺 申惟、道勋｜《빈집대성》（空屋大声）特别主持",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-18T18:00:00+09:00",
-    "updated_at": "2026-12-15T10:49:52Z",
+    "updated_at": "2026-12-16T02:21:39Z",
     "location": "https://www.youtube.com/@ZIP_DS",
-    "details": "节目官号预告申惟、道勋参与，北京时间 12 月 18 日 17:00 公布；当前为官方频道入口，正片链接和片长待公布。",
+    "details": "节目官号预告申惟、道勋参与，北京时间 12 月 18 日 17:00 公布；当前为官方频道入口，正片链接和片长待公布。\n🎶 官方 YouTube Shorts 预告（非正片）：https://www.youtube.com/shorts/NLxZCZZUHAU",
     "source_url": "https://x.com/zip_ds/status/2132762592590647768",
     "watch_url": "https://www.youtube.com/@ZIP_DS",
     "source_type": "official",
@@ -28549,11 +28549,13 @@
     "concise_notes": true,
     "official_sources": [
       "https://x.com/zip_ds/status/2132762592590647768",
-      "https://www.youtube.com/@ZIP_DS"
+      "https://www.youtube.com/@ZIP_DS",
+      "https://www.youtube.com/shorts/NLxZCZZUHAU"
     ],
     "media_links": {
       "https://x.com/zip_ds/status/2132762592590647768": "官方节目预告",
-      "https://www.youtube.com/@ZIP_DS": "官方频道（非正片）"
+      "https://www.youtube.com/@ZIP_DS": "官方频道（非正片）",
+      "https://www.youtube.com/shorts/NLxZCZZUHAU": "官方 YouTube Shorts 预告（非正片）"
     },
     "members": [
       "SHINYU",
