@@ -29057,25 +29057,6 @@
     "event_type": "reservation_open"
   },
   {
-    "id": "20261217-tws-m2u-to-us-inperson",
-    "title": "🤝 TWS｜《TO US》M2U Record 线下签售",
-    "status": "confirmed",
-    "sequence": 0,
-    "all_day": false,
-    "start": "2026-12-17T20:30:00+09:00",
-    "updated_at": "2026-12-16T08:18:42Z",
-    "location": "首尔（具体场馆仅通知中签者）",
-    "details": "M2U Record 官方海报确认：北京时间 12 月 17 日 19:30（韩国时间 20:30）。地点为首尔，具体场馆仅通知中签者；结束时间未公布。",
-    "source_url": "https://www.m2urecord.com/board/product/read.html?board_no=1&no=11148",
-    "source_type": "official",
-    "original_timezone": "Asia/Seoul",
-    "concise_notes": true,
-    "official_sources": [
-      "https://www.m2urecord.com/board/product/read.html?board_no=1&no=11148",
-      "https://www.m2urecord.com/web/upload/NNEditor/20261104/copy-1793754390-5BM2U5D20121720TWS202nd20Single20Album20E28098TO20USE2809920ED8CACEC82ACEC9DB8ED9A8C20EAB3B5ECA780.jpg"
-    ]
-  },
-  {
     "id": "20261216-tws-dohoon-nct-wish-riku-call-my-name-short",
     "title": "🎶 道勋 × NCT WISH RIKU｜Call My Name",
     "status": "confirmed",
