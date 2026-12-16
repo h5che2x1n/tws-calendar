@@ -24291,18 +24291,22 @@
     "id": "3d7acdd8-257a-5ae2-af3e-209bff77d5e6",
     "title": "📺 TWS｜日本巡演全曲无删减电视首播",
     "status": "confirmed",
-    "sequence": 9,
+    "sequence": 10,
     "all_day": false,
     "start": "2026-12-27T22:00:00+09:00",
     "end": "2026-12-28T01:10:00+09:00",
-    "updated_at": "2026-12-12T00:58:02Z",
+    "updated_at": "2026-12-16T01:04:51Z",
     "location": "",
-    "details": "TBS Channel 1 播出 2026 日本巡演最终场全曲无删减版；需日本付费订阅。\nTBS 首播观众签名礼品抽奖：填写道勋在安可后台喊的话，申请截至北京时间 2027 年 1 月 31 日 22:59。\n抽奖说明与申请入口：https://www.tbs.co.jp/tbs-ch/present/twspre_202612/",
+    "details": "TBS Channel 1 播出 2026 日本巡演最终场全曲无删减版；需日本付费订阅。\nTBS 首播观众签名礼品抽奖：填写道勋在安可后台喊的话，申请截至北京时间 2027 年 1 月 31 日 22:59。\n抽奖说明与申请入口：https://www.tbs.co.jp/tbs-ch/present/twspre_202612/\nTBS 官方 30 秒预告（非正片）：https://www.youtube.com/watch?v=gWsoujkWaVs",
     "source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/",
     "official_sources": [
       "https://www.tbs.co.jp/tbs-ch/item/o3070/",
-      "https://www.tbs.co.jp/tbs-ch/present/twspre_202612/"
-    ]
+      "https://www.tbs.co.jp/tbs-ch/present/twspre_202612/",
+      "https://www.youtube.com/watch?v=gWsoujkWaVs"
+    ],
+    "media_links": {
+      "https://www.youtube.com/watch?v=gWsoujkWaVs": "TBS 官方预告（非正片）"
+    }
   },
   {
     "id": "20261127-momeok-shinyu-jihoon",
@@ -28845,5 +28849,47 @@
       "https://www.instagram.com/s27m_official/reel/Dg7FRBjB6r1/",
       "https://www.youtube.com/watch?v=XgRys9b9Z-8"
     ]
+  },
+  {
+    "id": "20270114-tws-vr-fest-review-poster-deadline",
+    "title": "🎟️ TWS｜日本 VR FEST 观后感海报抽奖截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2027-01-14",
+    "end": "2027-01-15",
+    "updated_at": "2026-12-16T01:04:51Z",
+    "location": "https://forms.gle/bsepmu9AADfFPNaQ9",
+    "details": "观影者可参加：用 #年末年始はVR_FEST 发观后感或应援语并引用官帖，再填写表单，奖品为 VR 演唱会 B1 主视觉海报。日本当地日期 1 月 14 日截止，公告未载具体时刻。并非放映场次或成员到场。",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2130814760325116196",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2130814760325116196",
+      "https://109cinemas.net/premiumshinjuku/news/10158.html"
+    ],
+    "concise_notes": true,
+    "remind_at_start": false
+  },
+  {
+    "id": "20270115-tws-vr-fest-digital-image-deadline",
+    "title": "🎟️ TWS｜日本 VR FEST 两次观影限定图兑换截止",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2027-01-15",
+    "end": "2027-01-16",
+    "updated_at": "2026-12-16T01:04:51Z",
+    "location": "VR FEST 2026 官方 LINE",
+    "details": "观看两次活动指定 VR 作品（可重复同一作品），在影院集两枚章后把兑换卡关键词发给活动官方 LINE，可选包括 TWS 在内的限定电子图。日本当地日期 1 月 15 日截止，公告未载具体时刻；不是 TWS 放映延长。",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2129048126879125712",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2129048126879125712",
+      "https://109cinemas.net/premiumshinjuku/news/10158.html"
+    ],
+    "concise_notes": true,
+    "remind_at_start": false
   }
 ]
