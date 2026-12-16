@@ -29106,5 +29106,73 @@
     ],
     "duration_seconds": 12,
     "duration_source_url": "https://x.com/TWS_PLEDIS/status/2133140348176380370"
+  },
+  {
+    "id": "20261216-dohoon-kyungmin-hueningkai-year-end-party-ep2",
+    "title": "📺 道勋、炅潣｜休宁凯的朋友们也扑通扑通 · 年末派对 EP.2",
+    "start": "2026-12-16T21:00:00+09:00",
+    "end": "2026-12-16T21:41:43+09:00",
+    "updated_at": "2026-12-16T13:30:00Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/watch?v=PAi0Ua3A74M",
+    "details": "道勋、炅潣｜年末派对特别篇下集正片，主题为追逐战。北京时间 12 月 16 日 20:00 首播，正片 41 分 43 秒。",
+    "source_url": "https://www.youtube.com/watch?v=PAi0Ua3A74M",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=PAi0Ua3A74M",
+      "https://x.com/TXT_bighit/status/2133170280474525938",
+      "https://x.com/TWS_PLEDIS/status/2133182856415617025"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "DOHOON",
+      "KYUNGMIN"
+    ],
+    "remind_at_start": true,
+    "watch_url": "https://www.youtube.com/watch?v=PAi0Ua3A74M",
+    "media_links": {
+      "https://www.youtube.com/watch?v=PAi0Ua3A74M": "正片"
+    },
+    "actual_duration_seconds": 2503,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/watch?v=PAi0Ua3A74M",
+    "duration_source_field": "YouTube player duration"
+  },
+  {
+    "id": "20261216-dohoon-kyungmin-hueningkai-year-end-eleven-short",
+    "title": "🎶 道勋、炅潣｜休宁凯的朋友们也扑通扑通 · 11 人来了",
+    "start": "2026-12-16T22:00:01+09:00",
+    "end": "2026-12-16T22:00:27+09:00",
+    "updated_at": "2026-12-16T13:30:00Z",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/shorts/BC6Q5X1byqw",
+    "details": "道勋、炅潣｜年末派对 11 人合拍官方短片，非 EP.2 正片。北京时间 21:00 为节目官号公开发布时刻。",
+    "source_url": "https://www.youtube.com/shorts/BC6Q5X1byqw",
+    "official_sources": [
+      "https://www.youtube.com/shorts/BC6Q5X1byqw",
+      "https://x.com/TXT_bighit/status/2133185378979025122",
+      "https://x.com/TWS_PLEDIS/status/2133182856415617025"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "DOHOON",
+      "KYUNGMIN"
+    ],
+    "remind_at_start": false,
+    "watch_url": "https://www.youtube.com/shorts/BC6Q5X1byqw",
+    "media_links": {
+      "https://www.youtube.com/shorts/BC6Q5X1byqw": "官方 Short"
+    },
+    "actual_duration_seconds": 26,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/BC6Q5X1byqw",
+    "duration_source_field": "YouTube player duration"
   }
 ]
