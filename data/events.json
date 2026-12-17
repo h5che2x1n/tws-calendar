@@ -29214,5 +29214,28 @@
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2133200655712154011",
     "time_tbd": false,
     "end_estimated": false
+  },
+  {
+    "id": "20261216-binzip-shinyu-dohoon-cha-seungwon-promo-reel",
+    "title": "🎶 申惟、道勋 × 车胜元｜《空屋大声》模拟签售短片",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-16T18:00:00+09:00",
+    "end": null,
+    "updated_at": "2026-12-17T05:05:58Z",
+    "location": "https://www.instagram.com/reel/DhAO4r3JOJD/",
+    "details": "节目制作方发布的模拟签售宣传短片，申惟、道勋与车胜元出演；不是公开签售，也不是 12 月 18 日正片。时间采用同一制作方 X 的公开发布时间。官方 Reels：https://www.instagram.com/reel/DhAO4r3JOJD/",
+    "source_url": "https://x.com/zip_ds/status/2133124981194199540",
+    "watch_url": "https://www.instagram.com/reel/DhAO4r3JOJD/",
+    "official_sources": [
+      "https://x.com/zip_ds/status/2133124981194199540",
+      "https://www.instagram.com/reel/DhAO4r3JOJD/"
+    ],
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "end_estimated": false,
+    "platform": "Instagram Reels / X"
   }
 ]
