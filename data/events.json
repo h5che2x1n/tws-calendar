@@ -24644,20 +24644,26 @@
     "id": "20261217-holiday-house-popup-paris",
     "title": "🛍️ TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP · 巴黎",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": true,
-    "time_tbd": true,
+    "time_tbd": false,
     "start": "2026-12-17",
     "end": "2027-01-08",
-    "updated_at": "2026-11-28T08:19:07Z",
+    "updated_at": "2026-12-17T01:05:00Z",
     "location": "FNAC PARIS - TERNES",
-    "details": "TWS 官方年历企划展及周边销售；未公布成员到场安排。",
+    "details": "巴黎当地时间：周一至周六 10:00–20:00，周日及节假日 11:00–19:00；12/25 和 1/1 闭店。12/17–24 须预约，12/26–1/7 可视容量直接入场。未公布成员到场。Fnac 预约：https://leclaireur.fnac.com/evenement/702330-holiday-house-hybe-music-group-2027-seasons-greetings-pop-up-fnac-paris-ternes/",
     "source_url": "https://weverse.io/tws/notice/41374",
     "original_timezone": "Europe/Paris",
     "concise_notes": true,
     "map_query": "FNAC Ternes Paris France",
     "event_type": "merch_popup",
-    "source_type": "official"
+    "source_type": "official",
+    "hide_time_tbd_note": true,
+    "official_sources": [
+      "https://weverse.io/tws/notice/41374",
+      "https://leclaireur.fnac.com/evenement/702330-holiday-house-hybe-music-group-2027-seasons-greetings-pop-up-fnac-paris-ternes/",
+      "https://weverse.io/txt/notice/41623"
+    ]
   },
   {
     "id": "20261218-holiday-house-popup-mexico-city",
