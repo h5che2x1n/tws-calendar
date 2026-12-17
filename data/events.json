@@ -29155,5 +29155,58 @@
     "end_estimated": false,
     "duration_source_url": "https://www.youtube.com/shorts/BC6Q5X1byqw",
     "duration_source_field": "YouTube player duration"
+  },
+  {
+    "id": "20261217-shinyu-kyungmin-unbalanced-restaurant",
+    "title": "📺 申惟、炅潣｜《언발란스 식당》（不平衡食堂）",
+    "start": "2026-12-17T19:00:00+09:00",
+    "location": "https://www.youtube.com/@Unbalchef_official",
+    "details": "节目方公告确认申惟、炅潣出演，韩国时间 19:00（北京时间 18:00）上线。节目方预告：https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc。正片链接和片长尚未公布。",
+    "source_url": "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
+    "official_sources": [
+      "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc"
+    ],
+    "platform": "YouTube · 언발란스 식당",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "end": null,
+    "updated_at": "2026-12-17T01:00:00Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
+    "time_tbd": false,
+    "end_estimated": false
+  },
+  {
+    "id": "20261216-kyungmin-boom-solo-reel",
+    "title": "🎶 炅潣｜那样的男生就在这里（单人版）",
+    "start": "2026-12-16T23:00:00+09:00",
+    "location": "https://www.instagram.com/reel/DhAxMNHJmi_/",
+    "details": "炅潣单人版，与此前四人版分开。官号在韩国时间 23:00（北京时间 22:00）分享。官方 Reels：https://www.instagram.com/reel/DhAxMNHJmi_/",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2133200655712154011",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2133200655712154011",
+      "https://www.instagram.com/reel/DhAxMNHJmi_/"
+    ],
+    "watch_url": "https://www.instagram.com/reel/DhAxMNHJmi_/",
+    "media_links": {
+      "https://www.instagram.com/reel/DhAxMNHJmi_/": "官方 Reels"
+    },
+    "platform": "TWS · Instagram Reels",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "end": null,
+    "updated_at": "2026-12-17T01:00:00Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2133200655712154011",
+    "time_tbd": false,
+    "end_estimated": false
   }
 ]
