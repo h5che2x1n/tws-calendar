@@ -29269,5 +29269,33 @@
     "original_timezone": "Asia/Tokyo",
     "end_estimated": false,
     "reminders_disabled": true
+  },
+  {
+    "id": "20261217-tws-tours-have-a-good-day-reel",
+    "title": "🎶 TWS｜have a good day",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-17T21:30:00+09:00",
+    "end": "2026-12-17T21:30:11+09:00",
+    "updated_at": "2026-12-17T14:00:56.771119+00:00",
+    "location": "https://www.instagram.com/reel/DhDMQ2eJMk-/",
+    "watch_url": "https://www.instagram.com/reel/DhDMQ2eJMk-/",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2133540338405081400",
+    "source_type": "official",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2133540338405081400",
+      "https://www.instagram.com/reel/DhDMQ2eJMk-/"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "details": "TWS 官方 Instagram Reel，标注 #TWS_TOURS；为独立短片，不是曼谷 EP.4 正片。以官方 X 同步帖北京时间 20:30 为收录时刻；片长约 11 秒。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "media_links": {
+      "https://www.instagram.com/reel/DhDMQ2eJMk-/": "Instagram Reels"
+    },
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2133540338405081400",
+    "time_source_type": "official",
+    "end_estimated": false
   }
 ]
