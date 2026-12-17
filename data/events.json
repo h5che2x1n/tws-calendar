@@ -29237,5 +29237,28 @@
     "concise_notes": true,
     "end_estimated": false,
     "platform": "Instagram Reels / X"
+  },
+  {
+    "id": "20261217-tws-call-my-name-line-cheer-wallpaper",
+    "title": "🎁 TWS｜《Call My Name》日本 LINE 应援壁纸",
+    "start": "2026-12-17T12:00:00+09:00",
+    "end": "2026-12-23T18:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-17T09:01:39.430237+00:00",
+    "location": "https://page.line.me/tws-jp",
+    "platform": "TWS 日本官方 LINE",
+    "details": "北京时间 12/17 11:00 至 12/23 17:00，向 TWS 日本官方 LINE 发送公告图片里指定的对应文字，领取带成员手写留言的壁纸。不是语音活动或现场行程。",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2133396779265823206",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2133396779265823206"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "time_tbd": false,
+    "original_timezone": "Asia/Tokyo",
+    "end_estimated": false,
+    "reminders_disabled": true
   }
 ]
