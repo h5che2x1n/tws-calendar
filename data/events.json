@@ -29164,27 +29164,32 @@
   },
   {
     "id": "20261217-shinyu-kyungmin-unbalanced-restaurant",
-    "title": "📺 申惟、炅潣｜《언발란스 식당》（不平衡食堂）",
+    "title": "📺 申惟、炅潣｜《언발란스 식당》（不平衡食堂）EP.10",
     "start": "2026-12-17T19:00:00+09:00",
-    "location": "https://www.youtube.com/@Unbalchef_official",
-    "details": "节目方公告确认申惟、炅潣出演，韩国时间 19:00（北京时间 18:00）上线。节目方预告：https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc。正片链接和片长尚未公布。",
+    "location": "https://www.youtube.com/watch?v=IR9VWtJp9Iw",
+    "details": "申惟、炅潣出演第 10 期。北京时间 18:00（KST 19:00）上线，正片 35 分 47 秒。正片：https://www.youtube.com/watch?v=IR9VWtJp9Iw；节目方预告：https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
     "source_url": "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
     "official_sources": [
-      "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc"
+      "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
+      "https://www.youtube.com/watch?v=IR9VWtJp9Iw"
     ],
     "platform": "YouTube · 언발란스 식당",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
-    "end": null,
-    "updated_at": "2026-12-17T01:00:00Z",
+    "end": "2026-12-17T19:35:47+09:00",
+    "updated_at": "2026-12-17T10:00:49.161044+00:00",
     "source_type": "official",
     "concise_notes": true,
     "original_timezone": "Asia/Seoul",
     "time_source_type": "official",
     "time_source_url": "https://www.youtube.com/post/UgkxjpquwwS89suVjY49attGBYnpyBya6sIc",
     "time_tbd": false,
-    "end_estimated": false
+    "end_estimated": false,
+    "watch_url": "https://www.youtube.com/watch?v=IR9VWtJp9Iw",
+    "media_links": {
+      "https://www.youtube.com/watch?v=IR9VWtJp9Iw": "节目方正片"
+    }
   },
   {
     "id": "20261216-kyungmin-boom-solo-reel",
