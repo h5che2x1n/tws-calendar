@@ -29297,5 +29297,68 @@
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2133540338405081400",
     "time_source_type": "official",
     "end_estimated": false
+  },
+  {
+    "id": "20261218-tws-rush-road-vr-zhengzhou",
+    "title": "🎬 TWS｜《RUSH ROAD》VR 特展 · 郑州",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "time_tbd": true,
+    "location": "",
+    "details": "AmazeVR 官宣郑州站放映档期，非成员到场。具体影院及逐场时间待核；购票在微店搜索 Star4life。",
+    "updated_at": "2026-12-17T23:30:45.777472+00:00",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "source_url": "https://www.sina.cn/news/detail/5374969338659150.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5374969338659150.html",
+      "https://www.amazevrconcerts.com/tws/ko"
+    ]
+  },
+  {
+    "id": "20261225-tws-rush-road-vr-hangzhou",
+    "title": "🎬 TWS｜《RUSH ROAD》VR 特展 · 杭州",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2026-12-25",
+    "end": "2026-12-28",
+    "time_tbd": true,
+    "location": "",
+    "details": "AmazeVR 官宣杭州站放映档期，非成员到场。具体影院及逐场时间待核；购票在微店搜索 Star4life。",
+    "updated_at": "2026-12-17T23:30:45.777540+00:00",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "source_url": "https://www.sina.cn/news/detail/5374969338659150.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5374969338659150.html",
+      "https://www.amazevrconcerts.com/tws/ko"
+    ]
+  },
+  {
+    "id": "20270101-tws-rush-road-vr-beijing",
+    "title": "🎬 TWS｜《RUSH ROAD》VR 特展 · 北京",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2027-01-01",
+    "end": "2027-01-04",
+    "time_tbd": true,
+    "location": "",
+    "details": "AmazeVR 官宣北京站放映档期，非成员到场。具体影院及逐场时间待核；购票在微店搜索 Star4life。",
+    "updated_at": "2026-12-17T23:30:45.777584+00:00",
+    "original_timezone": "Asia/Shanghai",
+    "concise_notes": true,
+    "source_url": "https://www.sina.cn/news/detail/5374969338659150.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.sina.cn/news/detail/5374969338659150.html",
+      "https://www.amazevrconcerts.com/tws/ko"
+    ]
   }
 ]
