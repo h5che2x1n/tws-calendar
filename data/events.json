@@ -1254,14 +1254,14 @@
     "id": "20261126-hybe-merch-popup-shibuya",
     "title": "🛍️ TWS｜HYBE 周边快闪店 · 涩谷",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-11-26T10:00:00+09:00",
     "end": "2026-12-14T21:00:00+09:00",
-    "updated_at": "2026-12-06T19:34:16Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "SHIBUYA TSUTAYA 1F–B1F · 東京都渋谷区宇田川町21-6",
     "map_query": "SHIBUYA TSUTAYA 東京都渋谷区宇田川町21-6",
-    "details": "TWS 日本／首尔见面会、巡演、《NO TRAGEDY》《SODA SODA》等官方周边。每日 10:00–21:00 JST；1F 营业至 12 月 8 日，最后一天可能调整。没有成员到场公告。",
+    "details": "TWS 日本／首尔见面会、巡演、《NO TRAGEDY》《SODA SODA》等官方周边。每日 10:00–21:00 JST；1F 营业至 12 月 8 日，最后一天可能调整。没有成员到场公告。 12/9–14 仅 B1F 继续营业；官方公告为通常自由入场，拥挤时可发当日整理券。",
     "source_url": "https://tws-official.jp/news/e98bd416842d",
     "time_reviewed_at": "2026-12-06T19:34:16Z",
     "time_review_status": "verified_time",
@@ -1623,12 +1623,12 @@
     "id": "archive-a9eb2191150c2efb79",
     "title": "🤝 TWS｜迷你粉丝见面会",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-25T14:00:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
-    "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17410",
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "首尔 S-Plex Center 多功能公开厅",
+    "details": "出道纪念迷你粉丝见面会。活动在 S-Plex Center 举办，另行集合地点为上岩 CJ ENM 中心门前 DMC 文化公园。",
     "source_url": "https://weverse.io/tws/notice/17410",
     "source_type": "official",
     "historical": true,
@@ -1636,7 +1636,9 @@
     "archive_category": "见面会",
     "official_sources": [
       "https://weverse.io/tws/notice/17410"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17410"
   },
   {
     "id": "archive-6b817acc0d7d3d16aa",
@@ -1728,14 +1730,14 @@
   },
   {
     "id": "archive-5f09ed00bdd9346ac0",
-    "title": "🎵 TWS｜《音乐银行》预录",
+    "title": "🎵 TWS｜《音乐银行》预录 1 · 初次见面并不按计划进行",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-26T07:00:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （音乐银行）\n官方来源 https://weverse.io/tws/notice/17420",
+    "details": "预录曲目：《初次见面并不按计划进行》。\n官方集合点：KBS 新馆公开厅（KBS Art Hall）门前。",
     "source_url": "https://weverse.io/tws/notice/17420",
     "source_type": "official",
     "historical": true,
@@ -1743,18 +1745,29 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/17420"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17420",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_review_status": "verified_official_start"
   },
   {
     "id": "archive-597a40ad342419fc4a",
-    "title": "🎵 TWS｜《音乐银行》预录",
+    "title": "🎵 TWS｜《音乐银行》预录 2 · Oh Mymy : 7s",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-01-26T13:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （音乐银行）\n官方来源 https://weverse.io/tws/notice/17420",
+    "details": "预录曲目：《Oh Mymy : 7s》。\n官方集合点：KBS 新馆公开厅（KBS Art Hall）门前。",
     "source_url": "https://weverse.io/tws/notice/17420",
     "source_type": "official",
     "historical": true,
@@ -1762,7 +1775,18 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/17420"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17420",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_review_status": "verified_official_start"
   },
   {
     "id": "archive-0c57d81fe0ec01f57e",
@@ -2304,12 +2328,12 @@
     "id": "archive-6b930581c3fd725c7c",
     "title": "🎵 TWS｜《人气歌谣》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-02-04T10:10:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/17540",
+    "details": "预录曲目：《初次见面并不按计划进行》。\n官方集合点：首尔登村洞 SBS 公开厅门前。",
     "source_url": "https://weverse.io/tws/notice/17540",
     "source_type": "official",
     "historical": true,
@@ -2317,6 +2341,16 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/17540"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17540",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
     ]
   },
   {
@@ -2525,12 +2559,12 @@
     "id": "archive-808a73866478ac2c2b",
     "title": "🎵 TWS｜《音乐银行》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-02-16T15:10:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （音乐银行）\n官方来源 https://weverse.io/tws/notice/17639",
+    "details": "预录曲目：《初次见面并不按计划进行》。\n官方集合点：KBS 新馆公开厅（KBS Art Hall）门前。",
     "source_url": "https://weverse.io/tws/notice/17639",
     "source_type": "official",
     "historical": true,
@@ -2538,18 +2572,28 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/17639"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17639",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
     ]
   },
   {
     "id": "archive-160b4e98613c288482",
     "title": "🎵 TWS｜《Show! 音乐中心》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2024-02-17T09:50:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/17640",
+    "details": "预录曲目：《初次见面并不按计划进行》。\n官方集合点：首尔上岩 MBC 新大楼公开厅旁的 A Twosome Place 所在建筑。",
     "source_url": "https://weverse.io/tws/notice/17640",
     "source_type": "official",
     "historical": true,
@@ -2557,18 +2601,28 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/17640"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17640",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
     ]
   },
   {
     "id": "archive-b97191f8fec3c07dc4",
     "title": "🎵 TWS｜《人气歌谣》打歌",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2024-02-18T15:30:00+09:00",
-    "updated_at": "2026-12-03T09:27:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.youtube.com/watch?v=SH1Z58hyrg4",
-    "details": "[안방1열 풀캠4K] 투어스 '初次见面并不按计划进行' (TWS '初次见面并不按计划进行' FullCam)│@SBS Inkigayo 240218。 （人气歌谣）",
+    "details": "SBS《人气歌谣》整场节目韩国时间 15:30 预计开播；舞台曲目：《初次见面并不按计划进行》。单组出场时刻未公告。保留 SBS 官方直拍。",
     "source_url": "https://www.youtube.com/watch?v=SH1Z58hyrg4",
     "source_type": "official",
     "historical": true,
@@ -2583,7 +2637,7 @@
       "https://weverse.io/tws/notice/17641"
     ],
     "time_reviewed_at": "2026-12-03T09:27:55Z",
-    "time_review_status": "verified_official_event_time",
+    "time_review_status": "verified_official_broadcast_start",
     "time_source_type": "official",
     "time_source_url": "https://weverse.io/tws/notice/17641",
     "time_source_reference": "본 방송 시간 : 2024년 2월 18일(일) 3:30 PM (KST)",
@@ -2699,14 +2753,14 @@
   },
   {
     "id": "archive-ee15c97079a31d841c",
-    "title": "🎵 TWS｜《THE SHOW》预录",
+    "title": "🎵 TWS｜《THE SHOW》预录 1 · BFF",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-02-20T07:40:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17726",
+    "details": "预录曲目：《BFF》。\n官方集合点：SBS Prism Tower 门前。",
     "source_url": "https://weverse.io/tws/notice/17726",
     "source_type": "official",
     "historical": true,
@@ -2715,18 +2769,29 @@
     "official_sources": [
       "https://weverse.io/tws/notice/17726"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17726",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_review_status": "verified_official_start"
   },
   {
     "id": "archive-70a769ad6df5019db3",
-    "title": "🎵 TWS｜《THE SHOW》预录",
+    "title": "🎵 TWS｜《THE SHOW》预录 2 · 初次见面并不按计划进行",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-02-20T12:50:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17726",
+    "details": "预录曲目：《初次见面并不按计划进行》。\n官方集合点：SBS Prism Tower 门前。",
     "source_url": "https://weverse.io/tws/notice/17726",
     "source_type": "official",
     "historical": true,
@@ -2735,7 +2800,18 @@
     "official_sources": [
       "https://weverse.io/tws/notice/17726"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/17726",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_review_status": "verified_official_start"
   },
   {
     "id": "archive-ddcb251ca3ad4932d7",
@@ -3029,12 +3105,12 @@
     "id": "archive-751c94fb5326215fcb",
     "title": "🤝 TWS｜《Sparkling Blue》비트로드 视频签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-03-10T16:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "《Sparkling Blue》Beatroad 视频签售\nTWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17580",
+    "details": "Beatroad 官方视频签售。公告注明每名成员通话 1 分钟、每名中签者合计 6 分钟（不是整场活动时长）。",
     "source_url": "https://weverse.io/tws/notice/17580",
     "source_type": "official",
     "historical": true,
@@ -3110,21 +3186,22 @@
   },
   {
     "id": "archive-458265c6b37f2a582a",
-    "title": "🤝 TWS｜《Sparkling Blue》Weverse 线下签售",
+    "title": "🤝 TWS｜《Sparkling Blue》TWS:ee you again · Weverse 特别线下签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2024-03-16T15:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "대한민국 서울",
-    "details": "TWS 成员参加，限中签者。韩国时间（KST）。\n官方来源 https://weverse.io/tws/notice/17782",
+    "details": "Weverse 官方特别线下签售「TWS:ee you again」，在首尔举行，具体场馆仅通知中签者。",
     "source_url": "https://weverse.io/tws/notice/17782",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Seoul",
     "archive_category": "线下签售",
     "official_sources": [
-      "https://weverse.io/tws/notice/17782"
+      "https://weverse.io/tws/notice/17782",
+      "https://shop.weverse.io/ko/shop/KRW/artists/165/events/756"
     ],
     "concise_notes": true
   },
@@ -9289,23 +9366,27 @@
   },
   {
     "id": "archive-b83089f5b5de3ee753",
-    "title": "📺 TWS｜テレビ朝日系「M:ZINE」 完全版",
+    "title": "📺 TWS｜M:ZINE · 1 月韩国采访完整版",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-01-26T12:00:00+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "",
-    "details": "朝日电视台系列频道《M:ZINE》完整版\n 节目主页 https://www.tv-asahi.co.jp/mzine/\n官方来源 https://tws-official.jp/schedule/fbee842c86cc",
-    "source_url": "https://tws-official.jp/schedule/fbee842c86cc",
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "CS 朝日电视台频道 1",
+    "details": "1 月韩国采访特辑的 CS 完整版，含地面电视档未播画面。TWS 的采访在 1 月组；不是 2024 年 5 月的 TWS 专辑，也不是 2 月 23 日档。全节目时段为 12:00–13:30（日本时间）。",
+    "source_url": "https://post.tv-asahi.co.jp/post-392479/",
     "source_type": "official",
     "historical": true,
     "original_timezone": "Asia/Tokyo",
     "archive_category": "电视",
     "official_sources": [
-      "https://tws-official.jp/schedule/fbee842c86cc"
+      "https://tws-official.jp/schedule/fbee842c86cc",
+      "https://post.tv-asahi.co.jp/post-392479/",
+      "https://tws-official.jp/news/c26e6b8585e4"
     ],
-    "concise_notes": true
+    "concise_notes": true,
+    "end": "2025-01-26T13:30:00+09:00",
+    "end_estimated": false
   },
   {
     "id": "archive-ff69e7f82ff905484c",
@@ -12423,10 +12504,10 @@
     "id": "archive-2d9547bedcb6bc5f92",
     "title": "📻 TWS｜NHK-FM ラジオ「古家正亨のPOP★A」",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-07-13T22:40:00+09:00",
-    "updated_at": "2026-12-04T22:03:10Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/",
     "details": "TWS 出演 NHK-FM《古家正亨のPOP★A》，日本时间 22:40–23:30。链接为节目主页，旧回听不保证可用。",
     "source_url": "https://tws-official.jp/schedule/faf2eb78b470",
@@ -12438,7 +12519,8 @@
     "official_sources": [
       "https://tws-official.jp/news/af39a1faaa66",
       "https://tws-official.jp/schedule/faf2eb78b470",
-      "https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/"
+      "https://www.nhk.jp/p/pop-a/rs/M8YX91PJ2N/",
+      "https://tws-official.jp/schedule/faf2eb78b470?CateID=16&SearchWord="
     ],
     "concise_notes": true,
     "time_source_type": "official",
@@ -12742,12 +12824,12 @@
     "id": "archive-fc266c1d06ff5ea145",
     "title": "🤝 TWS｜《はじめまして》全员 Premium 签售 · 大阪",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": true,
     "start": "2025-07-31",
-    "updated_at": "2026-12-04T23:31:18Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "《はじめまして》大阪全员 Premium 签售，专用购买抽选；与普通序号特典同日同场馆但通道独立。开场、场馆仅通知中选者。",
+    "details": "六人特别签售，包含全员迷你谈话、签名及现场拍照。与专辑序列号线下特典同日同场地，但为独立场次；详细场馆和开场时刻仅通知中签者。",
     "source_url": "https://tws-official.jp/news/2324d2e19fda",
     "source_type": "official",
     "historical": true,
@@ -12756,23 +12838,25 @@
     "archive_category": "日本歌迷活动",
     "official_sources": [
       "https://tws-official.jp/news/2324d2e19fda",
-      "https://www.universal-music.co.jp/tws/news/2025-06-11/"
+      "https://www.universal-music.co.jp/tws/news/2025-06-11/",
+      "https://tws-official.jp/news/cd741094197e"
     ],
     "time_reviewed_at": "2026-12-04T23:31:18Z",
     "time_review_status": "verified_date_only",
     "hide_time_tbd_note": true,
     "concise_notes": true,
     "time_source_type": "official_date_only",
-    "time_source_url": "https://tws-official.jp/news/2324d2e19fda"
+    "time_source_url": "https://tws-official.jp/news/2324d2e19fda",
+    "original_timezone": "Asia/Tokyo"
   },
   {
     "id": "archive-c1dc7523aeced2ef7e",
     "title": "🤝 TWS｜《はじめまして》序列号特典 · 大阪",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": true,
     "start": "2025-07-31",
-    "updated_at": "2026-12-04T23:31:18Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
     "details": "大阪线下普通序号特典：全员谈话、全员欢送、成员个人签售及谈话。与 Premium 全员签售为独立项目；开场、场馆仅通知中选者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
@@ -12784,7 +12868,8 @@
     "official_sources": [
       "https://tws-official.jp/news/cd741094197e",
       "https://www.universal-music.co.jp/tws/news/2025-05-30-2/",
-      "https://cdefgah.net/application/tws-jp1st"
+      "https://cdefgah.net/application/tws-jp1st",
+      "https://tws-official.jp/news/2324d2e19fda"
     ],
     "time_reviewed_at": "2026-12-04T23:31:18Z",
     "time_review_status": "verified_date_only",
@@ -12823,10 +12908,10 @@
     "id": "archive-fef1a507d16b98b107",
     "title": "🎤 道勋｜蔚山夏季音乐节《音乐中心》现场主持",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-08-04T19:30:00+09:00",
-    "updated_at": "2026-12-05T00:01:52Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "韩国蔚山 · 蔚山综合运动场副竞技场",
     "details": "道勋主持 8/4 19:30 KST 蔚山 Day 3 现场录制；东川体育馆西门是签到点，不是舞台。8/9 是另行电视播出。",
     "source_url": "https://weverse.io/tws/notice/29029",
@@ -12837,7 +12922,8 @@
     "official_sources": [
       "https://weverse.io/tws/notice/29029",
       "https://www.usmbc.co.kr/NewsArticle/809549",
-      "https://usmbc.co.kr/TVProgram/155/menu384/1/read/168742"
+      "https://usmbc.co.kr/TVProgram/155/menu384/1/read/168742",
+      "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=55690"
     ],
     "time_source_type": "official",
     "time_source_url": "https://weverse.io/tws/notice/29029",
@@ -12966,12 +13052,12 @@
     "id": "archive-38f9d484f5fb36d600",
     "title": "📺 TWS｜NHK Eテレ《韩语导航》",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-08-07T23:00:00+09:00",
-    "updated_at": "2026-12-05T00:01:52Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.nhk.jp/p/ts/1MK99JX5R5/",
-    "details": "TWS 作为月度嘉宾；8/7 23:00 JST。链接是节目主页，并非正片。",
+    "details": "TWS 作为月度嘉宾；8/7 23:00 JST。链接是节目主页，并非正片。 此时间为整档开始，并非 TWS 段落时间。官表列 7/31、8/7、8/21、8/28，未将 8/14 列为新播出。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
@@ -13068,12 +13154,12 @@
     "id": "archive-69ac104277a72f9925",
     "title": "🤝 TWS｜《はじめまして》全员 Premium 签售 · 东京",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": true,
     "start": "2025-08-11",
-    "updated_at": "2026-12-05T00:32:11Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "全员迷你谈话、依次签名和拍摄；与序列号特典同日同场地但为独立活动。公开公告仅确认东京，具体会场和时刻仅通知中选者。",
+    "details": "六人特别签售，包含全员迷你谈话、签名及现场拍照。与专辑序列号线下特典同日同场地，但为独立场次；详细场馆和开场时刻仅通知中签者。",
     "source_url": "https://tws-official.jp/news/2324d2e19fda",
     "source_type": "official",
     "historical": true,
@@ -13082,23 +13168,25 @@
     "archive_category": "日本歌迷活动",
     "official_sources": [
       "https://tws-official.jp/news/2324d2e19fda",
-      "https://www.universal-music.co.jp/tws/news/2025-06-11/"
+      "https://www.universal-music.co.jp/tws/news/2025-06-11/",
+      "https://tws-official.jp/news/cd741094197e"
     ],
     "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo"
   },
   {
     "id": "archive-3ece41a1ae6233b338",
     "title": "🤝 TWS｜《はじめまして》序列号特典 · 东京",
     "status": "confirmed",
-    "sequence": 5,
+    "sequence": 6,
     "all_day": true,
     "start": "2025-08-11",
-    "updated_at": "2026-12-05T00:32:11Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "日本出道单曲抽选特典：全员谈话或欢送、个人签名或谈话。东京站具体会场和时刻仅通知中选者。",
+    "details": "日本出道单曲抽选特典：全员谈话或欢送、个人签名或谈话。东京站具体会场和时刻仅通知中选者。 不同于 Premium 全员签售；场馆和各环节时间仅通知当选者。",
     "source_url": "https://tws-official.jp/news/cd741094197e",
     "source_type": "official",
     "historical": true,
@@ -13107,7 +13195,8 @@
     "archive_category": "日本歌迷活动",
     "official_sources": [
       "https://tws-official.jp/news/cd741094197e",
-      "https://www.universal-music.co.jp/tws/news/2025-05-30/"
+      "https://www.universal-music.co.jp/tws/news/2025-05-30/",
+      "https://tws-official.jp/news/2324d2e19fda"
     ],
     "time_reviewed_at": "2026-12-05T00:32:11Z",
     "time_review_status": "no_verifiable_time",
@@ -13192,12 +13281,12 @@
     "id": "archive-35b1d6fa6e8990affd",
     "title": "🤝 TWS｜《TRY WITH US》Music Korea 最终签售 · 大田",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-08-17T19:00:00+09:00",
-    "updated_at": "2026-12-05T01:31:06Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "大田线下最终签售，19:00 KST；具体场馆仅通知中选者。与同日华城 Music Art 为两场。",
+    "details": "大田线下最终签售，19:00 KST；具体场馆仅通知中选者。与同日华城 Music Art 为两场。 官方确认大田，北京时间 18:00；会场仅通知中签者。当天华城 Music Art 签售为另一场。",
     "source_url": "https://weverse.io/tws/notice/27273",
     "source_type": "official",
     "historical": true,
@@ -13266,12 +13355,12 @@
     "id": "archive-39822368d28657dda7",
     "title": "📺 TWS｜NHK Eテレ《韩语导航》",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-08-21T23:00:00+09:00",
-    "updated_at": "2026-12-05T02:01:11Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.nhk.jp/p/ts/1MK99JX5R5/",
-    "details": "TWS 作为 8 月月度嘉宾，8 月 21 日 23:00 JST 正播；链接为官方节目主页。",
+    "details": "TWS 作为 8 月月度嘉宾，8 月 21 日 23:00 JST 正播；链接为官方节目主页。 TWS 为 8 月月度嘉宾；北京时间 22:00 为 NHK Eテレ整档开播，非 TWS 段落起点。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
@@ -13334,12 +13423,12 @@
     "id": "archive-c9585b5e759ab0b635",
     "title": "📺 TWS｜NHK Eテレ「ハングルッ！ナビ」",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-08-28T23:00:00+09:00",
-    "updated_at": "2026-12-05T02:30:31Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "TWS 为 NHK Eテレ《韩语导航》8 月嘉宾。日本时间 23:00 开播；节目主页：https://www.nhk.jp/p/ts/1MK99JX5R5/",
+    "details": "TWS 为 NHK Eテレ《韩语导航》8 月嘉宾。日本时间 23:00 开播；节目主页：https://www.nhk.jp/p/ts/1MK99JX5R5/ TWS 为 8 月月度嘉宾；北京时间 22:00 为 NHK Eテレ整档开播，非 TWS 段落起点。",
     "source_url": "https://tws-official.jp/schedule/7ba69b4172ba",
     "source_type": "official",
     "historical": true,
@@ -13438,12 +13527,12 @@
     "id": "archive-08616688c2679fc6e9",
     "title": "📺 TWS｜古家正亨的韩流课堂",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2025-09-04T00:00:00+09:00",
-    "updated_at": "2026-12-05T03:02:52Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "TWS 出演爱知电视台《古家正亨的韩流课堂》。官方节目表记 9 月 3 日 24:00，即 9 月 4 日 00:00（日本时间）。节目主页：https://tv-aichi.co.jp/hanryuclass/",
+    "details": "TWS 出演爱知电视台《古家正亨的韩流课堂》。官方节目表记 9 月 3 日 24:00，即 9 月 4 日 00:00（日本时间）。节目主页：https://tv-aichi.co.jp/hanryuclass/ 电视爱知官推介确认节目档为日本 9/3 深夜 24:00（北京时间 9/3 23:00），采访在名古屋演出后录制；官方视频是预告，不是全期回放。",
     "source_url": "https://tws-official.jp/schedule/5dd4a5a71022",
     "source_type": "official",
     "historical": true,
@@ -13451,13 +13540,18 @@
     "archive_category": "电视",
     "official_sources": [
       "https://tws-official.jp/schedule/5dd4a5a71022",
-      "https://tv-aichi.co.jp/hanryuclass/"
+      "https://tv-aichi.co.jp/hanryuclass/",
+      "https://www.youtube.com/watch?v=tuvf9pCTQqs",
+      "https://tws-official.jp/schedule/5dd4a5a71022?CateID=16&SearchWord="
     ],
     "concise_notes": true,
     "time_source_type": "official",
     "time_source_url": "https://tws-official.jp/schedule/5dd4a5a71022",
     "time_review_status": "verified",
-    "time_reviewed_at": "2026-12-05T03:02:52Z"
+    "time_reviewed_at": "2026-12-05T03:02:52Z",
+    "media_links": {
+      "https://www.youtube.com/watch?v=tuvf9pCTQqs": "电视爱知官方预告"
+    }
   },
   {
     "id": "archive-4c7c4a542e8006d817",
@@ -14939,12 +15033,12 @@
     "id": "archive-c9404d2c60ad14149b",
     "title": "📻 TWS｜电台视频上线 · [집방캠][4K] TWS(투어스) - OVERDRIVE LIVE | 웬디의 영스트리트",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-10-16T18:01:05+09:00",
-    "updated_at": "2026-11-25T07:42:44Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.youtube.com/watch?v=juaK0CRLzHY",
-    "details": "4K近距离机位：TWS《OVERDRIVE》现场；《Wendy的Young Street》",
+    "details": "SBS Radio 的《OVERDRIVE》4K 机位片段。此条为视频上线记录，SBS 标注的《Wendy 的 Young Street》电台播出是 10 月 17 日。",
     "source_url": "https://www.youtube.com/watch?v=juaK0CRLzHY",
     "source_type": "official",
     "historical": true,
@@ -14957,7 +15051,8 @@
       "https://www.youtube.com/watch?v=juaK0CRLzHY": "节目片段"
     },
     "official_sources": [
-      "https://www.youtube.com/watch?v=juaK0CRLzHY"
+      "https://www.youtube.com/watch?v=juaK0CRLzHY",
+      "https://podcastdown.sbs.co.kr/powerfm/2025/10/POWER-22000012201-20251017%2820-00%29-1760770133420.MP3"
     ],
     "concise_notes": true
   },
@@ -18520,12 +18615,12 @@
     "id": "archive-1549b0499771968b91",
     "title": "🎵 TWS｜《开放音乐会》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-04-28T19:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。\n官方公告列明的活动开始时间（KST）。\n官方来源 https://weverse.io/tws/notice/35297",
+    "details": "韩国时间（KST）。\n官方公告列明的活动开始时间（KST）。\n官方集合点：KBS 公开厅（细节另通知中签者）。",
     "source_url": "https://weverse.io/tws/notice/35297",
     "source_type": "official",
     "historical": true,
@@ -18533,7 +18628,9 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/35297"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/35297"
   },
   {
     "id": "archive-2e35079a45a8728806",
@@ -19012,12 +19109,12 @@
     "id": "archive-dadb7c5ee9f090fb3f",
     "title": "🎵 TWS｜《Show! 音乐中心》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-05-16T10:30:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方来源 https://weverse.io/tws/notice/35863",
+    "details": "韩国时间（KST）。 （Show! 音乐中心）\n官方集合点：首尔上岩 MBC 新大楼公开厅门前（细节另通知中签者）。",
     "source_url": "https://weverse.io/tws/notice/35863",
     "source_type": "official",
     "historical": true,
@@ -19025,7 +19122,9 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/35863"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/35863"
   },
   {
     "id": "archive-1409829bc21d85ed7a",
@@ -19057,12 +19156,12 @@
     "id": "archive-f5d9dfc33fdbabd57f",
     "title": "🎵 TWS｜《人气歌谣》预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-05-17T10:40:00+09:00",
-    "updated_at": "2026-11-24T12:38:55Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "韩国时间（KST）。 （人气歌谣）\n官方来源 https://weverse.io/tws/notice/35942",
+    "details": "联合预录。官方集合点：首尔登村洞 SBS 公开厅门前。",
     "source_url": "https://weverse.io/tws/notice/35942",
     "source_type": "official",
     "historical": true,
@@ -19070,7 +19169,9 @@
     "archive_category": "预录",
     "official_sources": [
       "https://weverse.io/tws/notice/35942"
-    ]
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/35942"
   },
   {
     "id": "archive-1300edc3cd626fd22d",
@@ -21959,12 +22060,12 @@
     "id": "archive-faca77394aede8e213",
     "title": "🎵 TWS｜KBS《音乐银行》回归打歌",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-11-06T16:45:00+09:00",
-    "updated_at": "2026-12-06T18:05:37Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.youtube.com/watch?v=vbYWZKghCCY",
-    "details": "全员｜团方当日公告 16:45 KST 是节目开播，KBS 曲目是〈Call My Name〉；勿套用常规 17:05。",
+    "details": "全员｜团方当日公告 16:45 KST 是节目开播，KBS 曲目是〈Call My Name〉；勿套用常规 17:05。 KBS WORLD TV〈Call My Name〉当期官方舞台，非整集；其频道标注的常规 17:05 不替代当期团方时刻。 https://www.youtube.com/watch?v=Jhb78TMm3u4",
     "source_url": "https://vod.kbs.co.kr/index.html?broadcast_complete_yn=N&contents_id=K02_PS-2026192784-01-000_MFSC16&program_code=T2000-0027&program_id=PS-2026192784-01-000&section_code=04&section_id=11085&sname=vod&source=smr&stype=vod",
     "source_type": "official",
     "historical": true,
@@ -21981,7 +22082,8 @@
       "https://x.com/TWS_PLEDIS/status/2118603036440588435",
       "https://weverse.io/tws/notice/40724",
       "https://www.youtube.com/watch?v=vbYWZKghCCY",
-      "https://x.com/TWS_PLEDIS/status/2118633501641851001"
+      "https://x.com/TWS_PLEDIS/status/2118633501641851001",
+      "https://www.youtube.com/watch?v=Jhb78TMm3u4"
     ],
     "time_reviewed_at": "2026-12-06T18:05:37Z",
     "time_review_status": "verified_time",
@@ -23074,14 +23176,15 @@
     "start": "2024-03-03",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "东京",
     "details": "分部举行，具体时刻未列。\n官方来源 https://www.universal-music.co.jp/tws/news/2024-01-23/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2024-01-23/",
+    "source_url": "https://tws-official.jp/schedule/0ee15721358f",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2024-01-23/"
+      "https://www.universal-music.co.jp/tws/news/2024-01-23/",
+      "https://tws-official.jp/schedule/0ee15721358f"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23099,14 +23202,16 @@
     "start": "2024-03-24",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-11-25T07:42:44Z",
+    "sequence": 4,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
-    "details": "每位中签者约 30 秒。\n官方来源 https://www.universal-music.co.jp/tws/news/2024-01-23/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2024-01-23/",
+    "details": "《Sparkling Blue》日本发行纪念 B 奖，以 WithLIVE Meet&Greet 进行成员个人线上见面；官方预计每位中签者通话约 30 秒，各部开场未公开。",
+    "source_url": "https://tws-official.jp/schedule/86d94a54bfb1",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2024-01-23/"
+      "https://www.universal-music.co.jp/tws/news/2024-01-23/",
+      "https://tws-official.jp/schedule/86d94a54bfb1",
+      "https://www.universal-music.co.jp/tws/sparkling_event_b/"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23116,7 +23221,8 @@
     "time_reviewed_at": "2026-11-25T01:45:12Z",
     "time_review_status": "no_verifiable_time",
     "hide_time_tbd_note": true,
-    "concise_notes": true
+    "concise_notes": true,
+    "platform": "WithLIVE Meet&Greet"
   },
   {
     "id": "archive-467c5fc0fb8b4dd9c7",
@@ -23214,8 +23320,8 @@
     "start": "2025-05-12",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-04T15:09:36Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
     "details": "日本环节含指定成员谈话、随机成员签售、六人击掌。日期和东京近郊由官方确认，确切会场及分场时刻仅通知中签者。唱片店全员签售同日同场馆但独立抽选。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
@@ -23223,7 +23329,8 @@
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
       "https://tws-official.jp/news/8d33b05dd10e",
-      "https://tws-official.jp/news/5258d1105c5d"
+      "https://tws-official.jp/news/5258d1105c5d",
+      "https://cdefgah.net/lp/tws-3rd"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23245,8 +23352,8 @@
     "start": "2025-05-14",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-04T15:09:36Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
     "details": "日本环节含指定成员谈话、随机成员签售、六人击掌。日期和大阪近郊由官方确认，确切会场及分场时刻仅通知中签者。唱片店全员签售同日同场馆但独立抽选。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
@@ -23254,7 +23361,8 @@
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-04-03-2/",
       "https://tws-official.jp/news/8d33b05dd10e",
-      "https://tws-official.jp/news/5258d1105c5d"
+      "https://tws-official.jp/news/5258d1105c5d",
+      "https://cdefgah.net/lp/tws-3rd"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23329,8 +23437,8 @@
     "start": "2025-11-24",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-05T13:04:00Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "WithLIVE Meet&Greet",
     "details": "《play hard》通用序列号 B 赏指定成员个人线上双人合影。中选后由官方通知参加详情；与同日另行购入应募的小分队／个人谈话分开。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
@@ -23338,7 +23446,8 @@
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
       "https://tws-official.jp/news/a6ed5b9244ea",
-      "https://cdefgah.net/application/tws-4th"
+      "https://cdefgah.net/application/tws-4th",
+      "https://tws-official.jp/news/f523a24b8811"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23356,19 +23465,22 @@
     "start": "2025-12-11T14:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 2,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "东京 SHIBUYA TSUTAYA",
-    "details": "主办方公告的预计开场时刻。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-29/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+    "sequence": 3,
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "东京 · SHIBUYA TSUTAYA",
+    "details": "《play hard》唱片店限定：全员迷你谈话＋CD 封面签售。14:00（日本时间）是主办方预计开场，非精确实录；三个店是独立场次。",
+    "source_url": "https://tws-official.jp/news/785b444615cf",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-29/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+      "https://tws-official.jp/news/785b444615cf",
+      "https://cdefgah.net/lp/tws-4th"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "official_approximate_start"
   },
   {
     "id": "archive-5cdbd8e7499d3b816e",
@@ -23376,19 +23488,22 @@
     "start": "2025-12-11T16:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 2,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "东京 HMV&BOOKS SHIBUYA",
-    "details": "主办方公告的预计开场时刻。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-29/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+    "sequence": 3,
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "东京 · HMV&BOOKS SHIBUYA",
+    "details": "《play hard》唱片店限定：全员迷你谈话＋全员色纸签售。16:00（日本时间）是主办方预计开场，非精确实录；三个店是独立场次。",
+    "source_url": "https://tws-official.jp/news/785b444615cf",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-29/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+      "https://tws-official.jp/news/785b444615cf",
+      "https://cdefgah.net/lp/tws-4th"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "official_approximate_start"
   },
   {
     "id": "archive-36ddb7f71ac03c317f",
@@ -23396,19 +23511,22 @@
     "start": "2025-12-11T18:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 2,
-    "updated_at": "2026-11-25T07:42:44Z",
-    "location": "东京 Tower Records 涩谷店 B1F CUTUP STUDIO",
-    "details": "主办方公告的预计开场时刻。\n官方来源 https://www.universal-music.co.jp/tws/news/2025-10-29/",
-    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+    "sequence": 3,
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "东京 · Tower Records 涩谷店 B1F CUTUP STUDIO",
+    "details": "《play hard》唱片店限定：全员迷你谈话＋成员留言小卡手渡。18:00（日本时间）是主办方预计开场，非精确实录；三个店是独立场次。",
+    "source_url": "https://tws-official.jp/news/785b444615cf",
     "source_type": "official",
     "official_sources": [
-      "https://www.universal-music.co.jp/tws/news/2025-10-29/"
+      "https://www.universal-music.co.jp/tws/news/2025-10-29/",
+      "https://tws-official.jp/news/785b444615cf",
+      "https://cdefgah.net/lp/tws-4th"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
     "archive_category": "日本歌迷活动",
-    "concise_notes": true
+    "concise_notes": true,
+    "time_review_status": "official_approximate_start"
   },
   {
     "id": "archive-66616c1761e00c249e",
@@ -23416,15 +23534,16 @@
     "start": "2025-12-12T14:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-12-05T15:03:03Z",
+    "sequence": 4,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
     "details": "全员迷你 Talk；指定成员签名、谈话及全员 Heart Touch 分场。日本时间 14:00 为官方预计总开场，具体地点和分场仅告知中选者。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
     "source_type": "official",
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
-      "https://tws-official.jp/news/a6ed5b9244ea"
+      "https://tws-official.jp/news/a6ed5b9244ea",
+      "https://tws-official.jp/news/a3bdc63a9ba6"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23438,8 +23557,8 @@
     "start": "2025-12-28T12:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-05T18:04:11Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://tws-official.jp/news/a6ed5b9244ea",
     "details": "大阪近郊。日本时间约 12:00 开始。含全员迷你谈话、个人签售／谈话与全员 Heart Touch；各场时刻和场馆仅通知获选者。\n官方现场：https://x.com/TWS_PLEDIS_JP/status/2005217157727002808",
     "source_url": "https://tws-official.jp/news/a6ed5b9244ea",
@@ -23447,7 +23566,8 @@
     "official_sources": [
       "https://tws-official.jp/news/a6ed5b9244ea",
       "https://www.universal-music.co.jp/tws/news/2025-10-10-2/",
-      "https://x.com/TWS_PLEDIS_JP/status/2005217157727002808"
+      "https://x.com/TWS_PLEDIS_JP/status/2005217157727002808",
+      "https://tws-official.jp/news/a3bdc63a9ba6"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23464,15 +23584,17 @@
     "start": "2025-12-12",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-05T15:03:03Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "",
     "details": "全员迷你 Talk 与指定成员双人合影为独立报名，同日同场地；具体场馆及时段未公开。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-15/",
     "source_type": "official",
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-10-15/",
-      "https://store-annex.universal-music.co.jp/product/dsku14974/"
+      "https://store-annex.universal-music.co.jp/product/dsku14974/",
+      "https://tws-official.jp/news/a3bdc63a9ba6",
+      "https://tws-official.jp/news/a6ed5b9244ea"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23490,15 +23612,17 @@
     "start": "2025-12-28",
     "all_day": true,
     "status": "confirmed",
-    "sequence": 4,
-    "updated_at": "2026-12-05T17:31:47Z",
+    "sequence": 5,
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.universal-music.co.jp/tws/news/2025-10-15/",
     "details": "大阪近郊。须另行报名；全员迷你谈话＋与指定成员双人合影。场馆及时间仅向获选者另行通知。",
     "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-15/",
     "source_type": "official",
     "official_sources": [
       "https://www.universal-music.co.jp/tws/news/2025-10-15/",
-      "https://store-annex.universal-music.co.jp/product/dsku14974/"
+      "https://store-annex.universal-music.co.jp/product/dsku14974/",
+      "https://tws-official.jp/news/a3bdc63a9ba6",
+      "https://tws-official.jp/news/a6ed5b9244ea"
     ],
     "original_timezone": "Asia/Tokyo",
     "historical": true,
@@ -23518,10 +23642,10 @@
     "start": "2025-10-13T20:00:00+09:00",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 3,
-    "updated_at": "2026-12-05T08:01:23Z",
-    "location": "横滨 Lawson United Cinemas STYLE-S 港未来",
-    "details": "横滨影院同步转播韩国粉丝 Showcase，本篇 20:00 JST；现场另放限定成员问候，TWS 未到影院。",
+    "sequence": 4,
+    "updated_at": "2026-12-18T04:31:07Z",
+    "location": "横滨 MARK IS 港未来 5 楼｜Lawson United Cinemas STYLE-S 港未来",
+    "details": "横滨影院同步转播韩国粉丝 Showcase，北京时间 19:00 开始；另放影院限定成员问候，TWS 不在影院。主办预计从开始到散场离场最多约两小时，未确认实际结束时刻。",
     "source_url": "https://tws-official.jp/news/b0acbc0bc150",
     "source_type": "official",
     "official_sources": [
@@ -25637,12 +25761,12 @@
     "id": "20240223-tws-music-bank-stage",
     "title": "🎵 TWS｜《音乐银行》打歌",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "start": "2024-02-23",
-    "updated_at": "2026-12-03T07:53:38Z",
+    "updated_at": "2026-12-18T04:31:07Z",
     "location": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
-    "details": "演出曲目：BFF。",
+    "details": "KBS《音乐银行》当日演出两首：《BFF》与《初次见面并不按计划进行》。\nKBS 官方《初次见面并不按计划进行》舞台：https://www.youtube.com/watch?v=0p3vOhnUfRc\n节目常规播出时段不等于当日单组出场时间，未填具体出场时刻。",
     "source_url": "https://www.youtube.com/watch?v=YrLn_7AZSFo",
     "source_type": "official",
     "members": [
@@ -25658,7 +25782,8 @@
     "historical": true,
     "concise_notes": true,
     "official_sources": [
-      "https://www.youtube.com/watch?v=YrLn_7AZSFo"
+      "https://www.youtube.com/watch?v=YrLn_7AZSFo",
+      "https://www.youtube.com/watch?v=0p3vOhnUfRc"
     ],
     "end": "2024-02-24",
     "time_tbd": true,
@@ -29360,5 +29485,158 @@
       "https://www.sina.cn/news/detail/5374969338659150.html",
       "https://www.amazevrconcerts.com/tws/ko"
     ]
+  },
+  {
+    "id": "20240123-tws-ray-march-special",
+    "title": "📖 TWS｜『Ray』3月号特別版",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-01-23",
+    "end": "2024-01-24",
+    "updated_at": "2026-12-03T08:11:47Z",
+    "location": "",
+    "details": "《Ray》3 月号特别版发行，主妇之友社。",
+    "source_url": "https://tws-official.jp/schedule/4b5da30167bc",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/schedule/4b5da30167bc"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "archive_category": "杂志",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240123-tws-vivi-march-issue",
+    "title": "📖 TWS｜『ViVi』3月号",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-01-23",
+    "end": "2024-01-24",
+    "updated_at": "2026-12-03T08:11:47Z",
+    "location": "",
+    "details": "《ViVi》3 月号发行，讲谈社。",
+    "source_url": "https://tws-official.jp/schedule/765b43ef78af",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/schedule/765b43ef78af"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "archive_category": "杂志",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240222-tws-vivi-april-special",
+    "title": "📖 TWS｜『ViVi』4月号特別版",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-02-22",
+    "end": "2024-02-23",
+    "updated_at": "2026-12-03T08:11:47Z",
+    "location": "",
+    "details": "《ViVi》4 月号特别版发行，讲谈社。",
+    "source_url": "https://tws-official.jp/schedule/765b43ef78af",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/schedule/765b43ef78af"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "archive_category": "杂志",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240621-tws-cancam-august-issue",
+    "title": "📖 TWS｜『CanCam』8月号",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-06-21",
+    "end": "2024-06-22",
+    "updated_at": "2026-12-03T08:11:47Z",
+    "location": "",
+    "details": "《CanCam》8 月号发行，小学馆。",
+    "source_url": "https://tws-official.jp/schedule/1ca7b0531e3a",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/schedule/1ca7b0531e3a"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "archive_category": "杂志",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20240714-tws-summer-beat-japan-online-meet",
+    "title": "🤝 TWS｜《SUMMER BEAT!》日本个人线上见面会",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-07-14",
+    "end": "2024-07-15",
+    "updated_at": "2026-12-03T08:11:47Z",
+    "location": "",
+    "details": "专辑发行纪念，成员个人线上见面会。日本官方公告仅确认傍晚以后举办。",
+    "source_url": "https://tws-official.jp/schedule/a83f08fe6b4d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/schedule/a83f08fe6b4d",
+      "https://tws-official.jp/news/55c1d6ba39dc"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "archive_category": "日本歌迷活动",
+    "historical": true,
+    "concise_notes": true,
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "time_reviewed_at": "2026-12-03T08:11:47Z",
+    "time_review_status": "no_verifiable_time"
+  },
+  {
+    "id": "20240621-tws-w-korea-digital-cover",
+    "title": "📖 TWS｜W Korea 数字封面",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-06-21",
+    "end": "2024-06-22",
+    "updated_at": "2026-12-03T08:46:23Z",
+    "location": "",
+    "details": "W Korea 发布 TWS 数字封面及画报。",
+    "source_url": "https://www.wkorea.com/2024/06/21/투어스-더블유-디지털-커버/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.wkorea.com/2024/06/21/투어스-더블유-디지털-커버/",
+      "https://www.wkorea.com/2024/06/21/민정아-샤넬-투어스화보136-147-여기에-업뎃해줘/"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "杂志",
+    "historical": true,
+    "concise_notes": true
+  },
+  {
+    "id": "20241122-tws-celine-ambassador-announcement-w-korea",
+    "title": "🛍️ TWS｜CELINE 品牌大使消息公开",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2024-11-22",
+    "end": "2024-11-23",
+    "updated_at": "2026-12-03T08:46:23Z",
+    "location": "",
+    "details": "W Korea 发布 TWS 获选 CELINE 品牌大使的消息。本条为公开报道日期，不是线下站台。",
+    "source_url": "https://www.wkorea.com/2024/11/22/수지와-투어스-셀린느-브랜드-앰버서더로-선정/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.wkorea.com/2024/11/22/수지와-투어스-셀린느-브랜드-앰버서더로-선정/"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "archive_category": "品牌",
+    "historical": true,
+    "concise_notes": true
   }
 ]
