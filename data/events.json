@@ -238,12 +238,12 @@
     "id": "90f52657-8b3a-58d7-9839-6f2d04163eb3",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 2／申惟 MC",
     "status": "confirmed",
-    "sequence": 18,
+    "sequence": 19,
     "all_day": false,
     "start": "2026-12-25T17:30:00+09:00",
-    "updated_at": "2026-12-16T04:01:26Z",
+    "updated_at": "2026-12-18T11:29:22Z",
     "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "TWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390\n申惟个人 MC 预告（非正片）：https://x.com/kpop_sbs/status/2132732640176562366\nSBSKPOP 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=E8jKVC2YNjU\n申惟个人 MC 预告 · SBS 歌谣大战官方 Instagram Reels（同一预告，非正片）：https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/\nSBS Entertainment 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=GdCl2NTmVs8",
+    "details": "SBS 12 月 18 日确认 TWS 两天带来不同特别舞台。12 月 25 日申惟与智秀、云鹤参加 DAY 2 MC 开场合作；TWS 的具体曲目及单独登台时刻待公布。\nTWS 出演 DAY 2，申惟主持。日本 U-NEXT 公告：北京时间 13:30 红毯直播、16:30 正式演出；TWS 单独登场时刻未公布。日本直播无字幕，回看另按平台公告。\n日本配信说明：https://help-origin.unext.jp/info-video/detail/info250c\nTWS Weverse 中签观众当天北京时间 13:30 签到；具体签到点以当日推送为准。\nTWS Weverse 参与公告：https://weverse.io/tws/notice/41784?hl=zh-tw\n台湾直播：TVBS 42 台、CATCHPLAY+；红毯暂定北京时间 13:30，正场 16:30。活动后 CATCHPLAY+、公视+ 提供重播，上架时间以平台为准。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/jk-pop/4062390\n申惟个人 MC 预告（非正片）：https://x.com/kpop_sbs/status/2132732640176562366\nSBSKPOP 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=E8jKVC2YNjU\n申惟个人 MC 预告 · SBS 歌谣大战官方 Instagram Reels（同一预告，非正片）：https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/\nSBS Entertainment 官方 YouTube 版申惟个人 MC 预告（2 分 03 秒，非正片）：https://www.youtube.com/watch?v=GdCl2NTmVs8",
     "source_url": "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
     "geo": [
       37.66889,
@@ -260,7 +260,8 @@
       "https://x.com/kpop_sbs/status/2132732640176562366",
       "https://www.youtube.com/watch?v=E8jKVC2YNjU",
       "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/",
-      "https://www.youtube.com/watch?v=GdCl2NTmVs8"
+      "https://www.youtube.com/watch?v=GdCl2NTmVs8",
+      "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109"
     ],
     "concise_notes": true,
     "watch_url": "https://www.sbs.co.kr/live",
@@ -29860,5 +29861,28 @@
     "end": "2027-02-17",
     "location": "https://show-musiccore-jp.com/#ticket",
     "details": "官方公布 2 月 16 日起一般售票（单日票、先到先得），具体时刻和专用链接待公布。TWS 具体出演日待官宣。"
+  },
+  {
+    "id": "20261224-tws-sbs-gayo-daejeon-day1-special-stage",
+    "title": "🏆 TWS｜SBS 歌谣大战 DAY 1 特别舞台",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-24T16:30:00+09:00",
+    "updated_at": "2026-12-18T11:29:22Z",
+    "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
+    "details": "SBS 12 月 18 日确认 TWS 两天分别带来不同特别舞台。北京时间 15:30 是 DAY 1 整场开演时间，不是 TWS 上台时间；具体曲目、出演成员和登台时刻待公布。申惟的 MC 和 MC 开场舞台都在 DAY 2，不在本条。\n日本 U-NEXT：北京时间 12:30 红毯开播，15:30 正场。",
+    "source_url": "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109",
+      "https://help-origin.unext.jp/info-video/detail/info250c"
+    ],
+    "concise_notes": true,
+    "geo": [
+      37.66889,
+      126.74556
+    ]
   }
 ]
