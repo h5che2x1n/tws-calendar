@@ -69269,22 +69269,26 @@
     "archive_category": "线下签售",
     "status": "confirmed",
     "historical": true,
-    "sequence": 1,
-    "updated_at": "2026-12-18T04:31:07Z",
-    "details": "2024 年 9 月 21 日在北京举行线下签售；一直娱 9 月 8 日发布的官方预告确认活动日期、城市和线下签售性质，TWS 官博当天也确认在北京见面。主办方这则原帖未公布具体场馆或开场时间，保留全天，时间待补证。",
+    "sequence": 2,
+    "updated_at": "2026-12-19T15:30:44Z",
+    "details": "《SUMMER BEAT!》一直娱北京场线下签售。主办方原公告确认 9 月 21 日在北京进行；招募为北京时间 9 月 4 日 18:00 至 9 月 11 日 12:00，9 月 14 日 18:00 公布中选者。官方招募原页说明其余细则另行公开；当前未核实具体会场或开场时间，保留全天。\n主办方原公告：https://x.com/withfansyizhiyu/status/1831271894848573930",
     "source_url": "https://weibo.com/6297598713/Ow0WA6hAH",
     "location": "",
     "source_type": "official",
     "official_sources": [
       "https://www.sina.cn/news/detail/5081159640024590.html",
-      "https://weibo.com/6297598713/Ow0WA6hAH"
+      "https://weibo.com/6297598713/Ow0WA6hAH",
+      "https://x.com/withfansyizhiyu/status/1831271894848573930",
+      "https://www.withfans.com/#/shopDetail/81CBFD47357C5917/0"
     ],
     "concise_notes": true,
     "evidence_urls": [
       "https://weibo.com/6297598713/Ow0WA6hAH",
       "https://www.sina.cn/news/detail/5081159640024590.html",
       "https://www.youtube.com/watch?v=lkXPHIl8GBI",
-      "https://www.paxnet.co.kr/WWW/data/researchCenter/attach/20250327082756792.pdf#page=78"
+      "https://www.paxnet.co.kr/WWW/data/researchCenter/attach/20250327082756792.pdf#page=78",
+      "https://x.com/withfansyizhiyu/status/1831271894848573930",
+      "https://www.withfans.com/#/shopDetail/81CBFD47357C5917/0"
     ],
     "start": "2024-09-21",
     "end": "2024-09-22",
@@ -69295,7 +69299,7 @@
     "time_source_type": "official",
     "time_source_url": "https://weibo.com/6297598713/Ow0WA6hAH",
     "time_review_status": "verified_date_time_unknown",
-    "time_reviewed_at": "2026-12-07T01:30:00Z",
+    "time_reviewed_at": "2026-12-19T15:30:44Z",
     "remind_at_start": false
   },
   {
