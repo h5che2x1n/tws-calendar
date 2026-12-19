@@ -29884,5 +29884,27 @@
       37.66889,
       126.74556
     ]
+  },
+  {
+    "id": "20261219-dohoon-yunho-mbc-seoul-song-festival-part2-digital",
+    "title": "🎵 道勋、瑜卤允浩｜《나를 돌아봐》合作音源发行",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T18:00:00+09:00",
+    "updated_at": "2026-12-19T04:31:35Z",
+    "details": "MBC 公布北京时间 17:00（韩国 18:00）在主要音乐平台发行《’95 首尔歌谣祭》下篇竞演音源。道勋与东方神起瑜卤允浩翻唱 DEUX《나를 돌아봐》。这不是 17:30 的节目播出；单曲链接和时长待上线核实。",
+    "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/528614",
+    "source_type": "official",
+    "official_sources": [
+      "https://enews.imbc.com/News/RetrieveNewsInfo/528614"
+    ],
+    "members": [
+      "DOHOON"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "time_source_type": "official",
+    "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/528614"
   }
 ]
