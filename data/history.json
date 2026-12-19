@@ -7048,57 +7048,63 @@
   },
   {
     "id": "archive-b11f8e2b826461823d",
-    "title": "🤝 TWS｜一直娱线上签售 2.0",
+    "title": "🤝 TWS｜一直娱《NO TRAGEDY》第2场视频签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-07-08T19:00:00+08:00",
     "end": "2026-07-08T20:00:00+08:00",
-    "updated_at": "2026-12-07T01:04:40Z",
+    "updated_at": "2026-12-19T14:32:51Z",
     "location": "",
-    "details": "一直娱线上视频签售。网传时间（未获官方确认）：北京时间 19:00。",
-    "source_url": "https://www.sina.cn/news/detail/5250295636691566.html",
-    "source_type": "community_archive",
+    "details": "一直娱官方招募公告确认：北京时间07月08日19:00开始，限中选者，通过线上视频通话进行。招募：5月19日11:00至5月23日23:59；中选公布：5月25日19:00（均为北京时间）。官方未公布整场结束时间。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2056570545425264977",
+    "source_type": "official",
     "historical": true,
     "time_tbd": false,
-    "time_reviewed_at": "2026-12-07T01:04:40Z",
-    "time_review_status": "traceable_fan_time_pending_organizer",
+    "time_reviewed_at": "2026-12-19T14:32:51Z",
+    "time_review_status": "verified_official",
     "end_estimated": true,
     "duration_category": "video_fansign",
     "original_timezone": "Asia/Shanghai",
-    "time_source_type": "rumor",
-    "time_source_url": "https://sina.cn/news/detail/5314911379133633.html",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/withfansyizhiyu/status/2056570545425264977",
     "time_source_reference": {
-      "meaning": "Public fan July calendar states both July 8 and July 13 at 19:00 China time; organizer original not found."
+      "meaning": "Organizer announcement: event starts at 19:00 Beijing time."
     },
-    "reviewed_at": "2026-12-07T01:04:40Z"
+    "reviewed_at": "2026-12-19T14:32:51Z",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2056570545425264977"
+    ]
   },
   {
     "id": "archive-57a444ef17c7232489",
-    "title": "🤝 TWS｜一直娱线上签售 3.0",
+    "title": "🤝 TWS｜一直娱《NO TRAGEDY》第3场视频签售",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-07-13T19:00:00+08:00",
     "end": "2026-07-13T20:00:00+08:00",
-    "updated_at": "2026-12-07T01:04:40Z",
+    "updated_at": "2026-12-19T14:32:51Z",
     "location": "",
-    "details": "一直娱线上视频签售。网传时间（未获官方确认）：北京时间 19:00。",
-    "source_url": "https://www.sina.cn/news/detail/5250295636691566.html",
-    "source_type": "community_archive",
+    "details": "一直娱官方招募公告确认：北京时间07月13日19:00开始，限中选者，通过线上视频通话进行。招募：5月24日11:00至5月28日23:59；中选公布：5月30日19:00（均为北京时间）。官方未公布整场结束时间。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2058382482978873522",
+    "source_type": "official",
     "historical": true,
     "time_tbd": false,
-    "time_reviewed_at": "2026-12-07T01:04:40Z",
-    "time_review_status": "traceable_fan_time_pending_organizer",
+    "time_reviewed_at": "2026-12-19T14:32:51Z",
+    "time_review_status": "verified_official",
     "end_estimated": true,
     "duration_category": "video_fansign",
     "original_timezone": "Asia/Shanghai",
-    "time_source_type": "rumor",
-    "time_source_url": "https://sina.cn/news/detail/5314911379133633.html",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/withfansyizhiyu/status/2058382482978873522",
     "time_source_reference": {
-      "meaning": "Public fan July calendar states both July 8 and July 13 at 19:00 China time; organizer original not found."
+      "meaning": "Organizer announcement: event starts at 19:00 Beijing time."
     },
-    "reviewed_at": "2026-12-07T01:04:40Z"
+    "reviewed_at": "2026-12-19T14:32:51Z",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2058382482978873522"
+    ]
   },
   {
     "id": "archive-5ab0f441a04a38e2c5",
@@ -7221,22 +7227,36 @@
   },
   {
     "id": "archive-21844a5be26b12a0ae",
-    "title": "🤝 TWS｜一直娱线上签售 4.0",
+    "title": "🤝 TWS｜一直娱《NO TRAGEDY》第4场视频签售",
     "status": "confirmed",
-    "sequence": 1,
-    "all_day": true,
-    "start": "2026-07-22",
-    "end": "2026-07-23",
-    "updated_at": "2026-11-25T01:45:12Z",
+    "sequence": 2,
+    "all_day": false,
+    "start": "2026-07-22T19:00:00+08:00",
+    "end": "2026-07-22T20:00:00+08:00",
+    "updated_at": "2026-12-19T14:32:51Z",
     "location": "",
-    "details": "",
-    "source_url": "https://www.sina.cn/news/detail/5250295636691566.html",
-    "source_type": "community_archive",
+    "details": "一直娱官方招募公告确认：北京时间07月22日19:00开始，限中选者，通过线上视频通话进行。招募：5月29日11:00至6月2日23:59；中选公布：6月4日19:00（均为北京时间）。官方未公布整场结束时间。主办方中文海报写明第四场；同帖韩文正文误写第三场。",
+    "source_url": "https://x.com/withfansyizhiyu/status/2060194423904813504",
+    "source_type": "official",
     "historical": true,
-    "time_tbd": true,
-    "time_reviewed_at": "2026-11-25T01:45:12Z",
-    "time_review_status": "no_verifiable_time",
-    "hide_time_tbd_note": true
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-19T14:32:51Z",
+    "time_review_status": "verified_official",
+    "end_estimated": true,
+    "duration_category": "video_fansign",
+    "original_timezone": "Asia/Shanghai",
+    "reviewed_at": "2026-12-19T14:32:51Z",
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/withfansyizhiyu/status/2060194423904813504",
+    "time_source_reference": {
+      "meaning": "Organizer announcement: event starts at 19:00 Beijing time."
+    },
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2060194423904813504"
+    ],
+    "additional_sources": [
+      "https://x.com/withfansyizhiyu/status/2060194423904813504/photo/1"
+    ]
   },
   {
     "id": "archive-8d993560a7d567d355",

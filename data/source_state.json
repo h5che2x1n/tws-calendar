@@ -209,5 +209,14 @@
     "history_exhaustive": false,
     "all_backlog_evidence_resolved": false,
     "publication_verified_at": "2026-12-07T01:09:33Z"
+  },
+  "withfans_history_review": {
+    "checked_at": "2026-12-19T14:32:51Z",
+    "report": "data/reviews/2026-12-19-withfans-history.json",
+    "verified_event_ids": [
+      "archive-b11f8e2b826461823d",
+      "archive-57a444ef17c7232489",
+      "archive-21844a5be26b12a0ae"
+    ]
   }
 }

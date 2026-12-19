@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-19T14:32:51Z",
+  "scheduled_beijing": "2026-12-19T22:30:00+08:00",
+  "changes": [
+    {
+      "uid": "archive-b11f8e2b826461823d",
+      "round": 2,
+      "start": "2026-07-08T19:00:00+08:00",
+      "source": "https://x.com/withfansyizhiyu/status/2056570545425264977",
+      "sequence": 3
+    },
+    {
+      "uid": "archive-57a444ef17c7232489",
+      "round": 3,
+      "start": "2026-07-13T19:00:00+08:00",
+      "source": "https://x.com/withfansyizhiyu/status/2058382482978873522",
+      "sequence": 3
+    },
+    {
+      "uid": "archive-21844a5be26b12a0ae",
+      "round": 4,
+      "start": "2026-07-22T19:00:00+08:00",
+      "source": "https://x.com/withfansyizhiyu/status/2060194423904813504",
+      "sequence": 2
+    }
+  ],
+  "new_count": 0,
+  "round_4_label": "Chinese organizer poster: round four; Korean post body mistakenly says round three. Both agree on time.",
+  "scope": "Historical patch; no official X timeline cursors advanced.",
+  "publication_validation": {
+    "status": "pending_public_readback"
+  }
+}
