@@ -28212,20 +28212,20 @@
     "id": "20261219-mbc-seoul-song-festival-part2",
     "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-19T18:30:00+09:00",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
     "source_type": "official",
-    "updated_at": "2026-12-12T13:58:03Z",
-    "details": "道勋、郑允浩｜MBC 已确认二人合唱 DEUX《나를 돌아봐》为正赛曲目。上篇公布的舞台不含这首；预计在下篇第 357 集播出，具体段落及正片链接待核。此为电视播出，不是当天现场演出。\n下篇预告：https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Prevod",
-    "location": "https://m.imbc.com/onair/mbc",
+    "updated_at": "2026-12-19T11:30:38.651665+00:00",
+    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人合作曲目为 DEUX《나를 돌아봐》；单独舞台链接和具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。",
+    "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
     "end": "2026-12-19T19:55:00+09:00",
     "end_estimated": false,
     "duration_category": "variety",
-    "watch_url": "https://m.imbc.com/onair/mbc",
+    "watch_url": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "remind_at_start": true,
     "related_event_id": "20261212-dohoon-mbc-seoul-song-festival-part1",
     "official_sources": [
@@ -28233,7 +28233,9 @@
       "https://kjmbc.co.kr/Timetable/TV/2026-12-19",
       "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Prevod",
       "https://enews.imbc.com/News/RetrieveNewsInfo/527893",
-      "https://enews.imbc.com/News/RetrieveNewsInfo/527220"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/527220",
+      "https://m.imbc.com/program/1004711100000100000",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod"
     ]
   },
   {
