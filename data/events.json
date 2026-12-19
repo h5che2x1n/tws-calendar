@@ -28215,13 +28215,13 @@
     "id": "20261219-mbc-seoul-song-festival-part2",
     "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
     "status": "confirmed",
-    "sequence": 3,
+    "sequence": 4,
     "all_day": false,
     "start": "2026-12-19T18:30:00+09:00",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
     "source_type": "official",
-    "updated_at": "2026-12-19T12:30:26.156394+00:00",
-    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。\nMBC 独立舞台（3 分 49 秒，可能要求年龄验证）：https://m.imbc.com/VOD/ClipView/1004711101389100006",
+    "updated_at": "2026-12-19T13:02:00.043824+00:00",
+    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。\nMBC 独立舞台（3 分 49 秒，可能要求年龄验证）：https://m.imbc.com/VOD/ClipView/1004711101389100006\nMBC 官方 YouTube 舞台：https://www.youtube.com/watch?v=r35Oyjr_FWg",
     "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
@@ -28240,7 +28240,9 @@
       "https://m.imbc.com/program/1004711100000100000",
       "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
       "https://x.com/withMBC/status/2134074836284838247",
-      "https://m.imbc.com/VOD/ClipView/1004711101389100006"
+      "https://m.imbc.com/VOD/ClipView/1004711101389100006",
+      "https://www.youtube.com/watch?v=r35Oyjr_FWg",
+      "https://x.com/TWS_PLEDIS/status/2134262662620225577"
     ]
   },
   {
@@ -29958,5 +29960,40 @@
     "end_estimated": false,
     "duration_source_url": "https://www.youtube.com/shorts/_1-gcxgdBVU",
     "duration_source_field": "YouTube videoDetails.lengthSeconds"
+  },
+  {
+    "id": "20261219-dohoon-uknow-nareul-dorabwa-reel",
+    "title": "🎶 道勋、瑜卤允浩｜나를 돌아봐★",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T20:30:00+09:00",
+    "end": "2026-12-19T20:30:26+09:00",
+    "end_estimated": false,
+    "actual_duration_seconds": 26,
+    "original_timezone": "Asia/Seoul",
+    "updated_at": "2026-12-19T13:02:00.043824+00:00",
+    "location": "https://www.instagram.com/reel/DhIOa5apD1H/",
+    "watch_url": "https://www.instagram.com/reel/DhIOa5apD1H/",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2134250063937654992",
+    "source_type": "official",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS/status/2134250063937654992",
+      "https://www.instagram.com/reel/DhIOa5apD1H/"
+    ],
+    "media_links": {
+      "https://www.instagram.com/reel/DhIOa5apD1H/": "Instagram Reels"
+    },
+    "members": [
+      "DOHOON"
+    ],
+    "details": "道勋与东方神起瑜卤允浩的 TWS 官方 Instagram Reel，片长约 26 秒；不同于 MBC 正赛舞台及全期回看。以官方 X 同步发帖时间（北京时间 19:30）收录。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2134250063937654992",
+    "time_source_type": "official",
+    "duration_source_url": "https://www.instagram.com/reel/DhIOa5apD1H/",
+    "duration_source_field": "Instagram video duration",
+    "related_event_id": "20261219-mbc-seoul-song-festival-part2"
   }
 ]
