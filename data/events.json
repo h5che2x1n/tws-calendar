@@ -27584,14 +27584,15 @@
     "original_timezone": "Asia/Seoul",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 1,
-    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆、结束时间或独立观看入口。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027",
+    "sequence": 2,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆或结束时间。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。",
     "platform": "MBC",
     "source_type": "official",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "official_sources": [
       "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
-      "https://enews.imbc.com/News/ViewAmp/528027"
+      "https://enews.imbc.com/News/ViewAmp/528027",
+      "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE"
     ],
     "concise_notes": true,
     "time_tbd": false,
@@ -27600,7 +27601,9 @@
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
-    "updated_at": "2026-12-14T14:05:39Z"
+    "updated_at": "2026-12-19T12:30:26.156394+00:00",
+    "location": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
+    "watch_url": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE"
   },
   {
     "id": "20261207-tws-bangkok-singapore-tour-behind",
@@ -28212,13 +28215,13 @@
     "id": "20261219-mbc-seoul-song-festival-part2",
     "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-12-19T18:30:00+09:00",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
     "source_type": "official",
-    "updated_at": "2026-12-19T12:00:00.059219+00:00",
-    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；单独舞台链接和具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。",
+    "updated_at": "2026-12-19T12:30:26.156394+00:00",
+    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。\nMBC 独立舞台（3 分 49 秒，可能要求年龄验证）：https://m.imbc.com/VOD/ClipView/1004711101389100006",
     "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
@@ -28236,7 +28239,8 @@
       "https://enews.imbc.com/News/RetrieveNewsInfo/527220",
       "https://m.imbc.com/program/1004711100000100000",
       "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
-      "https://x.com/withMBC/status/2134074836284838247"
+      "https://x.com/withMBC/status/2134074836284838247",
+      "https://m.imbc.com/VOD/ClipView/1004711101389100006"
     ]
   },
   {
