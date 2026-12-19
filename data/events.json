@@ -28563,19 +28563,20 @@
     "id": "20270122-tws-twimi-42-forest-shanghai-popup",
     "title": "🛍️ TWS｜TWIMI「42 Forest」上海快闪",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": true,
     "start": "2027-01-22",
     "end": "2027-02-01",
-    "updated_at": "2026-12-15T01:05:00Z",
-    "location": "上海合生汇（HOPSON ONE SHANGHAI）",
-    "details": "TWS 官方角色 TWIMI 快闪，1 月 22–31 日（北京时间）。具体楼层、营业时间、商品及预约规则待官宣；未公布成员到场。",
+    "updated_at": "2026-12-19T10:01:19.098404+00:00",
+    "location": "上海合生汇（上海市杨浦区翔殷路1099号）",
+    "details": "TWS 官方角色 TWIMI 快闪，1 月 22–31 日（北京时间）。具体楼层、营业时间、商品及预约规则待官宣；未公布成员到场。 商场地址以合生商业官网为准：https://www.crehopson.cn/business.aspx?id=56&type=11",
     "source_url": "https://x.com/HYBE_MERCH/status/2128715932046352546",
     "source_type": "official",
     "original_timezone": "Asia/Shanghai",
     "concise_notes": true,
     "official_sources": [
-      "https://x.com/HYBE_MERCH/status/2128715932046352546"
+      "https://x.com/HYBE_MERCH/status/2128715932046352546",
+      "https://www.crehopson.cn/business.aspx?id=56&type=11"
     ]
   },
   {
