@@ -1,5 +1,14 @@
 # TWS 日历维护进度
 
+## 2026-12-20 04:30（北京时间）
+
+- 补录 STARNEWS 五条 AAA 官方 YouTube Shorts，按原页上线时间和时长记录，不与典礼、节目正片或个人直拍合并。
+  - [🎶 TWS｜AAA 现场反应：真的嗨翻了](https://www.youtube.com/shorts/MKvZFi0FCn0)，2026-12-08T14:32:54+08:00，53 秒。
+  - [🎶 TWS｜AAA 现场反应：眼睛亮闪闪](https://www.youtube.com/shorts/dVTNuF1Iff4)，2026-12-09T15:00:15+08:00，41 秒。
+  - [🎶 志薰｜AAA《Pretty Girl》挑战反应](https://www.youtube.com/shorts/uXf2MhgsfYQ)，2026-12-09T09:23:54+08:00，21 秒。
+  - [🎶 申惟｜AAA 现场起立与反应](https://www.youtube.com/shorts/BzfoUa5UdFY)，2026-12-08T14:48:41+08:00，24 秒。
+  - [🎶 TWS × CORTIS｜AAA 现场反应：安静派 vs 玩得嗨](https://www.youtube.com/shorts/I_mNDqH0mfM)，2026-12-09T15:07:29+08:00，25 秒。
+
 ## 2026-12-20 03:30（北京时间）
 
 - [TBC 当日直播编排](https://www.tbc.co.kr/schedule/?mid=7_180&sDate=18&sMonth=05&sYear=2025) 补足 2025-05-18 SBS《人气歌谣》第1267期的整期节目时段：16:00–17:15 KST；保留原 UID，预录不变。

@@ -30067,5 +30067,146 @@
       "https://x.com/TWS_PLEDIS/status/2134272556425261059"
     ],
     "remind_at_start": true
+  },
+  {
+    "id": "20261208-aaa-starnews-short-MKvZFi0FCn0",
+    "title": "🎶 TWS｜AAA 现场反应：真的嗨翻了",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-08T14:32:54+08:00",
+    "end": "2026-12-08T14:33:47+08:00",
+    "updated_at": "2026-12-19T20:32:22+00:00",
+    "location": "https://www.youtube.com/shorts/MKvZFi0FCn0",
+    "watch_url": "https://www.youtube.com/shorts/MKvZFi0FCn0",
+    "source_url": "https://www.youtube.com/shorts/MKvZFi0FCn0",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/MKvZFi0FCn0"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "details": "AAA 主办方 STARNEWS 官方 YouTube Shorts，53 秒。时间为短片上线（北京时间），不是颁奖礼或舞台时间。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.youtube.com/shorts/MKvZFi0FCn0",
+    "time_source_type": "official",
+    "actual_duration_seconds": 53,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/MKvZFi0FCn0",
+    "duration_source_field": "YouTube duration metadata"
+  },
+  {
+    "id": "20261209-aaa-starnews-short-dVTNuF1Iff4",
+    "title": "🎶 TWS｜AAA 现场反应：眼睛亮闪闪",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-09T15:00:15+08:00",
+    "end": "2026-12-09T15:00:56+08:00",
+    "updated_at": "2026-12-19T20:32:22+00:00",
+    "location": "https://www.youtube.com/shorts/dVTNuF1Iff4",
+    "watch_url": "https://www.youtube.com/shorts/dVTNuF1Iff4",
+    "source_url": "https://www.youtube.com/shorts/dVTNuF1Iff4",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/dVTNuF1Iff4"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "details": "AAA 主办方 STARNEWS 官方 YouTube Shorts，41 秒。时间为短片上线（北京时间），不是颁奖礼或舞台时间。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.youtube.com/shorts/dVTNuF1Iff4",
+    "time_source_type": "official",
+    "actual_duration_seconds": 41,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/dVTNuF1Iff4",
+    "duration_source_field": "YouTube duration metadata"
+  },
+  {
+    "id": "20261209-aaa-starnews-short-uXf2MhgsfYQ",
+    "title": "🎶 志薰｜AAA《Pretty Girl》挑战反应",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-09T09:23:54+08:00",
+    "end": "2026-12-09T09:24:15+08:00",
+    "updated_at": "2026-12-19T20:32:22+00:00",
+    "location": "https://www.youtube.com/shorts/uXf2MhgsfYQ",
+    "watch_url": "https://www.youtube.com/shorts/uXf2MhgsfYQ",
+    "source_url": "https://www.youtube.com/shorts/uXf2MhgsfYQ",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/uXf2MhgsfYQ"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "details": "AAA 主办方 STARNEWS 官方 YouTube Shorts，21 秒。时间为短片上线（北京时间），不是颁奖礼或舞台时间。成员：志薰。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.youtube.com/shorts/uXf2MhgsfYQ",
+    "time_source_type": "official",
+    "actual_duration_seconds": 21,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/uXf2MhgsfYQ",
+    "duration_source_field": "YouTube duration metadata",
+    "members": [
+      "JIHOON"
+    ]
+  },
+  {
+    "id": "20261208-aaa-starnews-short-BzfoUa5UdFY",
+    "title": "🎶 申惟｜AAA 现场起立与反应",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-08T14:48:41+08:00",
+    "end": "2026-12-08T14:49:05+08:00",
+    "updated_at": "2026-12-19T20:32:22+00:00",
+    "location": "https://www.youtube.com/shorts/BzfoUa5UdFY",
+    "watch_url": "https://www.youtube.com/shorts/BzfoUa5UdFY",
+    "source_url": "https://www.youtube.com/shorts/BzfoUa5UdFY",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/BzfoUa5UdFY"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "details": "AAA 主办方 STARNEWS 官方 YouTube Shorts，24 秒。时间为短片上线（北京时间），不是颁奖礼或舞台时间。成员：申惟。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.youtube.com/shorts/BzfoUa5UdFY",
+    "time_source_type": "official",
+    "actual_duration_seconds": 24,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/BzfoUa5UdFY",
+    "duration_source_field": "YouTube duration metadata",
+    "members": [
+      "SHINYU"
+    ]
+  },
+  {
+    "id": "20261209-aaa-starnews-short-I_mNDqH0mfM",
+    "title": "🎶 TWS × CORTIS｜AAA 现场反应：安静派 vs 玩得嗨",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-09T15:07:29+08:00",
+    "end": "2026-12-09T15:07:54+08:00",
+    "updated_at": "2026-12-19T20:32:22+00:00",
+    "location": "https://www.youtube.com/shorts/I_mNDqH0mfM",
+    "watch_url": "https://www.youtube.com/shorts/I_mNDqH0mfM",
+    "source_url": "https://www.youtube.com/shorts/I_mNDqH0mfM",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/I_mNDqH0mfM"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "details": "AAA 主办方 STARNEWS 官方 YouTube Shorts，25 秒。时间为短片上线（北京时间），不是颁奖礼或舞台时间。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.youtube.com/shorts/I_mNDqH0mfM",
+    "time_source_type": "official",
+    "actual_duration_seconds": 25,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/I_mNDqH0mfM",
+    "duration_source_field": "YouTube duration metadata"
   }
 ]
