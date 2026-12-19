@@ -66679,7 +66679,7 @@
       "KYUNGMIN"
     ],
     "historical": true,
-    "status": "confirmed",
+    "status": "cancelled",
     "all_day": true,
     "time_tbd": false,
     "original_timezone": "Asia/Seoul",
@@ -66688,8 +66688,8 @@
     "time_reviewed_at": "2026-12-06T18:36:41Z",
     "time_review_status": "official_date_only",
     "id": "20261113-tws-rush-road-seoul-mx4d-run",
-    "sequence": 0,
-    "updated_at": "2026-12-06T18:36:41Z"
+    "sequence": 1,
+    "updated_at": "2026-12-19T23:31:36Z"
   },
   {
     "title": "📺 申惟｜YTN《News Square 2PM》一日天气主播",
