@@ -11168,13 +11168,13 @@
     "id": "concert-86b76ccb5fc77117",
     "title": "🎤 TWS｜首尔市立大学 SUNBURST 校庆演出",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2025-05-21T22:00:00+09:00",
     "end": null,
-    "updated_at": "2026-12-04T16:32:47Z",
+    "updated_at": "2026-12-19T18:00:14Z",
     "location": "韩国首尔·首尔市立大学中央舞台",
-    "details": "校报确认 TWS 参加春季大同祭 SUNBURST 第三日中央舞台。22:00 KST 为当时公开转载的排期（网传时间），并非实测登台分钟。",
+    "details": "校报确认 TWS 参加春季大同祭 SUNBURST 第三日中央舞台。22:00 KST 为当时公开转载的排期（网传时间），并非实测登台分钟。\n首尔市立大学广播站 JBS 现场直拍（非团方短片、非登台时刻证据）：https://www.youtube.com/watch?v=0j7-8pox67A",
     "source_url": "https://pdfpress.uos.ac.kr/813/81309.pdf#page=4",
     "source_type": "official",
     "historical": true,
@@ -11188,12 +11188,15 @@
     "official_sources": [
       "https://pdfpress.uos.ac.kr/813/81309.pdf#page=4",
       "https://x.com/tws_pledis/status/1925200729440154087",
-      "https://www.youtube.com/shorts/fyK64moKFX4"
+      "https://www.youtube.com/shorts/fyK64moKFX4",
+      "https://www.youtube.com/watch?v=0j7-8pox67A"
     ],
     "media_links": {
-      "https://www.youtube.com/shorts/fyK64moKFX4": "官方现场短片"
+      "https://www.youtube.com/shorts/fyK64moKFX4": "官方现场短片",
+      "https://www.youtube.com/watch?v=0j7-8pox67A": "首尔市立大学广播站 JBS 现场直拍"
     },
-    "concise_notes": true
+    "concise_notes": true,
+    "watch_url": "https://www.youtube.com/watch?v=0j7-8pox67A"
   },
   {
     "id": "concert-bcc5a4eab70f67ad",
