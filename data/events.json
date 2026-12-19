@@ -28212,13 +28212,13 @@
     "id": "20261219-mbc-seoul-song-festival-part2",
     "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-19T18:30:00+09:00",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
     "source_type": "official",
-    "updated_at": "2026-12-19T11:30:38.651665+00:00",
-    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人合作曲目为 DEUX《나를 돌아봐》；单独舞台链接和具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。",
+    "updated_at": "2026-12-19T12:00:00.059219+00:00",
+    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；单独舞台链接和具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。",
     "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
@@ -28235,7 +28235,8 @@
       "https://enews.imbc.com/News/RetrieveNewsInfo/527893",
       "https://enews.imbc.com/News/RetrieveNewsInfo/527220",
       "https://m.imbc.com/program/1004711100000100000",
-      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod"
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
+      "https://x.com/withMBC/status/2134074836284838247"
     ]
   },
   {
@@ -29919,10 +29920,10 @@
     "id": "20261219-hanjin-jihoon-la-la-reel",
     "title": "🎶 韩振、志薰｜La La✨",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-12-19T14:00:00+09:00",
-    "updated_at": "2026-12-19T07:02:16Z",
+    "updated_at": "2026-12-19T12:00:00.059198+00:00",
     "location": "https://www.instagram.com/reel/DhHhyYipGrT/",
     "watch_url": "https://www.instagram.com/reel/DhHhyYipGrT/",
     "source_url": "https://x.com/TWS_PLEDIS/status/2134151893198971160",
@@ -29930,10 +29931,11 @@
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2134151893198971160",
       "https://www.instagram.com/reel/DhHhyYipGrT/",
-      "https://www.youtube.com/shorts/_1-gcxgdBVU"
+      "https://www.youtube.com/shorts/_1-gcxgdBVU",
+      "https://www.tiktok.com/@tws_pledis/video/7720865830703041813"
     ],
     "original_timezone": "Asia/Seoul",
-    "details": "韩振、志薰的 TWS 官方短视频，在 Instagram Reels 和 YouTube Shorts 同步发布；以官方 X 同步帖北京时间 13:00 为收录时刻，官方 Shorts 片长 19 秒。\nYouTube Shorts：https://www.youtube.com/shorts/_1-gcxgdBVU",
+    "details": "韩振、志薰的 TWS 官方短视频，在 Instagram Reels、YouTube Shorts 和 TikTok 同步发布；以官方 X 同步帖北京时间 13:00 为收录时刻，官方 Shorts 片长 19 秒。\nYouTube Shorts：https://www.youtube.com/shorts/_1-gcxgdBVU\nTikTok：https://www.tiktok.com/@tws_pledis/video/7720865830703041813",
     "members": [
       "HANJIN",
       "JIHOON"
@@ -29942,7 +29944,8 @@
     "alarm_minutes": [],
     "media_links": {
       "https://www.instagram.com/reel/DhHhyYipGrT/": "Instagram Reels",
-      "https://www.youtube.com/shorts/_1-gcxgdBVU": "YouTube Shorts"
+      "https://www.youtube.com/shorts/_1-gcxgdBVU": "YouTube Shorts",
+      "https://www.tiktok.com/@tws_pledis/video/7720865830703041813": "TikTok"
     },
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2134151893198971160",
     "time_source_type": "official",
