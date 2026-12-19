@@ -18488,8 +18488,8 @@
     "id": "20250129-mbc-gayo-2024-wannabe-part-one",
     "status": "confirmed",
     "historical": true,
-    "sequence": 1,
-    "updated_at": "2026-12-18T04:31:07Z",
+    "sequence": 2,
+    "updated_at": "2026-12-19T19:00:26Z",
     "title": "📺 TWS、道勋｜2024 MBC 歌谣大祭典第一部首播",
     "start": "2025-01-29T17:25:00+09:00",
     "end": null,
@@ -18498,7 +18498,7 @@
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
     "archive_category": "电视播出",
-    "details": "原订 2024/12/31 20:40 KST 的直播未播。第一部于 2025/01/29 17:25 KST 首播：道勋与林允儿、崔珉豪主持；申惟、道勋与泰山、章昊合作；道勋、英宰与团体舞台分别见官方片段。非新一场现场。 MBC 合作舞台《Time of Our Life》：https://playvod.imbc.com/Vod/ClipPlay?broadcastId=1006644100007100001",
+    "details": "原订 2024/12/31 20:40 KST 的直播未播。第一部于 2025/01/29 17:25 KST 首播：道勋与林允儿、崔珉豪主持；申惟、道勋与泰山、章昊合作；道勋、英宰与团体舞台分别见官方片段。非新一场现场。 MBC 合作舞台《Time of Our Life》：https://playvod.imbc.com/Vod/ClipPlay?broadcastId=1006644100007100001\nMBCkpop《Time of Our Life》全景直拍（申惟、道勋、泰山、章昊）：https://www.youtube.com/watch?v=63y4hR5K-No",
     "location": "",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/446539",
     "source_type": "official",
@@ -18510,7 +18510,8 @@
       "https://clip.imbc.com/m/ClipPlay/M01_TZ202501294692",
       "https://www.youtube.com/watch?v=l2LNrS_kTx0",
       "https://www.youtube.com/watch?v=vmWTHHnVVpU",
-      "https://playvod.imbc.com/Vod/ClipPlay?broadcastId=1006644100007100001"
+      "https://playvod.imbc.com/Vod/ClipPlay?broadcastId=1006644100007100001",
+      "https://www.youtube.com/watch?v=63y4hR5K-No"
     ],
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/446539",
@@ -18523,7 +18524,8 @@
       "https://playvod.imbc.com/Templete/VodView?bid=1006644100007100000": "MBC 第一部回放",
       "https://www.youtube.com/watch?v=l2LNrS_kTx0": "团体舞台",
       "https://www.youtube.com/watch?v=vmWTHHnVVpU": "道勋、英宰合作舞台",
-      "https://clip.imbc.com/m/ClipPlay/M01_TZ202501294692": "开场合作舞台及片单"
+      "https://clip.imbc.com/m/ClipPlay/M01_TZ202501294692": "开场合作舞台及片单",
+      "https://www.youtube.com/watch?v=63y4hR5K-No": "MBCkpop《Time of Our Life》全景直拍（申惟、道勋、泰山、章昊）"
     }
   },
   {
@@ -18633,8 +18635,8 @@
     "id": "20250129-mbc-gayo-dohoon-youngjae-broadcast-clip",
     "status": "confirmed",
     "historical": true,
-    "sequence": 0,
-    "updated_at": "2026-12-04T05:33:05Z",
+    "sequence": 1,
+    "updated_at": "2026-12-19T19:00:26Z",
     "title": "🎬 道勋、英宰｜MBC 歌谣大祭典合作舞台官方视频上线",
     "start": "2025-01-29T18:53:22+09:00",
     "end": "2025-01-29T18:55:26+09:00",
@@ -18643,14 +18645,16 @@
     "end_estimated": false,
     "original_timezone": "Asia/Seoul",
     "archive_category": "舞台视频",
-    "details": "道勋、英宰｜翻唱 Rain 的 Instead Say Goodbye。官方剪辑与另发的全景直拍为不同版本。",
+    "details": "道勋、英宰｜翻唱 Rain 的 Instead Say Goodbye。官方剪辑与另发的全景直拍为不同版本。\nMBCkpop 道勋个人直拍：https://www.youtube.com/watch?v=pSLBO6oBYBs\nMBCkpop 英宰个人直拍：https://www.youtube.com/watch?v=eTqTcOUj7IE",
     "location": "",
     "source_url": "https://www.youtube.com/watch?v=vmWTHHnVVpU",
     "source_type": "official",
     "official_sources": [
       "https://www.youtube.com/watch?v=vmWTHHnVVpU",
       "https://clip.imbc.com/m/ClipPlay/M01_TZ202501294692",
-      "https://enews.imbc.com/News/RetrieveNewsInfo/446741"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/446741",
+      "https://www.youtube.com/watch?v=pSLBO6oBYBs",
+      "https://www.youtube.com/watch?v=eTqTcOUj7IE"
     ],
     "time_source_type": "official",
     "time_source_url": "https://www.youtube.com/watch?v=vmWTHHnVVpU",
@@ -18660,7 +18664,9 @@
     "platform": "MBCkpop · YouTube",
     "watch_url": "https://www.youtube.com/watch?v=vmWTHHnVVpU",
     "media_links": {
-      "https://www.youtube.com/watch?v=vmWTHHnVVpU": "官方视频"
+      "https://www.youtube.com/watch?v=vmWTHHnVVpU": "官方视频",
+      "https://www.youtube.com/watch?v=pSLBO6oBYBs": "MBCkpop 道勋个人直拍",
+      "https://www.youtube.com/watch?v=eTqTcOUj7IE": "MBCkpop 英宰个人直拍"
     }
   },
   {
