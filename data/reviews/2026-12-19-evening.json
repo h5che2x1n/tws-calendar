@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-19T14:04:01.268137+00:00",
+  "baseline_commit": "075d259f6146613124f1bba1a227d66408bbef76",
+  "report": "data/reviews/2026-12-19-evening.json",
+  "calendar_changes": [
+    "20261219-tws-to-us-challenge-behind-2",
+    "20261219-tws-yoo-jaesuk-call-my-name-tiktok"
+  ],
+  "coverage": {
+    "weverse": "公告入口呈现外壳；公开索引及 YES24 40787 逐条复核，未推进列表游标。",
+    "official_x": "TWS 韩国官网号直接链接经公开镜像读到两条同步帖至 21:00 北京时间；X 原创、引用和全文范围未全，未推进总体游标。",
+    "japan": "日本官网新闻与日本 X 可见条目；未确认新增 TWS 出演时间。",
+    "pledis": "检索公开公告，不视为完整索引。",
+    "organizers_brands": "半小时补查上海 TWIMI、一直娱；新增门店细则和旧影通精确来源仍待核。",
+    "broadcasters_producers": "iMBC、MBCentertainment、Muniverse 已核实入口；阶段和时刻按各自实际活动区分。",
+    "official_video": "YouTube TWS 官方页核到时长，Instagram 官方贴核到跨平台短片，TikTok 已在补查确认。"
+  },
+  "coverage_ends": {},
+  "publication_validation": {
+    "status": "pending_public_readback"
+  },
+  "combined_since_1300": {
+    "added": [
+      "20261219-dohoon-uknow-nareul-dorabwa-reel",
+      "20261219-hanjin-jihoon-la-la-reel",
+      "20261219-tws-to-us-challenge-behind-2",
+      "20261219-tws-yoo-jaesuk-call-my-name-tiktok"
+    ],
+    "changed_existing": [
+      "20261218-tws-rush-road-vr-zhengzhou",
+      "20261219-dohoon-yunho-mbc-seoul-song-festival-part2-digital",
+      "20261219-mbc-seoul-song-festival-part2",
+      "20261225-tws-rush-road-vr-hangzhou",
+      "20261231-dohoon-mbc-gayo-daejejeon-mc",
+      "20270101-tws-rush-road-vr-beijing",
+      "20270122-tws-twimi-42-forest-shanghai-popup"
+    ],
+    "cancelled": []
+  },
+  "items": [
+    {
+      "uid": "20261219-tws-to-us-challenge-behind-2",
+      "title": "📺 TWS｜《TO US》挑战幕后 #2",
+      "change": "官方 YouTube 新正片，官方 X 同步 12/19 北京时间 21:00；不是 Shorts。时长需从视频原页核实，未猜测。",
+      "source": "https://www.youtube.com/watch?v=2ccncB70JME",
+      "corroboration": "https://x.com/TWS_PLEDIS/status/2134272556425261059",
+      "start": "2026-12-19T22:00:00+09:00",
+      "duration_seconds": 1614
+    },
+    {
+      "uid": "20261219-tws-yoo-jaesuk-call-my-name-tiktok",
+      "title": "🎶 道勋、刘在石｜Call My Name",
+      "change": "TWS 官方 X 确认道勋和刘在石；同一短片 Instagram Reels 与 TikTok，发表均北京时间 20:30，沿用已发布 UID，只补链接和成员。Instagram 嵌入元数据 11.538 秒，现行 11 秒可保留。",
+      "source": "https://www.instagram.com/reel/DhIVP_3pma8/",
+      "corroboration": "https://x.com/TWS_PLEDIS/status/2134265233816551618",
+      "tiktok": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524"
+    }
+  ]
+}

@@ -30000,32 +30000,71 @@
   },
   {
     "id": "20261219-tws-yoo-jaesuk-call-my-name-tiktok",
-    "title": "🎶 TWS × 刘在石｜Call My Name",
+    "title": "🎶 道勋、刘在石｜Call My Name",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-19T21:30:00+09:00",
     "end": "2026-12-19T21:30:11+09:00",
     "end_estimated": false,
     "actual_duration_seconds": 11,
     "original_timezone": "Asia/Seoul",
-    "updated_at": "2026-12-19T13:33:21.004102+00:00",
+    "updated_at": "2026-12-19T14:04:01.268137+00:00",
     "location": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
     "watch_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
-    "source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "source_url": "https://x.com/TWS_PLEDIS/status/2134265233816551618",
     "source_type": "official",
     "official_sources": [
-      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524"
+      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+      "https://www.instagram.com/reel/DhIVP_3pma8/",
+      "https://x.com/TWS_PLEDIS/status/2134265233816551618"
     ],
     "media_links": {
-      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524": "TikTok"
+      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524": "TikTok",
+      "https://www.instagram.com/reel/DhIVP_3pma8/": "Instagram Reels"
     },
-    "details": "TWS 官方 TikTok 发布的刘在石《Call My Name》挑战，原帖文案「#유재석 선배님 이름을 불러줘📢」。以 TikTok 官方原页时间收录，播放器显示约 11 秒。",
+    "details": "道勋与刘在石的《Call My Name》官方挑战，Instagram Reels 和 TikTok 为同款，北京时间 20:30 发布；约 11 秒。\nInstagram Reels：https://www.instagram.com/reel/DhIVP_3pma8/",
     "concise_notes": true,
     "alarm_minutes": [],
-    "time_source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2134265233816551618",
     "time_source_type": "official",
     "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
-    "duration_source_field": "TikTok player / video.duration"
+    "duration_source_field": "TikTok player / video.duration",
+    "members": [
+      "DOHOON"
+    ]
+  },
+  {
+    "id": "20261219-tws-to-us-challenge-behind-2",
+    "title": "📺 TWS｜《TO US》挑战拍摄幕后 #2",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T22:00:00+09:00",
+    "end": "2026-12-19T22:26:54+09:00",
+    "end_estimated": false,
+    "duration_category": "vlog_behind",
+    "duration_seconds": 1614,
+    "duration_source_url": "https://www.youtube.com/watch?v=2ccncB70JME",
+    "duration_source_field": "YouTube itemprop=duration",
+    "updated_at": "2026-12-19T14:04:01.268137+00:00",
+    "location": "https://www.youtube.com/watch?v=2ccncB70JME",
+    "watch_url": "https://www.youtube.com/watch?v=2ccncB70JME",
+    "source_url": "https://www.youtube.com/watch?v=2ccncB70JME",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2134272556425261059",
+    "time_source_type": "official",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "details": "TWS 官方 [TWS:ERIES]《TO US》挑战拍摄幕后第 2 集，正片 26 分 54 秒；以官方 X 同步帖北京时间 21:00 收录。非 YouTube Shorts。",
+    "concise_notes": true,
+    "media_links": {
+      "https://www.youtube.com/watch?v=2ccncB70JME": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=2ccncB70JME",
+      "https://x.com/TWS_PLEDIS/status/2134272556425261059"
+    ],
+    "remind_at_start": true
   }
 ]
