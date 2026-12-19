@@ -29911,20 +29911,21 @@
     "id": "20261219-hanjin-jihoon-la-la-reel",
     "title": "🎶 韩振、志薰｜La La✨",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-19T14:00:00+09:00",
-    "updated_at": "2026-12-19T06:00:23Z",
+    "updated_at": "2026-12-19T07:00:34Z",
     "location": "https://www.instagram.com/reel/DhHhyYipGrT/",
     "watch_url": "https://www.instagram.com/reel/DhHhyYipGrT/",
     "source_url": "https://x.com/TWS_PLEDIS/status/2134151893198971160",
     "source_type": "official",
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2134151893198971160",
-      "https://www.instagram.com/reel/DhHhyYipGrT/"
+      "https://www.instagram.com/reel/DhHhyYipGrT/",
+      "https://www.youtube.com/shorts/_1-gcxgdBVU"
     ],
     "original_timezone": "Asia/Seoul",
-    "details": "韩振、志薰的 TWS 官方 Instagram Reel。以官方 X 同步帖的北京时间 13:00 为收录时刻；片长待核。",
+    "details": "韩振、志薰的 TWS 官方短视频，在 Instagram Reels 和 YouTube Shorts 同步发布；以官方 X 同步帖北京时间 13:00 为收录时刻，官方 Shorts 片长 19 秒。",
     "members": [
       "HANJIN",
       "JIHOON"
@@ -29932,9 +29933,15 @@
     "concise_notes": true,
     "alarm_minutes": [],
     "media_links": {
-      "https://www.instagram.com/reel/DhHhyYipGrT/": "Instagram Reels"
+      "https://www.instagram.com/reel/DhHhyYipGrT/": "Instagram Reels",
+      "https://www.youtube.com/shorts/_1-gcxgdBVU": "YouTube Shorts"
     },
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2134151893198971160",
-    "time_source_type": "official"
+    "time_source_type": "official",
+    "end": "2026-12-19T14:00:19+09:00",
+    "actual_duration_seconds": 19,
+    "end_estimated": false,
+    "duration_source_url": "https://www.youtube.com/shorts/_1-gcxgdBVU",
+    "duration_source_field": "YouTube videoDetails.lengthSeconds"
   }
 ]
