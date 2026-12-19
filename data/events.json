@@ -29965,29 +29965,31 @@
     "id": "20261219-dohoon-uknow-nareul-dorabwa-reel",
     "title": "🎶 道勋、瑜卤允浩｜나를 돌아봐★",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-19T20:30:00+09:00",
     "end": "2026-12-19T20:30:26+09:00",
     "end_estimated": false,
     "actual_duration_seconds": 26,
     "original_timezone": "Asia/Seoul",
-    "updated_at": "2026-12-19T13:02:00.043824+00:00",
+    "updated_at": "2026-12-19T13:33:21.004102+00:00",
     "location": "https://www.instagram.com/reel/DhIOa5apD1H/",
     "watch_url": "https://www.instagram.com/reel/DhIOa5apD1H/",
     "source_url": "https://x.com/TWS_PLEDIS/status/2134250063937654992",
     "source_type": "official",
     "official_sources": [
       "https://x.com/TWS_PLEDIS/status/2134250063937654992",
-      "https://www.instagram.com/reel/DhIOa5apD1H/"
+      "https://www.instagram.com/reel/DhIOa5apD1H/",
+      "https://www.tiktok.com/@tws_pledis/video/7720955423888510228"
     ],
     "media_links": {
-      "https://www.instagram.com/reel/DhIOa5apD1H/": "Instagram Reels"
+      "https://www.instagram.com/reel/DhIOa5apD1H/": "Instagram Reels",
+      "https://www.tiktok.com/@tws_pledis/video/7720955423888510228": "TikTok"
     },
     "members": [
       "DOHOON"
     ],
-    "details": "道勋与东方神起瑜卤允浩的 TWS 官方 Instagram Reel，片长约 26 秒；不同于 MBC 正赛舞台及全期回看。以官方 X 同步发帖时间（北京时间 19:30）收录。",
+    "details": "道勋与东方神起瑜卤允浩的 TWS 官方 Instagram Reel，片长约 26 秒；不同于 MBC 正赛舞台及全期回看。以官方 X 同步发帖时间（北京时间 19:30）收录。\nTikTok 同款（北京时间 19:30）：https://www.tiktok.com/@tws_pledis/video/7720955423888510228",
     "concise_notes": true,
     "alarm_minutes": [],
     "time_source_url": "https://x.com/TWS_PLEDIS/status/2134250063937654992",
@@ -29995,5 +29997,35 @@
     "duration_source_url": "https://www.instagram.com/reel/DhIOa5apD1H/",
     "duration_source_field": "Instagram video duration",
     "related_event_id": "20261219-mbc-seoul-song-festival-part2"
+  },
+  {
+    "id": "20261219-tws-yoo-jaesuk-call-my-name-tiktok",
+    "title": "🎶 TWS × 刘在石｜Call My Name",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-19T21:30:00+09:00",
+    "end": "2026-12-19T21:30:11+09:00",
+    "end_estimated": false,
+    "actual_duration_seconds": 11,
+    "original_timezone": "Asia/Seoul",
+    "updated_at": "2026-12-19T13:33:21.004102+00:00",
+    "location": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "watch_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524"
+    ],
+    "media_links": {
+      "https://www.tiktok.com/@tws_pledis/video/7720871387342261524": "TikTok"
+    },
+    "details": "TWS 官方 TikTok 发布的刘在石《Call My Name》挑战，原帖文案「#유재석 선배님 이름을 불러줘📢」。以 TikTok 官方原页时间收录，播放器显示约 11 秒。",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "time_source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "time_source_type": "official",
+    "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+    "duration_source_field": "TikTok player / video.duration"
   }
 ]
