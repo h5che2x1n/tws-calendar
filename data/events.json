@@ -29889,15 +29889,17 @@
     "id": "20261219-dohoon-yunho-mbc-seoul-song-festival-part2-digital",
     "title": "🎵 道勋、瑜卤允浩｜《나를 돌아봐》合作音源发行",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-19T18:00:00+09:00",
-    "updated_at": "2026-12-19T04:31:35Z",
-    "details": "MBC 公布北京时间 17:00（韩国 18:00）在主要音乐平台发行《’95 首尔歌谣祭》下篇竞演音源。道勋与东方神起瑜卤允浩翻唱 DEUX《나를 돌아봐》。这不是 17:30 的节目播出；单曲链接和时长待上线核实。",
+    "updated_at": "2026-12-19T09:01:35.728958+00:00",
+    "details": "《’95 MBC 首尔歌谣祭》下篇 Side B 第 8 曲，道勋与东方神起瑜卤允浩翻唱 DEUX《나를 돌아봐》，时长 3 分 46 秒。北京时间 17:00 发音源，17:30 是节目播出。Genie：https://www.genie.co.kr/detail/songInfo?xgnm=118345830",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/528614",
     "source_type": "official",
     "official_sources": [
-      "https://enews.imbc.com/News/RetrieveNewsInfo/528614"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/528614",
+      "https://www.melon.com/song/detail.htm?songId=604375374",
+      "https://www.genie.co.kr/detail/songInfo?xgnm=118345830"
     ],
     "members": [
       "DOHOON"
@@ -29905,7 +29907,10 @@
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
     "time_source_type": "official",
-    "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/528614"
+    "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/528614",
+    "end": "2026-12-19T18:03:46+09:00",
+    "location": "https://www.melon.com/song/detail.htm?songId=604375374",
+    "watch_url": "https://www.melon.com/song/detail.htm?songId=604375374"
   },
   {
     "id": "20261219-hanjin-jihoon-la-la-reel",
