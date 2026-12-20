@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-20T01:06:23Z",
+  "baseline_commit": "3df1d7909d8afc0167dbd9751e6ea10097b13d66",
+  "report": "data/reviews/2026-12-20-morning.json",
+  "calendar_changes": [
+    "d02fd13c-0f75-5c46-a000-ca26eba83800"
+  ],
+  "coverage": {
+    "weverse": "已实读公告首屏，12/16 两条 HOLIDAY HOUSE 通知仍是可见最新；仅推进公告列表，不外推媒体或会员内容。",
+    "official_x": "登录态全球、日本官号可见时间线核到 12/19 挑战幕后 #2 和 12/18 会员支付公告；引用及转发完整性仍不可证，留半小时补查。",
+    "japan": "日本官网 NEWS 最新为 12/18 会员支付公告，非艺人行程。",
+    "pledis": "官方公告页面未显示可用列表，未推进。",
+    "organizers": "核实新宿 109 Cinemas 与罗森票价及截止；京沪深 HOLIDAY HOUSE 与上海 TWIMI 分开。",
+    "broadcasters": "SBS 官方公告 12/13–1/3《人气歌谣》停播；MBC 舞台已在，官方银奖证据仍待。",
+    "official_video": "官方频道可见最新与已入历的挑战幕后 #2 对照，未声称逐平台全读。"
+  },
+  "coverage_ends": {
+    "weverse_notice_list": "2026-12-20T01:06:23Z",
+    "japan_news_list": "2026-12-20T01:06:23Z"
+  },
+  "publication_validation": {
+    "status": "pending_public_readback"
+  },
+  "sources": [
+    "https://109cinemas.net/premiumshinjuku/news/10158.html",
+    "https://l-tike.com/order/?gLcode=35709",
+    "https://cdn.l-tike.com/cinema/mevent/?mid=798193"
+  ],
+  "added": [],
+  "changed": [
+    "d02fd13c-0f75-5c46-a000-ca26eba83800"
+  ],
+  "cancelled": [],
+  "note": "下午及晚间继续补查 X 引用，上海 TWIMI 暂无预约等细则。"
+}

@@ -1,5 +1,9 @@
 # TWS 日历维护进度
 
+## 2026-12-20 09:00（北京时间）
+
+- 按[新宿影院公告](https://109cinemas.net/premiumshinjuku/news/10158.html)和[罗森票务](https://l-tike.com/order/?gLcode=35709)补齐《RUSH ROAD》VR FEST 票价与 12 月 31 日分渠道购票截止（北京时间线上 18:30、便利店 19:00）。保留原条目、展期和每日四场时刻。
+
 ## 2026-12-20 08:30（北京时间）
 
 - 补入 [横滨 Burg 13](https://tjoy.jp/yokohama_burg13/cinema_detail/O2453)《RUSH ROAD》9 月 9–22 日 VR 重映，以及[福冈与横滨重映共用开票](https://tws-official.jp/news/c15cdd0cc8b1) 8 月 5 日北京时间 11:00。福冈原展期保留；未将开票时点当放映场次。
