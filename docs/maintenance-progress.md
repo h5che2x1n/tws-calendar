@@ -1,5 +1,9 @@
 # TWS 日历维护进度
 
+## 2026-12-20 08:30（北京时间）
+
+- 补入 [横滨 Burg 13](https://tjoy.jp/yokohama_burg13/cinema_detail/O2453)《RUSH ROAD》9 月 9–22 日 VR 重映，以及[福冈与横滨重映共用开票](https://tws-official.jp/news/c15cdd0cc8b1) 8 月 5 日北京时间 11:00。福冈原展期保留；未将开票时点当放映场次。
+
 ## 2026-12-20 07:30（北京时间）
 
 - 按 [Weverse 官方公告](https://weverse.io/tws/notice/40427) 去除 11 月 13–22 日《RUSH ROAD》首尔 Megabox COEX MX4D 重映的重复条目，保留原订阅 UID。展期、影院和 10 月 29 日单列开票不变；并非取消真实活动。

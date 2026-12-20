@@ -70851,5 +70851,74 @@
     "time_source_type": "official_date_only",
     "time_source_url": "https://x.com/withfansyizhiyu/status/1951583757473120670",
     "time_reviewed_at": "2026-12-19T21:01:35+00:00"
+  },
+  {
+    "title": "🎬 TWS｜《RUSH ROAD》VR 演唱会重映 · 横滨",
+    "start": "2026-09-09",
+    "end": "2026-09-23",
+    "archive_category": "VR 演唱会",
+    "status": "confirmed",
+    "source_url": "https://campaigns.weverse.io/WV1507N9L9",
+    "source_type": "official",
+    "official_sources": [
+      "https://campaigns.weverse.io/WV1507N9L9",
+      "https://tjoy.jp/yokohama_burg13/cinema_detail/O2453",
+      "https://tws-official.jp/news/c15cdd0cc8b1"
+    ],
+    "time_reviewed_at": "2026-12-20T00:31:02Z",
+    "time_review_status": "verified_run_dates",
+    "details": "9 月 9–22 日横滨 Burg 13 重映，票价 4,400 日元；按影院实际场次入场，不是成员现场演出。影院放映页：https://tjoy.jp/yokohama_burg13/cinema_detail/O2453",
+    "location": "神奈川 · 横滨 Burg 13（横浜ブルク13）",
+    "original_timezone": "Asia/Tokyo",
+    "historical": true,
+    "all_day": true,
+    "time_tbd": false,
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "id": "20260909-tws-rush-road-yokohama-encore",
+    "sequence": 0,
+    "updated_at": "2026-12-20T00:31:02Z"
+  },
+  {
+    "title": "🎟️ TWS｜《RUSH ROAD》福冈／横滨重映开票",
+    "start": "2026-08-05T12:00:00+09:00",
+    "end": "2026-08-05T12:01:00+09:00",
+    "archive_category": "VR 演唱会",
+    "status": "confirmed",
+    "source_url": "https://tws-official.jp/news/c15cdd0cc8b1",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/c15cdd0cc8b1",
+      "https://campaigns.weverse.io/WV1507N9L9"
+    ],
+    "time_reviewed_at": "2026-12-20T00:31:02Z",
+    "time_review_status": "verified_time",
+    "details": "日本时间 12:00（北京时间 11:00）起由罗森票务发售，至各影院档期结束。适用福冈博多 8 月 24–30 日和横滨 Burg 13 9 月 9–22 日；这是开票时点，不是放映。",
+    "location": "https://tws-official.jp/news/c15cdd0cc8b1",
+    "original_timezone": "Asia/Tokyo",
+    "historical": true,
+    "all_day": false,
+    "time_tbd": false,
+    "concise_notes": true,
+    "end_estimated": false,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "id": "20260805-tws-rush-road-jp-encore-tickets",
+    "sequence": 0,
+    "updated_at": "2026-12-20T00:31:02Z"
   }
 ]
