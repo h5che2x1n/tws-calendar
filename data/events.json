@@ -30254,5 +30254,38 @@
     "time_source_url": "https://www.youtube.com/watch?v=bc9GSRF0kGM",
     "time_source_type": "official",
     "time_review_status": "verified"
+  },
+  {
+    "id": "20261217-dohoon-enhypen-parallel-world-challenge-behind",
+    "title": "🎬 道勋｜与成训拍摄《Call My Name》《I Want You》挑战幕后",
+    "start": "2026-12-17T18:59:55+09:00",
+    "end": "2026-12-17T19:15:32+09:00",
+    "updated_at": "2026-12-20T04:02:13.361081+00:00",
+    "all_day": false,
+    "sequence": 0,
+    "status": "confirmed",
+    "location": "https://www.youtube.com/watch?v=_w_Gpf17egE&t=136s",
+    "details": "道勋在 ENHYPEN 官方《THE SIN : PARALLEL WORLD》挑战花絮中约 2:16 开始出镜，与成训拍摄《Call My Name》，随后练习并拍摄《I Want You》。这是 12 月 17 日上线的幕后，不是挑战原短视频；整支影片时长 15 分 37 秒，并非道勋单独出场时长。\n直达道勋片段：https://www.youtube.com/watch?v=_w_Gpf17egE&t=136s",
+    "source_url": "https://www.youtube.com/watch?v=_w_Gpf17egE",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=_w_Gpf17egE",
+      "https://x.com/ENHYPEN/status/2133502512930193563"
+    ],
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "DOHOON"
+    ],
+    "remind_at_start": false,
+    "duration_category": "variety",
+    "end_estimated": false,
+    "watch_url": "https://www.youtube.com/watch?v=_w_Gpf17egE&t=136s",
+    "actual_duration_seconds": 937,
+    "duration_source_url": "https://www.youtube.com/watch?v=_w_Gpf17egE",
+    "duration_source_field": "YouTube 播放器时长",
+    "time_source_url": "https://www.youtube.com/watch?v=_w_Gpf17egE",
+    "time_source_type": "official",
+    "time_review_status": "verified"
   }
 ]
