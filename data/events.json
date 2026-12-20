@@ -446,12 +446,12 @@
     "id": "249c51b0-0051-56ae-944b-abc7def48c50",
     "title": "🏆 TWS｜Music Bank Global Festival 日本 DAY 1",
     "status": "confirmed",
-    "sequence": 14,
+    "sequence": 15,
     "all_day": false,
     "start": "2026-12-12T17:00:00+09:00",
-    "updated_at": "2026-12-15T11:48:34Z",
+    "updated_at": "2026-12-20T04:31:15.612254+00:00",
     "location": "MUFG Stadium／国立竞技场 · 東京都新宿区霞ヶ丘町10-1\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E9%9C%9E%E3%83%B6%E4%B8%98%E7%94%BA10-1",
-    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\n现场曲目包括《SODA SODA》《Call My Name》；申惟、道勋、英宰、炅潣合作翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\n曲目报道：https://www6.newsen.com/news_view.php?uid=202612131327200410\n日本官方回顾：https://x.com/TWS_PLEDIS_JP/status/2132309621138456833\n翻唱阵容报道：https://www.newspub.kr/content?aid=6108c5a8eb03b3083cb8d035&category=3&dark=0&mid=64228c8d4253772c8f85e320&nid=6b1f4da4d2d4c30221ac9e48\nKBS 官方先行直拍（仅《恋爱的条件》舞台，非整场回放）：https://www.youtube.com/watch?v=SMwdcuPJn68\nKBS《恋爱的条件》申惟直拍：https://www.youtube.com/watch?v=GpdDUVNXR7E\nKBS《恋爱的条件》道勋直拍：https://www.youtube.com/watch?v=hzdl6Gq2m_w\nKBS《恋爱的条件》英宰直拍：https://www.youtube.com/watch?v=uE2csiitM_I\nKBS《恋爱的条件》炅潣直拍：https://www.youtube.com/watch?v=gSdGTktde_E\nKBS《恋爱的条件》4K Bonus 机位：https://www.youtube.com/watch?v=5uCJP9vjCZA",
+    "details": "TWS 出演日本场第一天。12 月 29 日另行电视／网络播出；Hulu 定时录播为日本时间 20:30–23:20。\n录播公告：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/\n现场：北京时间 14:00 入场、16:00 整场开演；TWS 具体登台时间未公布。\n主办方：https://prtimes.jp/main/html/rd/p/000000147.000058351.html\nHulu 官方现场回顾确认六人依次表演《You, You》《Call My Name》《Palm Tree》《SODA SODA》；申惟、道勋、英宰、炅潣合作翻唱 BESTie 的《恋爱的条件（연애의 조건 / Love Options）》。\nHulu 官方 DAY 1 回顾：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/\n日本官方回顾：https://x.com/TWS_PLEDIS_JP/status/2132309621138456833\n翻唱阵容报道：https://www.newspub.kr/content?aid=6108c5a8eb03b3083cb8d035&category=3&dark=0&mid=64228c8d4253772c8f85e320&nid=6b1f4da4d2d4c30221ac9e48\nKBS 官方先行直拍（仅《恋爱的条件》舞台，非整场回放）：https://www.youtube.com/watch?v=SMwdcuPJn68\nKBS《恋爱的条件》申惟直拍：https://www.youtube.com/watch?v=GpdDUVNXR7E\nKBS《恋爱的条件》道勋直拍：https://www.youtube.com/watch?v=hzdl6Gq2m_w\nKBS《恋爱的条件》英宰直拍：https://www.youtube.com/watch?v=uE2csiitM_I\nKBS《恋爱的条件》炅潣直拍：https://www.youtube.com/watch?v=gSdGTktde_E\nKBS《恋爱的条件》4K Bonus 机位：https://www.youtube.com/watch?v=5uCJP9vjCZA",
     "source_url": "https://www.music-bank.jp/",
     "geo": [
       35.678056,
@@ -469,7 +469,8 @@
       "https://www.youtube.com/watch?v=hzdl6Gq2m_w",
       "https://www.youtube.com/watch?v=uE2csiitM_I",
       "https://www.youtube.com/watch?v=gSdGTktde_E",
-      "https://www.youtube.com/watch?v=5uCJP9vjCZA"
+      "https://www.youtube.com/watch?v=5uCJP9vjCZA",
+      "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/"
     ],
     "watch_url": "https://www.youtube.com/watch?v=SMwdcuPJn68",
     "media_links": {
@@ -24983,7 +24984,7 @@
     "id": "20261229-music-bank-japan-day1-hulu",
     "title": "📺 TWS｜Music Bank Global Festival 日本 DAY 1 · Hulu 播出",
     "status": "confirmed",
-    "sequence": 1,
+    "sequence": 2,
     "all_day": false,
     "start": "2026-12-29T20:30:00+09:00",
     "end": "2026-12-29T23:20:00+09:00",
@@ -24991,10 +24992,10 @@
     "duration_category": "year_end",
     "duration_seconds": 10200,
     "duration_source_url": "https://www.hulu.jp/livetv/1226109/889-1-942844",
-    "updated_at": "2026-12-11T14:01:47Z",
+    "updated_at": "2026-12-20T04:31:15.612254+00:00",
     "location": "https://www.hulu.jp/livetv/1226109/889-1-942844",
     "watch_url": "https://www.hulu.jp/livetv/1226109/889-1-942844",
-    "details": "12 月 12 日日本场 DAY 1 的定时录播，TWS 出演；需日本区 Hulu 月费会员。部分歌曲可能因版权删减。\n同日另有 KBS World 电视播出，时刻见节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974",
+    "details": "12 月 12 日日本场 DAY 1 的定时录播。12 月 29 日北京时间 19:30–22:20，需日本区 Hulu 月费会员；无直播字幕，部分舞台或歌曲可能因版权删减，TWS 具体播出时刻未公布。\nHulu 在录播结束并准备完成后提供回看；具体上架时刻未公布：https://www.hulu.jp/2026-music-bankglobal-festival-in-japan\n日本 KBS World 自家节目页暂排北京时间 19:15–22:20，比 Hulu 早 15 分钟，按各平台自己的编排：https://www.kbsworld.co.jp/program/detail?prSn=1974\nHulu 官方说明：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
     "source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
     "source_type": "official",
     "original_timezone": "Asia/Tokyo",
@@ -25005,7 +25006,9 @@
       "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
       "https://www.kbsworld.co.jp/program/detail?prSn=1974",
       "https://www.music-bank.jp/",
-      "https://www.hulu.jp/livetv/1226109/889-1-942844"
+      "https://www.hulu.jp/livetv/1226109/889-1-942844",
+      "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
+      "https://www.hulu.jp/2026-music-bankglobal-festival-in-japan"
     ]
   },
   {
