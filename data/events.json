@@ -28226,13 +28226,13 @@
     "id": "20261219-mbc-seoul-song-festival-part2",
     "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭正赛下篇",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-12-19T18:30:00+09:00",
     "source_url": "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-19",
     "source_type": "official",
-    "updated_at": "2026-12-19T13:02:00.043824+00:00",
-    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。\nMBC 独立舞台（3 分 49 秒，可能要求年龄验证）：https://m.imbc.com/VOD/ClipView/1004711101389100006\nMBC 官方 YouTube 舞台：https://www.youtube.com/watch?v=r35Oyjr_FWg",
+    "updated_at": "2026-12-20T05:33:53.085976+00:00",
+    "details": "道勋、瑜卤允浩｜MBC 第 357 集正片回看（播放权限以 MBC 页面为准）。二人翻唱 DEUX《나를 돌아봐》，为全期最后一组竞演（颁奖前）；具体出场分钟待核。17:30 为原电视播出时间，不是当天现场演出。\nMBC 独立舞台（3 分 49 秒，可能要求年龄验证）：https://m.imbc.com/VOD/ClipView/1004711101389100006\nMBC 官方 YouTube 舞台：https://www.youtube.com/watch?v=r35Oyjr_FWg\n道勋与瑜卤允浩凭 DEUX《나를 돌아봐》并列获银奖。MBC 官方颁奖回看（约 12:08 宣布，非电视播出或舞台开始时间）：https://www.youtube.com/watch?v=xBqDXyXmbGQ&t=728s",
     "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101389100000&progCode=1004711100000100000&type=Vod",
     "original_timezone": "Asia/Seoul",
     "concise_notes": true,
@@ -28253,7 +28253,8 @@
       "https://x.com/withMBC/status/2134074836284838247",
       "https://m.imbc.com/VOD/ClipView/1004711101389100006",
       "https://www.youtube.com/watch?v=r35Oyjr_FWg",
-      "https://x.com/TWS_PLEDIS/status/2134262662620225577"
+      "https://x.com/TWS_PLEDIS/status/2134262662620225577",
+      "https://www.youtube.com/watch?v=xBqDXyXmbGQ&t=728s"
     ]
   },
   {

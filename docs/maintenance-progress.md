@@ -2,6 +2,8 @@
 
 ## 2026-12-20 13:30（北京时间）
 
+- 核对 [MBC 官方颁奖段落](https://www.youtube.com/watch?v=xBqDXyXmbGQ&t=728s)字幕，确认道勋与瑜卤允浩凭 DEUX《나를 돌아봐》并列获银奖。补在原下篇条目备注，不另造行程、不改播出时间。
+
 - 按 [KKday 香港票页](https://www.kkday.com/zh-hk/product/933549)及 [HYBE 详细公告](https://weverse.io/seventeen/notice/41912)，补录 12 月 21 日 10:00 香港圆方 HOLIDAY HOUSE 预约开启，并在原展期条目补齐营业时间与入场规则。不是上海 TWIMI，也不是成员出席行程。
 
 ## 2026-12-20 12:30（北京时间）
