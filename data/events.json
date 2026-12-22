@@ -145,6 +145,39 @@
     "source_type": "official"
   },
   {
+    "id": "20261220-tws-series-mma-2026-behind",
+    "title": "🎬 TWS｜2026 MMA 幕后",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-20T18:00:00+09:00",
+    "end": "2026-12-20T18:43:48+09:00",
+    "end_estimated": false,
+    "duration_category": "vlog_behind",
+    "duration_seconds": 2628,
+    "duration_source_url": "https://www.youtube.com/watch?v=wjVQHXRKFcE",
+    "duration_source_field": "YouTube 官方频道视频时长",
+    "updated_at": "2026-12-22T11:55:00Z",
+    "location": "https://www.youtube.com/watch?v=wjVQHXRKFcE",
+    "watch_url": "https://www.youtube.com/watch?v=wjVQHXRKFcE",
+    "source_url": "https://www.youtube.com/watch?v=wjVQHXRKFcE",
+    "time_source_url": "https://x.com/TWS_PLEDIS/status/2134574546229629094",
+    "time_source_type": "official",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "details": "TWS 官方 [TWS:ERIES]《MMA 2026》幕后正片，43 分 48 秒。官方 X 同步帖显示韩国时间 12 月 20 日 18:00 发布；此条记录物料上线时间，不是 MMA 典礼时间。",
+    "concise_notes": true,
+    "media_links": {
+      "https://www.youtube.com/watch?v=wjVQHXRKFcE": "TWS 官方 YouTube 幕后正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=wjVQHXRKFcE",
+      "https://x.com/TWS_PLEDIS/status/2134574546229629094"
+    ],
+    "remind_at_start": true
+  },
+  {
     "id": "20270309-heart-touch-kansai",
     "title": "🤝 TWS｜TO US Heart Touch 欢送会 · 关西（时间待定）",
     "status": "confirmed",
