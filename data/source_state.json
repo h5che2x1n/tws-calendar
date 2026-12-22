@@ -107,27 +107,31 @@
     "https://tws-official.jp/news/e98bd416842d": "c8eb98f5d7567bf2bf8aceb6aa80ecdcc9cf564d18c6075b433df44f1cffe372"
   },
   "manual_last_checked_at": "2026-12-06T14:00:00Z",
-  "manual_review_report": "data/reviews/2026-12-06-evening.json",
+  "manual_review_report": "data/reviews/2026-12-22-evening.json",
   "evening_review": {
-    "checked_at": "2026-12-19T14:04:01.268137+00:00",
-    "baseline_commit": "075d259f6146613124f1bba1a227d66408bbef76",
-    "report": "data/reviews/2026-12-19-evening.json",
+    "checked_at": "2026-12-22T11:52:00Z",
+    "baseline_commit": "3b1d739913ba1ac6c797ca51ce3cb193385a00cc",
+    "report": "data/reviews/2026-12-22-evening.json",
     "calendar_changes": [
-      "20261219-tws-to-us-challenge-behind-2",
-      "20261219-tws-yoo-jaesuk-call-my-name-tiktok"
+      "20261220-tws-series-mma-2026-behind"
     ],
     "coverage": {
-      "weverse": "公告入口呈现外壳；公开索引及 YES24 40787 逐条复核，未推进列表游标。",
-      "official_x": "TWS 韩国官网号直接链接经公开镜像读到两条同步帖至 21:00 北京时间；X 原创、引用和全文范围未全，未推进总体游标。",
-      "japan": "日本官网新闻与日本 X 可见条目；未确认新增 TWS 出演时间。",
-      "pledis": "检索公开公告，不视为完整索引。",
-      "organizers_brands": "半小时补查上海 TWIMI、一直娱；新增门店细则和旧影通精确来源仍待核。",
-      "broadcasters_producers": "iMBC、MBCentertainment、Muniverse 已核实入口；阶段和时刻按各自实际活动区分。",
-      "official_video": "YouTube TWS 官方页核到时长，Instagram 官方贴核到跨平台短片，TikTok 已在补查确认。"
+      "weverse": "实读公开 TWS Notice 列表入口与可检索页面；可见最新相关 LIVE 为 12/21 宿舍直播，属于临时个人/团体直播，不入历。未证明受登录限制的完整公告流已覆盖。",
+      "official_x": "经公开可见镜像核到 TWS_PLEDIS 12/20 MMA 幕后同步帖（韩国时间18:00）及日本官号近期公告；X 原站原创、转发、引用完整性仍不可证，未推进全量游标。",
+      "japan": "日本官网 NEWS 列表最新 12/22 为会员条款/更新政策，非艺人行程；12/18 支付方式公告也属会员政策。SCHEDULE 当前列出 12/27 TBS 日本巡演全曲无删减版，已存在日历。",
+      "pledis": "官方 PLEDIS 2027 Season's Greetings 公告确认日本渠道 12/22 发售，已存在日历；公告索引未能证明完整覆盖。",
+      "organizers_brands": "复核 HYBE_MERCH 的 TWIMI:42 Forest 上海/深圳公告，现有官方信息仍只有日期及商场名称，详细使用规则另行公告但尚未找到新公告；上海合生汇楼层、营业时间、商品、预约规则待核。",
+      "broadcasters": "TWS 日本官网 schedule 仍列 12/27 TBS Channel 1 日本巡演播出，已入历；未找到可确认的 12/22 新电视台活动。",
+      "official_video": "TWS 官方 YouTube 频道最新可见 TWS:ERIES MMA 2026 幕后，12/20 发布，43:48；与官方 X 同步帖交叉核实后补入。未声称逐条全量扫描所有平台。"
     },
-    "coverage_ends": {},
+    "coverage_ends": {
+      "japan_news_list": "2026-12-22T11:52:00Z",
+      "japan_schedule_list": "2026-12-22T11:52:00Z",
+      "official_youtube_latest_visible": "2026-12-20",
+      "official_x_mirror_latest_checked": "2026-12-20"
+    },
     "publication_validation": {
-      "status": "pending_public_readback"
+      "status": "pending_actions_and_public_ics_readback"
     }
   },
   "morning_review": {
@@ -154,7 +158,7 @@
       "status": "pending_public_readback"
     }
   },
-  "manual_review_status": "published_verified_against_public_ics",
+  "manual_review_status": "publication_pending",
   "last_verified_publication": {
     "status": "verified_in_full_public_ics",
     "checked_at": "2026-12-07T14:30:00Z",
