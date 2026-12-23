@@ -62,10 +62,12 @@ class CalendarTests(unittest.TestCase):
         self.assertIn('官方公告: https://example.org/fictional', data)
         self.assertNotIn('观看链接:', data)
 
-    def test_date_placeholder_is_explicit(self):
+    def test_date_only_event_has_no_placeholder_note(self):
         self.event.update(all_day=True, time_tbd=True, start='2030-01-01', end='2030-01-02')
         data = build([self.event]).decode('utf-8').replace('\r\n ', '')
-        self.assertIn('具体时间待公布（日期占位）', data)
+        self.assertIn('DTSTART;VALUE=DATE:20300101', data)
+        self.assertIn('DTEND;VALUE=DATE:20300102', data)
+        self.assertNotIn('日期占位', data)
 
     def test_original_uid_and_recurrence_preserved_and_override(self):
         original = 'BEGIN:VCALENDAR\nBEGIN:VEVENT\nUID:fictional-test@tws-calendar\nRRULE:FREQ=YEARLY\nSUMMARY:旧记录\nEND:VEVENT\nEND:VCALENDAR\n'

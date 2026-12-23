@@ -34,10 +34,19 @@ class CalendarPreferencesTests(unittest.TestCase):
         self.assertNotIn('日期占位', text)
         self.assertNotIn('结束时间为估计', text)
 
-    def test_future_and_unreviewed_notes_remain(self):
-        base = self.event(all_day=True, start='2030-01-01', end='2030-01-02', time_tbd=True)
-        self.assertIn('具体时间待公布（日期占位）', self.calendar(dict(base, hide_time_tbd_note=True)))
-        self.assertIn('具体时间未记录（日期占位）', self.calendar(dict(base, historical=True)))
+    def test_date_only_notes_keep_useful_details_without_placeholder(self):
+        for historical in (False, True):
+            with self.subTest(historical=historical):
+                text = self.calendar(self.event(
+                    all_day=True, start='2030-01-01', end='2030-01-02',
+                    historical=historical, time_tbd=True,
+                    details='具体时间待公布（日期占位）。\n场次待官宣。'))
+                self.assertIn('场次待官宣。', text)
+                self.assertNotIn('日期占位', text)
+
+    def test_existing_dedup_note_does_not_show_placeholder(self):
+        self.assertEqual(format_notes('TWS｜节目', '正片 19 分 28 秒；同日仅日期占位不代表另一次播出。'),
+                         '正片 19 分 28 秒。')
 
     def test_photo_behind_is_not_video(self):
         self.assertIsNone(duration_category('📷 TWS｜概念照 Behind'))

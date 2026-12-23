@@ -41,7 +41,7 @@ GitHub 的定时工作流在公开仓库长期无活动时可能自动停用。�
 
 
 
-已重新检索但仍无法可靠补到具体时刻的历史条目，保留 `all_day: true` 和 `time_tbd: true`，设置 `hide_time_tbd_note: true` 后不在日历备注显示“具体时间未记录（日期占位）”。`time_reviewed_at` 和 `time_review_status` 仅供维护，不输出到日历；`no_verifiable_time` 表示本次没有取得可核实的时刻（包括来源读取受限），不等于官方确认从未公布。后续取得官方时刻应继续更新同一 UID，清除日期占位状态；新活动待公布时间的提示照常保留。
+仅确认日期的新活动和历史条目保留 `all_day: true` 和内部 `time_tbd: true`，公开订阅不显示日期占位提示。`time_reviewed_at` 和 `time_review_status` 仅供维护；`no_verifiable_time` 表示未取得可核实的时刻，不等于官方从未公布。确认具体时刻后直接更新同一 UID、递增 `sequence`，清除日期占位状态。
 
 ## 备注与翻译
 

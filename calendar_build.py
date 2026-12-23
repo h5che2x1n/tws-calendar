@@ -305,12 +305,8 @@ def build(events, original=None, *, excluded_ids=(), short_video_markers=None):
         desc = format_notes(e['title'], e.get('details', e.get('description', '')))
         if local_start is not None:
             desc = '\n'.join(filter(None, (desc, long_event_details(local_start, local_end))))
-        if e.get('time_tbd'):
-            if not e['all_day']:
-                raise ValueError('time_tbd requires date-only event')
-            if not (e.get('historical') and e.get('hide_time_tbd_note') is True):
-                note = '具体时间未记录（日期占位）' if e.get('historical') else '具体时间待公布（日期占位）'
-                desc = note + '\n' + desc
+        if e.get('time_tbd') and not e['all_day']:
+            raise ValueError('time_tbd requires date-only event')
         if not e.get('historical'):
             desc += '\n官方公告: ' + e['source_url']
         if e.get('watch_url') and not e.get('historical'):
