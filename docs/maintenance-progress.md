@@ -5,6 +5,7 @@
 - 已有 12/20 MMA 幕后、12/21 香港圆方预约、12/22 日本年历发售及《Random Play》正片，不重复录入。《Random Play》按 [YouTube 官方元数据](https://www.youtube.com/watch?v=ZjOYwvRew4o)与 [TWS 官方同步帖](https://x.com/TWS_PLEDIS/status/2135344609819828413)补为北京时间 12/22 20:00、15 分 38 秒，沿用 UID。
 - 给原 SBS 和 MBC 年末行程补入 [SBS 六位 MC 倒数短片](https://x.com/sbsgayo_global/status/2134876524130230501)及 [MBC 主持人预告](https://www.youtube.com/watch?v=bTbpXTCas40)，不改节目时间。SBS 正场仍是 12/24 15:30、12/25 16:30，申惟 25 日主持；MBC 仍是 12/31 19:50，道勋主持（均北京时间）。
 - 上海 TWIMI 未核到新官宣细则。X 原站可见原创已回读，转发及引用仍不能保证完整覆盖；不推进全量水位。12/26 MBC 第 358 集及 1/1《空屋大声》的成员候选保留待核。
+- [TWS 日本官方 X](https://x.com/TWS_PLEDIS_JP/status/2135299308002132035) 12/22 发布新宿《RUSH ROAD》VR 观影问卷特典：场后扫银幕二维码，登记邮箱随机收到一张成员幕后照片。仅补原日本放映条目备注，放映时间不变。
 - [本轮核查记录](../data/reviews/2026-12-23-catchup.json)。
 
 ## 2026-12-23 08:09（北京时间）｜早间增量复核与补录

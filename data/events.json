@@ -521,12 +521,12 @@
     "id": "d02fd13c-0f75-5c46-a000-ca26eba83800",
     "title": "🎬 TWS｜RUSH ROAD 日本 VR FEST 上映",
     "status": "confirmed",
-    "sequence": 11,
+    "sequence": 12,
     "all_day": true,
     "start": "2026-12-25",
-    "updated_at": "2026-12-20T01:06:23Z",
+    "updated_at": "2026-12-23T03:29:18.114193+00:00",
     "location": "109 Cinemas Premium 新宿 · 東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー\nhttps://maps.apple.com/?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-29-1%20%E6%9D%B1%E6%80%A5%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%82%BF%E3%83%AF%E3%83%BC",
-    "details": "TWS《RUSH ROAD》VR 放映，非成员到场。12 月 25–31 日每天 4 场，日本时间 14:45／16:20／17:55／19:30（北京时间 13:45／15:20／16:55／18:30）。\n影院排片：https://109cinemas.net/premiumshinjuku/news/10158.html\n票务：https://l-tike.com/cinema/mevent/?mid=798193\n影院限定饮料：12 月 10 日至 1 月 14 日在 9 楼 POST CREDIT 发售 TWS 两款标签，800 日元／罐，无需影票，售完即止。影院公告：https://109cinemas.net/premiumshinjuku/news/10183.html\n一般票 5,000 日元、双人票 9,000 日元（含税）。罗森票务 L 代码 35709，日本时间 11 月 5 日 18:00 开票；12 月 31 日线上截止 19:30（北京时间 18:30），便利店截止 20:00（北京时间 19:00），售完即止。 罗森购票：https://l-tike.com/cinema/mevent/?mid=798193",
+    "details": "TWS《RUSH ROAD》VR 放映，非成员到场。12 月 25–31 日每天 4 场，日本时间 14:45／16:20／17:55／19:30（北京时间 13:45／15:20／16:55／18:30）。\n影院排片：https://109cinemas.net/premiumshinjuku/news/10158.html\n票务：https://l-tike.com/cinema/mevent/?mid=798193\n影院限定饮料：12 月 10 日至 1 月 14 日在 9 楼 POST CREDIT 发售 TWS 两款标签，800 日元／罐，无需影票，售完即止。影院公告：https://109cinemas.net/premiumshinjuku/news/10183.html\n一般票 5,000 日元、双人票 9,000 日元（含税）。罗森票务 L 代码 35709，日本时间 11 月 5 日 18:00 开票；12 月 31 日线上截止 19:30（北京时间 18:30），便利店截止 20:00（北京时间 19:00），售完即止。 罗森购票：https://l-tike.com/cinema/mevent/?mid=798193\n日本观影特典：放映结束后扫银幕二维码填问卷，登记邮箱会收到一张随机成员幕后照片。独立截止时刻未公布。\nTWS 日本官方公告：https://x.com/TWS_PLEDIS_JP/status/2135299308002132035",
     "source_url": "https://tws-official.jp/news/86f987f2f9fc",
     "end": "2027-01-01",
     "geo": [
@@ -540,7 +540,8 @@
       "https://l-tike.com/cinema/mevent/?mid=798193",
       "https://109cinemas.net/premiumshinjuku/news/10183.html",
       "https://l-tike.com/order/?gLcode=35709",
-      "https://cdn.l-tike.com/cinema/mevent/?mid=798193"
+      "https://cdn.l-tike.com/cinema/mevent/?mid=798193",
+      "https://x.com/TWS_PLEDIS_JP/status/2135299308002132035"
     ]
   },
   {

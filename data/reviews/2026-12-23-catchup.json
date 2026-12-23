@@ -12,7 +12,8 @@
   "changed": [
     "20261222-tws-random-play-chinese-food",
     "90f52657-8b3a-58d7-9839-6f2d04163eb3",
-    "20261231-dohoon-mbc-gayo-daejejeon-mc"
+    "20261231-dohoon-mbc-gayo-daejejeon-mc",
+    "d02fd13c-0f75-5c46-a000-ca26eba83800"
   ],
   "cancelled": [],
   "primary_sources": [
@@ -24,7 +25,9 @@
     "https://tws-official.jp/schedule",
     "https://weverse.io/tws/notice/41784",
     "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
-    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109"
+    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109",
+    "https://x.com/TWS_PLEDIS_JP/status/2135299308002132035",
+    "https://weverse.io/tws/notice"
   ],
   "pending": [
     "X 官方转发与引用不能证明完整；引用检索无结果不代表没有",
@@ -33,5 +36,6 @@
     "1/1《空屋大声》申惟候选未获官方确认",
     "Weverse 仅公开可核公告，不作为全量覆盖"
   ],
-  "publication_validation": "See verified workflow and ICS readback after commit."
+  "publication_validation": "See verified workflow and ICS readback after commit.",
+  "coverage_note": "登录会话下实读 Weverse 公告列表和日本官方 X 时间线；Weverse 列表未见 12/20–23 新 TWS 公告，不等同于受限内容全覆盖。"
 }

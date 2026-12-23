@@ -265,7 +265,8 @@
     "changed_event_ids": [
       "20261222-tws-random-play-chinese-food",
       "90f52657-8b3a-58d7-9839-6f2d04163eb3",
-      "20261231-dohoon-mbc-gayo-daejejeon-mc"
+      "20261231-dohoon-mbc-gayo-daejejeon-mc",
+      "d02fd13c-0f75-5c46-a000-ca26eba83800"
     ],
     "partial_coverage": true,
     "full_source_cursor_advanced": false
