@@ -29715,14 +29715,16 @@
     "concise_notes": true
   },
   {
-    "sequence": 0,
-    "updated_at": "2026-12-18T10:30:03Z",
+    "sequence": 1,
+    "updated_at": "2026-12-23T04:00:48.451363+00:00",
     "source_type": "official",
     "source_url": "https://show-musiccore-jp.com/",
     "official_sources": [
       "https://show-musiccore-jp.com/",
       "https://prtimes.com/main/html/rd/p/000000020.000117603.html",
-      "https://enews.imbc.com/News/RetrieveNewsInfo/528581"
+      "https://enews.imbc.com/News/RetrieveNewsInfo/528581",
+      "https://prtimes.com/main/html/rd/p/000000022.000117603.html",
+      "https://enews.imbc.com/News/ViewAmp/528984"
     ],
     "original_timezone": "Asia/Tokyo",
     "concise_notes": true,
@@ -29733,7 +29735,7 @@
     "start": "2027-03-13",
     "end": "2027-03-15",
     "location": "Belluna Dome（ベルーナドーム）· 日本埼玉县所泽市上山口2135",
-    "details": "TWS 已列入第一批出演阵容；官方尚未公布 TWS 具体出演日或上台时刻，不代表两天都出演。活动为 3 月 13–14 日，每日北京时间 14:30 入场、16:30 开演（日本时间 15:30／17:30）。"
+    "details": "TWS 已列入第一批出演阵容；官方尚未公布 TWS 具体出演日或上台时刻，不代表两天都出演。活动为 3 月 13–14 日，每日北京时间 14:30 入场、16:30 开演（日本时间 15:30／17:30）。\n主办方 12 月 22 日确认瑜卤允浩与 TWICE 娜琏担任两天主持；这不代表 TWS 两天都出演。\n官方票价：单日 ¥22,000、两日通票 ¥42,000；首轮只抽两日通票，北京时间 12 月 26 日 11:00 至 1 月 3 日 22:59。\n主办方主持公告：https://prtimes.com/main/html/rd/p/000000022.000117603.html\n票务及后续分日名单：https://show-musiccore-jp.com/#ticket"
   },
   {
     "sequence": 0,
