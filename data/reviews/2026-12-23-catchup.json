@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-23T03:28:18.850910+00:00",
+  "window_beijing": "2026-12-20 13:30 至 2026-12-23 上午",
+  "baseline_commit": "30e42fda835a869882acad4f2dd0cb0522d6b85e",
+  "already_present": [
+    "20261220-tws-series-mma-2026-behind",
+    "20261222-tws-random-play-chinese-food",
+    "20261222-tws-2027-seasons-greetings-japan-release",
+    "20261221-holiday-house-hong-kong-reservation-open"
+  ],
+  "added": [],
+  "changed": [
+    "20261222-tws-random-play-chinese-food",
+    "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+    "20261231-dohoon-mbc-gayo-daejejeon-mc"
+  ],
+  "cancelled": [],
+  "primary_sources": [
+    "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+    "https://x.com/TWS_PLEDIS/status/2135344609819828413",
+    "https://x.com/sbsgayo_global/status/2134876524130230501",
+    "https://www.youtube.com/watch?v=bTbpXTCas40",
+    "https://tws-official.jp/news",
+    "https://tws-official.jp/schedule",
+    "https://weverse.io/tws/notice/41784",
+    "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
+    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109"
+  ],
+  "pending": [
+    "X 官方转发与引用不能证明完整；引用检索无结果不代表没有",
+    "上海 TWIMI：仍未核到新官方预约、营业和商品细则",
+    "12/26《闲着干嘛呢？》第358集节目和时段已官宣，道勋出镜未有可充分核实的官方证据",
+    "1/1《空屋大声》申惟候选未获官方确认",
+    "Weverse 仅公开可核公告，不作为全量覆盖"
+  ],
+  "publication_validation": "See verified workflow and ICS readback after commit."
+}
