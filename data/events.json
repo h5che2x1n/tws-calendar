@@ -30385,5 +30385,40 @@
     "time_review_status": "verified_date_exact_time_not_public",
     "time_source_url": "https://tws-official.jp/news/a23a263cb6d8",
     "time_source_type": "official"
+  },
+  {
+    "id": "20261222-tws-random-play-chinese-food",
+    "title": "📺 TWS｜Random Play《用中文猜食物》",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "updated_at": "2026-12-23T00:09:31Z",
+    "location": "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+    "details": "全员｜TWS 官方 YouTube《Random Play》正片。仅确认 12 月 22 日上线日期，未采用非官方来源所列的具体上线时刻。",
+    "source_url": "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+    "watch_url": "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+      "https://www.youtube.com/@TWS_PLEDIS/videos"
+    ],
+    "event_type": "official_video",
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "JIHOON",
+      "KYUNGMIN"
+    ],
+    "time_tbd": false,
+    "time_reviewed_at": "2026-12-23T00:09:31Z",
+    "time_review_status": "verified_date_exact_time_not_public",
+    "time_source_url": "https://www.youtube.com/watch?v=ZjOYwvRew4o",
+    "time_source_type": "official"
   }
 ]
