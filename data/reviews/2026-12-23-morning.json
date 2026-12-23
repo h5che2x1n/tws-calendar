@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-23T00:09:31Z",
+  "baseline_commit": "210e5de4569c874767491f51c805d62174a4e5aa",
+  "report": "data/reviews/2026-12-23-morning.json",
+  "calendar_changes": [
+    "20261222-tws-random-play-chinese-food"
+  ],
+  "coverage": {
+    "weverse": "复核公开 TWS Notice 列表入口及可检索公告；最新可见相关公告仍为 12/25 SBS 歌谣大战公告，已在历。另见 12/21 宿舍直播，按临时直播规则排除。Weverse 公告列表仅有公开可见内容，不能证明受限内容完整覆盖。",
+    "official_x": "公开可见 TWS_PLEDIS 镜像最新显示 12/22 Random Play 正片同步帖；X 原站原创、转发、引用完整性仍不可证，未推进全量游标。",
+    "japan": "日本官网 NEWS 最新仍为 12/22 会员条款更新政策，属会员事项不入历；SCHEDULE 最新公开项目仍为 12/27 TBS Channel 1 巡演全曲版，已在历。",
+    "pledis": "PLEDIS 公告列表最新可见仍为 11/18 Season's Greetings 公告；日本 12/22 发售已在历，未见新的行程公告。",
+    "organizers_brands": "重新检索 TWIMI 上海专项，未找到可信的新官方运营细则；已确认展期仍为 2027-01-22 至 01-31，楼层、营业时间、商品价格/限购/特典、预约放号规则待补。",
+    "broadcasters": "复核未来播出，12/27 TBS Channel 1 日本巡演全曲版已在历；12/24–25 SBS 歌谣大战已在历。未发现新的可确认改期或取消。",
+    "official_video": "TWS 官方 YouTube 新增 12/22《Random Play》中国语猜食物正片；已按日期占位补录。未将第三方索引所列 21:00 当作官方上线时刻。"
+  },
+  "coverage_ends": {
+    "japan_news_list": "2026-12-23T00:09:31Z",
+    "japan_schedule_list": "2026-12-23T00:09:31Z",
+    "official_youtube_latest_visible": "2026-12-22",
+    "official_x_mirror_latest_checked": "2026-12-22"
+  },
+  "publication_validation": {
+    "status": "pending_actions_and_public_ics_readback"
+  },
+  "added": [
+    "20261222-tws-random-play-chinese-food"
+  ],
+  "changed": [],
+  "cancelled": [],
+  "twimi_shanghai": {
+    "status": "no_new_official_operational_details_found",
+    "confirmed_existing_dates": "2027-01-22 through 2027-01-31",
+    "pending": [
+      "楼层",
+      "营业时间",
+      "商品/价格/限购/特典",
+      "预约规则与放号/截止",
+      "后续主办方公告"
+    ],
+    "official_source": "https://x.com/HYBE_MERCH/status/2128715932046352546"
+  },
+  "history_backlog": {
+    "history_exhaustive": false,
+    "first_pass_through": "2026-12-03",
+    "pending_source_gaps": [
+      "X 原站引用/转发完整性",
+      "Weverse 受限内容",
+      "若干历史事件的精确时刻/场馆及证据不足候选",
+      "历史草稿 163 条新增/129 条修订的核对与发布"
+    ]
+  },
+  "note": "本轮无已证实的成员活动改期/取消；新补录 12/22 官方 YouTube 正片。来源覆盖仍为部分公开可见覆盖，不推进全量来源游标。"
+}
