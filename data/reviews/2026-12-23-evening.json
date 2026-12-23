@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-23T14:01:47+00:00",
+  "window_beijing": "2026-12-23 13:00–22:00，含 12/22 先前未收录的两支官方剪辑",
+  "baseline_commit": "7d84582e791f2a25e045418898443cdfc949f1c2",
+  "added": [
+    "20261222-jihoon-mbc-gayo-retro-short",
+    "20261222-dohoon-tvn-amazing-saturday-i-need-you",
+    "20261223-shinyu-hybejapan-tiktok-leader",
+    "20261223-dohoon-hybejapan-tiktok-all-rounder"
+  ],
+  "changed": [
+    "20261224-tws-sbs-gayo-daejeon-day1-special-stage",
+    "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+    "20261229-music-bank-japan-day1-hulu",
+    "20270110-golden-disc-awards-day2"
+  ],
+  "cancelled": [],
+  "primary_sources": [
+    "https://www.youtube.com/shorts/C0pq9FTAaVQ",
+    "https://www.youtube.com/watch?v=Bt8B7Yn0q6s",
+    "https://www.tiktok.com/@hybejapan_official/video/7722302294645132565",
+    "https://x.com/TWS_PLEDIS_JP/status/2135631593503150215",
+    "https://www.tiktok.com/@hybejapan_official/video/7722303381477264692",
+    "https://x.com/TWS_PLEDIS_JP/status/2135647108913148397",
+    "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109",
+    "https://help-origin.unext.jp/info-video/detail/info250c",
+    "https://www.sbs.co.kr/schedule/index.html?channel=SBS&pmDate=20261224&type=tv",
+    "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03",
+    "https://www.youtube.com/post/Ugkxj2CyrD7QWAALO67ReDBx979Uy01ke6S1",
+    "https://news.sbs.co.kr/news/endPage.do?gubun=95&newsId=N1008837439&serviceDt=",
+    "https://w3.sbs.co.kr/event/sbsGayoPlayPassEventPage.do",
+    "https://weverse.io/tws/notice/41784?hl=zh-tw",
+    "https://news.tvbs.com.tw/entertainment/jk-pop/4062390",
+    "https://x.com/kpop_sbs/status/2132732640176562366",
+    "https://www.youtube.com/watch?v=E8jKVC2YNjU",
+    "https://www.instagram.com/sbsgayo_official/reel/Dg9dAPZB8w1/",
+    "https://www.youtube.com/watch?v=GdCl2NTmVs8",
+    "https://x.com/sbsgayo_global/status/2134876524130230501",
+    "https://www.sbs.co.kr/schedule/index.html?type=tv&channel=SBS&pmDate=20261225",
+    "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
+    "https://www.kbsworld.co.jp/program/detail?prSn=1974",
+    "https://www.music-bank.jp/",
+    "https://www.hulu.jp/livetv/1226109/889-1-942844",
+    "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
+    "https://www.hulu.jp/2026-music-bankglobal-festival-in-japan",
+    "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229",
+    "https://x.com/_GoldenDisc/status/2125822126074806662",
+    "https://www.goldendisc.co.kr/en/about",
+    "https://times.abema.tv/articles/-/10295331?page=1",
+    "https://en.prnasia.com/story/archive/5116737_AE16737_0",
+    "https://abema.tv/channels/k-world/slots/9LvhWKGBFxWHmH",
+    "https://abema.tv/lp/goldendiscawards-onair"
+  ],
+  "coverage": {
+    "weverse": "公告索引、SBS报名、滑雪会员相册内容类型；未读私密原文",
+    "x": "可见正式帖及平台原片；转发和引用不保证完整，未推进全量水位",
+    "japan_pledis": "已验证可见站点及官方消息",
+    "shanghai_twimi": "日期场馆已入历，未核到预约、楼层、商品、营业细则"
+  },
+  "pending": [
+    "SBS YouTube 单场直播入口及大陆可用性",
+    "12/26 MBC 第358期道勋是否出镜、1/1《空屋大声》候选",
+    "历史 4/12–17 横滨三个视频、4/25 tvN 会员信息更正以及补证，继续在历史补查批次暂存",
+    "Music Core 日本 TWS 具体出演日",
+    "ABEMA 大陆能否播放、TWS 单段开始时间"
+  ],
+  "validation": "发布前本地测试和构建；发布后须核 Actions、原公开 ICS 与原 UID。"
+}

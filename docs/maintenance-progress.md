@@ -1,5 +1,12 @@
 # TWS 日历维护进度
 
+## 2026-12-23 22:00（北京时间）｜晚间增量核查
+
+- 补录四支官方视频：12 月 22 日 [志薰 MBC 回顾 Shorts](https://www.youtube.com/shorts/C0pq9FTAaVQ)、[道勋 tvN《惊人的星期六》剪辑](https://www.youtube.com/watch?v=Bt8B7Yn0q6s)，以及 12 月 23 日 HYBE Japan [申惟](https://www.tiktok.com/@hybejapan_official/video/7722302294645132565)和[道勋](https://www.tiktok.com/@hybejapan_official/video/7722303381477264692)两支 TikTok。TikTok 只记发布日，不把官方 X 分享时刻当上传时刻。
+- 原 SBS 歌谣大战两天备注补韩国电视分段和日本 U-NEXT 回看截止；主活动开始不变，电视排播不作现场散场时刻。SBSKPOP 会员直播权益有官方说明，但分场链接与大陆可用性未核。
+- [ABEMA 日本免费直播直链](https://abema.tv/channels/k-world/slots/9LvhWKGBFxWHmH)补到金唱片 DAY 2，1 月 10 日北京时间 16:30 平台窗口、17:00 红毯、19:00 典礼；三种时刻不混用。12 月 29 日 Music Bank 日本录播补 KBS World 日表与节目页差异，Hulu 的 19:30 不变。
+- 未发现已确认取消。上海 TWIMI 预约、营业、商品细则及 X 引用覆盖未确认完整。4 月历史视频及 tvN 节目成员更正另暂存，不算本批已发布。 [结构化收据](../data/reviews/2026-12-23-evening.json)。
+
 ## 2026-12-23 12:00（北京时间）｜音乐中心日本场复核
 
 - 按[主办方公告](https://prtimes.com/main/html/rd/p/000000022.000117603.html)和[活动官网](https://show-musiccore-jp.com/)补充 3 月 13–14 日双日主持与单日、通票价格；TWS 仍仅确认入阵容，具体出演日及登台时间未公布。首轮只抽通票，12 月 26 日 11:00 北京时间开抽，原预约条目不改。

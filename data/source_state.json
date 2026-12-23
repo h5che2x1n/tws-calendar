@@ -109,30 +109,23 @@
   "manual_last_checked_at": "2026-12-23T00:09:31Z",
   "manual_review_report": "data/reviews/2026-12-23-morning.json",
   "evening_review": {
-    "checked_at": "2026-12-22T11:52:00Z",
-    "baseline_commit": "3b1d739913ba1ac6c797ca51ce3cb193385a00cc",
-    "report": "data/reviews/2026-12-22-evening.json",
-    "calendar_changes": [
-      "20261220-tws-series-mma-2026-behind"
+    "checked_at": "2026-12-23T14:01:47+00:00",
+    "report": "data/reviews/2026-12-23-evening.json",
+    "coverage": "partial",
+    "full_source_cursor_advanced": false,
+    "added_event_ids": [
+      "20261222-jihoon-mbc-gayo-retro-short",
+      "20261222-dohoon-tvn-amazing-saturday-i-need-you",
+      "20261223-shinyu-hybejapan-tiktok-leader",
+      "20261223-dohoon-hybejapan-tiktok-all-rounder"
     ],
-    "coverage": {
-      "weverse": "实读公开 TWS Notice 列表入口与可检索页面；可见最新相关 LIVE 为 12/21 宿舍直播，属于临时个人/团体直播，不入历。未证明受登录限制的完整公告流已覆盖。",
-      "official_x": "经公开可见镜像核到 TWS_PLEDIS 12/20 MMA 幕后同步帖（韩国时间18:00）及日本官号近期公告；X 原站原创、转发、引用完整性仍不可证，未推进全量游标。",
-      "japan": "日本官网 NEWS 列表最新 12/22 为会员条款/更新政策，非艺人行程；12/18 支付方式公告也属会员政策。SCHEDULE 当前列出 12/27 TBS 日本巡演全曲无删减版，已存在日历。",
-      "pledis": "官方 PLEDIS 2027 Season's Greetings 公告确认日本渠道 12/22 发售，已存在日历；公告索引未能证明完整覆盖。",
-      "organizers_brands": "复核 HYBE_MERCH 的 TWIMI:42 Forest 上海/深圳公告，现有官方信息仍只有日期及商场名称，详细使用规则另行公告但尚未找到新公告；上海合生汇楼层、营业时间、商品、预约规则待核。",
-      "broadcasters": "TWS 日本官网 schedule 仍列 12/27 TBS Channel 1 日本巡演播出，已入历；未找到可确认的 12/22 新电视台活动。",
-      "official_video": "TWS 官方 YouTube 频道最新可见 TWS:ERIES MMA 2026 幕后，12/20 发布，43:48；与官方 X 同步帖交叉核实后补入。未声称逐条全量扫描所有平台。"
-    },
-    "coverage_ends": {
-      "japan_news_list": "2026-12-22T11:52:00Z",
-      "japan_schedule_list": "2026-12-22T11:52:00Z",
-      "official_youtube_latest_visible": "2026-12-20",
-      "official_x_mirror_latest_checked": "2026-12-20"
-    },
-    "publication_validation": {
-      "status": "pending_actions_and_public_ics_readback"
-    }
+    "changed_event_ids": [
+      "20261224-tws-sbs-gayo-daejeon-day1-special-stage",
+      "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+      "20261229-music-bank-japan-day1-hulu",
+      "20270110-golden-disc-awards-day2"
+    ],
+    "public_feed_status": "verify_after_deploy"
   },
   "morning_review": {
     "checked_at": "2026-12-23T00:09:31Z",
