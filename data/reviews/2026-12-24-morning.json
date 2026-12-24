@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-24T01:03:34+00:00",
+  "baseline_commit": "29ce1f77c39f77c4591d3bdfea05fc3ab90ec15a",
+  "full_source_cursor_advanced": false,
+  "coverage": "partial",
+  "added": [
+    "20261224-tws-wowow-summer-sonic-day3-repeat"
+  ],
+  "changed": [
+    "20261224-tws-sbs-gayo-daejeon-day1-special-stage",
+    "90f52657-8b3a-58d7-9839-6f2d04163eb3",
+    "20261231-dohoon-mbc-gayo-daejejeon-mc"
+  ],
+  "cancelled": [],
+  "sources": [
+    "https://www.wowow.co.jp/detail/207220/012/01",
+    "https://news.wowow.co.jp/5774.html",
+    "https://edsays.catchplay.com/tw/article-5229-byekjyyo",
+    "https://news.tvbs.com.tw/entertainment/variety/4068856",
+    "https://weverse.io/tws/notice/41784",
+    "https://tws-official.jp/news/",
+    "https://www.pledis.co.kr/artist/detail/TWS",
+    "https://m.sbs.co.kr/search/allSearchList.do?query=TWS"
+  ],
+  "gaps": [
+    "X 原帖/转发/引用未完整读回",
+    "SBSKPOP 单场播放入口、KOCOWA+ 实际可播状态尚未确认"
+  ],
+  "history": {
+    "staged_only": true,
+    "last_scope": "2026-08-03–08-16：SUMMER SONIC 与 Showcase 后续内容",
+    "rounds": 19
+  },
+  "twimi_shanghai": "原定 2027-01-22–31 上海合生汇，无经核实的预约或周边更新。",
+  "public_feed_status": "verify_after_deploy"
+}
