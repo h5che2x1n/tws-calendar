@@ -24468,22 +24468,26 @@
     "id": "3d7acdd8-257a-5ae2-af3e-209bff77d5e6",
     "title": "📺 TWS｜日本巡演全曲无删减电视首播",
     "status": "confirmed",
-    "sequence": 10,
+    "sequence": 11,
     "all_day": false,
     "start": "2026-12-27T22:00:00+09:00",
     "end": "2026-12-28T01:10:00+09:00",
-    "updated_at": "2026-12-16T01:04:51Z",
+    "updated_at": "2026-12-24T11:37:54Z",
     "location": "",
-    "details": "TBS Channel 1 播出 2026 日本巡演最终场全曲无删减版；需日本付费订阅。\nTBS 首播观众签名礼品抽奖：填写道勋在安可后台喊的话，申请截至北京时间 2027 年 1 月 31 日 22:59。\n抽奖说明与申请入口：https://www.tbs.co.jp/tbs-ch/present/twspre_202612/\nTBS 官方 30 秒预告（非正片）：https://www.youtube.com/watch?v=gWsoujkWaVs",
+    "details": "TBS Channel 1 播出 2026 日本巡演横滨最终场全曲无删减版，共 27 首（含双重安可）；日本付费频道。\nスカパー！仅首播同步配信（需含 TBS Channel 1 的订阅）：https://streaming.skyperfectv.co.jp/tv-3503913\nTBS 首播观众签名礼品抽奖：填写道勋在安可后台喊的话，申请截至北京时间 2027 年 1 月 31 日 22:59。\n抽奖说明与申请入口：https://www.tbs.co.jp/tbs-ch/present/twspre_202612/\nTBS 官方 30 秒预告（非正片）：https://www.youtube.com/watch?v=gWsoujkWaVs",
     "source_url": "https://www.tbs.co.jp/tbs-ch/item/o3070/",
     "official_sources": [
       "https://www.tbs.co.jp/tbs-ch/item/o3070/",
       "https://www.tbs.co.jp/tbs-ch/present/twspre_202612/",
-      "https://www.youtube.com/watch?v=gWsoujkWaVs"
+      "https://www.youtube.com/watch?v=gWsoujkWaVs",
+      "https://prtimes.com/main/html/rd/p/000001493.000003065.html",
+      "https://www.skyperfectv.co.jp/program/detail/?uid=c32241864"
     ],
     "media_links": {
-      "https://www.youtube.com/watch?v=gWsoujkWaVs": "TBS 官方预告（非正片）"
-    }
+      "https://www.youtube.com/watch?v=gWsoujkWaVs": "TBS 官方预告（非正片）",
+      "https://streaming.skyperfectv.co.jp/tv-3503913": "スカパー！首播同步配信"
+    },
+    "watch_url": "https://streaming.skyperfectv.co.jp/tv-3503913"
   },
   {
     "id": "20261127-momeok-shinyu-jihoon",
