@@ -1,0 +1,15 @@
+{
+  "scheduled_beijing": "2026-12-24T10:30:00+08:00",
+  "checked_at": "2026-12-24T02:32:20.713Z",
+  "baseline_commit": "8119a755e1bcc830fb1a68f3eb1d618df48fd2d7",
+  "changed": [
+    "20261224-tws-sbs-gayo-daejeon-day1-special-stage"
+  ],
+  "sources": [
+    "https://video-share.unext.jp/live/title/LIV0000017802",
+    "https://help-origin.unext.jp/info-video/detail/info250c"
+  ],
+  "coverage": "partial",
+  "x_quote_coverage_complete": false,
+  "expected": "DAY 1 U-NEXT viewing page; existing UID, schedule and location retained"
+}

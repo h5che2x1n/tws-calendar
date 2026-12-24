@@ -29947,12 +29947,12 @@
     "id": "20261224-tws-sbs-gayo-daejeon-day1-special-stage",
     "title": "🏆 TWS｜SBS 歌谣大战 DAY 1 特别舞台",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": false,
     "start": "2026-12-24T16:30:00+09:00",
-    "updated_at": "2026-12-24T01:03:34+00:00",
+    "updated_at": "2026-12-24T02:32:20.713Z",
     "location": "KINTEX 第 1 展览馆 · 경기도 고양시 일산서구 킨텍스로 217-60\nhttps://maps.apple.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EC%84%9C%EA%B5%AC%20%ED%82%A8%ED%85%8D%EC%8A%A4%EB%A1%9C%20217-60",
-    "details": "SBS 12 月 18 日确认 TWS 两天分别带来不同特别舞台。北京时间 15:30 是 DAY 1 整场开演时间，不是 TWS 上台时间；具体曲目、出演成员和登台时刻待公布。申惟的 MC 和 MC 开场舞台都在 DAY 2，不在本条。\n日本 U-NEXT：北京时间 12:30 红毯开播，15:30 正场。\nSBS 韩国电视节目表（北京时间）：15:30 第一部、17:10 第二部，18:50 接档新闻。这是电视排播，不是 TWS 登场或现场散场时间。节目表：https://www.sbs.co.kr/schedule/index.html?channel=SBS&pmDate=20261224&type=tv\n日本 U-NEXT 回看于直播后准备完成时上线，至北京时间 2027 年 2 月 15 日 22:59；无字幕或配音。平台公告：https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03\nSBSKPOP ALL ACCESS 付费会员直播公告：https://www.youtube.com/post/Ugkxj2CyrD7QWAALO67ReDBx979Uy01ke6S1\n台湾直播：TVBS 欢乐台（42 台）、CATCHPLAY+（繁体中文字幕）。北京时间 12:30 红毯、15:30 正式演出。\n平台公告：https://edsays.catchplay.com/tw/article-5229-byekjyyo",
+    "details": "SBS 12 月 18 日确认 TWS 两天分别带来不同特别舞台。北京时间 15:30 是 DAY 1 整场开演时间，不是 TWS 上台时间；具体曲目、出演成员和登台时刻待公布。申惟的 MC 和 MC 开场舞台都在 DAY 2，不在本条。\n日本 U-NEXT：北京时间 12:30 红毯开播，15:30 正场。DAY 1 观看页：https://video-share.unext.jp/live/title/LIV0000017802\nSBS 韩国电视节目表（北京时间）：15:30 第一部、17:10 第二部，18:50 接档新闻。这是电视排播，不是 TWS 登场或现场散场时间。节目表：https://www.sbs.co.kr/schedule/index.html?channel=SBS&pmDate=20261224&type=tv\n日本 U-NEXT 回看于直播后准备完成时上线，至北京时间 2027 年 2 月 15 日 22:59；无字幕或配音。平台公告：https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03\nSBSKPOP ALL ACCESS 付费会员直播公告：https://www.youtube.com/post/Ugkxj2CyrD7QWAALO67ReDBx979Uy01ke6S1\n台湾直播：TVBS 欢乐台（42 台）、CATCHPLAY+（繁体中文字幕）。北京时间 12:30 红毯、15:30 正式演出。\n平台公告：https://edsays.catchplay.com/tw/article-5229-byekjyyo",
     "source_url": "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326109",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
@@ -29963,13 +29963,15 @@
       "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03",
       "https://www.youtube.com/post/Ugkxj2CyrD7QWAALO67ReDBx979Uy01ke6S1",
       "https://edsays.catchplay.com/tw/article-5229-byekjyyo",
-      "https://news.tvbs.com.tw/entertainment/variety/4068856"
+      "https://news.tvbs.com.tw/entertainment/variety/4068856",
+      "https://video-share.unext.jp/live/title/LIV0000017802"
     ],
     "concise_notes": true,
     "geo": [
       37.66889,
       126.74556
-    ]
+    ],
+    "watch_url": "https://video-share.unext.jp/live/title/LIV0000017802"
   },
   {
     "id": "20261219-dohoon-yunho-mbc-seoul-song-festival-part2-digital",
