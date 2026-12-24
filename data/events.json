@@ -30719,5 +30719,72 @@
     "end_estimated": false,
     "duration_seconds": 24,
     "duration_source_url": "https://www.youtube.com/shorts/sgjhi1isteY"
+  },
+  {
+    "id": "20261224-jihoon-kyungmin-rising-sun-tws-short",
+    "title": "🎶 志薰、炅潣｜《Rising Sun》TWS 官方短片",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "start": "2026-12-24T12:30:01Z",
+    "end": "2026-12-24T12:30:34Z",
+    "updated_at": "2026-12-24T13:59:21+00:00",
+    "location": "https://www.youtube.com/shorts/DXfMBSabl2s",
+    "details": "TWS 官方短片，33 秒。\nInstagram Reels：https://www.instagram.com/reel/DhVNSm3JT7c",
+    "source_url": "https://www.youtube.com/shorts/DXfMBSabl2s",
+    "watch_url": "https://www.youtube.com/shorts/DXfMBSabl2s",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/shorts/DXfMBSabl2s",
+      "https://x.com/TWS_PLEDIS/status/2136077086599352519",
+      "https://www.instagram.com/reel/DhVNSm3JT7c"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/shorts/DXfMBSabl2s",
+    "concise_notes": true,
+    "platform": "TWS · YouTube Shorts",
+    "event_type": "short",
+    "members": [
+      "志薰",
+      "炅潣"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "duration_seconds": 33,
+    "duration_source_url": "https://www.youtube.com/shorts/DXfMBSabl2s"
+  },
+  {
+    "id": "20261224-jihoon-kyungmin-uknow-rising-sun-dance-practice",
+    "title": "🎬 志薰、炅潣与郑允浩｜《Rising Sun》练习室版",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "start": "2026-12-24T13:10:01Z",
+    "end": "2026-12-24T13:13:24Z",
+    "updated_at": "2026-12-24T13:59:21+00:00",
+    "location": "https://www.youtube.com/watch?v=B0zARr4DCKk",
+    "details": "TWS 官方练习室视频，3 分 23 秒。",
+    "source_url": "https://www.youtube.com/watch?v=B0zARr4DCKk",
+    "watch_url": "https://www.youtube.com/watch?v=B0zARr4DCKk",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=B0zARr4DCKk",
+      "https://x.com/TWS_PLEDIS/status/2136086992521928731"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/watch?v=B0zARr4DCKk",
+    "concise_notes": true,
+    "platform": "TWS · YouTube",
+    "event_type": "performance",
+    "members": [
+      "志薰",
+      "炅潣"
+    ],
+    "time_tbd": false,
+    "end_estimated": false,
+    "duration_seconds": 203,
+    "duration_source_url": "https://www.youtube.com/watch?v=B0zARr4DCKk"
   }
 ]
