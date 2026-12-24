@@ -1,0 +1,16 @@
+{
+  "scheduled_beijing": "2026-12-24T11:00:00+08:00",
+  "checked_at": "2026-12-24T03:01:21.842098+00:00",
+  "baseline_commit": "f53c1854f6605da17570b51f92e264f16191c867",
+  "changed": [
+    "90f52657-8b3a-58d7-9839-6f2d04163eb3"
+  ],
+  "sources": [
+    "https://video-share.unext.jp/live/title/LIV0000017803",
+    "https://help-origin.unext.jp/info-video/detail/info250c",
+    "https://www.unext.co.jp/ja/press-room/2026sbsgayodaejeon-live-2026-12-03"
+  ],
+  "coverage": "partial",
+  "x_quote_coverage_complete": false,
+  "expected": "DAY 2 Japanese viewing page; preserve SBS watch_url, start and location"
+}
