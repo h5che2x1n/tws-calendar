@@ -24734,14 +24734,14 @@
     "id": "20261212-holiday-house-popup-shanghai",
     "title": "🛍️ TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP · 上海",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "time_tbd": false,
     "start": "2026-12-12",
-    "end": "2026-12-28",
-    "updated_at": "2026-12-04T14:04:31Z",
+    "end": "2026-12-30",
+    "updated_at": "2026-12-24T15:33:01+00:00",
     "location": "苏河湾万象天地 东区 LG2 中庭",
-    "details": "12 月 12–27 日，每日 10:00–22:00（北京时间）；一直娱快闪小程序预约，12 月 6/13/20 日中午 12:00 分三轮开放。首周仅线上预约。未公布成员到场。\n三城官方预约细则：https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+    "details": "主办方公告：延长至2026 年 12 月 29 日 22:00（北京时间）。原公布营业时间为 10:00–22:00；延长日期的入场安排以一直娱快闪小程序为准。\n延期公告：https://wx4.sinaimg.cn/middle/0096oVJsly1ik9l91t3jcj33h04mox6p.jpg\n三城原预约细则：https://weverse.io/seventeen/notice/41596?hl=zh-cn",
     "source_url": "https://weverse.io/tws/notice/41374",
     "original_timezone": "Asia/Shanghai",
     "concise_notes": true,
@@ -24751,21 +24751,22 @@
     "official_sources": [
       "https://weverse.io/tws/notice/41374",
       "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
-      "https://weverse.io/illit/notice/41606"
+      "https://weverse.io/illit/notice/41606",
+      "https://wx4.sinaimg.cn/middle/0096oVJsly1ik9l91t3jcj33h04mox6p.jpg"
     ]
   },
   {
     "id": "20261212-holiday-house-popup-shenzhen",
     "title": "🛍️ TWS｜HOLIDAY HOUSE 2027 SEASON’S GREETINGS POP-UP · 深圳",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "time_tbd": false,
     "start": "2026-12-12",
-    "end": "2026-12-28",
-    "updated_at": "2026-12-04T14:04:31Z",
+    "end": "2027-01-04",
+    "updated_at": "2026-12-24T15:33:01+00:00",
     "location": "深圳大悦城 1F 星光中庭",
-    "details": "12 月 12–27 日，每日 10:00–22:00（北京时间）；一直娱快闪小程序预约，12 月 6/13/20 日中午 12:00 分三轮开放。首周仅线上预约。未公布成员到场。\n三城官方预约细则：https://weverse.io/seventeen/notice/41596?hl=zh-cn",
+    "details": "主办方公告：延长至2027 年 1 月 3 日 22:00（北京时间）。原公布营业时间为 10:00–22:00；延长日期的入场安排以一直娱快闪小程序为准。\n延期公告：https://wx4.sinaimg.cn/middle/0096oVJsly1ik9l91t3jcj33h04mox6p.jpg\n三城原预约细则：https://weverse.io/seventeen/notice/41596?hl=zh-cn",
     "source_url": "https://weverse.io/tws/notice/41374",
     "original_timezone": "Asia/Shanghai",
     "concise_notes": true,
@@ -24775,7 +24776,8 @@
     "official_sources": [
       "https://weverse.io/tws/notice/41374",
       "https://weverse.io/seventeen/notice/41596?hl=zh-cn",
-      "https://weverse.io/illit/notice/41606"
+      "https://weverse.io/illit/notice/41606",
+      "https://wx4.sinaimg.cn/middle/0096oVJsly1ik9l91t3jcj33h04mox6p.jpg"
     ]
   },
   {
