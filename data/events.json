@@ -30626,5 +30626,98 @@
     "time_source_type": "official",
     "time_review_status": "confirmed",
     "time_reviewed_at": "2026-12-24T01:03:34+00:00"
+  },
+  {
+    "id": "20261225-tws-mbc-gayo-prerecord-application",
+    "title": "📋 TWS｜MBC 歌谣大祭典预录观众报名",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T11:30:00+09:00",
+    "updated_at": "2026-12-24T13:31:29+00:00",
+    "location": "https://fanevent-v2.weverse.io/events/a420b655161e/apply/form",
+    "details": "42 Membership (GL)；先到先得。须符合 Weverse 公告里的专辑、Melon 音源与主打曲播放次数、应援棒及年龄要求，并能参加两场录制。填表入口提前 15 分钟开放。",
+    "source_url": "https://weverse.io/tws/notice/42089",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/notice/42089"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/42089",
+    "concise_notes": true,
+    "end": "2026-12-25T11:40:00+09:00"
+  },
+  {
+    "id": "20261229-tws-mbc-gayo-prerecord-1",
+    "title": "🎵 TWS｜MBC 歌谣大祭典联合预录",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-29T14:00:00+09:00",
+    "updated_at": "2026-12-24T13:31:29+00:00",
+    "location": "일산 MBC 드림센터 앞",
+    "details": "联合预录。集合签到（北京时间）：1–150 号 10:20–11:10；151–360 号及迟到人员 11:20–12:10。具体集合点以入选推送为准。",
+    "source_url": "https://weverse.io/tws/notice/42089",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/notice/42089"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/42089",
+    "concise_notes": true
+  },
+  {
+    "id": "20261229-tws-mbc-gayo-prerecord-2",
+    "title": "🎵 TWS｜MBC 歌谣大祭典预录第 2 场",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-29T17:30:00+09:00",
+    "updated_at": "2026-12-24T13:31:29+00:00",
+    "location": "일산 MBC 드림센터 앞",
+    "details": "集合签到（北京时间）：361–560 号 14:10–15:10。具体集合点以入选推送为准。",
+    "source_url": "https://weverse.io/tws/notice/42089",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://weverse.io/tws/notice/42089"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/42089",
+    "concise_notes": true
+  },
+  {
+    "id": "20261224-jihoon-kyungmin-uknow-rising-sun-short",
+    "title": "🎶 志薰、炅潣｜与郑允浩《Rising Sun》短片",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-24T11:51:29Z",
+    "updated_at": "2026-12-24T13:31:29+00:00",
+    "location": "https://www.youtube.com/shorts/sgjhi1isteY",
+    "details": "TVXQ! 官方 YouTube Shorts，24 秒。",
+    "source_url": "https://www.youtube.com/shorts/sgjhi1isteY",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/shorts/sgjhi1isteY"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/shorts/sgjhi1isteY",
+    "concise_notes": true,
+    "end": "2026-12-24T11:51:53Z",
+    "watch_url": "https://www.youtube.com/shorts/sgjhi1isteY",
+    "platform": "TVXQ! · YouTube Shorts",
+    "members": [
+      "志薰",
+      "炅潣"
+    ],
+    "event_type": "short",
+    "time_tbd": false,
+    "end_estimated": false,
+    "duration_seconds": 24,
+    "duration_source_url": "https://www.youtube.com/shorts/sgjhi1isteY"
   }
 ]
