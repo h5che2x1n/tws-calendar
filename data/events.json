@@ -30852,5 +30852,36 @@
     ],
     "duration_seconds": 31,
     "duration_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716"
+  },
+  {
+    "id": "20261225-tws-jihoon-hybe-japan-tiktok-7722446189387386133",
+    "title": "🎶 志薰｜HYBE JAPAN「そんな男ここにいるよ」",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T15:00:00+09:00",
+    "end": "2026-12-25T15:00:33+09:00",
+    "updated_at": "2026-12-25T09:01:14.792035+00:00",
+    "location": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133",
+    "source_url": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133",
+      "https://x.com/TWS_PLEDIS_JP/status/2136341483942977740"
+    ],
+    "time_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "HYBE JAPAN 官方 TikTok「そんな男ここにいるよ」志薰篇，片长 33 秒。",
+    "platform": "HYBE JAPAN · TikTok",
+    "watch_url": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133",
+    "members": [
+      "志薰"
+    ],
+    "duration_seconds": 33,
+    "duration_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133"
   }
 ]
