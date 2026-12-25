@@ -30964,5 +30964,31 @@
     "duration_seconds": 165,
     "duration_source_url": "https://www.youtube.com/watch?v=CwMq8Nb4LAM",
     "related_event_id": "90f52657-8b3a-58d7-9839-6f2d04163eb3"
+  },
+  {
+    "id": "20261226-dohoon-mbc-seoul-song-festival-afterparty",
+    "title": "📺 MBC《闲着干嘛呢？》‘95 首尔歌谣祭后日谈",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-26T18:30:00+09:00",
+    "end": "2026-12-26T19:55:00+09:00",
+    "source_url": "https://enews.imbc.com/News/ViewAmp/529290",
+    "source_type": "official",
+    "updated_at": "2026-12-25T22:32:09.052200+00:00",
+    "details": "道勋｜第 358 集播出道勋与瑜卤允浩的 DEUX 合作舞台幕后。17:30–18:55 为北京时间整集播出时段。",
+    "location": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101391100000&progCode=1004711100000100000&type=Prevod",
+    "watch_url": "https://m.imbc.com/VOD/VodView?broadcastID=1004711101391100000&progCode=1004711100000100000&type=Prevod",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "end_estimated": false,
+    "duration_category": "variety",
+    "remind_at_start": true,
+    "related_event_id": "20261219-mbc-seoul-song-festival-part2",
+    "official_sources": [
+      "https://enews.imbc.com/News/ViewAmp/529290",
+      "https://m.imbc.com/VOD/VodView?broadcastID=1004711101391100000&progCode=1004711100000100000&type=Prevod",
+      "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-26"
+    ]
   }
 ]
