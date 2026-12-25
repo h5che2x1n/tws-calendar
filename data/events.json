@@ -30883,5 +30883,36 @@
     ],
     "duration_seconds": 33,
     "duration_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722446189387386133"
+  },
+  {
+    "id": "20261225-tws-kyungmin-hybe-japan-tiktok-7722444109742427444",
+    "title": "🎶 炅潣｜HYBE JAPAN「そんな男ここにいるよ」",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T17:00:00+09:00",
+    "end": "2026-12-25T17:00:34+09:00",
+    "updated_at": "2026-12-25T09:29:54.032727+00:00",
+    "location": "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444",
+    "source_url": "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444",
+      "https://x.com/TWS_PLEDIS_JP/status/2136371673708540066"
+    ],
+    "time_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "HYBE JAPAN 官方 TikTok「そんな男ここにいるよ」炅潣篇，片长 34 秒。",
+    "platform": "HYBE JAPAN · TikTok",
+    "watch_url": "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444",
+    "members": [
+      "炅潣"
+    ],
+    "duration_seconds": 34,
+    "duration_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722444109742427444"
   }
 ]
