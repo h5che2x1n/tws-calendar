@@ -1,5 +1,11 @@
 # TWS 日历维护进度
 
+## 2026-12-25 22:00（北京时间）｜晚间增量核查
+
+- 自 13:00 汇报后公开订阅新增 5 条：日本官方 LINE 节日消息、韩振／志薰／炅潣三支 HYBE JAPAN TikTok，以及 [TWS《永远的爱》练习室版](https://www.youtube.com/watch?v=CwMq8Nb4LAM)（20:30:02，北京时间，165 秒）。
+- SBS 歌谣大战 DAY 2 沿用原 UID、场次与时间，补全官方红毯、会员正场、申惟开场、团体舞台及韩国 SBS 分段付费回看。翻唱 [Fin.K.L《永远的爱》官方舞台](https://www.youtube.com/watch?v=BS9ky5VEkdY)随原场次更新，不另建到场记录。
+- 未发现确认改期或取消。[原订阅](https://h5che2x1n.github.io/tws-calendar/tws.ics)回读 3,230 个唯一 UID；[21:30 发布工作流](https://github.com/h5che2x1n/tws-calendar/actions/runs/51792812411)成功。晚间合并 18 轮半小时收据：112 项历史记录（72 项补录、40 项补证）暂存，未进入公开订阅。X 引用仍未完全覆盖；上海 TWIMI 预约、楼层及商品细则没有确认变化。
+
 ## 2026-12-25 09:00（北京时间）｜早间增量核查
 
 - 两场佛山一直娱签售及合影沿用原日期和 UID，补 1 月 2 日合影公告。香港圆方及日本三城 HOLIDAY HOUSE 补票务细则，营业日期和放票起始不变。
