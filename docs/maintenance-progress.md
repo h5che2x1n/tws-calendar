@@ -1,5 +1,10 @@
 # TWS 日历维护进度
 
+## 2026-12-25 09:00（北京时间）｜早间增量核查
+
+- 两场佛山一直娱签售及合影沿用原日期和 UID，补 1 月 2 日合影公告。香港圆方及日本三城 HOLIDAY HOUSE 补票务细则，营业日期和放票起始不变。
+- 半小时历史补查仍暂存。未完整覆盖的 X 引用继续补查，不推进全量游标。上海 TWIMI 暂无预约细则新官宣。
+
 ## 2026-12-23 22:00（北京时间）｜晚间增量核查
 
 - 补录四支官方视频：12 月 22 日 [志薰 MBC 回顾 Shorts](https://www.youtube.com/shorts/C0pq9FTAaVQ)、[道勋 tvN《惊人的星期六》剪辑](https://www.youtube.com/watch?v=Bt8B7Yn0q6s)，以及 12 月 23 日 HYBE Japan [申惟](https://www.tiktok.com/@hybejapan_official/video/7722302294645132565)和[道勋](https://www.tiktok.com/@hybejapan_official/video/7722303381477264692)两支 TikTok。TikTok 只记发布日，不把官方 X 分享时刻当上传时刻。
