@@ -30793,5 +30793,61 @@
     "end_estimated": false,
     "duration_seconds": 203,
     "duration_source_url": "https://www.youtube.com/watch?v=B0zARr4DCKk"
+  },
+  {
+    "id": "20261225-tws-jp-line-happy-holidays",
+    "title": "TWS｜日本官方 LINE「42, Happy Holidays」留言开放",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T12:00:00+09:00",
+    "end": "2026-12-28T18:00:00+09:00",
+    "updated_at": "2026-12-25T05:31:23.731006+00:00",
+    "location": "https://page.line.me/tws-jp",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2136295870320537635",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2136295870320537635",
+      "https://page.line.me/tws-jp"
+    ],
+    "time_source_url": "https://x.com/TWS_PLEDIS_JP/status/2136295870320537635",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "向 TWS 日本官方 LINE 发送活动指定讯息，即可接收节日留言。北京时间 12 月 25 日 11:00 至 12 月 28 日 17:00。",
+    "platform": "TWS 日本官方 LINE"
+  },
+  {
+    "id": "20261224-tws-hanjin-hybe-japan-tiktok-7722445740093885716",
+    "title": "🎶 韩振｜HYBE JAPAN「そんな男ここにいるよ」",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-24T17:00:00+09:00",
+    "end": "2026-12-24T17:00:31+09:00",
+    "updated_at": "2026-12-25T05:31:23.731006+00:00",
+    "location": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716",
+    "source_url": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "official_sources": [
+      "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716",
+      "https://x.com/TWS_PLEDIS_JP/status/2136009384585212001"
+    ],
+    "time_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "HYBE JAPAN 官方发布的韩振成员短片，31 秒。",
+    "platform": "HYBE JAPAN · TikTok",
+    "watch_url": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716",
+    "members": [
+      "韩振"
+    ],
+    "duration_seconds": 31,
+    "duration_source_url": "https://www.tiktok.com/@hybejapan_official/video/7722445740093885716"
   }
 ]
