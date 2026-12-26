@@ -31099,5 +31099,36 @@
     ],
     "duration_seconds": 12,
     "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7723536705738853684"
+  },
+  {
+    "id": "20261225-tws-promise-eternal-love-short",
+    "title": "🎶 TWS｜《永远的爱》短片 · 约定吧",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T22:00:00+09:00",
+    "end": "2026-12-25T22:00:30+09:00",
+    "updated_at": "2026-12-26T16:30:31.149006+00:00",
+    "location": "https://www.tiktok.com/@tws_pledis/video/7723158196063325460",
+    "source_url": "https://www.tiktok.com/@tws_pledis/video/7723158196063325460",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.tiktok.com/@tws_pledis/video/7723158196063325460",
+      "https://www.instagram.com/reel/DhX8SzKJyq0/"
+    ],
+    "time_source_url": "https://www.tiktok.com/@tws_pledis/video/7723158196063325460",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "官方短片「약속해줘」，片长 30 秒。Instagram Reels：https://www.instagram.com/reel/DhX8SzKJyq0/",
+    "platform": "TWS 官方 TikTok",
+    "watch_url": "https://www.tiktok.com/@tws_pledis/video/7723158196063325460",
+    "members": [
+      "全员"
+    ],
+    "duration_seconds": 30,
+    "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7723158196063325460"
   }
 ]
