@@ -31036,5 +31036,36 @@
     ],
     "duration_seconds": 16,
     "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676"
+  },
+  {
+    "id": "20261225-shinyu-jisoo-woonhak-bnd-tiktok",
+    "title": "🎶 申惟｜与 JISOO、云鹤合作短视频",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-25T22:30:00+09:00",
+    "end": "2026-12-25T22:30:13+09:00",
+    "updated_at": "2026-12-26T14:30:37.632248+00:00",
+    "location": "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805",
+    "source_url": "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805",
+      "https://www.instagram.com/reel/DhX47CoRW6S/"
+    ],
+    "time_source_url": "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "申惟与 JISOO、BOYNEXTDOOR 云鹤合作，片长 13 秒。Instagram Reels：https://www.instagram.com/reel/DhX47CoRW6S/",
+    "platform": "BOYNEXTDOOR 官方 TikTok",
+    "watch_url": "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805",
+    "members": [
+      "申惟"
+    ],
+    "duration_seconds": 13,
+    "duration_source_url": "https://www.tiktok.com/@boynextdoor_official/video/7723219019540630805"
   }
 ]
