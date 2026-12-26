@@ -27665,8 +27665,8 @@
     "original_timezone": "Asia/Seoul",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 4,
-    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆或结束时间。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）、CATCHPLAY+，北京时间 19:50 开播。\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856",
+    "sequence": 5,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆或结束时间。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）；CATCHPLAY+ 19:50–23:20（北京时间/台湾时间），配中文字幕。\nCATCHPLAY+ 观看说明：https://edsays.catchplay.com/tw/article-5232-eakujuop\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856\nMBCkpop 三位主持人预告：https://www.youtube.com/watch?v=rm8qU90-yxk",
     "platform": "MBC",
     "source_type": "official",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
@@ -27675,7 +27675,9 @@
       "https://enews.imbc.com/News/ViewAmp/528027",
       "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
       "https://www.youtube.com/watch?v=bTbpXTCas40",
-      "https://news.tvbs.com.tw/entertainment/variety/4068856"
+      "https://news.tvbs.com.tw/entertainment/variety/4068856",
+      "https://edsays.catchplay.com/tw/article-5232-eakujuop",
+      "https://www.youtube.com/watch?v=rm8qU90-yxk"
     ],
     "concise_notes": true,
     "time_tbd": false,
@@ -27684,11 +27686,12 @@
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
-    "updated_at": "2026-12-24T01:03:34+00:00",
+    "updated_at": "2026-12-26T01:37:44.157174+00:00",
     "location": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "watch_url": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "media_links": {
-      "https://www.youtube.com/watch?v=bTbpXTCas40": "MBCkpop 官方主持人预告"
+      "https://www.youtube.com/watch?v=bTbpXTCas40": "MBCkpop 官方主持人预告",
+      "https://www.youtube.com/watch?v=rm8qU90-yxk": "MBCkpop 三位主持人预告"
     }
   },
   {
