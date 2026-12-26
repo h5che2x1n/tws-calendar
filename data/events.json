@@ -30997,5 +30997,38 @@
       "https://m.imbc.com/VOD/VodView?broadcastID=1004711101391100000&progCode=1004711100000100000&type=Prevod",
       "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-26"
     ]
+  },
+  {
+    "id": "20261226-tws-hanjin-youngjae-hyomin-bo-peep-short",
+    "title": "🎶 韩振、英宰｜与孝敏跳《Bo Peep Bo Peep》",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-26T15:00:00+09:00",
+    "end": "2026-12-26T15:00:16+09:00",
+    "updated_at": "2026-12-26T12:30:33.148061+00:00",
+    "location": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676",
+    "source_url": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.tiktok.com/@tws_pledis/video/7723483585201638676",
+      "https://www.instagram.com/reel/DhZqS2mJZ_a/",
+      "https://x.com/TWS_PLEDIS/status/2136703874484535570"
+    ],
+    "time_source_url": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676",
+    "time_source_type": "official",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "韩振、英宰与 T-ARA 孝敏合作，片长 16 秒。Instagram Reels：https://www.instagram.com/reel/DhZqS2mJZ_a/",
+    "platform": "TWS 官方 TikTok",
+    "watch_url": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676",
+    "members": [
+      "韩振",
+      "英宰"
+    ],
+    "duration_seconds": 16,
+    "duration_source_url": "https://www.tiktok.com/@tws_pledis/video/7723483585201638676"
   }
 ]
