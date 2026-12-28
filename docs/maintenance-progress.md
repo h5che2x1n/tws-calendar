@@ -1,5 +1,9 @@
 # TWS 日历维护进度
 
+## 2026-12-29｜历史舞台视频补时
+
+- 4 月 28 日两则官方回归 Showcase 舞台镜头补入 YouTube 正片发布时间与片长：[All the Possibilities](https://www.youtube.com/watch?v=vwyVBeDP6ro) 北京时间 16:00:01（2 分 56 秒）；[You, You](https://www.youtube.com/watch?v=avz-D__Gd5w) 16:00:06（2 分 48 秒）。保留原有 UID，版本递增；4 月 27 日现场行程不变。
+
 ## 2026-12-26 22:00（北京时间）｜晚间增量核查
 
 - 新增韩振、英宰与孝敏合作短视频；道勋《闲着干嘛呢？》第 358 集补 MBC 官方正片。
