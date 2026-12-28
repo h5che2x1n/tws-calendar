@@ -31285,5 +31285,28 @@
     "watch_url": "https://www.instagram.com/reel/DhUGVOchTml/",
     "duration_seconds": 46,
     "duration_source_url": "https://www.instagram.com/reel/DhUGVOchTml/"
+  },
+  {
+    "id": "20270101-tws-jp-line-new-year-omikuji",
+    "title": "🎍 TWS｜日本官方 LINE 新年抽签",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2027-01-01",
+    "end": "2027-02-01",
+    "updated_at": "2026-12-28T04:59:06Z",
+    "location": "https://lin.ee/90gkK9A",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2137383039965499561",
+    "source_type": "official",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2137383039965499561"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://x.com/TWS_PLEDIS_JP/status/2137383039965499561",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "details": "日本官方 LINE 限定新年抽签。活动期间可收集 18 款电子卡，集齐后可获限定电子卡。",
+    "platform": "TWS Japan · LINE"
   }
 ]
