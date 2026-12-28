@@ -1,0 +1,21 @@
+{
+  "reviewed_at": "2026-12-28T13:58:38Z",
+  "scope": "2026-12-28 13:00–22:00 Asia/Shanghai",
+  "confirmed_ids": [
+    "20270201-yizhiyu-beijing-to-us-fansign",
+    "20270106-yizhiyu-beijing-to-us-fansign-deadline",
+    "20270113-yizhiyu-beijing-to-us-fansign-results",
+    "20261228-tws-kaohsiung-tour-behind"
+  ],
+  "sources": [
+    "https://x.com/withfansyizhiyu/status/2137428342286508327",
+    "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+    "https://x.com/TWS_PLEDIS/status/2137503842065391707",
+    "https://weverse.io/tws/notice/42089"
+  ],
+  "pending": [
+    "TWS 官方 X 引用帖仍未全量读取，不推进该来源游标。",
+    "2027-02-01 一直娱北京签售具体时刻与场馆待公告。",
+    "上海 TWIMI 预约、楼层及周边细则未见新公告。"
+  ]
+}

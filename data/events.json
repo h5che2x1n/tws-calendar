@@ -31308,5 +31308,100 @@
     "alarm_minutes": [],
     "details": "日本官方 LINE 限定新年抽签。活动期间可收集 18 款电子卡，集齐后可获限定电子卡。",
     "platform": "TWS Japan · LINE"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-28T13:58:38Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "source_url": "https://x.com/withfansyizhiyu/status/2137428342286508327",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2137428342286508327"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "id": "20270201-yizhiyu-beijing-to-us-fansign",
+    "title": "🤝 TWS｜一直娱《TO US》北京线下签售",
+    "all_day": true,
+    "time_tbd": true,
+    "start": "2027-02-01",
+    "end": "2027-02-02",
+    "location": "",
+    "details": "2 月 1 日在北京举行。报名：12 月 28 日 14:00 至 1 月 6 日 23:59；1 月 13 日 18:00 在一直娱 App 公布中选名单。"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-28T13:58:38Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "source_url": "https://x.com/withfansyizhiyu/status/2137428342286508327",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2137428342286508327"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "id": "20270106-yizhiyu-beijing-to-us-fansign-deadline",
+    "title": "🎟️ TWS｜一直娱《TO US》北京签售报名截止",
+    "all_day": false,
+    "start": "2027-01-06T23:59:00+08:00",
+    "end": "2027-01-07T00:00:00+08:00",
+    "end_estimated": true,
+    "event_type": "application_deadline",
+    "related_event_id": "20270201-yizhiyu-beijing-to-us-fansign",
+    "location": "一直娱官方 App",
+    "details": "12 月 28 日 14:00 开放报名，1 月 6 日 23:59 截止。1 月 13 日 18:00 公布中选名单；2 月 1 日在北京举行签售。"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-28T13:58:38Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "source_url": "https://x.com/withfansyizhiyu/status/2137428342286508327",
+    "official_sources": [
+      "https://x.com/withfansyizhiyu/status/2137428342286508327"
+    ],
+    "original_timezone": "Asia/Shanghai",
+    "id": "20270113-yizhiyu-beijing-to-us-fansign-results",
+    "title": "🎟️ TWS｜一直娱《TO US》北京签售中选公布",
+    "all_day": false,
+    "start": "2027-01-13T18:00:00+08:00",
+    "end": "2027-01-13T18:01:00+08:00",
+    "end_estimated": true,
+    "event_type": "application_result",
+    "related_event_id": "20270201-yizhiyu-beijing-to-us-fansign",
+    "location": "一直娱官方 App",
+    "details": "1 月 13 日 18:00 公布 2 月 1 日北京线下签售的中选名单。"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-28T13:58:38Z",
+    "source_type": "official",
+    "concise_notes": true,
+    "id": "20261228-tws-kaohsiung-tour-behind",
+    "title": "📺 TWS｜高雄巡演幕后",
+    "all_day": false,
+    "start": "2026-12-28T20:00:03+09:00",
+    "end": "2026-12-28T20:36:57+09:00",
+    "end_estimated": false,
+    "duration_category": "vlog_behind",
+    "duration_seconds": 2214,
+    "duration_source_url": "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+    "location": "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+    "details": "2026 TWS TOUR 24/7:FOR:YOU 高雄巡演幕后正片，36 分 54 秒。",
+    "source_url": "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+    "watch_url": "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+    "original_timezone": "Asia/Seoul",
+    "platform": "TWS · YouTube",
+    "media_links": {
+      "https://www.youtube.com/watch?v=AuPYTaDdsgI": "正片"
+    },
+    "official_sources": [
+      "https://www.youtube.com/watch?v=AuPYTaDdsgI",
+      "https://x.com/TWS_PLEDIS/status/2137503842065391707"
+    ],
+    "published_at": "2026-12-28T11:00:03Z",
+    "remind_at_start": true
   }
 ]
