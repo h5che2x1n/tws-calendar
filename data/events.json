@@ -27680,8 +27680,8 @@
     "original_timezone": "Asia/Seoul",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 6,
-    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆或结束时间。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）；CATCHPLAY+ 19:50–23:20（北京时间/台湾时间），配中文字幕。\nCATCHPLAY+ 观看说明：https://edsays.catchplay.com/tw/article-5232-eakujuop\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856\nMBCkpop 三位主持人预告：https://www.youtube.com/watch?v=rm8qU90-yxk\nMBC 官宣道勋与 BOYNEXTDOOR 成淏、AND2BLE 金奎彬、ALPHA DRIVE ONE 李相沅出演《音乐中心》前现任 MC 合作舞台：https://enews.imbc.com/News/ViewAmp/529507",
+    "sequence": 7,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。北京时间 19:50 为 MBC 整场开播时间；官方尚未公布具体演出场馆或结束时间。MBC 已确认 TWS 另有团体舞台，单独登台时刻未公布。乐天世界塔是跨年倒数连线地点，并非已确认的演出场馆。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）；CATCHPLAY+ 19:50–23:20（北京时间/台湾时间），配中文字幕。\nCATCHPLAY+ 观看说明：https://edsays.catchplay.com/tw/article-5232-eakujuop\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856\nMBCkpop 三位主持人预告：https://www.youtube.com/watch?v=rm8qU90-yxk\nMBC 官宣道勋与 BOYNEXTDOOR 成淏、AND2BLE 金奎彬、ALPHA DRIVE ONE 李相沅出演《音乐中心》前现任 MC 合作舞台：https://enews.imbc.com/News/ViewAmp/529507\n日本 U-NEXT 直播（北京时间 12 月 31 日 19:50，月费会员可看）；平台列出的回看截止为北京时间 2027 年 2 月 28 日 22:59：https://www.video.unext.jp/livedetail/LIV0000017853",
     "platform": "MBC",
     "source_type": "official",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
@@ -27693,7 +27693,9 @@
       "https://news.tvbs.com.tw/entertainment/variety/4068856",
       "https://edsays.catchplay.com/tw/article-5232-eakujuop",
       "https://www.youtube.com/watch?v=rm8qU90-yxk",
-      "https://enews.imbc.com/News/ViewAmp/529507"
+      "https://enews.imbc.com/News/ViewAmp/529507",
+      "https://www.video.unext.jp/livedetail/LIV0000017853",
+      "https://help.unext.jp/info-video/detail/info251c"
     ],
     "concise_notes": true,
     "time_tbd": false,
@@ -27702,12 +27704,13 @@
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
-    "updated_at": "2026-12-27T12:02:32Z",
+    "updated_at": "2026-12-29T01:04:24Z",
     "location": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "watch_url": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "media_links": {
       "https://www.youtube.com/watch?v=bTbpXTCas40": "MBCkpop 官方主持人预告",
-      "https://www.youtube.com/watch?v=rm8qU90-yxk": "MBCkpop 三位主持人预告"
+      "https://www.youtube.com/watch?v=rm8qU90-yxk": "MBCkpop 三位主持人预告",
+      "https://www.video.unext.jp/livedetail/LIV0000017853": "日本 U-NEXT 直播及回看"
     }
   },
   {
@@ -31403,5 +31406,38 @@
     ],
     "published_at": "2026-12-28T11:00:03Z",
     "remind_at_start": true
+  },
+  {
+    "id": "20261228-aen-kyungmin-junseo-telepathy-short",
+    "title": "🎶 炅潣 × JUNSEO｜《Telepathy》挑战",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2026-12-28T19:00:21+09:00",
+    "end": "2026-12-28T19:00:35+09:00",
+    "updated_at": "2026-12-29T01:04:24Z",
+    "location": "https://www.youtube.com/shorts/9xr_n26zzRg",
+    "source_url": "https://www.youtube.com/shorts/9xr_n26zzRg",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/shorts/9xr_n26zzRg",
+      "https://x.com/aen_offcl/status/2137488739010240793"
+    ],
+    "time_source_url": "https://www.youtube.com/shorts/9xr_n26zzRg",
+    "time_source_type": "official",
+    "time_review_status": "verified_official_publication_time",
+    "time_reviewed_at": "2026-12-29T01:04:24Z",
+    "end_estimated": false,
+    "concise_notes": true,
+    "members": [
+      "KYUNGMIN"
+    ],
+    "alarm_minutes": [],
+    "details": "炅潣与 AEN 成员 JUNSEO 的《Telepathy》挑战。",
+    "platform": "AEN · YouTube Shorts",
+    "watch_url": "https://www.youtube.com/shorts/9xr_n26zzRg",
+    "duration_seconds": 14,
+    "duration_source_url": "https://www.youtube.com/shorts/9xr_n26zzRg"
   }
 ]
