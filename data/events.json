@@ -31673,5 +31673,43 @@
     "duration_seconds": 199,
     "duration_source_url": "https://www.youtube.com/watch?v=Xxanjy0uPDI",
     "related_event_id": "249c51b0-0051-56ae-944b-abc7def48c50"
+  },
+  {
+    "id": "20261229-tws-dohoon-kyungmin-bestie-love-options-short",
+    "title": "🎶 道勋、炅潣｜与 BESTie 慧妍、多惠跳《恋爱的条件》",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "start": "2026-12-29",
+    "end": "2026-12-30",
+    "updated_at": "2026-12-29T22:00:48Z",
+    "location": "https://www.youtube.com/shorts/qcE1EVraGg8",
+    "details": "道勋、炅潣和 BESTie 慧妍、多惠的官方挑战短片。Instagram Reels：https://www.instagram.com/reel/DhiS5qopokW/",
+    "source_url": "https://www.youtube.com/shorts/qcE1EVraGg8",
+    "watch_url": "https://www.youtube.com/shorts/qcE1EVraGg8",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "official_sources": [
+      "https://www.youtube.com/shorts/qcE1EVraGg8",
+      "https://www.instagram.com/reel/DhiS5qopokW/",
+      "https://x.com/TWS_PLEDIS/status/2137919213021069443"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://www.youtube.com/shorts/qcE1EVraGg8",
+    "time_review_status": "official_date_only",
+    "time_tbd": true,
+    "hide_time_tbd_note": true,
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": [],
+    "platform": "TWS 官方 YouTube Shorts / Instagram Reels",
+    "members": [
+      "道勋",
+      "炅潣"
+    ],
+    "media_links": {
+      "https://www.youtube.com/shorts/qcE1EVraGg8": "YouTube Shorts",
+      "https://www.instagram.com/reel/DhiS5qopokW/": "Instagram Reels"
+    }
   }
 ]
