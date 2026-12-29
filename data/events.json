@@ -30699,41 +30699,57 @@
     "id": "20261229-tws-mbc-gayo-prerecord-1",
     "title": "🎵 TWS｜MBC 歌谣大祭典联合预录",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-29T14:00:00+09:00",
-    "updated_at": "2026-12-24T13:31:29+00:00",
+    "updated_at": "2026-12-29T01:31:59Z",
     "location": "일산 MBC 드림센터 앞",
-    "details": "联合预录。集合签到（北京时间）：1–150 号 10:20–11:10；151–360 号及迟到人员 11:20–12:10。具体集合点以入选推送为准。",
+    "details": "联合预录。集合签到（北京时间）：1–150 号 10:20–11:10；151–360 号及迟到人员 11:20–12:10。具体集合点以入选推送为准。\n志薰缺席本场预录。PLEDIS 公告：https://weverse.io/tws/notice/42158",
     "source_url": "https://weverse.io/tws/notice/42089",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
     "official_sources": [
-      "https://weverse.io/tws/notice/42089"
+      "https://weverse.io/tws/notice/42089",
+      "https://weverse.io/tws/notice/42158"
     ],
     "time_source_type": "official",
     "time_source_url": "https://weverse.io/tws/notice/42089",
-    "concise_notes": true
+    "concise_notes": true,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "20261229-tws-mbc-gayo-prerecord-2",
     "title": "🎵 TWS｜MBC 歌谣大祭典预录第 2 场",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "all_day": false,
     "start": "2026-12-29T17:30:00+09:00",
-    "updated_at": "2026-12-24T13:31:29+00:00",
+    "updated_at": "2026-12-29T01:31:59Z",
     "location": "일산 MBC 드림센터 앞",
-    "details": "集合签到（北京时间）：361–560 号 14:10–15:10。具体集合点以入选推送为准。",
+    "details": "集合签到（北京时间）：361–560 号 14:10–15:10。具体集合点以入选推送为准。\n志薰缺席本场预录。PLEDIS 公告：https://weverse.io/tws/notice/42158",
     "source_url": "https://weverse.io/tws/notice/42089",
     "source_type": "official",
     "original_timezone": "Asia/Seoul",
     "official_sources": [
-      "https://weverse.io/tws/notice/42089"
+      "https://weverse.io/tws/notice/42089",
+      "https://weverse.io/tws/notice/42158"
     ],
     "time_source_type": "official",
     "time_source_url": "https://weverse.io/tws/notice/42089",
-    "concise_notes": true
+    "concise_notes": true,
+    "members": [
+      "SHINYU",
+      "DOHOON",
+      "YOUNGJAE",
+      "HANJIN",
+      "KYUNGMIN"
+    ]
   },
   {
     "id": "20261224-jihoon-kyungmin-uknow-rising-sun-short",
