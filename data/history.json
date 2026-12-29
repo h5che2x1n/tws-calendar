@@ -77415,5 +77415,28 @@
     "sequence": 0,
     "updated_at": "2026-12-29T11:30:19Z",
     "details": "北京时间 09:00–13:20 可在 Weverse Shop 下单、付款并选择领取时段，售完即止。现场领取 10:00–13:30。\n官方公告：https://tws-official.jp/news/1de5058679e0"
+  },
+  {
+    "id": "20251231-tws-mbc-gayo-live-audience-checkin",
+    "title": "🎫 TWS｜2025 MBC 歌谣大祭典现场观众签到",
+    "start": "2025-12-31T18:30:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T13:32:26Z",
+    "location": "韩国一山 · MBC Dream Center 门前",
+    "details": "直播现场观众抽选第 1–5 号签到。\n官方公告：https://weverse.io/tws/notice/32834",
+    "source_url": "https://weverse.io/tws/notice/32834",
+    "official_sources": [
+      "https://weverse.io/tws/notice/32834"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://weverse.io/tws/notice/32834",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Seoul",
+    "historical": true,
+    "concise_notes": true,
+    "archive_category": "活动"
   }
 ]
