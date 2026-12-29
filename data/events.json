@@ -31501,5 +31501,137 @@
     "details": "1 月 8–20 日，每日 11:00–20:00（韩国时间）。通过 Weverse Spot 预约，入场出示实时二维码，截图无效。",
     "event_type": "merch_popup",
     "watch_url": "https://spot.weverse.io/event/hybe-character-popup-ys-2027"
+  },
+  {
+    "id": "20270107-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-07T13:30:00+09:00",
+    "end": "2027-01-07T14:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
+  },
+  {
+    "id": "20270111-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-11T15:30:00+09:00",
+    "end": "2027-01-11T16:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
+  },
+  {
+    "id": "20270116-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-16T21:30:00+09:00",
+    "end": "2027-01-16T22:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
+  },
+  {
+    "id": "20270121-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-21T17:30:00+09:00",
+    "end": "2027-01-21T18:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
+  },
+  {
+    "id": "20270126-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-26T17:30:00+09:00",
+    "end": "2027-01-26T18:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
+  },
+  {
+    "id": "20270131-tws-mnet-japan-live-stage-compilation",
+    "title": "📺 TWS｜《Mnet Live》舞台精选 · 日本播出",
+    "start": "2027-01-31T11:30:00+09:00",
+    "end": "2027-01-31T12:00:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T17:30:10Z",
+    "location": "Mnet Japan",
+    "details": "Mnet Japan 播出的 TWS 舞台精选，无字幕。",
+    "source_url": "https://mnetjp.com/program/305/M-ON!",
+    "official_sources": [
+      "https://mnetjp.com/program/305/M-ON!"
+    ],
+    "source_type": "official",
+    "time_source_url": "https://mnetjp.com/program/305/M-ON!",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true
   }
 ]
