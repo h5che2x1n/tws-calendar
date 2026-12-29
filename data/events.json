@@ -31455,5 +31455,51 @@
     "watch_url": "https://www.youtube.com/shorts/9xr_n26zzRg",
     "duration_seconds": 14,
     "duration_source_url": "https://www.youtube.com/shorts/9xr_n26zzRg"
+  },
+  {
+    "updated_at": "2026-12-29T01:59:39Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "source_url": "https://weverse.io/tws/notice/42087",
+    "official_sources": [
+      "https://weverse.io/tws/notice/42087",
+      "https://spot.weverse.io/event/hybe-character-popup-ys-2027",
+      "https://x.com/HYBE_MERCH/status/2137458561299230776"
+    ],
+    "id": "20261229-tws-hybe-character-popup-seoul-reservation",
+    "title": "🎟️ TWS｜HYBE 官方角色快闪 · 首尔预约开放",
+    "start": "2026-12-29T13:00:00+09:00",
+    "all_day": false,
+    "location": "https://spot.weverse.io/event/hybe-character-popup-ys-2027",
+    "details": "北京时间 12 月 29 日 12:00 开放。需登录 Weverse，限额先到先得，每份预约限 1 人。",
+    "event_type": "reservation_open",
+    "remind_at_start": true
+  },
+  {
+    "updated_at": "2026-12-29T01:59:39Z",
+    "status": "confirmed",
+    "sequence": 0,
+    "source_type": "official",
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "source_url": "https://weverse.io/tws/notice/42087",
+    "official_sources": [
+      "https://weverse.io/tws/notice/42087",
+      "https://spot.weverse.io/event/hybe-character-popup-ys-2027",
+      "https://x.com/HYBE_MERCH/status/2137458561299230776"
+    ],
+    "id": "20270108-tws-hybe-character-popup-seoul",
+    "title": "🛍️ TWS｜HYBE 官方角色联合快闪 · 首尔",
+    "start": "2027-01-08T11:00:00+09:00",
+    "end": "2027-01-20T20:00:00+09:00",
+    "all_day": false,
+    "location": "HYBE YONGSAN 1F · 首尔龙山区汉江大路 42 号",
+    "map_query": "42 Hangang-daero Yongsan-gu Seoul South Korea",
+    "details": "1 月 8–20 日，每日 11:00–20:00（韩国时间）。通过 Weverse Spot 预约，入场出示实时二维码，截图无效。",
+    "event_type": "merch_popup",
+    "watch_url": "https://spot.weverse.io/event/hybe-character-popup-ys-2027"
   }
 ]
