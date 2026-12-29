@@ -77438,5 +77438,30 @@
     "historical": true,
     "concise_notes": true,
     "archive_category": "活动"
+  },
+  {
+    "id": "20250624-tws-42club-seoul-weverse-vod-release",
+    "title": "🎬 TWS｜首尔《42:CLUB》见面会影像上线",
+    "start": "2025-06-24T10:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-29T19:02:27Z",
+    "location": "https://weverse.io/tws/media/3-201899863",
+    "watch_url": "https://weverse.io/tws/media/3-201899863",
+    "details": "首尔首场粉丝见面会影像在 TWS Weverse 上线。观看需兑换影像套装附带的数字码。",
+    "source_url": "https://weverse.io/tws/notice/27990",
+    "source_type": "official",
+    "official_sources": [
+      "https://weverse.io/tws/notice/27990",
+      "https://weverse.io/tws/media/3-201899863"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://weverse.io/tws/notice/27990",
+    "time_source_type": "official",
+    "archive_category": "官方内容发布"
   }
 ]
