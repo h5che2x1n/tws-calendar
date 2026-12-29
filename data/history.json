@@ -6304,13 +6304,13 @@
     "id": "archive-dfae9d809e95696575",
     "title": "🎤 TWS｜Kstyle PARTY 2026 DAY 1",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-05-09T17:30:00+09:00",
     "end": null,
-    "updated_at": "2026-12-06T04:05:00Z",
+    "updated_at": "2026-12-29T05:29:30Z",
     "location": "日本横滨 · K Arena Yokohama",
-    "details": "日本 16:00 开门、17:30 整场开演。TWS 全员出演首日。ABEMA 17:10 开始直播，是串流时刻，不是 TWS 上台时间。",
+    "details": "日本 16:00 开门、17:30 整场开演。TWS 全员出演首日，官方节目单安排 40 分钟，指定可拍摄曲目为《OVERDRIVE》。ABEMA 17:10 开始直播。\n主办方实录歌单：はじめまして、Lucky to be loved、All the Possibilities、HOT BLUE SHOES、BLOOM（feat. Ayumu Imazu）、hey! hey!、You, You、plot twist（日语版）、OVERDRIVE。",
     "source_url": "https://kstyle.com/article.ksn?articleNo=2277989",
     "source_type": "official",
     "historical": true,
@@ -6328,7 +6328,9 @@
     "archive_category": "音乐节",
     "original_timezone": "Asia/Tokyo",
     "official_sources": [
-      "https://kstyle.com/article.ksn?articleNo=2277989"
+      "https://kstyle.com/article.ksn?articleNo=2277989",
+      "https://cdn.livedoor.jp/kstyle/b657fef1aa745bdae9f791eec4d137c8.png/r.580x0",
+      "https://kstyle.com/article.ksn?articleNo=2279140"
     ],
     "additional_sources": [
       "https://k-arena.com/schedule/20260509-1/",
@@ -77099,5 +77101,29 @@
     "time_source_url": "https://www.youtube.com/watch?v=SbMyfYL5xHw",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-29T05:29:30Z",
+    "title": "🎟️ TWS｜Kstyle PARTY 2026 送别会抽选报名",
+    "id": "20260330-tws-kstyle-party-2026-sendoff-application",
+    "start": "2026-03-30T12:00:00+09:00",
+    "end": "2026-04-05T23:59:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "https://kstyle.com/ad/kstyleparty2026/ticket",
+    "source_url": "https://kstyle.com/ad/kstyleparty2026/ticket",
+    "official_sources": [
+      "https://kstyle.com/ad/kstyleparty2026/ticket",
+      "https://kstyle.com/article.ksn?articleNo=2276237",
+      "https://kstyle.com/ad/kstyleparty2026/faq"
+    ],
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "现场粉丝活动",
+    "details": "北京时间 3 月 30 日 11:00 至 4 月 5 日 22:59。TWS 为首日送别会，每组抽选 50 人；盲抽或首三轮先行购票者可报名，4 月 6 日公布结果，4 月 10 日缴费截止。"
   }
 ]
