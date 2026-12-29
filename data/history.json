@@ -65319,11 +65319,11 @@
     "concise_notes": true,
     "end_estimated": false,
     "id": "20261104-tws-to-us-japan-2027-release-event-first-application",
-    "title": "📝 TWS｜《TO US》日本发行纪念活动首轮应募",
+    "title": "🎟️ TWS｜《TO US》日本个人合影抽选报名 · 第 1 轮",
     "start": "2026-11-04T11:00:00+09:00",
     "end": "2026-11-08T23:59:00+09:00",
     "location": "",
-    "details": "日本站首轮应募 11/4 11:00 至 11/8 23:59 JST；不是成员在本周到场。",
+    "details": "北京时间 11 月 4 日 10:00 至 11 月 8 日 22:59。购买指定商品自动报名，可选爱心或站立合影。chord 预计于 11 月 16 日 17:00 左右公布结果。\n日本官网：https://tws-official.jp/news/b9d42fb68e05",
     "members": [
       "SHINYU",
       "DOHOON",
@@ -65338,8 +65338,8 @@
     "status": "confirmed",
     "all_day": false,
     "time_tbd": false,
-    "sequence": 0,
-    "updated_at": "2026-12-06T18:05:37Z"
+    "sequence": 1,
+    "updated_at": "2026-12-29T08:30:08Z"
   },
   {
     "source_url": "https://tws-official.jp/news/cfb3efd8a000",
@@ -67535,7 +67535,7 @@
     "updated_at": "2026-12-06T18:36:41Z"
   },
   {
-    "title": "📝 TWS｜《TO US》日本发行纪念活动第 2 轮应募",
+    "title": "🎟️ TWS｜《TO US》日本个人合影抽选报名 · 第 2 轮",
     "start": "2026-11-09T00:00:00+09:00",
     "end": "2026-11-17T23:59:00+09:00",
     "source_url": "https://tws-official.jp/news/b9d42fb68e05",
@@ -67544,7 +67544,7 @@
       "https://tws-official.jp/news/b9d42fb68e05"
     ],
     "location": "",
-    "details": "日本第 2 轮申请时段；与首轮和实际合照活动分别记录。日本当地 11/9 00:00 JST 为北京时间 11/8 23:00。",
+    "details": "北京时间 11 月 8 日 23:00 至 11 月 17 日 22:59。购买指定商品自动报名，可选爱心或站立合影。chord 预计于 11 月 27 日 17:00 左右公布结果。\n日本官网：https://tws-official.jp/news/b9d42fb68e05",
     "archive_category": "签售及合照应募",
     "event_type": "application",
     "members": [
@@ -67567,8 +67567,8 @@
     "time_source_url": "https://tws-official.jp/news/b9d42fb68e05",
     "time_source_type": "official",
     "id": "20261109-tws-to-us-japan-2027-release-event-second-application",
-    "sequence": 0,
-    "updated_at": "2026-12-06T18:36:41Z"
+    "sequence": 1,
+    "updated_at": "2026-12-29T08:30:08Z"
   },
   {
     "title": "🗳️ 道勋｜95 MBC 首尔歌谣祭人气奖投票",
@@ -77125,5 +77125,74 @@
     "historical": true,
     "archive_category": "现场粉丝活动",
     "details": "北京时间 3 月 30 日 11:00 至 4 月 5 日 22:59。TWS 为首日送别会，每组抽选 50 人；盲抽或首三轮先行购票者可报名，4 月 6 日公布结果，4 月 10 日缴费截止。"
+  },
+  {
+    "id": "20261111-tws-japan-to-us-serial-draw-1",
+    "title": "🎟️ TWS｜《TO US》日本序列号特典抽选报名 · 第 1 轮",
+    "start": "2026-11-11T11:00:00+09:00",
+    "end": "2026-11-17T20:59:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "https://cdefgah.net/application/tws-2ndsg",
+    "source_url": "https://cdefgah.net/application/tws-2ndsg",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/a0f421a07b66",
+      "https://cdefgah.net/application/tws-2ndsg"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "签售及合照应募",
+    "sequence": 0,
+    "updated_at": "2026-12-29T08:30:08Z",
+    "details": "北京时间 11 月 11 日 10:00 至 11 月 17 日 19:59。凭序列号，可选全员迷你谈话＋指定成员个人签售／留言视频，或礼品抽选。chord 预计于 11 月 19 日 17:00 左右公布结果。\n日本官网：https://tws-official.jp/news/a0f421a07b66"
+  },
+  {
+    "id": "20261117-tws-japan-to-us-serial-draw-2",
+    "title": "🎟️ TWS｜《TO US》日本序列号特典抽选报名 · 第 2 轮",
+    "start": "2026-11-17T21:00:00+09:00",
+    "end": "2026-11-27T20:59:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "https://cdefgah.net/application/tws-2ndsg",
+    "source_url": "https://cdefgah.net/application/tws-2ndsg",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/a0f421a07b66",
+      "https://cdefgah.net/application/tws-2ndsg"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "签售及合照应募",
+    "sequence": 0,
+    "updated_at": "2026-12-29T08:30:08Z",
+    "details": "北京时间 11 月 17 日 20:00 至 11 月 27 日 19:59。凭序列号，可选全员迷你谈话＋指定成员个人签售／留言视频，或礼品抽选。chord 预计于 12 月 1 日 17:00 左右公布结果。\n日本官网：https://tws-official.jp/news/a0f421a07b66"
+  },
+  {
+    "id": "20261127-tws-japan-to-us-serial-draw-3",
+    "title": "🎟️ TWS｜《TO US》日本序列号特典抽选报名 · 第 3 轮",
+    "start": "2026-11-27T21:00:00+09:00",
+    "end": "2026-12-07T20:59:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "https://cdefgah.net/application/tws-2ndsg",
+    "source_url": "https://cdefgah.net/application/tws-2ndsg",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/a0f421a07b66",
+      "https://cdefgah.net/application/tws-2ndsg"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "签售及合照应募",
+    "sequence": 0,
+    "updated_at": "2026-12-29T08:30:08Z",
+    "details": "北京时间 11 月 27 日 20:00 至 12 月 7 日 19:59。凭序列号，可选全员迷你谈话＋指定成员个人签售／留言视频，或礼品抽选。chord 预计于 12 月 15 日 17:00 左右公布结果。\n日本官网：https://tws-official.jp/news/a0f421a07b66"
   }
 ]
