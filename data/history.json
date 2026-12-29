@@ -77463,5 +77463,28 @@
     "time_source_url": "https://weverse.io/tws/notice/27990",
     "time_source_type": "official",
     "archive_category": "官方内容发布"
+  },
+  {
+    "id": "20250219-tws-42club-seoul-online-ticket-collection-badge",
+    "title": "🎁 TWS｜首尔《42:CLUB》直播购票徽章发放",
+    "start": "2025-02-19T14:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-29T19:31:22Z",
+    "details": "北京时间 13:00 后发放。未退票的直播购票者可在 Weverse「我的收藏」查看，每人一枚。",
+    "source_url": "https://shop.weverse.io/en/shop/KRW/artists/165/sales/35263",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/en/shop/KRW/artists/165/sales/35263",
+      "https://cdn-contents.weverseshop.io/public/shop/e0f330d043d7a25294bb8c802aa72368.jpg"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://cdn-contents.weverseshop.io/public/shop/e0f330d043d7a25294bb8c802aa72368.jpg",
+    "time_source_type": "official",
+    "archive_category": "活动特典"
   }
 ]
