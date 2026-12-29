@@ -25074,7 +25074,7 @@
     "id": "20261229-music-bank-japan-day1-hulu",
     "title": "📺 TWS｜Music Bank Global Festival 日本 DAY 1 · Hulu 播出",
     "status": "confirmed",
-    "sequence": 4,
+    "sequence": 5,
     "all_day": false,
     "start": "2026-12-29T20:30:00+09:00",
     "end": "2026-12-29T23:20:00+09:00",
@@ -25082,10 +25082,10 @@
     "duration_category": "year_end",
     "duration_seconds": 10200,
     "duration_source_url": "https://www.hulu.jp/livetv/1226109/889-1-946411",
-    "updated_at": "2026-12-27T11:38:56Z",
+    "updated_at": "2026-12-29T18:30:21Z",
     "location": "https://www.hulu.jp/livetv/1226109/889-1-946411",
     "watch_url": "https://www.hulu.jp/livetv/1226109/889-1-946411",
-    "details": "12 月 12 日日本场 DAY 1 的定时录播。12 月 29 日北京时间 19:30–22:20，需日本区 Hulu 月费会员；无直播字幕，部分舞台或歌曲可能因版权删减，TWS 具体播出时刻未公布。\nHulu 在录播结束并准备完成后提供回看；具体上架时刻未公布：https://www.hulu.jp/2026-music-bankglobal-festival-in-japan\nHulu 预计于 2027 年 1 月追加字幕版。\n日本 KBS World 当日节目表（北京时间）：19:15 为 IDOL Booth，19:30–22:20 为 Music Bank 日本 DAY 1。单独节目页仍暂列 19:15，台方两处口径不同；已确认的 Hulu 19:30 不变。\nKBS World 当日表：https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229\nKBS World 节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974\nHulu 官方说明：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
+    "details": "12 月 12 日日本场 DAY 1 的定时录播。12 月 29 日北京时间 19:30–22:20，需日本区 Hulu 月费会员；无直播字幕，部分舞台或歌曲可能因版权删减，TWS 具体播出时刻未公布。\nHulu DAY 1 回看入口：https://www.hulu.jp/watch/100283766\nHulu 预计于 2027 年 1 月追加字幕版。\n日本 KBS World 当日节目表（北京时间）：19:15 为 IDOL Booth，19:30–22:20 为 Music Bank 日本 DAY 1。单独节目页仍暂列 19:15，台方两处口径不同；已确认的 Hulu 19:30 不变。\nKBS World 当日表：https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229\nKBS World 节目页：https://www.kbsworld.co.jp/program/detail?prSn=1974\nHulu 官方说明：https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
     "source_url": "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan/",
     "source_type": "official",
     "original_timezone": "Asia/Tokyo",
@@ -25099,8 +25099,12 @@
       "https://www.hulu.jp/livetv/1226109/889-1-946411",
       "https://news.hulu.jp/2026MusicBankGlobalFestivalinJapan_day1/",
       "https://www.hulu.jp/2026-music-bankglobal-festival-in-japan",
-      "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229"
-    ]
+      "https://www.kbsworld.co.jp/program/timetable/day?scDay=20261229",
+      "https://www.hulu.jp/watch/100283766"
+    ],
+    "media_links": {
+      "https://www.hulu.jp/watch/100283766": "Hulu DAY 1 回看入口"
+    }
   },
   {
     "id": "20261129-youngjae-weverse-live",
