@@ -570,3 +570,7 @@
 ### 2026-12-29｜日本巡演神户、横滨周边补查
 
 - 补录 9 月 4–6 日神户、9 月 12–13 日横滨五个 Weverse Shop 下单窗口；现场领取、扭蛋、会员特典原条目不变。[核查明细](../data/reviews/2026-12-29-japan-tour-merch-orders.json)
+
+### 2026-12-29｜日本巡演福冈周边补查
+
+- 补录 8 月 28–30 日三轮 Weverse Shop 周边下单，已与领取、扭蛋和购专抽选去重。[核查明细](../data/reviews/2026-12-29-fukuoka-tour-merch-orders.json)

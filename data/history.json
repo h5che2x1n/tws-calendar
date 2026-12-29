@@ -77340,5 +77340,80 @@
     "sequence": 0,
     "updated_at": "2026-12-29T11:00:03Z",
     "details": "北京时间 08:00–13:20 可在 Weverse Shop 下单、付款并选择领取时段，售完即止。现场领取 09:00–13:30。\n官方公告：https://tws-official.jp/news/1de5058679e0"
+  },
+  {
+    "id": "20260828-tws-fukuoka-weverse-merch-order",
+    "title": "🛍️ TWS｜福冈巡演官方周边下单",
+    "start": "2026-08-28T12:00:00+09:00",
+    "end": "2026-08-28T17:50:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "Weverse Shop",
+    "source_url": "https://tws-official.jp/news/1de5058679e0",
+    "official_sources": [
+      "https://tws-official.jp/news/1de5058679e0"
+    ],
+    "time_source_url": "https://tws-official.jp/news/1de5058679e0",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "巡演周边",
+    "sequence": 0,
+    "updated_at": "2026-12-29T11:30:19Z",
+    "details": "北京时间 11:00–16:50 可在 Weverse Shop 下单、付款并选择领取时段，售完即止。现场领取 12:00–17:00。\n官方公告：https://tws-official.jp/news/1de5058679e0"
+  },
+  {
+    "id": "20260829-tws-fukuoka-weverse-merch-order",
+    "title": "🛍️ TWS｜福冈巡演官方周边下单",
+    "start": "2026-08-29T11:00:00+09:00",
+    "end": "2026-08-29T16:20:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "Weverse Shop",
+    "source_url": "https://tws-official.jp/news/1de5058679e0",
+    "official_sources": [
+      "https://tws-official.jp/news/1de5058679e0"
+    ],
+    "time_source_url": "https://tws-official.jp/news/1de5058679e0",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "巡演周边",
+    "sequence": 0,
+    "updated_at": "2026-12-29T11:30:19Z",
+    "details": "北京时间 10:00–15:20 可在 Weverse Shop 下单、付款并选择领取时段，售完即止。现场领取 11:00–15:30。\n官方公告：https://tws-official.jp/news/1de5058679e0"
+  },
+  {
+    "id": "20260830-tws-fukuoka-weverse-merch-order",
+    "title": "🛍️ TWS｜福冈巡演官方周边下单",
+    "start": "2026-08-30T10:00:00+09:00",
+    "end": "2026-08-30T14:20:00+09:00",
+    "all_day": false,
+    "end_estimated": false,
+    "location": "Weverse Shop",
+    "source_url": "https://tws-official.jp/news/1de5058679e0",
+    "official_sources": [
+      "https://tws-official.jp/news/1de5058679e0"
+    ],
+    "time_source_url": "https://tws-official.jp/news/1de5058679e0",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "status": "confirmed",
+    "concise_notes": true,
+    "historical": true,
+    "archive_category": "巡演周边",
+    "sequence": 0,
+    "updated_at": "2026-12-29T11:30:19Z",
+    "details": "北京时间 09:00–13:20 可在 Weverse Shop 下单、付款并选择领取时段，售完即止。现场领取 10:00–13:30。\n官方公告：https://tws-official.jp/news/1de5058679e0"
   }
 ]
