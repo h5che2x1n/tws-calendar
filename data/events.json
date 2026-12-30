@@ -31813,5 +31813,29 @@
     "time_source_url": "https://tws-official.jp/news/ee0de434527d",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-hmv-large-display-three-branches",
+    "title": "🛍️ TWS｜《はじめまして》HMV 三店大型展示",
+    "start": "2025-07-01",
+    "end": "2025-07-08",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T08:31:45.772374+00:00",
+    "location": "HMV&BOOKS 心斋桥、HMV 栄、HMV&BOOKS 冲绳",
+    "details": "日本首单大型陈列展，7 月 1–7 日在心斋桥、名古屋栄、冲绳三店举行。涩谷同系列展设于 TWS ZONE。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "官方周边"
   }
 ]
