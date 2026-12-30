@@ -587,3 +587,8 @@
 
 - 按[日官原公告](https://tws-official.jp/news/ee0de434527d)补录 7 月 1–7 日 HMV 三店大型展示及 Tower Records 23 店展板展，以及 7 月 21 日 HMV 展板／单人拍立得领奖截止。HMV 涩谷大屏已归原 TWS ZONE；Tower 展板和全国 B1 海报不是同一项，门店抽选的时间不统一。
 - 7 月 1 日到货起的两项购碟特典分别核对： [Tower Records 涩谷店](https://towershibuya.jp/news/2025/06/27/215498)的宣传卡及现场抽选；[SHIBUYA TSUTAYA 地下 2 层](https://shibuyatsutaya.tsite.jp/article/1119.html)的小卡及明信片。两项均不是 1 层快闪物贩，按确认日记录，不套用店铺营业时间。
+
+### 2026-12-30｜涩谷杂志展与出道街灯旗补查
+
+- 补录《Men’s PREPPY》8 月号 [7 月 1–7 日展板展](https://towershibuya.jp/news/2025/06/11/214667)与 [7 月 11 日抽选结果](https://towershibuya.jp/news/2025/07/11/216224)。领取期采用实际中奖公告，不套用日本出道单曲的店铺活动。
+- [涩谷街灯旗实物抽选](https://tws-official.jp/news/7aa995c3f6ce)已合入原征集条目，未另建重复窗口。

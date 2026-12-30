@@ -77490,5 +77490,54 @@
     "time_source_url": "https://cdn-contents.weverseshop.io/public/shop/e0f330d043d7a25294bb8c802aa72368.jpg",
     "time_source_type": "official",
     "archive_category": "活动特典"
+  },
+  {
+    "id": "20250701-tws-mens-preppy-august-tower-shibuya-exhibit",
+    "title": "🛍️ TWS｜《Men’s PREPPY》8 月号涩谷展板展",
+    "start": "2025-07-01",
+    "end": "2025-07-08",
+    "location": "Tower Records 涩谷店 1F 展示区",
+    "details": "展出杂志封面、内页照片展板与成员签名板；7 月 1–7 日购买指定版本可获编号抽选券。",
+    "source_url": "https://towershibuya.jp/news/2025/06/11/214667",
+    "source_type": "official",
+    "official_sources": [
+      "https://towershibuya.jp/news/2025/06/11/214667"
+    ],
+    "all_day": true,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-30T14:00:10Z",
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://towershibuya.jp/news/2025/06/11/214667",
+    "time_source_type": "official",
+    "archive_category": "店铺企划"
+  },
+  {
+    "id": "20250711-tws-mens-preppy-august-tower-shibuya-draw-result",
+    "title": "📢 TWS｜《Men’s PREPPY》涩谷展板与签名板抽选开奖",
+    "start": "2025-07-11T18:00:00+09:00",
+    "end": null,
+    "location": "https://towershibuya.jp/news/2025/07/11/216224",
+    "details": "凭中奖抽选券于 7 月 11 日至 8 月 10 日到 Tower Records 涩谷店 5F 服务台领取；不邮寄。",
+    "source_url": "https://towershibuya.jp/news/2025/07/11/216224",
+    "source_type": "official",
+    "official_sources": [
+      "https://towershibuya.jp/news/2025/06/11/214667",
+      "https://towershibuya.jp/news/2025/07/11/216224"
+    ],
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-30T14:00:10Z",
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://towershibuya.jp/news/2025/06/11/214667",
+    "time_source_type": "official",
+    "archive_category": "店铺企划"
   }
 ]
