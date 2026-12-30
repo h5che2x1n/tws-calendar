@@ -77938,5 +77938,33 @@
     "time_review_status": "verified_time",
     "end_estimated": false,
     "alarm_minutes": []
+  },
+  {
+    "id": "20261115-tws-jp-line-vr-fest-tickets-first-draw",
+    "title": "🎟️ TWS｜日本 LINE 新宿 VR FEST 影票抽选 · 第 1 批",
+    "start": "2026-11-15T00:00:00+09:00",
+    "end": "2026-12-15T23:59:00+09:00",
+    "location": "https://page.line.me/tws-jp",
+    "details": "添加 TWS 日本官方 LINE 后，在聊天底部菜单填表。第 1 批适用于 12 月 25 日至 1 月 6 日场次；影院排片中 TWS《RUSH ROAD》仅 12 月 25–31 日放映（109 Cinemas Premium 新宿）。",
+    "archive_category": "活动应募",
+    "source_url": "https://tws-official.jp/news/420cfd9206a3",
+    "source_type": "official",
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-30T20:32:51Z",
+    "historical": true,
+    "all_day": false,
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "official_sources": [
+      "https://tws-official.jp/news/420cfd9206a3",
+      "https://image.weversejapan.com/official/live/tws/contents/news/778/106f0175d73643268251394d0d560946.png",
+      "https://109cinemas.net/premiumshinjuku/news/10158.html"
+    ],
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/420cfd9206a3",
+    "time_review_status": "verified_time",
+    "end_estimated": false,
+    "alarm_minutes": []
   }
 ]
