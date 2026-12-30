@@ -31763,5 +31763,31 @@
     "end_estimated": false,
     "concise_notes": true,
     "alarm_minutes": []
+  },
+  {
+    "id": "20250314-tws-42club-jp-post-merch-preview",
+    "title": "🛍️ TWS｜东京《42:CLUB》事后周边目录公开",
+    "start": "2025-03-14T18:00:00+09:00",
+    "updated_at": "2026-12-30T04:32:15.151806+00:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "historical": true,
+    "time_tbd": false,
+    "source_url": "https://tws-official.jp/news/0b82968f7196",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/0b82968f7196"
+    ],
+    "details": "日本 Weverse Shop 公开事后销售的商品目录；3 月 18 日另行开售。",
+    "location": "https://go.weverse.io/qt3S/ccrb3gbb",
+    "archive_category": "官方周边",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "time_review_status": "verified",
+    "time_reviewed_at": "2026-12-30T04:32:15.151806+00:00",
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/0b82968f7196",
+    "end_estimated": false
   }
 ]
