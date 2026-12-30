@@ -582,3 +582,8 @@
 ### 2026-12-30｜日本电视节目表
 
 - 按 [Mnet Japan 官方节目表](https://mnetjp.com/program/305/M-ON!) 收录《Mnet Live》TWS 舞台精选的 1 月六次排播。不是成员新现场行程。
+
+### 2026-12-30｜《はじめまして》日本出道店铺活动补查
+
+- 按[日官原公告](https://tws-official.jp/news/ee0de434527d)补录 7 月 1–7 日 HMV 三店大型展示及 Tower Records 23 店展板展，以及 7 月 21 日 HMV 展板／单人拍立得领奖截止。HMV 涩谷大屏已归原 TWS ZONE；Tower 展板和全国 B1 海报不是同一项，门店抽选的时间不统一。
+- 7 月 1 日到货起的两项购碟特典分别核对： [Tower Records 涩谷店](https://towershibuya.jp/news/2025/06/27/215498)的宣传卡及现场抽选；[SHIBUYA TSUTAYA 地下 2 层](https://shibuyatsutaya.tsite.jp/article/1119.html)的小卡及明信片。两项均不是 1 层快闪物贩，按确认日记录，不套用店铺营业时间。

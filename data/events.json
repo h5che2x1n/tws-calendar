@@ -31886,5 +31886,30 @@
     "time_source_url": "https://tws-official.jp/news/ee0de434527d",
     "time_source_type": "official",
     "archive_category": "官方周边"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-shibuya-tsutaya-cd-postcard-opening",
+    "title": "🛍️ TWS｜《はじめまして》SHIBUYA TSUTAYA 店铺购碟特典开始",
+    "start": "2025-07-01",
+    "end": "2025-07-02",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T10:32:40.598711+00:00",
+    "location": "日本东京 SHIBUYA TSUTAYA 地下 2 层",
+    "details": "购指定单曲赠 TSUTAYA 随机小卡及涩谷店限定明信片，分别送完即止。CD 在地下 2 层出售。",
+    "source_url": "https://shibuyatsutaya.tsite.jp/article/1119.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://shibuyatsutaya.tsite.jp/article/1119.html",
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shibuyatsutaya.tsite.jp/article/1119.html",
+    "time_source_type": "official",
+    "archive_category": "官方周边"
   }
 ]
