@@ -31861,5 +31861,30 @@
     "time_source_url": "https://tws-official.jp/news/ee0de434527d",
     "time_source_type": "official",
     "archive_category": "官方周边"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-tower-shibuya-flyer-and-store-lottery-opening",
+    "title": "🛍️ TWS｜《はじめまして》Tower Records 涩谷店购碟赠品与抽选开始",
+    "start": "2025-07-01",
+    "end": "2025-07-02",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T10:00:51.155341+00:00",
+    "location": "日本东京 Tower Records 涩谷店",
+    "details": "涩谷店迁址 30 周年活动。购指定单曲可获涩谷限定宣传卡并参加店内抽选，奖品含组合拍立得与小卡，送完即止。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d",
+      "https://towershibuya.jp/news/2025/06/27/215498"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "官方周边"
   }
 ]
