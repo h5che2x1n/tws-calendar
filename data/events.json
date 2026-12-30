@@ -31789,5 +31789,29 @@
     "time_source_type": "official",
     "time_source_url": "https://tws-official.jp/news/0b82968f7196",
     "end_estimated": false
+  },
+  {
+    "id": "20250721-tws-hajimemashite-hmv-panel-cheki-pickup-deadline",
+    "title": "🎟️ TWS｜《はじめまして》HMV 展板和拍立得领取截止",
+    "start": "2025-07-21",
+    "end": "2025-07-22",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T07:30:41.292989+00:00",
+    "location": "HMV 原发券门店",
+    "details": "中奖者凭抽选券到原发券门店领取展板或拍立得，不邮寄。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
