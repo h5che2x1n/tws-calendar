@@ -12667,12 +12667,12 @@
     "id": "archive-556deac5b3f3a88a57",
     "title": "🛍️ TWS｜SHIBUYA109 夏季联名活动",
     "status": "confirmed",
-    "sequence": 2,
+    "sequence": 3,
     "all_day": true,
     "start": "2025-07-18",
-    "updated_at": "2026-12-30T12:30:50Z",
+    "updated_at": "2026-12-30T21:32:27Z",
     "location": "东京涩谷 SHIBUYA109 B1 DISP!!!／大阪阿倍野 SHIBUYA109 DISP!!!",
-    "details": "7/18–31 JST，快闪店每日 10:00–21:00，部分时段需预约。馆内播放成员留言与歌曲，没有官方成员到场公告。 东京与大阪店均设日本出道纪念章，仅盖章无需预约，可在入口询问。",
+    "details": "7/18–31 JST，快闪店每日 10:00–21:00，部分时段需预约。仅涩谷店馆内播放成员留言与歌曲。 东京与大阪店均设日本出道纪念章，仅盖章无需预约，可在入口询问。",
     "source_url": "https://tws-official.jp/schedule/5eac6128b99f",
     "source_type": "official",
     "historical": true,
@@ -12682,7 +12682,8 @@
     "official_sources": [
       "https://tws-official.jp/news/0a3cdd957e50",
       "https://tws-official.jp/schedule/5eac6128b99f",
-      "https://tws-official.jp/news/8ea7701b9154"
+      "https://tws-official.jp/news/8ea7701b9154",
+      "https://prtimes.com/main/html/rd/p/000000359.000033586.html"
     ],
     "time_source_type": "official",
     "time_source_url": "https://tws-official.jp/news/0a3cdd957e50",
