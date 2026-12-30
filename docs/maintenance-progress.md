@@ -597,3 +597,8 @@
 
 - 补核 2025 年 7 月 [HMV 十九店展板与购碟册子](https://tws-official.jp/news/ee0de434527d)、[Kstyle 签名板抽选](https://kstyle.com/article.ksn?articleNo=2265154)。抽选是独立报名窗口，与同期开播的采访分开；不推定开奖日期。
 - 更新日本官方 LINE 年末感谢活动截止时间；12 月 30 日官方 [YouTube Shorts](https://www.youtube.com/shorts/emWEgY5i6ZY) 与同款 IG 合并。X 引用列表仍未完整，未据空搜索判定无变动；来源未证实的具体时间不写入日历。
+
+### 2026-12-31 04:30（北京时间）｜日本首巡会场扭蛋
+
+- [日官公告](https://tws-official.jp/news/c91170b7838e)及其[扭蛋营业图表](https://image.weversejapan.com/official/live/tws/contents/news/378/30049006e8674494a0506e125cc8b70a.jpg)明确广岛 1 场、爱知 3 场、福冈 2 场、宫城 2 场、大阪 3 场的扭蛋开放时段。扭蛋无需整理券，和普通周边、会员特典分开；保留日间暂停时段，横滨两场已入历不再新建。
+- [Kstyle 官方 TikTok](https://www.tiktok.com/@kstylenews/video/7530918873718213906)另核准原始公开时间与片长，未并入采访首映或签名板报名。
