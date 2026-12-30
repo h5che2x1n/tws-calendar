@@ -77539,5 +77539,53 @@
     "time_source_url": "https://towershibuya.jp/news/2025/06/11/214667",
     "time_source_type": "official",
     "archive_category": "店铺企划"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-hmv-panel-exhibit-19-branches",
+    "title": "🛍️ TWS｜《はじめまして》HMV 19 店展板展",
+    "start": "2025-07-01",
+    "end": "2025-07-08",
+    "location": "HMV 参与门店（名单见官方公告）",
+    "details": "7 月 1–7 日，札幌、仙台、宇都宫、高崎、羽生、池袋、立川、横滨、大宫、滨松、名古屋栄、冈崎、高冈、心斋桥、大阪 Grand Front、三宫、高知、博多及冲绳门店展示。活动期间购指定单曲可领抽选券，送完为止。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "all_day": true,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-30T15:00:43Z",
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "店铺企划"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-hmv-member-special-issue",
+    "title": "🛍️ TWS｜《はじめまして》HMV 购碟特刊发放开始",
+    "start": "2025-07-01",
+    "end": "2025-07-02",
+    "location": "HMV 参与实体门店",
+    "details": "7 月 1 日起，出示已注册罗森 WEB 会员的 Ponta 卡，购指定单曲可获《the music & movie master》TWS 特刊，六款随机；送完为止。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "all_day": true,
+    "status": "confirmed",
+    "sequence": 0,
+    "updated_at": "2026-12-30T15:00:43Z",
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "店铺企划"
   }
 ]
