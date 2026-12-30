@@ -31948,5 +31948,29 @@
     "time_source_url": "https://www.youtube.com/watch?v=-mPU6ABIss8",
     "time_source_type": "official",
     "time_review_status": "verified"
+  },
+  {
+    "id": "20261231-tws-jp-line-year-end-message-deadline",
+    "title": "🎁 TWS｜日本官方 LINE 年末留言领取截止",
+    "start": "2026-12-31T23:59:00+09:00",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "location": "https://page.line.me/tws-jp",
+    "platform": "TWS 日本官方 LINE",
+    "details": "北京时间 12 月 31 日 22:59 截止。向 TWS 日本官方 LINE 发送活动指定讯息，可接收 TWS 年末感谢留言。",
+    "source_url": "https://x.com/TWS_PLEDIS_JP/status/2138183305610564027",
+    "source_type": "official",
+    "official_sources": [
+      "https://x.com/TWS_PLEDIS_JP/status/2138183305610564027",
+      "https://page.line.me/tws-jp"
+    ],
+    "time_source_url": "https://x.com/TWS_PLEDIS_JP/status/2138183305610564027",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": [],
+    "updated_at": "2026-12-30T15:33:19Z"
   }
 ]
