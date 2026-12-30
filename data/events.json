@@ -31714,5 +31714,31 @@
       "https://www.instagram.com/reel/DhiS5qopokW/": "Instagram Reels"
     },
     "duration_source_url": "https://www.youtube.com/shorts/qcE1EVraGg8"
+  },
+  {
+    "id": "20250203-tws-42club-seoul-livestream-promo",
+    "title": "🎬 TWS｜首尔《42:CLUB》见面会直播宣传片",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2025-02-03T13:59:52+09:00",
+    "end": "2025-02-03T14:00:52+09:00",
+    "updated_at": "2026-12-30T01:30:16.499153+00:00",
+    "location": "https://www.youtube.com/watch?v=txHyAn3Wzrc",
+    "source_url": "https://www.youtube.com/watch?v=txHyAn3Wzrc",
+    "watch_url": "https://www.youtube.com/watch?v=txHyAn3Wzrc",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=txHyAn3Wzrc"
+    ],
+    "time_source_url": "https://www.youtube.com/watch?v=txHyAn3Wzrc",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "details": "TWS 官方发布的首尔见面会线上直播宣传片，片长 1 分钟。",
+    "duration_seconds": 60,
+    "duration_source_url": "https://www.youtube.com/watch?v=txHyAn3Wzrc",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": []
   }
 ]
