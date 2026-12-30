@@ -31837,5 +31837,29 @@
     "time_source_url": "https://tws-official.jp/news/ee0de434527d",
     "time_source_type": "official",
     "archive_category": "官方周边"
+  },
+  {
+    "id": "20250701-tws-hajimemashite-tower-records-23-store-panel-exhibition",
+    "title": "🛍️ TWS｜《はじめまして》Tower Records 23 店展板展",
+    "start": "2025-07-01",
+    "end": "2025-07-08",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T09:30:06.842945+00:00",
+    "location": "日本 Tower Records 指定 23 家门店",
+    "details": "日本首单发行纪念展板；参展名单见官方公告。购买指定商品可参加店内抽选，细则按各店公告。",
+    "source_url": "https://tws-official.jp/news/ee0de434527d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/ee0de434527d"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/ee0de434527d",
+    "time_source_type": "official",
+    "archive_category": "官方周边"
   }
 ]
