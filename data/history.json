@@ -78194,5 +78194,77 @@
     "time_source_url": "https://tws-official.jp/news/dcffea7df256",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-tower-panel-poster",
+    "title": "🖼️ TWS｜《play hard》日本 Tower Records 展板与单人海报展",
+    "start": "2025-10-30",
+    "end": "2025-11-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:59:31Z",
+    "location": "https://tower.jp/article/feature_item/2025/10/28/1002",
+    "details": "全国指定 33 家 Tower Records 举办展板展或张贴成员单人海报。公告展期 10 月 30 日至 11 月 3 日。指定版本购买者可参加展品抽选，报名、开奖按门店公告，展品仅可到店领取。\n来源：https://tower.jp/article/feature_item/2025/10/28/1002",
+    "source_url": "https://tower.jp/article/feature_item/2025/10/28/1002",
+    "source_type": "official",
+    "official_sources": [
+      "https://tower.jp/article/feature_item/2025/10/28/1002"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tower.jp/article/feature_item/2025/10/28/1002",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-tower-shibuya-large-panel",
+    "title": "🖼️ TWS｜《play hard》Tower Records 涩谷店大型展板展",
+    "start": "2025-10-30",
+    "end": "2025-11-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:59:31Z",
+    "location": "https://towershibuya.jp/news/2025/10/28/221291",
+    "details": "10 月 30 日至 11 月 3 日，Tower Records 涩谷店 5 楼活动区。与该店周年购碟贴纸活动分开。\n来源：https://towershibuya.jp/news/2025/10/28/221291",
+    "source_url": "https://towershibuya.jp/news/2025/10/28/221291",
+    "source_type": "official",
+    "official_sources": [
+      "https://towershibuya.jp/news/2025/10/28/221291"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://towershibuya.jp/news/2025/10/28/221291",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-tower-shibuya-anniversary-sticker",
+    "title": "🛍️ TWS｜《play hard》Tower Records 涩谷店周年购碟贴纸",
+    "start": "2025-10-30",
+    "end": "2025-10-31",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:59:31Z",
+    "location": "https://towershibuya.jp/news/2025/10/28/221291",
+    "details": "Tower Records 涩谷店迁址 30 周年。10 月 30 日到货起，每购 1 张指定店头 CD 随机送 1 张迷你姓名贴（共 6 款），送完为止；活动预约、购买的 CD 不适用。\n来源：https://towershibuya.jp/news/2025/10/28/221291",
+    "source_url": "https://towershibuya.jp/news/2025/10/28/221291",
+    "source_type": "official",
+    "official_sources": [
+      "https://towershibuya.jp/news/2025/10/28/221291"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://towershibuya.jp/news/2025/10/28/221291",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
