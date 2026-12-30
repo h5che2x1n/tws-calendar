@@ -78074,5 +78074,29 @@
     "concise_notes": true,
     "end_estimated": false,
     "alarm_minutes": []
+  },
+  {
+    "id": "20250922-tws-hskt-line-music-itunes-draw",
+    "title": "🎟️ TWS｜《Head Shoulders Knees Toes》LINE MUSIC × iTunes 抽选",
+    "start": "2025-09-22T18:00:00+09:00",
+    "end": "2025-10-06T23:59:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-30T22:32:04Z",
+    "location": "https://tws-official.jp/news/cc987d441bc7",
+    "details": "日本时间 9 月 22 日 18:00 开始；LINE MUSIC 有效播放截至 10 月 5 日 23:59，申请截至 10 月 6 日 23:59。须在线播放至少 500 次并在 iTunes 购买，提交两项截图。参与者可获壁纸，抽 10 名送全员签名明信片（仅寄日本国内）。申请入口：https://form.universal-music.co.jp/tws_hskt_lineit/page/index.html\n来源：https://tws-official.jp/news/cc987d441bc7",
+    "source_url": "https://tws-official.jp/news/cc987d441bc7",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/cc987d441bc7"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/cc987d441bc7",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]

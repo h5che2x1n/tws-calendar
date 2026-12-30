@@ -602,3 +602,8 @@
 
 - [日官公告](https://tws-official.jp/news/c91170b7838e)及其[扭蛋营业图表](https://image.weversejapan.com/official/live/tws/contents/news/378/30049006e8674494a0506e125cc8b70a.jpg)明确广岛 1 场、爱知 3 场、福冈 2 场、宫城 2 场、大阪 3 场的扭蛋开放时段。扭蛋无需整理券，和普通周边、会员特典分开；保留日间暂停时段，横滨两场已入历不再新建。
 - [Kstyle 官方 TikTok](https://www.tiktok.com/@kstylenews/video/7530918873718213906)另核准原始公开时间与片长，未并入采访首映或签名板报名。
+
+### 2026-12-31 06:30（北京时间）｜歌谣大祭典排播与日本音源活动补查
+
+- 据[春川 MBC 电视节目表](https://chmbc.co.kr/guide2/channel/TV/date/2026-12-31)补全当晚第 1 部 19:50、第 2 部 22:10（北京时间）；[MBC 公告](https://program.imbc.com/Info/1006947100000100000?seq=2414)明确一山 MBC Dream Center 公开厅为本放送观众席。整场排播保留在原条目，不当作团体登台时间。
+- 补录[日本官方 LINE MUSIC × iTunes 联合抽选](https://tws-official.jp/news/cc987d441bc7)，保留独立的播放计入与申请截止时间，不与 MV 或音源发行合并。上海快闪未发现预约、楼层或营业时间新公告；X 引用覆盖仍未完整。
