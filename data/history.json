@@ -24447,9 +24447,9 @@
     "start": "2025-05-19T11:00:00+09:00",
     "end": "2025-05-21T23:59:00+09:00",
     "status": "confirmed",
-    "sequence": 0,
+    "sequence": 1,
     "location": "https://tws-official.jp/news/7aa995c3f6ce",
-    "details": "日本官方征集街灯旗应援留言：5 月 19 日 11:00 至 5 月 21 日 23:59（JST），通过 TWS Japan 官方 X 指定帖参加；成员不出席。",
+    "details": "日本官方征集街灯旗应援留言：5 月 19 日 11:00 至 5 月 21 日 23:59（JST），通过 TWS Japan 官方 X 指定帖参加；成员不出席。同一报名时段，已投稿者可凭截图另填表抽选街灯旗肖像实物，共 50 名；中签以奖品寄出为准，限日本国内配送。",
     "source_url": "https://tws-official.jp/news/7aa995c3f6ce",
     "source_type": "official",
     "official_sources": [
@@ -24457,7 +24457,7 @@
     ],
     "historical": true,
     "all_day": false,
-    "updated_at": "2026-12-04T16:32:47Z",
+    "updated_at": "2026-12-30T13:30:05Z",
     "original_timezone": "Asia/Tokyo",
     "archive_category": "官方宣传企划",
     "concise_notes": true
