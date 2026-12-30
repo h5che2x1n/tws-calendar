@@ -77614,5 +77614,32 @@
     "end_estimated": false,
     "alarm_minutes": [],
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20250725-kstyle-party-tws-zero-distance-tiktok",
+    "title": "🎶 TWS｜Kstyle PARTY「零距离镜头」",
+    "start": "2025-07-25T20:03:00+09:00",
+    "end": "2025-07-25T20:04:15+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "historical": true,
+    "updated_at": "2026-12-30T18:31:18Z",
+    "location": "https://www.tiktok.com/@kstylenews/video/7530918873718213906",
+    "details": "Kstyle 官方 TikTok。六位成员挑战零距离镜头并签名，片长 1 分 15 秒。",
+    "source_url": "https://www.tiktok.com/@kstylenews/video/7530918873718213906",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.tiktok.com/@kstylenews/video/7530918873718213906",
+      "https://kstyle.com/article.ksn?articleNo=2265156"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "time_source_url": "https://www.tiktok.com/@kstylenews/video/7530918873718213906",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": [],
+    "archive_category": "官方视频"
   }
 ]
