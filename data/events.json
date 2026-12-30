@@ -31972,5 +31972,32 @@
     "end_estimated": false,
     "alarm_minutes": [],
     "updated_at": "2026-12-30T15:33:19Z"
+  },
+  {
+    "id": "20261230-tws-which-guy-suits-you-short",
+    "title": "🎶 TWS｜哪个男生最适合你？",
+    "start": "2026-12-30T20:00:24+08:00",
+    "end": "2026-12-30T20:01:17+08:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-30T17:02:17Z",
+    "location": "https://www.youtube.com/shorts/emWEgY5i6ZY",
+    "watch_url": "https://www.youtube.com/shorts/emWEgY5i6ZY",
+    "details": "TWS 官方短片《당신과 잘 어울리는 남자는?》，53 秒。\nInstagram Reels：https://www.instagram.com/reel/Dhkmm-FphnT",
+    "source_url": "https://www.youtube.com/shorts/emWEgY5i6ZY",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/emWEgY5i6ZY",
+      "https://www.instagram.com/reel/Dhkmm-FphnT",
+      "https://x.com/TWS_PLEDIS/status/2138243850586255587"
+    ],
+    "platform": "YouTube Shorts / Instagram Reels",
+    "original_timezone": "Asia/Seoul",
+    "time_source_url": "https://www.youtube.com/shorts/emWEgY5i6ZY",
+    "time_source_type": "official",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": []
   }
 ]
