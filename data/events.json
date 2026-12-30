@@ -31740,5 +31740,28 @@
     "end_estimated": false,
     "concise_notes": true,
     "alarm_minutes": []
+  },
+  {
+    "id": "20250227-tws-42club-jp-new-member-referral-campaign",
+    "title": "🎁 TWS｜《42:CLUB》日本会员入会与好友推荐活动",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2025-02-27T00:00:00+09:00",
+    "end": "2025-03-16T17:00:00+09:00",
+    "updated_at": "2026-12-30T02:30:03.402030+00:00",
+    "location": "https://tws-official.jp/news/737326ff4cad",
+    "source_url": "https://tws-official.jp/news/737326ff4cad",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/737326ff4cad"
+    ],
+    "time_source_url": "https://tws-official.jp/news/737326ff4cad",
+    "time_source_type": "official",
+    "original_timezone": "Asia/Tokyo",
+    "details": "北京时间 2 月 26 日 23:00 至 3 月 16 日 16:00 为日本 42 会员新入会或推荐的资格期。符合条件者在东京见面会官方会员展位领取随机小分队小卡，无需预约或当天门票。",
+    "end_estimated": false,
+    "concise_notes": true,
+    "alarm_minutes": []
   }
 ]
