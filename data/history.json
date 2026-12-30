@@ -78098,5 +78098,53 @@
     "time_source_url": "https://tws-official.jp/news/cc987d441bc7",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-jp-weverse-merch-preorder",
+    "title": "🛍️ TWS｜《play hard》官方周边预售",
+    "start": "2025-10-30T11:00:00+09:00",
+    "end": "2025-11-05T18:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-30T23:02:10Z",
+    "location": "https://tws-official.jp/news/b5339c44d9dc",
+    "details": "TWS Weverse Shop 周边预售。日本时间 10 月 29 日 13:00 起可预览商品；10 月 30 日 11:00 开放预售，11 月 5 日 18:00 截止，售完即止。 每种商品每笔最多 4 件，仅寄日本国内。购买入口：https://go.weverse.io/qt3S/rpcieht0\n来源：https://tws-official.jp/news/b5339c44d9dc",
+    "source_url": "https://tws-official.jp/news/b5339c44d9dc",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/b5339c44d9dc"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/b5339c44d9dc",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-jp-instore-lucky-draw",
+    "title": "🎟️ TWS｜《play hard》日本唱片店现场购碟抽卡",
+    "start": "2025-10-30",
+    "end": "2025-10-31",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:02:10Z",
+    "location": "https://tws-official.jp/news/526f44765ba5",
+    "details": "10 月 30 日到货后，在指定 HMV、Tower Records／Tower Records mini 或 TSUTAYA 门店购买指定版本，每买 1 张现场随机获得 1 张小卡。三家各 6 款，共 18 款，送完即止；门店到货与营业时间各异。适用门店见官方公告。\n来源：https://tws-official.jp/news/526f44765ba5",
+    "source_url": "https://tws-official.jp/news/526f44765ba5",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/526f44765ba5"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/526f44765ba5",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
