@@ -78146,5 +78146,53 @@
     "time_source_url": "https://tws-official.jp/news/526f44765ba5",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-hmv-panel-exhibition",
+    "title": "🖼️ TWS｜《play hard》日本 HMV 展板展与留言影片",
+    "start": "2025-10-30",
+    "end": "2025-11-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:31:28Z",
+    "location": "https://tws-official.jp/news/dcffea7df256",
+    "details": "全国指定 20 家 HMV 展示展板并播放留言影片。展期 10 月 30 日至 11 月 3 日，购买指定专辑可领展板抽选券，抽选共 120 人。门店名单见官方公告。\n来源：https://tws-official.jp/news/dcffea7df256",
+    "source_url": "https://tws-official.jp/news/dcffea7df256",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/dcffea7df256"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/dcffea7df256",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251107-tws-play-hard-hmv-panel-results",
+    "title": "🎟️ TWS｜《play hard》日本 HMV 展板抽选结果",
+    "start": "2025-11-07",
+    "end": "2025-11-08",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-30T23:31:28Z",
+    "location": "https://tws-official.jp/news/dcffea7df256",
+    "details": "各参加门店官网或官方 X 公布结果。中奖者凭抽选券于 11 月 16 日前到原门店领取，不邮寄。\n来源：https://tws-official.jp/news/dcffea7df256",
+    "source_url": "https://tws-official.jp/news/dcffea7df256",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/dcffea7df256"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/dcffea7df256",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
