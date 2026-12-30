@@ -77587,5 +77587,32 @@
     "time_source_url": "https://tws-official.jp/news/ee0de434527d",
     "time_source_type": "official",
     "archive_category": "店铺企划"
+  },
+  {
+    "id": "20250725-kstyle-party-tws-signed-panel-draw",
+    "title": "🎟️ TWS｜Kstyle PARTY「零距离镜头」签名板抽选",
+    "start": "2025-07-25T20:00:00+09:00",
+    "end": "2025-07-30T11:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "historical": true,
+    "updated_at": "2026-12-30T18:02:39Z",
+    "location": "https://x.com/Kstyle_news/status/1948700003310207249",
+    "details": "每位成员的亲笔签名板各抽 1 名。关注、转发并在活动帖回复想要的成员；仅限居住在日本的参加者，中奖通过私信通知。",
+    "source_url": "https://kstyle.com/article.ksn?articleNo=2265154",
+    "source_type": "official",
+    "official_sources": [
+      "https://kstyle.com/article.ksn?articleNo=2265154",
+      "https://x.com/Kstyle_news/status/1948700003310207249"
+    ],
+    "original_timezone": "Asia/Tokyo",
+    "time_source_url": "https://kstyle.com/article.ksn?articleNo=2265154",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": [],
+    "archive_category": "活动应募"
   }
 ]

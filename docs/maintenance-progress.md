@@ -592,3 +592,8 @@
 
 - 补录《Men’s PREPPY》8 月号 [7 月 1–7 日展板展](https://towershibuya.jp/news/2025/06/11/214667)与 [7 月 11 日抽选结果](https://towershibuya.jp/news/2025/07/11/216224)。领取期采用实际中奖公告，不套用日本出道单曲的店铺活动。
 - [涩谷街灯旗实物抽选](https://tws-official.jp/news/7aa995c3f6ce)已合入原征集条目，未另建重复窗口。
+
+### 2026-12-31 02:30（北京时间）｜日本活动与官方短视频补查
+
+- 补核 2025 年 7 月 [HMV 十九店展板与购碟册子](https://tws-official.jp/news/ee0de434527d)、[Kstyle 签名板抽选](https://kstyle.com/article.ksn?articleNo=2265154)。抽选是独立报名窗口，与同期开播的采访分开；不推定开奖日期。
+- 更新日本官方 LINE 年末感谢活动截止时间；12 月 30 日官方 [YouTube Shorts](https://www.youtube.com/shorts/emWEgY5i6ZY) 与同款 IG 合并。X 引用列表仍未完整，未据空搜索判定无变动；来源未证实的具体时间不写入日历。
