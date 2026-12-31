@@ -633,3 +633,9 @@
 
 - [HYBE MERCH 官宣](https://x.com/HYBE_MERCH/status/2138455108849447295)：韩振 BDAY FANTASY 生日周边于 1 月 4 日 10:00 公布、1 月 5 日 10:00 开售（北京时间），[公开订阅](https://h5che2x1n.github.io/tws-calendar/tws.ics)已核对两条。与 1 月 5 日生日纪念分开，不预填售罄或活动结束时间。
 - 历史补查确认此前已发布的日本 42 会员首轮抽选及付款、[首尔见面会影像套装日本配送](https://tws-official.jp/news/e77b2e3449b6)；本轮不重复录入。上海 TWIMI 快闪未发现新细则；X 引用仍为部分覆盖。
+
+### 2026-12-31 18:30（北京时间）｜MBC 直播阵容与日本巡演票务
+
+- [PLEDIS 公告](https://weverse.io/tws/notice/42218)确认志薰不参加今晚 MBC 直播。已更新原条目，12 月 31 日 19:50 开播（北京时间）与道勋主持信息不变。
+- 补录 2026 日本巡演福冈、神户、横滨的 [Lawson／MINISTOP 取票开放](https://tws-official.jp/news/20e7e9b7f83d)及 [日本会员定价转售开放](https://tws-official.jp/news/daeb4e5eab5c)共 6 条；区分一般售票、全球会员现场换票及各场截止。
+- 上海 TWIMI 快闪未见新的预约或楼层信息；官方 X 引用帖仍未完整覆盖。
