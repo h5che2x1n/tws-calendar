@@ -32029,5 +32029,55 @@
     "updated_at": "2026-12-31T00:58:03Z",
     "time_reviewed_at": "2026-12-31T00:58:03Z",
     "remind_at_start": true
+  },
+  {
+    "id": "20270104-hanjin-bday-fantasy-preview",
+    "title": "🎁 韩振｜BDAY FANTASY 生日周边公开",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-04T11:00:00+09:00",
+    "updated_at": "2026-12-31T08:00:48Z",
+    "location": "https://shop.weverse.io/en/shop/KRW/artists/165",
+    "details": "Weverse Shop 公开商品详情。\n来源：https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "source_url": "https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "official_sources": [
+      "https://x.com/HYBE_MERCH/status/2138455108849447295",
+      "https://x.com/HYBE_MERCH/status/2138092708661207135"
+    ],
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "HANJIN"
+    ],
+    "concise_notes": true,
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "time_source_type": "official"
+  },
+  {
+    "id": "20270105-hanjin-bday-fantasy-sale",
+    "title": "🎁 韩振｜BDAY FANTASY 生日周边开售",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-05T11:00:00+09:00",
+    "updated_at": "2026-12-31T08:00:48Z",
+    "location": "https://shop.weverse.io/en/shop/KRW/artists/165",
+    "details": "Weverse Shop 开售。\n来源：https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "source_url": "https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "official_sources": [
+      "https://x.com/HYBE_MERCH/status/2138455108849447295",
+      "https://x.com/HYBE_MERCH/status/2138092708661207135"
+    ],
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "members": [
+      "HANJIN"
+    ],
+    "concise_notes": true,
+    "time_review_status": "verified_time",
+    "time_source_url": "https://x.com/HYBE_MERCH/status/2138455108849447295",
+    "time_source_type": "official"
   }
 ]
