@@ -628,3 +628,8 @@
 
 - [2026 日本场官方公告](https://tws-official.jp/news/172882309604)核实 2025 年 12 月首轮预约抽选及 2026 年 1 月结果，原余位预约不重复增列。[Tree Village](https://tree-village.jp/news/014432.html)的现场照片征集另成一条，时间与快闪营业区分。
 - 据[2027 日本场公告](https://tws-official.jp/news/9657d669d721)，另录横滨、大阪、福冈的首轮抽选结果日期；公告仅写约 12:00 JST，未设精确时刻。上海 TWIMI 活动未见楼层、预约或营业时间新公告。
+
+### 2026-12-31 16:30（北京时间）｜韩振生日周边与历史复核
+
+- [HYBE MERCH 官宣](https://x.com/HYBE_MERCH/status/2138455108849447295)：韩振 BDAY FANTASY 生日周边于 1 月 4 日 10:00 公布、1 月 5 日 10:00 开售（北京时间），[公开订阅](https://h5che2x1n.github.io/tws-calendar/tws.ics)已核对两条。与 1 月 5 日生日纪念分开，不预填售罄或活动结束时间。
+- 历史补查确认此前已发布的日本 42 会员首轮抽选及付款、[首尔见面会影像套装日本配送](https://tws-official.jp/news/e77b2e3449b6)；本轮不重复录入。上海 TWIMI 快闪未发现新细则；X 引用仍为部分覆盖。
