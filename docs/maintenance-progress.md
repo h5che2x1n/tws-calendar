@@ -623,3 +623,8 @@
 - 补录 COUNTDOWN JAPAN 25/26 的[首轮](https://countdownjapan.jp/2526/ticket/preorder01/)与[第二轮](https://countdownjapan.jp/2526/ticket/)购票及缴款、[前方区抽选](https://countdownjapan.jp/2526/ticket/frontarea/)和[官方转售](https://countdownjapan.jp/2526/ticket/resale/)，共 6 条。另补 [DAY 1 Jフェス 特番](https://countdownjapan.jp/2526/news/3782/)，区分整场开播与 TWS 片段约时。
 - [日本 LINE MUSIC 播放与留言抽选](https://tws-official.jp/news/81a98f56cd2d)已在同一原条目，补官方来源并保留 UID；[TikTok／Instagram 投稿抽选](https://tws-official.jp/news/39c7fb74924b)已存在，不重复添加。
 - [日本 LINE 的 VR 电影票抽选](https://tws-official.jp/news/420cfd9206a3)后期只能报名 1 月 7 日起的场次，而 [TWS《RUSH ROAD》排片](https://campaigns.weverse.io/WV188Q356M?lang=JA)于 12 月 31 日结束，不把第 2 批视为 TWS 观影机会。上海快闪未见新细则，X 引用帖仍未完整覆盖。
+
+### 2026-12-31 14:30（北京时间）｜日本 HOLIDAY HOUSE 补查
+
+- [2026 日本场官方公告](https://tws-official.jp/news/172882309604)核实 2025 年 12 月首轮预约抽选及 2026 年 1 月结果，原余位预约不重复增列。[Tree Village](https://tree-village.jp/news/014432.html)的现场照片征集另成一条，时间与快闪营业区分。
+- 据[2027 日本场公告](https://tws-official.jp/news/9657d669d721)，另录横滨、大阪、福冈的首轮抽选结果日期；公告仅写约 12:00 JST，未设精确时刻。上海 TWIMI 活动未见楼层、预约或营业时间新公告。
