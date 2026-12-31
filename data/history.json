@@ -78602,5 +78602,53 @@
     "time_source_url": "https://countdownjapan.jp/2526/news/3782/",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251225-tws-holiday-house-2026-jp-admission-draw",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 2026 日本快闪入场抽选",
+    "start": "2025-12-25T17:00:00+09:00",
+    "end": "2025-12-30T12:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T04:59:56Z",
+    "location": "https://tws-official.jp/news/172882309604",
+    "details": "日本时间 12 月 25 日 17:00 至 12 月 30 日 12:00；东京、横滨、大阪、博多指定日期场次，按门店选 LivePocket 入口。\n来源：https://tws-official.jp/news/172882309604",
+    "source_url": "https://tws-official.jp/news/172882309604",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/172882309604"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/172882309604",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20260103-tws-holiday-house-2026-jp-admission-draw-results",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 2026 日本快闪入场抽选结果",
+    "start": "2026-01-03",
+    "end": "2026-01-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T04:59:56Z",
+    "location": "https://tws-official.jp/news/172882309604",
+    "details": "官方预计日本时间 1 月 3 日中午 12:00 左右，由 LivePocket 向登记邮箱发送结果；余位先到先得是另一个环节。\n来源：https://tws-official.jp/news/172882309604",
+    "source_url": "https://tws-official.jp/news/172882309604",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/172882309604"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/172882309604",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
