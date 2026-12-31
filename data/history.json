@@ -78650,5 +78650,53 @@
     "time_source_url": "https://tws-official.jp/news/172882309604",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20260110-tws-holiday-house-2026-jp-photo-campaign",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 2026 日本快闪照片征集抽选",
+    "start": "2026-01-10",
+    "end": "2026-01-20",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T06:01:18Z",
+    "location": "https://tree-village.jp/news/014432.html",
+    "details": "1 月 10–19 日，凭快闪或咖啡厅现场照片参加 Tree Village 官方 X 征集，合计抽 9 名；日本国内居民适用。\n来源：https://tree-village.jp/news/014432.html",
+    "source_url": "https://tree-village.jp/news/014432.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://tree-village.jp/news/014432.html"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tree-village.jp/news/014432.html",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20261225-tws-holiday-house-2027-jp-admission-results",
+    "title": "🎟️ TWS｜HOLIDAY HOUSE 2027 日本快闪入场抽选结果",
+    "start": "2026-12-25",
+    "end": "2026-12-26",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T06:01:18Z",
+    "location": "https://tws-official.jp/news/9657d669d721",
+    "details": "横滨、大阪、福冈三地；官方预计日本时间中午 12:00 左右由 LivePocket 发邮件通知。\n来源：https://tws-official.jp/news/9657d669d721",
+    "source_url": "https://tws-official.jp/news/9657d669d721",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/9657d669d721"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/9657d669d721",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
