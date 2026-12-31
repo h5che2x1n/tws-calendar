@@ -78698,5 +78698,29 @@
     "time_source_url": "https://tws-official.jp/news/9657d669d721",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20260201-tws-jp-photo-log-bromide-membership-cutoff",
+    "title": "🎟️ TWS｜日本 42 会员《TWS PHOTO LOG》纪念照片套装资格截止",
+    "start": "2026-02-01T23:59:00+09:00",
+    "end": null,
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T06:59:19Z",
+    "location": "https://tws-official.jp/news/a756cbe9229d",
+    "details": "日本时间 2 月 1 日 23:59 核定会员资格及配送地址，仅日本国内邮寄。此为纪念照片套装，与《TWS PHOTO LOG》本体的会员资格日期不同。\n来源：https://tws-official.jp/news/a756cbe9229d",
+    "source_url": "https://tws-official.jp/news/a756cbe9229d",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/a756cbe9229d"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://tws-official.jp/news/a756cbe9229d",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
