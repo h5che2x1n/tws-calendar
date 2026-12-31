@@ -78362,5 +78362,53 @@
     "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251016-tws-play-hard-jp-unit-video-call-results",
+    "title": "🎟️ TWS｜《play hard》日本小分队线上谈话抽选结果",
+    "start": "2025-10-16",
+    "end": "2025-10-17",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T01:31:22Z",
+    "location": "https://tws-official.jp/news/f523a24b8811",
+    "details": "日本时间 10 月 16 日约 19:00 公布。结果针对 11 月 24 日指定小分队 80 秒线上谈话；各销售渠道的成员组合不同。\n来源：https://tws-official.jp/news/f523a24b8811",
+    "source_url": "https://tws-official.jp/news/f523a24b8811",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/f523a24b8811"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/f523a24b8811",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251021-tws-play-hard-jp-individual-video-call-results",
+    "title": "🎟️ TWS｜《play hard》日本个人线上谈话抽选结果",
+    "start": "2025-10-21",
+    "end": "2025-10-22",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T01:31:22Z",
+    "location": "https://tws-official.jp/news/f523a24b8811",
+    "details": "日本时间 10 月 21 日约 19:00 公布。结果针对 11 月 24 日指定成员 60 秒线上谈话，不是同日通用序列号双人合影。\n来源：https://tws-official.jp/news/f523a24b8811",
+    "source_url": "https://tws-official.jp/news/f523a24b8811",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/f523a24b8811"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/f523a24b8811",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
