@@ -78434,5 +78434,101 @@
     "time_source_url": "https://www.onward-hd.co.jp/release/2025/20251113_1.html",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251029-tws-countdown-japan-2526-ticket-round-2",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 第二轮先行抽选",
+    "start": "2025-10-29T12:15:00+09:00",
+    "end": "2025-11-04T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:02:26Z",
+    "location": "https://countdownjapan.jp/2526/ticket/",
+    "details": "日本时间 10 月 29 日 12:15 至 11 月 4 日 16:00，于 Jフェス App 申请；TWS 出演日为 12 月 27 日。\n来源：https://countdownjapan.jp/2526/ticket/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251107-tws-countdown-japan-2526-ticket-round-2-results",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 第二轮结果与缴款",
+    "start": "2025-11-07T16:00:00+09:00",
+    "end": "2025-11-10T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:02:26Z",
+    "location": "https://countdownjapan.jp/2526/ticket/",
+    "details": "日本时间 11 月 7 日 16:00 可查结果，11 月 10 日 16:00 前完成缴款。主办方公布第二轮后全券种售罄。\n来源：https://countdownjapan.jp/2526/ticket/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251126-tws-countdown-japan-2526-front-area-draw",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 前方观看区抽选",
+    "start": "2025-11-26T16:00:00+09:00",
+    "end": "2025-12-02T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:02:26Z",
+    "location": "https://countdownjapan.jp/2526/ticket/frontarea/",
+    "details": "日本时间 11 月 26 日 16:00–12 月 2 日 16:00，通过 Jフェス 为所购日期申请前方观看区。12 月 5 日 16:00 公布结果；官方转售买入不适用此轮。\n来源：https://countdownjapan.jp/2526/ticket/frontarea/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/frontarea/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/frontarea/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/frontarea/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251209-tws-countdown-japan-2526-official-resale",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 官方转售",
+    "start": "2025-12-09T16:00:00+09:00",
+    "end": "2025-12-16T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:02:26Z",
+    "location": "https://countdownjapan.jp/2526/ticket/resale/",
+    "details": "日本时间 12 月 9 日至 16 日 16:00 受理挂牌及购买申请；12 月 18 日 16:00 公布结果。TWS 出演日为 12 月 27 日。\n来源：https://countdownjapan.jp/2526/ticket/resale/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/resale/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/resale/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/resale/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
