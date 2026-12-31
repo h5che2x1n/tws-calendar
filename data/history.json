@@ -78266,5 +78266,101 @@
     "time_source_url": "https://towershibuya.jp/news/2025/10/28/221291",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-hmv-four-store-large-display",
+    "title": "🖼️ TWS｜《play hard》日本 HMV 四店大型展示",
+    "start": "2025-10-30",
+    "end": "2025-11-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T00:30:09Z",
+    "location": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "details": "10 月 30 日至 11 月 3 日，HMV＆BOOKS SHIBUYA、SHINSAIBASHI、OKINAWA 及 HMV 栄另设大型展示。\n来源：https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.universal-music.co.jp/tws/news/2025-10-28/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-hmv-osaka-welcome-gate",
+    "title": "🖼️ TWS｜《play hard》大阪 HMV WELCOME GATE",
+    "start": "2025-10-30",
+    "end": "2025-11-04",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T00:30:09Z",
+    "location": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "details": "10 月 30 日至 11 月 3 日，HMV Grand Front Osaka 店铺入口；公告营业时间为日本时间 11:00–21:00。\n来源：https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.universal-music.co.jp/tws/news/2025-10-28/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-hmv-member-booklet",
+    "title": "🛍️ TWS｜《play hard》日本 HMV 购碟特刊",
+    "start": "2025-10-30",
+    "end": "2025-10-31",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T00:30:09Z",
+    "location": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "details": "10 月 30 日起，在指定 HMV 门店购买适用版本并出示关联 Lawson WEB 会员的 Ponta 卡，每张唱片随机赠送 1 份 TWS 特刊（共 6 款），送完即止。\n来源：https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.universal-music.co.jp/tws/news/2025-10-28/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251030-tws-play-hard-shibuya-tsutaya-member-message",
+    "title": "📺 TWS｜《play hard》涩谷 TSUTAYA 店内留言视频",
+    "start": "2025-10-30",
+    "end": "2025-10-31",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T00:30:09Z",
+    "location": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "details": "10 月 30 日商品到货起在 SHIBUYA TSUTAYA 放映 TWS 成员留言；CD 在地下 2 层销售。\n来源：https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.universal-music.co.jp/tws/news/2025-10-28/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://www.universal-music.co.jp/tws/news/2025-10-28/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]

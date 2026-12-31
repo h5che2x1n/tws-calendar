@@ -607,3 +607,8 @@
 
 - 据[春川 MBC 电视节目表](https://chmbc.co.kr/guide2/channel/TV/date/2026-12-31)补全当晚第 1 部 19:50、第 2 部 22:10（北京时间）；[MBC 公告](https://program.imbc.com/Info/1006947100000100000?seq=2414)明确一山 MBC Dream Center 公开厅为本放送观众席。整场排播保留在原条目，不当作团体登台时间。
 - 补录[日本官方 LINE MUSIC × iTunes 联合抽选](https://tws-official.jp/news/cc987d441bc7)，保留独立的播放计入与申请截止时间，不与 MV 或音源发行合并。上海快闪未发现预约、楼层或营业时间新公告；X 引用覆盖仍未完整。
+
+### 2026-12-31 08:30（北京时间）｜《play hard》日本周边与门店活动
+
+- 补录 [日本 Weverse Shop 周边预售](https://tws-official.jp/news/b5339c44d9dc)和 [日本指定唱片店购碟现场抽卡](https://tws-official.jp/news/526f44765ba5)。现场抽卡与已入历的序列号应募分开。
+- [发行方公告](https://www.universal-music.co.jp/tws/news/2025-10-28/)复核 HMV 20 店展板与抽选结果、4 店大型展示、大阪入口布置、购碟特刊及涩谷 TSUTAYA 留言视频；[Tower Records](https://tower.jp/article/feature_item/2025/10/28/1002)和[涩谷店公告](https://towershibuya.jp/news/2025/10/28/221291)另核 33 店展陈、涩谷 5 楼大型展和周年贴纸。店头企划不套用全国统一时刻。
