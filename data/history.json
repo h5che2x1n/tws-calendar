@@ -78530,5 +78530,77 @@
     "time_source_url": "https://countdownjapan.jp/2526/ticket/resale/",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251015-tws-countdown-japan-2526-ticket-round-1",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 第一轮先行抽选",
+    "start": "2025-10-15T12:15:00+09:00",
+    "end": "2025-10-21T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:32:05Z",
+    "location": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "details": "日本时间 10 月 15 日 12:15 至 10 月 21 日 16:00，Jフェス App 抽选申请。TWS 出演日为 12 月 27 日。\n来源：https://countdownjapan.jp/2526/ticket/preorder01/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/preorder01/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20251024-tws-countdown-japan-2526-ticket-round-1-results",
+    "title": "🎟️ TWS｜COUNTDOWN JAPAN 25/26 第一轮结果与缴款",
+    "start": "2025-10-24T16:00:00+09:00",
+    "end": "2025-10-27T16:00:00+09:00",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:32:05Z",
+    "location": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "details": "日本时间 10 月 24 日 16:00 至 10 月 27 日 16:00，可查询第一轮结果及办理缴款。\n来源：https://countdownjapan.jp/2526/ticket/preorder01/",
+    "source_url": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/ticket/preorder01/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/ticket/preorder01/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
+  },
+  {
+    "id": "20260227-tws-countdown-japan-2526-jfes-day1-special",
+    "title": "📺 TWS｜COUNTDOWN JAPAN 25/26 DAY 1 Jフェス 回放特番",
+    "start": "2026-02-27T18:30:00+09:00",
+    "end": null,
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "updated_at": "2026-12-31T03:32:05Z",
+    "location": "https://countdownjapan.jp/2526/news/3782/",
+    "details": "Jフェス 官方 YouTube 特番整场日本时间 18:30（北京时间 17:30）开始；节目表列 TWS 片段约 20:45 JST（北京时间约 19:45）。仅该次播出，TWS 不在票务用户的回看服务内。节目表：https://countdownjapan.s3.amazonaws.com/2526/img/news/cdj_tt_day1.jpg\n来源：https://countdownjapan.jp/2526/news/3782/",
+    "source_url": "https://countdownjapan.jp/2526/news/3782/",
+    "source_type": "official",
+    "official_sources": [
+      "https://countdownjapan.jp/2526/news/3782/"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "verified_time",
+    "time_source_url": "https://countdownjapan.jp/2526/news/3782/",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
