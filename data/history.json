@@ -78410,5 +78410,29 @@
     "time_source_url": "https://tws-official.jp/news/f523a24b8811",
     "time_source_type": "official",
     "archive_category": "活动应募"
+  },
+  {
+    "id": "20251017-tws-wego-aw-instore-message-2",
+    "title": "🔊 TWS × WEGO｜店内语音留言第二弹",
+    "start": "2025-10-17",
+    "end": "2025-12-16",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2026-12-31T01:59:52Z",
+    "location": "https://www.onward-hd.co.jp/release/2025/20251113_1.html",
+    "details": "10 月 17 日至 12 月 15 日，日本 WEGO 门店营业期间每小时播放一次 TWS 第二弹留言。\n来源：https://www.onward-hd.co.jp/release/2025/20251113_1.html",
+    "source_url": "https://www.onward-hd.co.jp/release/2025/20251113_1.html",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.onward-hd.co.jp/release/2025/20251113_1.html"
+    ],
+    "historical": true,
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://www.onward-hd.co.jp/release/2025/20251113_1.html",
+    "time_source_type": "official",
+    "archive_category": "活动应募"
   }
 ]
