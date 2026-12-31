@@ -66263,7 +66263,7 @@
     "start": "2026-11-02T18:00:00+09:00",
     "end": "2026-11-23T23:59:00+09:00",
     "location": "",
-    "details": "11/2 18:00 JST 同步开始；播放统计、留言活动至 11/22 23:59，播放应募至 11/23 23:59。不是二次数字发行。",
+    "details": "日本时间 11 月 2 日 18:00 开始。播放统计和留言抽选于 11 月 22 日 23:59 截止；播放抽选申请于 11 月 23 日 23:59 截止。\n官方公告：https://tws-official.jp/news/81a98f56cd2d",
     "members": [
       "SHINYU",
       "DOHOON",
@@ -66278,8 +66278,8 @@
     "status": "confirmed",
     "all_day": false,
     "time_tbd": false,
-    "sequence": 0,
-    "updated_at": "2026-12-06T18:05:37Z"
+    "sequence": 1,
+    "updated_at": "2026-12-31T04:02:06Z"
   },
   {
     "source_url": "https://weverse.io/tws/notice/40651",
