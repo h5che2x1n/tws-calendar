@@ -32002,5 +32002,29 @@
     "concise_notes": true,
     "end_estimated": false,
     "alarm_minutes": []
+  },
+  {
+    "id": "20261231-tws-jp-membership-december-renewal-deadline",
+    "title": "🎟️ TWS｜日本 42 会员 12 月到期续费截止",
+    "start": "2026-12-31T23:59:00+09:00",
+    "original_timezone": "Asia/Tokyo",
+    "all_day": false,
+    "status": "confirmed",
+    "sequence": 0,
+    "details": "适用于 2026 年 12 月到期的日本 42 会员。北京时间 12 月 31 日 22:59 截止续费；从 2027 年 1 月 1 日起，原有到期后 30 天续费宽限期取消。",
+    "platform": "TWS JAPAN OFFICIAL FANCLUB",
+    "source_type": "official",
+    "source_url": "https://tws-official.jp/news/deee8726f34d",
+    "official_sources": [
+      "https://tws-official.jp/news/deee8726f34d"
+    ],
+    "concise_notes": true,
+    "time_tbd": false,
+    "time_review_status": "verified",
+    "time_source_type": "official",
+    "time_source_url": "https://tws-official.jp/news/deee8726f34d",
+    "updated_at": "2026-12-31T00:58:03Z",
+    "time_reviewed_at": "2026-12-31T00:58:03Z",
+    "remind_at_start": true
   }
 ]
