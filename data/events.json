@@ -27705,8 +27705,8 @@
     "original_timezone": "Asia/Seoul",
     "all_day": false,
     "status": "confirmed",
-    "sequence": 8,
-    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。春川 MBC 电视节目表（北京时间）：12 月 31 日第 1 部 19:50、第 2 部 22:10 开播。MBC 公布的本放送观众席为一山 MBC Dream Center 公开厅；乐天世界塔为跨年倒数连线。 MBC 已确认 TWS 团体舞台。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）；CATCHPLAY+ 19:50–23:20（北京时间/台湾时间），配中文字幕。\nCATCHPLAY+ 观看说明：https://edsays.catchplay.com/tw/article-5232-eakujuop\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856\nMBCkpop 三位主持人预告：https://www.youtube.com/watch?v=rm8qU90-yxk\nMBC 官宣道勋与 BOYNEXTDOOR 成淏、AND2BLE 金奎彬、ALPHA DRIVE ONE 李相沅出演《音乐中心》前现任 MC 合作舞台：https://enews.imbc.com/News/ViewAmp/529507\n日本 U-NEXT 直播（北京时间 12 月 31 日 19:50，月费会员可看）；平台列出的回看截止为北京时间 2027 年 2 月 28 日 22:59：https://www.video.unext.jp/livedetail/LIV0000017853\n春川 MBC 排播：https://chmbc.co.kr/guide2/channel/TV/date/2026-12-31\nMBC 现场观众公告：https://program.imbc.com/Info/1006947100000100000?seq=2414",
+    "sequence": 9,
+    "details": "道勋与 SHINee 珉豪、aespa Karina 担任主 MC。MBC 韩国电视整场排播（北京时间）：12 月 31 日 19:50 开播，第 2 部 22:10 开播，1 月 1 日 00:20 结束。MBC 公布的本放送观众席为一山 MBC Dream Center 公开厅；乐天世界塔为跨年倒数连线。 MBC 已确认 TWS 团体舞台。\n出演名单：https://enews.imbc.com/News/ViewAmp/528027\nMuniverse 官方付费直播：北京时间 12 月 31 日 19:50，₩25,000，售至当日 21:50。提供中英等字幕，日本除外，无回看；当前公开小卡名单未列 TWS。\nMBCkpop 12 月 22 日北京时间 17:00 官方主持人预告（54 秒，含道勋；非正片）：https://www.youtube.com/watch?v=bTbpXTCas40\n台湾直播：TVBS 欢乐台（42 台）；CATCHPLAY+ 19:50–23:20（北京时间/台湾时间），配中文字幕。\nCATCHPLAY+ 观看说明：https://edsays.catchplay.com/tw/article-5232-eakujuop\n台湾转播公告：https://news.tvbs.com.tw/entertainment/variety/4068856\nMBCkpop 三位主持人预告：https://www.youtube.com/watch?v=rm8qU90-yxk\nMBC 官宣道勋与 BOYNEXTDOOR 成淏、AND2BLE 金奎彬、ALPHA DRIVE ONE 李相沅出演《音乐中心》前现任 MC 合作舞台：https://enews.imbc.com/News/ViewAmp/529507\n日本 U-NEXT 直播（北京时间 12 月 31 日 19:50，月费会员可看）；平台列出的回看截止为北京时间 2027 年 2 月 28 日 22:59：https://www.video.unext.jp/livedetail/LIV0000017853\n春川 MBC 排播：https://chmbc.co.kr/guide2/channel/TV/date/2026-12-31\nMBC 现场观众公告：https://program.imbc.com/Info/1006947100000100000?seq=2414\nMBC 全国节目表：https://schedule.imbc.com/?c=0&chcode=MBC&date=20261231&m=TV",
     "platform": "MBC",
     "source_type": "official",
     "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
@@ -27722,7 +27722,9 @@
       "https://www.video.unext.jp/livedetail/LIV0000017853",
       "https://help.unext.jp/info-video/detail/info251c",
       "https://chmbc.co.kr/guide2/channel/TV/date/2026-12-31",
-      "https://program.imbc.com/Info/1006947100000100000?seq=2414"
+      "https://program.imbc.com/Info/1006947100000100000?seq=2414",
+      "https://schedule.imbc.com/?c=0&chcode=MBC&date=20261231&m=TV",
+      "https://control.imbc.com/Schedule/TV?sDate=20261231&sType=TV"
     ],
     "concise_notes": true,
     "time_tbd": false,
@@ -27731,14 +27733,15 @@
     "time_source_type": "official",
     "time_source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/527273",
     "time_reviewed_at": "2026-12-07T10:00:00Z",
-    "updated_at": "2026-12-30T21:59:26Z",
+    "updated_at": "2026-12-31T02:29:38Z",
     "location": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "watch_url": "https://www.muniverse.io/store/products/d46e0afa-89df-464c-afe7-b35b5c204868?productType=LIVE",
     "media_links": {
       "https://www.youtube.com/watch?v=bTbpXTCas40": "MBCkpop 官方主持人预告",
       "https://www.youtube.com/watch?v=rm8qU90-yxk": "MBCkpop 三位主持人预告",
       "https://www.video.unext.jp/livedetail/LIV0000017853": "日本 U-NEXT 直播及回看"
-    }
+    },
+    "end": "2027-01-01T01:20:00+09:00"
   },
   {
     "id": "20261207-tws-bangkok-singapore-tour-behind",

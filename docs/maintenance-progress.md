@@ -612,3 +612,8 @@
 
 - 补录 [日本 Weverse Shop 周边预售](https://tws-official.jp/news/b5339c44d9dc)和 [日本指定唱片店购碟现场抽卡](https://tws-official.jp/news/526f44765ba5)。现场抽卡与已入历的序列号应募分开。
 - [发行方公告](https://www.universal-music.co.jp/tws/news/2025-10-28/)复核 HMV 20 店展板与抽选结果、4 店大型展示、大阪入口布置、购碟特刊及涩谷 TSUTAYA 留言视频；[Tower Records](https://tower.jp/article/feature_item/2025/10/28/1002)和[涩谷店公告](https://towershibuya.jp/news/2025/10/28/221291)另核 33 店展陈、涩谷 5 楼大型展和周年贴纸。店头企划不套用全国统一时刻。
+
+### 2026-12-31 10:30（北京时间）｜韩国 MBC 电视排播与历史复核
+
+- [MBC 全国节目表](https://schedule.imbc.com/?c=0&chcode=MBC&date=20261231&m=TV)的播出数据明确第二部结束为韩国 25:20，原条目补北京次日 00:20。只表示韩国电视整场排播，不更改各地流媒体时段或成员登台时间。
+- [日本官方线上谈话通知](https://tws-official.jp/news/f523a24b8811)拆出两项开奖日；[WEGO 官方资料](https://www.onward-hd.co.jp/release/2025/20251113_1.html)补核第二轮门店语音公布日期范围。
