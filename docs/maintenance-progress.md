@@ -617,3 +617,9 @@
 
 - [MBC 全国节目表](https://schedule.imbc.com/?c=0&chcode=MBC&date=20261231&m=TV)的播出数据明确第二部结束为韩国 25:20，原条目补北京次日 00:20。只表示韩国电视整场排播，不更改各地流媒体时段或成员登台时间。
 - [日本官方线上谈话通知](https://tws-official.jp/news/f523a24b8811)拆出两项开奖日；[WEGO 官方资料](https://www.onward-hd.co.jp/release/2025/20251113_1.html)补核第二轮门店语音公布日期范围。
+
+### 2026-12-31 12:30（北京时间）｜COUNTDOWN JAPAN 与《TO US》日本活动补查
+
+- 补录 COUNTDOWN JAPAN 25/26 的[首轮](https://countdownjapan.jp/2526/ticket/preorder01/)与[第二轮](https://countdownjapan.jp/2526/ticket/)购票及缴款、[前方区抽选](https://countdownjapan.jp/2526/ticket/frontarea/)和[官方转售](https://countdownjapan.jp/2526/ticket/resale/)，共 6 条。另补 [DAY 1 Jフェス 特番](https://countdownjapan.jp/2526/news/3782/)，区分整场开播与 TWS 片段约时。
+- [日本 LINE MUSIC 播放与留言抽选](https://tws-official.jp/news/81a98f56cd2d)已在同一原条目，补官方来源并保留 UID；[TikTok／Instagram 投稿抽选](https://tws-official.jp/news/39c7fb74924b)已存在，不重复添加。
+- [日本 LINE 的 VR 电影票抽选](https://tws-official.jp/news/420cfd9206a3)后期只能报名 1 月 7 日起的场次，而 [TWS《RUSH ROAD》排片](https://campaigns.weverse.io/WV188Q356M?lang=JA)于 12 月 31 日结束，不把第 2 批视为 TWS 观影机会。上海快闪未见新细则，X 引用帖仍未完整覆盖。
