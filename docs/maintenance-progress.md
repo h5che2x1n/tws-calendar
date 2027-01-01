@@ -1,5 +1,11 @@
 # TWS 日历维护进度
 
+## 2027-01-01 23:30（北京时间）｜历史补查阶段性进度
+
+- 本轮历史累计核准并暂存 116 条，尚未合入公开订阅；含日本首巡票务、会员特典、写真展与节目回看，以及韩国回归预录报名、签到等。基于当前发布版本的预览为 3,704 个唯一 UID，54 项测试通过。
+- 仍待补证：2024 年 9 月 21 日北京签售具体时地、12 月 8 日 SBS 及 12 月 20 日 KBS 独立预录/报名依据、部分一直娱影通原始公告、CELINE 开场时刻、BeginS 短片发布日期及部分平台引用覆盖。缺证不作已确认记录。
+- 当前[公开订阅](https://h5che2x1n.github.io/tws-calendar/tws.ics)回读 3,588 个唯一 UID；[发布工作流](https://github.com/h5che2x1n/tws-calendar/actions/runs/53152210144)通过。正式订阅的 SBS 歌谣大战 DAY 2 原条目已补申惟两条官方 4K 直拍，未新建出席记录。上海 TWIMI 的日期及场馆无变化，尚未见预约、楼层及商品细则。
+
 ## 2026-12-29｜历史舞台视频补时
 
 - 4 月 28 日两则官方回归 Showcase 舞台镜头补入 YouTube 正片发布时间与片长：[All the Possibilities](https://www.youtube.com/watch?v=vwyVBeDP6ro) 北京时间 16:00:01（2 分 56 秒）；[You, You](https://www.youtube.com/watch?v=avz-D__Gd5w) 16:00:06（2 分 48 秒）。保留原有 UID，版本递增；4 月 27 日现场行程不变。
