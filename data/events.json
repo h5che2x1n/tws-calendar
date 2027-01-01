@@ -32082,5 +32082,31 @@
     "time_review_status": "verified_time",
     "time_source_url": "https://x.com/HYBE_MERCH/status/2138455108849447295",
     "time_source_type": "official"
+  },
+  {
+    "id": "20270101-tws-shinyu-binzip-daesung-sheep-special",
+    "title": "📺 申惟｜《空屋大声》羊年特辑",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-01T18:00:00+09:00",
+    "updated_at": "2027-01-01T00:58:18+00:00",
+    "location": "https://www.youtube.com/@ZIP_DS",
+    "details": "申惟与朴初珑、金珉硕、KAZUHA 共同出演。北京时间 17:00 上线。\n节目频道：https://www.youtube.com/@ZIP_DS\n节目预告：https://www.instagram.com/p/Dhm21VqGe25/",
+    "source_url": "https://www.instagram.com/p/Dhm21VqGe25/",
+    "watch_url": "https://www.youtube.com/@ZIP_DS",
+    "source_type": "official",
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "official_sources": [
+      "https://www.instagram.com/p/Dhm21VqGe25/",
+      "https://www.youtube.com/@ZIP_DS"
+    ],
+    "members": [
+      "SHINYU"
+    ],
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.instagram.com/p/Dhm21VqGe25/",
+    "time_source_type": "official"
   }
 ]
