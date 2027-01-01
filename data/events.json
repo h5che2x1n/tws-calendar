@@ -32133,5 +32133,83 @@
     "time_review_status": "verified_time",
     "time_source_url": "https://www.youtube.com/watch?v=pVU3rj0qEoE",
     "time_source_type": "official"
+  },
+  {
+    "id": "20270101-tws-all-i-want-for-2027-short",
+    "title": "🎶 TWS｜All I Want For 2027 Is You",
+    "start": "2027-01-01T12:30:31+09:00",
+    "end": "2027-01-01T12:30:48+09:00",
+    "status": "confirmed",
+    "all_day": false,
+    "sequence": 0,
+    "updated_at": "2027-01-01T21:02:36+00:00",
+    "location": "https://www.youtube.com/shorts/jsF5ZgQ52i4",
+    "watch_url": "https://www.youtube.com/shorts/jsF5ZgQ52i4",
+    "details": "TWS 官方 YouTube Shorts，17 秒。",
+    "source_url": "https://www.youtube.com/shorts/jsF5ZgQ52i4",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/jsF5ZgQ52i4"
+    ],
+    "platform": "YouTube Shorts",
+    "original_timezone": "Asia/Seoul",
+    "time_source_url": "https://www.youtube.com/shorts/jsF5ZgQ52i4",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": []
+  },
+  {
+    "id": "20270101-dohoon-sherlock-mc-short",
+    "title": "🎶 道勋 × 成淏、金奎彬、李相沅｜《Sherlock》",
+    "start": "2027-01-01T15:30:37+09:00",
+    "end": "2027-01-01T15:31:02+09:00",
+    "status": "confirmed",
+    "all_day": false,
+    "sequence": 0,
+    "updated_at": "2027-01-01T21:02:36+00:00",
+    "location": "https://www.youtube.com/shorts/jFa4kHfSMDo",
+    "watch_url": "https://www.youtube.com/shorts/jFa4kHfSMDo",
+    "details": "TWS 官方 YouTube Shorts，25 秒。",
+    "source_url": "https://www.youtube.com/shorts/jFa4kHfSMDo",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/jFa4kHfSMDo"
+    ],
+    "platform": "YouTube Shorts",
+    "original_timezone": "Asia/Seoul",
+    "time_source_url": "https://www.youtube.com/shorts/jFa4kHfSMDo",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": []
+  },
+  {
+    "id": "20270101-tws-lets-get-crazy-short",
+    "title": "🎶 TWS｜2027, LET’S GET CRAZY",
+    "start": "2027-01-01T22:00:16+09:00",
+    "end": "2027-01-01T22:00:29+09:00",
+    "status": "confirmed",
+    "all_day": false,
+    "sequence": 0,
+    "updated_at": "2027-01-01T21:02:36+00:00",
+    "location": "https://www.youtube.com/shorts/ePAbmETZv7k",
+    "watch_url": "https://www.youtube.com/shorts/ePAbmETZv7k",
+    "details": "TWS 官方 YouTube Shorts，13 秒。",
+    "source_url": "https://www.youtube.com/shorts/ePAbmETZv7k",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/shorts/ePAbmETZv7k"
+    ],
+    "platform": "YouTube Shorts",
+    "original_timezone": "Asia/Seoul",
+    "time_source_url": "https://www.youtube.com/shorts/ePAbmETZv7k",
+    "time_source_type": "official",
+    "time_review_status": "verified_time",
+    "concise_notes": true,
+    "end_estimated": false,
+    "alarm_minutes": []
   }
 ]
