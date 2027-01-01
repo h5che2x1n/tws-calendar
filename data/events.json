@@ -32109,5 +32109,28 @@
     "time_review_status": "verified_time",
     "time_source_url": "https://www.instagram.com/p/Dhm21VqGe25/",
     "time_source_type": "official"
+  },
+  {
+    "id": "20270101-tws-2027-new-year-greeting-full",
+    "title": "🎬 TWS｜2027 新年问候完整影片",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": false,
+    "start": "2027-01-01T12:00:03+09:00",
+    "end": "2027-01-01T12:02:00+09:00",
+    "updated_at": "2027-01-01T11:02:57+00:00",
+    "location": "https://www.youtube.com/watch?v=pVU3rj0qEoE",
+    "details": "TWS 官方新年问候，片长 1 分 57 秒。\n观看：https://www.youtube.com/watch?v=pVU3rj0qEoE",
+    "source_url": "https://www.youtube.com/watch?v=pVU3rj0qEoE",
+    "watch_url": "https://www.youtube.com/watch?v=pVU3rj0qEoE",
+    "source_type": "official",
+    "official_sources": [
+      "https://www.youtube.com/watch?v=pVU3rj0qEoE"
+    ],
+    "original_timezone": "Asia/Seoul",
+    "concise_notes": true,
+    "time_review_status": "verified_time",
+    "time_source_url": "https://www.youtube.com/watch?v=pVU3rj0qEoE",
+    "time_source_type": "official"
   }
 ]
