@@ -32211,5 +32211,71 @@
     "concise_notes": true,
     "end_estimated": false,
     "alarm_minutes": []
+  },
+  {
+    "id": "20270106-shinyu-bday-fantasy-global-2-dispatch",
+    "title": "📦 申惟｜BDAY FANTASY 生日周边全球第 2 批发货",
+    "start": "2027-01-06",
+    "end": "2027-01-07",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-01T23:32:13Z",
+    "location": "https://shop.weverse.io/ja/shop/USD/artists/165/notices/14874",
+    "details": "Weverse Global 公告预计自 1 月 6 日起陆续发货。\n来源：https://shop.weverse.io/ja/shop/USD/artists/165/notices/14874",
+    "source_url": "https://shop.weverse.io/ja/shop/USD/artists/165/notices/14874",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/ja/shop/USD/artists/165/notices/14874"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shop.weverse.io/ja/shop/USD/artists/165/notices/14874",
+    "time_source_type": "official"
+  },
+  {
+    "id": "20270113-shinyu-bday-fantasy-global-3-dispatch",
+    "title": "📦 申惟｜BDAY FANTASY 生日周边全球第 3 批发货",
+    "start": "2027-01-13",
+    "end": "2027-01-14",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-01T23:32:13Z",
+    "location": "https://shop.weverse.io/ko/shop/USD/artists/165/notices/14882",
+    "details": "Weverse Global 公告预计自 1 月 13 日起陆续发货。\n来源：https://shop.weverse.io/ko/shop/USD/artists/165/notices/14882",
+    "source_url": "https://shop.weverse.io/ko/shop/USD/artists/165/notices/14882",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/ko/shop/USD/artists/165/notices/14882"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shop.weverse.io/ko/shop/USD/artists/165/notices/14882",
+    "time_source_type": "official"
+  },
+  {
+    "id": "20270210-shinyu-bday-fantasy-global-4-dispatch",
+    "title": "📦 申惟｜BDAY FANTASY 生日周边全球第 4 批发货",
+    "start": "2027-02-10",
+    "end": "2027-02-11",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-01T23:32:13Z",
+    "location": "https://shop.weverse.io/es/shop/USD/artists/165/notices/14893",
+    "details": "Weverse Global 公告预计自 2 月 10 日起陆续发货。\n来源：https://shop.weverse.io/es/shop/USD/artists/165/notices/14893",
+    "source_url": "https://shop.weverse.io/es/shop/USD/artists/165/notices/14893",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/es/shop/USD/artists/165/notices/14893"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shop.weverse.io/es/shop/USD/artists/165/notices/14893",
+    "time_source_type": "official"
   }
 ]
