@@ -32277,5 +32277,49 @@
     "time_review_status": "official_date_only",
     "time_source_url": "https://shop.weverse.io/es/shop/USD/artists/165/notices/14893",
     "time_source_type": "official"
+  },
+  {
+    "id": "20270106-tws-twimi-global-round-3-dispatch",
+    "title": "📦 TWS｜TWIMI「42 Forest」周边全球第 3 批发货",
+    "start": "2027-01-06",
+    "end": "2027-01-07",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-02T01:31:32Z",
+    "location": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14447",
+    "details": "Weverse Global 公布的第 3 轮预售周边出库日。\n来源：https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14447",
+    "source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14447",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14447"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14447",
+    "time_source_type": "official"
+  },
+  {
+    "id": "20270210-tws-twimi-global-round-4-dispatch",
+    "title": "📦 TWS｜TWIMI「42 Forest」周边全球第 4 批发货",
+    "start": "2027-02-10",
+    "end": "2027-02-11",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-02T01:31:32Z",
+    "location": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458",
+    "details": "Weverse Global 公布的第 4 轮预售周边出库日。\n来源：https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458",
+    "source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458",
+    "source_type": "official",
+    "official_sources": [
+      "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Seoul",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458",
+    "time_source_type": "official"
   }
 ]
