@@ -676,3 +676,9 @@
 - 本轮区间补了 TWIMI「42 Forest」美国两批发货、日本商品清单与发货，以及《TO US》日本周边清单、日美发货。美国首售与全球、日本同一时刻，保留原合并条目；《TO US》11 月 2 日开卖也不重复。核对了[日官 TWIMI](https://tws-official.jp/news/6b8e2a64ff2e)、[日官《TO US》](https://tws-official.jp/news/7470b03a6c58)及 [Weverse US](https://shop.weverse.io/en/shop/USD/artists/165/notices/14779)。
 - 上海快闪仍为 1 月 22–31 日上海合生汇，未见预约与楼层细则。佛山 1 月 2–3 日官方公开公告未见时刻、场馆变动。X 引用覆盖仍不完整；历史待证项继续保留。
 - 本提交仅更新进度日志，不改变公开订阅的 3,596 条记录。
+
+### 2027-01-02 13:30（北京时间）｜历史核查进度
+
+- 已核实暂存 167 条历史记录，较 11:30 新增 3 条，未合入公开订阅。累计暂存预览 3,763 个唯一 UID，最新构建 54 项测试通过。
+- 新核实《TO US》[首尔龙山 11 月 14 日周边开售](https://shop.weverse.io/en/shop/USD/artists/242/notices/14937)、[11 月 4 日随机版售罄公告](https://shop.weverse.io/ko/shop/USD/artists/242/notices/14844)及[日本 Weverse／Universal 网上购碟小卡](https://tws-official.jp/news/1b6c97ac0da5)。对照[日本 HMV、Tower 官方通知](https://tws-official.jp/news/a60d60218da6)后，现存两轮 HMV、一轮 Tower 及 HMV 小分队活动不重复录入。
+- 佛山签售未见官方公开确切时间或场地，上海快闪未见预约、楼层和商品新细则，X 引用仍未完整覆盖。本次只更新日志，不改订阅数据。
