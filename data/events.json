@@ -32321,5 +32321,28 @@
     "time_review_status": "official_date_only",
     "time_source_url": "https://shop.weverse.io/zh-cn/shop/USD/artists/165/notices/14458",
     "time_source_type": "official"
+  },
+  {
+    "id": "20270105-tws-to-us-jp-chord-prize-address-deadline",
+    "title": "🎁 TWS｜《TO US》日本抽选奖品收货地址修改截止",
+    "start": "2027-01-05",
+    "end": "2027-01-06",
+    "status": "confirmed",
+    "sequence": 0,
+    "all_day": true,
+    "updated_at": "2027-01-02T11:01:35Z",
+    "location": "chord 个人页面",
+    "details": "参加《TO US》日本特别礼品抽选后如需变更收货地址，请于 1 月 5 日内（日本时间）在 chord 个人页面更新。\n来源：https://tws-official.jp/news/a0f421a07b66",
+    "source_url": "https://tws-official.jp/news/a0f421a07b66",
+    "source_type": "official",
+    "official_sources": [
+      "https://tws-official.jp/news/a0f421a07b66"
+    ],
+    "concise_notes": true,
+    "original_timezone": "Asia/Tokyo",
+    "time_review_status": "official_date_only",
+    "time_source_url": "https://tws-official.jp/news/a0f421a07b66",
+    "time_source_type": "official",
+    "event_type": "application"
   }
 ]
